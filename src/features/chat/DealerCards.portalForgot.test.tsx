@@ -7,7 +7,8 @@ import { PortalLoginPreview } from './DealerCards';
 
 // The team's picture of the owner's login box must show "Forgot password?" on the IRAS row
 // wherever the dealer's app does: IRAS resets by an OTP to the registered mobile, by the
-// user ID typed in the row or the one MDG has (`resetPossible`), and under a saved login.
+// user ID typed in the row or the one MDG has, so the button is there even before any ID is
+// on record, and under a saved login.
 afterEach(() => cleanup());
 
 const state = (over: Partial<PortalLoginState>): PortalLoginState => ({
@@ -39,8 +40,12 @@ describe('the IRAS row in the team’s picture of the login box', () => {
     expect(row([state({ status: 'refused', resetPossible: true })]).getByText('Forgot password?')).toBeInTheDocument();
   });
 
-  it('shows it to nobody who cannot fill the box, and not with no ID on record yet', () => {
+  it('shows it even with no ID on record yet, as the app does (it asks for the ID first)', () => {
+    expect(row([state({})]).getByText('Forgot password?')).toBeInTheDocument();
+  });
+
+  it('shows it to nobody who cannot fill the box', () => {
     expect(row([state({ resetPossible: true })], false).queryByText('Forgot password?')).toBeNull();
-    expect(row([state({})]).queryByText('Forgot password?')).toBeNull();
+    expect(row([state({})], false).queryByText('Forgot password?')).toBeNull();
   });
 });

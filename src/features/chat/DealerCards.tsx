@@ -594,8 +594,10 @@ function PortalRowPreview({
     !notNeeded &&
     canEdit &&
     ((portal === 'sdms' && !!state.resetPossible) ||
-      (portal === 'sdmsOld' && (!!state.resetPossible || state.status === 'saved')) ||
-      (portal === 'iras' && (!!state.resetPossible || state.status === 'saved')) ||
+      // The old SDMS and IRAS always draw it: with no ID on record the app asks the owner to
+      // type the user ID first, so the button is there either way.
+      portal === 'sdmsOld' ||
+      portal === 'iras' ||
       canResetPortalPassword(portal) ||
       !!guidedResetUrl(portal));
   const forgotShown = hasForgot && (formOpen || (state?.status === 'saved' && portal !== 'sdms'));
