@@ -12,7 +12,6 @@ import {
 } from 'lucide-react';
 import * as React from 'react';
 
-import { AiCheckPanel } from '@/components/aiCheck/AiCheckPanel';
 import { ShareAudienceNote, ShareMenu } from '@/components/share/ShareMenu';
 import {
   audienceForMissing,
@@ -131,8 +130,6 @@ export function CreditDodReportCard({
 
   return (
     <div className="grid gap-4">
-      {/* The AI check first: whether this card can go to the dealer at all. */}
-      <AiCheckPanel kind="credit-dod" reportId={snapshot.id} />
       {/* Above the card image deliberately: a missed deadline changes what the
           admin should do with this report, so it cannot sit below the fold. */}
       <OverdueNotice snapshot={snapshot} />
