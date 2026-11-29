@@ -12,10 +12,11 @@
  *
  *  - SETUP. While the outlet is on its way to live service the chips are about that
  *    step, and only about it: what to do now, where the setup is, when services start.
- *  - LIVE. Once services run, the chips are things this outlet can really ask for, the
- *    ones it has NOT asked for yet first (a stock check before "today's report" if the
- *    dealer has never asked for a stock check), so each chip is one more thing the
- *    chat can do for them.
+ *  - LIVE. Once services run, the chips are the three things a pump asks the chat for
+ *    every day, always in the same order: the current stock, "acknowledge my TT" and
+ *    a fuel order (30 Nov 2026, owner's wording). A chip shows only if the outlet really
+ *    has that service running; any room left is filled with other things the outlet
+ *    can ask for, the ones it has NOT asked for yet first.
  *
  * THE SENTENCES. A live chip is never newly written: it is one of the sentences in
  * `YOUR_VIDEOS`, the list that `yourVideos.examples.test.ts` runs through the very
@@ -113,6 +114,41 @@ const LIVE_PRIORITY: readonly string[] = [
  * never received one; the second asks for today's sales.
  */
 const OPENER_AT: Readonly<Record<string, number>> = { 'dsr-report': 1 };
+
+/**
+ * The three chips every live outlet sees first, in this order, each only when the outlet
+ * has the service running. The owner chose the words (30 Nov 2026): English "Create
+ * indent", and for a Hinglish or Hindi dealer the way they say it, "Order laga do". The
+ * stock and fuel-order sentences are read by the same readers as the `YOUR_VIDEOS` ones;
+ * "acknowledge my TT" goes to the TT acknowledgement reader (`ttAckRequest.ts`). The
+ * readers are checked against these exact words in `chatSuggestions.test.ts`.
+ */
+export const LIVE_CORE_CHIPS: ReadonlyArray<{ service: string; words: SomeDealerWords }> = [
+  {
+    service: 'stock-check',
+    words: {
+      hl: 'Abhi stock kitna hai?',
+      hi: 'अभी स्टॉक कितना है?',
+      en: 'What is the current stock?',
+    },
+  },
+  {
+    service: 'tt-acknowledgement',
+    words: {
+      hl: 'Mera TT acknowledge kar do',
+      hi: 'मेरा TT acknowledge कर दो',
+      en: 'Acknowledge my TT',
+    },
+  },
+  {
+    service: 'fuel-indent',
+    words: {
+      hl: 'Order laga do',
+      hi: 'ऑर्डर लगा दो',
+      en: 'Create indent',
+    },
+  },
+];
 
 /** Always answerable, so it fills the row for an outlet with few services running. */
 const ASK_SERVICES: SomeDealerWords = {
@@ -221,11 +257,13 @@ export function chatSuggestions(input: ChatSuggestionsInput): ChatSuggestions {
 
   const attached = new Set(input.attached);
   const used = new Set(input.used);
-  const mine = liveCandidates().filter((c) => attached.has(c.service));
+  const core = LIVE_CORE_CHIPS.filter((c) => attached.has(c.service));
+  const coreServices = new Set(LIVE_CORE_CHIPS.map((c) => c.service));
+  const mine = liveCandidates().filter((c) => attached.has(c.service) && !coreServices.has(c.service));
   // The ones never asked for lead; the rest follow, so the row is never empty for a
   // dealer who has tried everything.
   const ranked = [...mine.filter((c) => !used.has(c.service)), ...mine.filter((c) => used.has(c.service))];
-  const items = ranked.slice(0, MAX_SUGGESTIONS).map((c) => c.words);
+  const items = [...core, ...ranked].slice(0, MAX_SUGGESTIONS).map((c) => c.words);
   if (items.length < MAX_SUGGESTIONS) items.push(ASK_SERVICES);
   if (items.length < MAX_SUGGESTIONS) items.unshift(ASK_NEXT);
   return { mode: 'live', items };
