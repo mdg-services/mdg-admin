@@ -26,6 +26,8 @@ import {
   guidedResetUrl,
   isCompanyPortal,
   TANKER_PORTAL,
+  langEntry,
+  sayIn,
   type DeclarationScreen,
   type DeclarationsAdminView,
   type Message,
@@ -35,6 +37,7 @@ import {
   type OutletDetailsView,
   type OutletSetupAdmin,
   type PortalId,
+  type PerLang,
   type PortalLoginState,
   type SetupBilling,
   type SetupCardKind,
@@ -44,12 +47,15 @@ import {
 
 import {
   GST_STATE_HI,
+  GST_STATE_OR,
   dealerWord,
   istToday,
   longDay,
+  pairLang,
   rupees,
   shortDay,
   type DealerLang,
+  type ThreadWords,
 } from './dealerView';
 import { OwnWordsPicture } from './FlowCardPreview';
 
@@ -238,15 +244,20 @@ const WEMMIS_LOGIN_CAPTION = 'eMaaptaul login box sent';
  * service and nothing else in the thread uses them.
  */
 const CALIBRATION_WORDS = {
-  wemmisTitle: { en: 'eMaaptaul login', hi: 'eMaaptaul लॉगिन' },
-  wemmisForgot: { en: 'Forgot password?', hi: 'पासवर्ड भूल गए?' },
-  letterStep1: { en: 'Download the letter', hi: 'पत्र डाउनलोड करें' },
+  wemmisTitle: { en: 'eMaaptaul login', hi: 'eMaaptaul लॉगिन', or: 'eMaaptaul ଲଗଇନ୍' },
+  wemmisForgot: { en: 'Forgot password?', hi: 'पासवर्ड भूल गए?', or: 'ପାସୱାର୍ଡ ଭୁଲିଗଲେ?' },
+  letterStep1: { en: 'Download the letter', hi: 'पत्र डाउनलोड करें', or: 'ଲେଟର୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ' },
   letterStep2: {
     en: 'Print it, then sign and stamp it',
     hi: 'प्रिंट निकालें, फिर साइन और मोहर लगाएँ',
+    or: 'ପ୍ରିଣ୍ଟ୍ କରନ୍ତୁ, ତାପରେ ସାଇନ୍ କରି ମୋହର ଲଗାନ୍ତୁ',
   },
-  letterStep3: { en: 'Send back a photo or scan of it', hi: 'उसकी फ़ोटो या स्कैन वापस भेजें' },
-} as const satisfies Record<string, Record<DealerLang, string>>;
+  letterStep3: {
+    en: 'Send back a photo or scan of it',
+    hi: 'उसकी फ़ोटो या स्कैन वापस भेजें',
+    or: 'ଏହାର ଫଟୋ ବା ସ୍କାନ୍ ଫେରାଇ ପଠାନ୍ତୁ',
+  },
+} as const satisfies Record<string, ThreadWords>;
 
 function SignLetterSteps({ lang }: { lang: DealerLang }) {
   const steps = ['letterStep1', 'letterStep2', 'letterStep3'] as const;
@@ -255,7 +266,7 @@ function SignLetterSteps({ lang }: { lang: DealerLang }) {
       {steps.map((key, i) => (
         <li key={key} className="flex gap-2 text-[14px] leading-snug">
           <span className="shrink-0 font-medium text-wa-meta">{i + 1}.</span>
-          <span className="min-w-0 break-words">{CALIBRATION_WORDS[key][lang]}</span>
+          <span className="min-w-0 break-words">{sayIn(CALIBRATION_WORDS[key], lang)}</span>
         </li>
       ))}
     </ol>
@@ -274,7 +285,7 @@ export function WemmisLoginPreview({ canEdit, lang }: { canEdit: boolean; lang: 
       <div className="rounded-md bg-wa-row-active px-2.5 py-2">
         <p className="flex min-w-0 items-center gap-1.5 break-words text-[14px] font-medium leading-snug">
           <Lock width={14} strokeWidth={2} className="shrink-0 text-wa-meta" aria-hidden />
-          {CALIBRATION_WORDS.wemmisTitle[lang]}
+          {sayIn(CALIBRATION_WORDS.wemmisTitle, lang)}
         </p>
         {canEdit ? (
           <div className="mt-2 flex flex-col gap-2">
@@ -293,7 +304,7 @@ export function WemmisLoginPreview({ canEdit, lang }: { canEdit: boolean; lang: 
               <Lock width={16} strokeWidth={2} className="shrink-0" aria-hidden />
               {dealerWord(lang, 'portalSave')}
             </FakeButton>
-            <FakeButton className={LINK_BUTTON}>{CALIBRATION_WORDS.wemmisForgot[lang]}</FakeButton>
+            <FakeButton className={LINK_BUTTON}>{sayIn(CALIBRATION_WORDS.wemmisForgot, lang)}</FakeButton>
             <p className="text-[12px] leading-snug text-wa-meta">
               {dealerWord(lang, 'portalKeptSafe')}
             </p>
@@ -799,14 +810,14 @@ const OPEN_STAGES: readonly SetupStage[] = [
 
 function companyLabel(company: OilCompanyId, lang: DealerLang): string {
   const n = OIL_COMPANY_NAMES[company];
-  return `${n[lang]} (${n.short})`;
+  return `${n[pairLang(lang)]} (${n.short})`;
 }
 
 function stateLabel(code: string, lang: DealerLang): string {
   const en = GST_STATES[code] ?? code;
-  if (lang !== 'hi') return en;
-  const hi = GST_STATE_HI[code];
-  return hi ? `${hi} (${en})` : en;
+  // Only Hindi and Odia have a list of state names; every other language reads the English one.
+  const own = lang === 'hi' ? GST_STATE_HI[code] : lang === 'or' ? GST_STATE_OR[code] : undefined;
+  return own ? `${own} (${en})` : en;
 }
 
 function CompanyCardPreview({
@@ -862,7 +873,7 @@ function CompanyCardPreview({
             >
               <span className="min-w-0">
                 <span className="block break-words text-[16px] font-medium leading-snug">
-                  {names[lang]}
+                  {names[pairLang(lang)]}
                 </span>
                 <span className="block text-[12px] leading-tight text-wa-meta">{names.short}</span>
               </span>
@@ -1069,7 +1080,8 @@ export function SetupCardPreview({
 
 // ── The setup as one card (ADR 0059) ──────────────────────────────────────
 
-type Words3 = Record<'hi' | 'hl' | 'en', string>;
+/** Hindi, Hinglish and English always; a language with no line of its own reads the English one (`langEntry`). */
+type Words3 = PerLang<string>;
 const STEP_WORDS: Record<string, Words3> = {
   company: { hi: 'कंपनी', hl: 'Company', en: 'Company' },
   billing: { hi: 'बिल का पता', hl: 'Bill ka pata', en: 'Bill address' },
@@ -1118,7 +1130,7 @@ export function SetupJourneyPreview({
       className="w-[340px] max-w-full overflow-hidden rounded-lg border border-wa-divider bg-wa-in text-wa-bubble-text shadow-[0_1px_2px_rgba(15,23,42,0.06),0_4px_12px_rgba(15,23,42,0.05)]"
     >
       <header className="px-3.5 pb-2 pt-2.5">
-        <h4 className="text-[16px] font-semibold">{JOURNEY_TITLE[lang]}</h4>
+        <h4 className="text-[16px] font-semibold">{langEntry(JOURNEY_TITLE, lang)}</h4>
         <p className="mt-1 text-[12px] font-medium text-wa-meta">{progressWords(done, steps.length, lang)}</p>
         <div className="mt-1 h-1 w-full overflow-hidden rounded-full bg-wa-divider">
           <div className="h-full rounded-full bg-[#166534]" style={{ width: `${pct}%` }} />
@@ -1141,11 +1153,11 @@ export function SetupJourneyPreview({
               <div className="min-w-0 flex-1">
                 {answer ? (
                   <>
-                    <p className="text-[12px] text-wa-meta">{STEP_WORDS[step]![lang]}</p>
+                    <p className="text-[12px] text-wa-meta">{langEntry(STEP_WORDS[step]!, lang)}</p>
                     <p className="text-[14px] font-semibold [overflow-wrap:anywhere]">{answer}</p>
                   </>
                 ) : (
-                  <p className={cn(state === 'todo' ? 'text-[14px] text-wa-meta' : 'text-[14px] font-semibold')}>{STEP_WORDS[step]![lang]}</p>
+                  <p className={cn(state === 'todo' ? 'text-[14px] text-wa-meta' : 'text-[14px] font-semibold')}>{langEntry(STEP_WORDS[step]!, lang)}</p>
                 )}
                 {state === 'current' && step === 'company' ? (
                   <>

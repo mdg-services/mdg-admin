@@ -23,6 +23,7 @@ import {
 import { useDocumentKindsQuery, useUpdateDocumentKind } from '@/hooks/api/useDocumentKinds';
 import { useRevealOnChange } from '@/hooks/useRevealOnChange';
 import { ApiError } from '@/lib/api';
+import { ODIA_LABEL_NOTE } from '@/lib/dealerLangs';
 import {
   resolveReminderOffsets,
   sameReminderLadder,
@@ -300,6 +301,10 @@ function EditKindDrawer({
   const [hintHi, setHintHi] = React.useState('');
   const [confirmEn, setConfirmEn] = React.useState('');
   const [confirmHi, setConfirmHi] = React.useState('');
+  // Odia is optional: with none, an Odia reader sees the English.
+  const [titleOr, setTitleOr] = React.useState('');
+  const [hintOr, setHintOr] = React.useState('');
+  const [confirmOr, setConfirmOr] = React.useState('');
   const [tracksValidity, setTracksValidity] = React.useState(false);
   const [validityMonths, setValidityMonths] = React.useState('');
   const [autoRenew, setAutoRenew] = React.useState(true);
@@ -325,6 +330,9 @@ function EditKindDrawer({
     setHintHi(kind.hintHi);
     setConfirmEn(kind.confirmEn);
     setConfirmHi(kind.confirmHi);
+    setTitleOr(kind.titleOr ?? '');
+    setHintOr(kind.hintOr ?? '');
+    setConfirmOr(kind.confirmOr ?? '');
     setTracksValidity(kind.tracksValidity ?? false);
     setValidityMonths(kind.validityMonths ? String(kind.validityMonths) : '');
     setAutoRenew(kind.autoRenew !== false);
@@ -370,6 +378,24 @@ function EditKindDrawer({
       }
     }
 
+    // The Odia lines are optional, but a line that is there can only be changed, not removed:
+    // the server takes no empty Odia line, so say so instead of silently keeping the old one.
+    const odiaWords: Array<[string, string, string | undefined, number]> = [
+      ['Odia title', titleOr, kind.titleOr, 200],
+      ['Odia hint', hintOr, kind.hintOr, 300],
+      ['Odia confirm line', confirmOr, kind.confirmOr, 200],
+    ];
+    for (const [name, value, stored, max] of odiaWords) {
+      if (value.trim() === '' && stored) {
+        setError(`${name} can be changed but not removed here. Put new words in, or leave it as it was.`);
+        return;
+      }
+      if (value.trim().length > max) {
+        setError(`${name} is longer than ${max} characters.`);
+        return;
+      }
+    }
+
     let months: number | null = null;
     if (tracksValidity && validityMonths.trim() !== '') {
       const n = Number(validityMonths.trim());
@@ -392,6 +418,15 @@ function EditKindDrawer({
       ...(hintHi.trim() !== kind.hintHi ? { hintHi: hintHi.trim() } : {}),
       ...(confirmEn.trim() !== kind.confirmEn ? { confirmEn: confirmEn.trim() } : {}),
       ...(confirmHi.trim() !== kind.confirmHi ? { confirmHi: confirmHi.trim() } : {}),
+      ...(titleOr.trim() !== '' && titleOr.trim() !== (kind.titleOr ?? '')
+        ? { titleOr: titleOr.trim() }
+        : {}),
+      ...(hintOr.trim() !== '' && hintOr.trim() !== (kind.hintOr ?? '')
+        ? { hintOr: hintOr.trim() }
+        : {}),
+      ...(confirmOr.trim() !== '' && confirmOr.trim() !== (kind.confirmOr ?? '')
+        ? { confirmOr: confirmOr.trim() }
+        : {}),
       ...(tracksValidity !== (kind.tracksValidity ?? false) ? { tracksValidity } : {}),
       ...(months !== (kind.validityMonths ?? null) ? { validityMonths: months } : {}),
       ...(autoRenew !== (kind.autoRenew !== false) ? { autoRenew } : {}),
@@ -593,6 +628,51 @@ function EditKindDrawer({
               maxLength={200}
               disabled={update.isPending}
               onChange={(e) => setConfirmHi(e.target.value)}
+            />
+          </div>
+        </div>
+
+        {/* ── The same words in Odia: optional ── */}
+        <div className="space-y-3 rounded-md border border-border p-3 [&>*]:min-w-0">
+          <p className="text-xs text-text-subtle">{ODIA_LABEL_NOTE}</p>
+          <div>
+            <Label htmlFor="kind-title-or" hint="optional">
+              Title (Odia)
+            </Label>
+            <Input
+              id="kind-title-or"
+              lang="or"
+              value={titleOr}
+              maxLength={200}
+              disabled={update.isPending}
+              onChange={(e) => setTitleOr(e.target.value)}
+            />
+          </div>
+          <div>
+            <Label htmlFor="kind-hint-or" hint="optional">
+              What a good photo shows (Odia)
+            </Label>
+            <Textarea
+              id="kind-hint-or"
+              lang="or"
+              value={hintOr}
+              rows={2}
+              maxLength={300}
+              disabled={update.isPending}
+              onChange={(e) => setHintOr(e.target.value)}
+            />
+          </div>
+          <div>
+            <Label htmlFor="kind-confirm-or" hint="optional">
+              The confirm question (Odia)
+            </Label>
+            <Input
+              id="kind-confirm-or"
+              lang="or"
+              value={confirmOr}
+              maxLength={200}
+              disabled={update.isPending}
+              onChange={(e) => setConfirmOr(e.target.value)}
             />
           </div>
         </div>

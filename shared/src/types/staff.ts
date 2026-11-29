@@ -8,8 +8,11 @@
  * dealer-INTERNAL: the audience is the owner + manager, not MDG admins.
  *
  * Contracts here are the single source of truth for the shared shapes; see
- * ADR 0007 and docs/specs/staff-points.md. Bilingual copy follows the repo
- * convention of flat `<field>En` / `<field>Hi` sibling string fields.
+ * ADR 0007 and docs/specs/staff-points.md. Copy follows the repo convention of
+ * flat `<field>En` / `<field>Hi` sibling string fields, plus an OPTIONAL
+ * `<field>Or` (Odia, ଓଡ଼ିଆ): a row stored before Odia existed, or a work a dealer
+ * typed, has none, and an Odia reader then reads the English (the language's own
+ * fallback — see `sayIn` and `labelWordsOf`).
  */
 
 /* ─────────────────────────── Enums (const arrays + derived types) ────────────────────────── */
@@ -124,6 +127,8 @@ export interface StaffWorkItem {
   labelEn: string;
   /** Clean, short, dealer-facing label (Hindi/Devanagari). */
   labelHi: string;
+  /** Clean, short, dealer-facing label (Odia). Absent → an Odia reader reads `labelEn`. */
+  labelOr?: string;
   /** Base points. Derived from the factors below for labour works; a typed policy value for incentive works. May be fractional (e.g. 0.5). */
   points: number;
   distribution: StaffPointDistribution;
@@ -141,12 +146,14 @@ export interface StaffWorkItem {
   unit?: StaffWorkUnit;
   unitLabelEn?: string;
   unitLabelHi?: string;
+  unitLabelOr?: string;
   domain: StaffWorkDomain;
   /** The sheet flags some tasks as needing dealer/manager approval before doing. Informational. */
   requiresApproval: boolean;
-  /** Optional bilingual hint (e.g. "Complete before 10 AM"). */
+  /** Optional hint in each language (e.g. "Complete before 10 AM"). */
   notesEn?: string;
   notesHi?: string;
+  notesOr?: string;
   /** Retire without deleting history. */
   active: boolean;
   version: number;
@@ -162,6 +169,8 @@ export interface StaffWorkItemSeedItem {
   titleHi: string;
   labelEn: string;
   labelHi: string;
+  /** Odia dealer-facing label (optional in the type so an older row still fits; the shipped catalog has one for every work). */
+  labelOr?: string;
   /** Derived snapshot for labour works, typed policy value for incentive works. Optional — the seeder recomputes labour points from the factors. */
   points?: number;
   distribution: StaffPointDistribution;
@@ -174,10 +183,12 @@ export interface StaffWorkItemSeedItem {
   unit?: StaffWorkUnit;
   unitLabelEn?: string;
   unitLabelHi?: string;
+  unitLabelOr?: string;
   domain: StaffWorkDomain;
   requiresApproval: boolean;
   notesEn?: string;
   notesHi?: string;
+  notesOr?: string;
 }
 
 /* ──────────────────────────────── Employee (dealer-owned) ────────────────────────────────── */
@@ -255,6 +266,8 @@ export interface StaffPointAward {
   workItemSrNo: number;
   workLabelEn: string;
   workLabelHi: string;
+  /** Absent on an award written before Odia existed: its Odia reader then reads `workLabelEn`. */
+  workLabelOr?: string;
   distribution: StaffPointDistribution;
 
   /* Point math */
@@ -428,6 +441,7 @@ export interface StaffPointDraftLineItem {
   workItemCode: string;
   workLabelEn: string;
   workLabelHi: string;
+  workLabelOr?: string;
   distribution: StaffPointDistribution;
   unit?: StaffWorkUnit;
   /** Catalog base (per-unit value for PER_UNIT). */
@@ -498,6 +512,8 @@ export interface DealerCustomWorkItem {
   code: string;
   labelEn: string;
   labelHi: string;
+  /** Optional: a typed custom work has no Odia unless an admin writes one. Odia readers then read `labelEn`. */
+  labelOr?: string;
   /** Derived from the factors for labour works; a typed policy value for incentive works. */
   points: number;
   distribution: StaffPointDistribution;
@@ -509,6 +525,7 @@ export interface DealerCustomWorkItem {
   unit?: StaffWorkUnit;
   unitLabelEn?: string;
   unitLabelHi?: string;
+  unitLabelOr?: string;
   domain: StaffWorkDomain;
   active: boolean;
 }
@@ -539,6 +556,7 @@ export interface EffectiveWorkItem {
   srNo: number;
   labelEn: string;
   labelHi: string;
+  labelOr?: string;
   points: number;
   distribution: StaffPointDistribution;
   pricingMode: StaffPricingMode;
@@ -549,10 +567,12 @@ export interface EffectiveWorkItem {
   unit?: StaffWorkUnit;
   unitLabelEn?: string;
   unitLabelHi?: string;
+  unitLabelOr?: string;
   domain: StaffWorkDomain;
   requiresApproval: boolean;
   notesEn?: string;
   notesHi?: string;
+  notesOr?: string;
   active: boolean;
   source: 'default' | 'custom';
 }

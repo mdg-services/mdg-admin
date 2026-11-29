@@ -3,15 +3,23 @@
  *
  * WhatsApp plays a video from its first second: unlike the dealer app, it cannot
  * be sent "from 1:52". So a send that names a chapter says where to look, in the
- * caption: the title, then "1:52 से देखें: <chapter>". Hindi, as the videos are.
+ * caption: the title, then "1:52 से देखें: <chapter>". Hindi, as the videos are —
+ * unless the caller passes an Odia reader's language (`lang: 'or'`; every other language keeps the Hindi caption): "1:52 ରୁ ଦେଖନ୍ତୁ: <chapter>", the
+ * title and chapter in Odia where the library has them, else in Hindi (the video's
+ * own narration is Hindi either way).
  *
  * Shared, so the admin's "Send a video" shows exactly the words the server sends.
  * Pure: no I/O, no clock.
  */
 
+import type { DealerLang } from '../types/dealerLanguage';
+
 export interface CaptionableVideo {
-  title: { hi: string; en: string };
-  chapters: ReadonlyArray<{ startSec: number; label: { hi: string; en: string } }>;
+  title: { hi: string; en: string; or?: string | undefined };
+  chapters: ReadonlyArray<{
+    startSec: number;
+    label: { hi: string; en: string; or?: string | undefined };
+  }>;
 }
 
 /** `m:ss`. */
@@ -25,9 +33,17 @@ function clock(sec: number): string {
  * one of the video's chapters other than the first. Any other start is the
  * beginning, and is not mentioned.
  */
-export function whatsAppVideoCaption(video: CaptionableVideo, startSec?: number | null): string {
-  const title = `🎬 ${video.title.hi}`;
+export function whatsAppVideoCaption(
+  video: CaptionableVideo,
+  startSec?: number | null,
+  lang: DealerLang = 'hi',
+): string {
+  const odia = lang === 'or';
+  const title = `🎬 ${odia ? video.title.or || video.title.hi : video.title.hi}`;
   const chapter =
     startSec && startSec > 0 ? video.chapters.find((c) => c.startSec === startSec) : undefined;
-  return chapter ? `${title}\n${clock(chapter.startSec)} से देखें: ${chapter.label.hi}` : title;
+  if (!chapter) return title;
+  return odia
+    ? `${title}\n${clock(chapter.startSec)} ରୁ ଦେଖନ୍ତୁ: ${chapter.label.or || chapter.label.hi}`
+    : `${title}\n${clock(chapter.startSec)} से देखें: ${chapter.label.hi}`;
 }

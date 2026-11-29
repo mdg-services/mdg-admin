@@ -13,6 +13,7 @@ import {
   ReadonlyField,
   Select,
 } from '@/components/ui';
+import { odiaText, ODIA_LABEL_NOTE } from '@/lib/dealerLangs';
 import {
   distributionLabel,
   DOMAIN_LABELS,
@@ -85,6 +86,7 @@ export function CustomWorkItemDialog({ open, onClose, item, onSubmit }: Props) {
             code: item.code,
             labelEn: item.labelEn,
             labelHi: item.labelHi,
+            labelOr: item.labelOr,
             points: item.points,
             distribution: item.distribution,
             pricingMode: item.pricingMode,
@@ -95,6 +97,7 @@ export function CustomWorkItemDialog({ open, onClose, item, onSubmit }: Props) {
             unit: item.unit,
             unitLabelEn: item.unitLabelEn,
             unitLabelHi: item.unitLabelHi,
+            unitLabelOr: item.unitLabelOr,
             domain: item.domain,
             active: item.active,
           }
@@ -121,7 +124,12 @@ export function CustomWorkItemDialog({ open, onClose, item, onSubmit }: Props) {
 
   const submit = handleSubmit((values) => {
     // Labour points are derived server-side; never send a stale hand-typed value.
-    const payload = isLabour ? { ...values, points: undefined } : values;
+    // An Odia box left empty stays out of the payload: the Odia reader then sees the English.
+    const payload = {
+      ...(isLabour ? { ...values, points: undefined } : values),
+      labelOr: odiaText(values.labelOr),
+      unitLabelOr: odiaText(values.unitLabelOr),
+    };
     onSubmit(payload);
     onClose();
   });
@@ -168,6 +176,19 @@ export function CustomWorkItemDialog({ open, onClose, item, onSubmit }: Props) {
             />
             <FieldError message={errors.labelHi?.message} />
           </div>
+        </div>
+        <div>
+          <Label htmlFor="cw-labelOr" hint="optional">
+            Label (Odia)
+          </Label>
+          <Input
+            id="cw-labelOr"
+            lang="or"
+            invalid={!!errors.labelOr}
+            {...register('labelOr')}
+          />
+          <FieldError message={errors.labelOr?.message} />
+          <p className="mt-1 text-xs text-text-subtle">{ODIA_LABEL_NOTE}</p>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-3">
@@ -334,6 +355,12 @@ export function CustomWorkItemDialog({ open, onClose, item, onSubmit }: Props) {
             <div>
               <Label htmlFor="cw-unitLabelHi">Unit label (Hi)</Label>
               <Input id="cw-unitLabelHi" {...register('unitLabelHi')} />
+            </div>
+            <div className="sm:col-span-3">
+              <Label htmlFor="cw-unitLabelOr" hint="optional">
+                Unit label (Odia)
+              </Label>
+              <Input id="cw-unitLabelOr" lang="or" {...register('unitLabelOr')} />
             </div>
           </div>
         ) : null}

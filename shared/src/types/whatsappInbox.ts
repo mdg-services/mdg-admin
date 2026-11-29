@@ -196,6 +196,9 @@ const GREETING_WORDS = [
   'नमस्ते',
   'नमस्कार',
   'प्रणाम',
+  // Odia (ଓଡ଼ିଆ): "namaskar", "namaste".
+  'ନମସ୍କାର',
+  'ନମସ୍ତେ',
 ].join('|');
 /** Who a greeting or a thank-you may be followed by: "Namaste ji", "Thank you sir". */
 const HONORIFICS = [
@@ -211,6 +214,9 @@ const HONORIFICS = [
   'जी',
   'सर',
   'साहब',
+  // Odia: "ji", "sir".
+  'ଜୀ',
+  'ସାର୍',
 ].join('|');
 const THANKS_WORDS = [
   'thanks?\\s*(?:&|and)\\s*regards',
@@ -223,6 +229,8 @@ const THANKS_WORDS = [
   'धन्यवाद',
   'शुक्रिया',
   'आभार',
+  // Odia: "dhanyabad".
+  'ଧନ୍ୟବାଦ',
 ].join('|');
 /** Our own name at the foot of a message: "Team MDG Services", "– टीम MDG". */
 const SIGNATURE_WORDS = [
@@ -230,6 +238,7 @@ const SIGNATURE_WORDS = [
   'mdg\\s+services(?:\\s+team)?',
   'mdg\\s+team',
   'टीम\\s+mdg(?:\\s+services)?',
+  'ଟିମ୍\\s+mdg(?:\\s+services)?',
   "team\\s+dealer['’]?s?\\s+kavach",
   "dealer['’]?s?\\s+kavach\\s+team",
 ].join('|');
@@ -554,7 +563,7 @@ export interface WhatsAppChatMessage {
     id: string;
     startSec: number;
     /** From the library; null for a video the library no longer holds. */
-    title: { hi: string; en: string } | null;
+    title: { hi: string; en: string; or?: string } | null;
   } | null;
 }
 

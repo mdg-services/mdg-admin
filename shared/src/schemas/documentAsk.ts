@@ -572,10 +572,17 @@ const documentKindAuthorShape = {
    * non-technical reader stops reading.
    */
   titleHi: z.string().trim().min(1).max(200),
+  /**
+   * Odia (ଓଡ଼ିଆ). OPTIONAL, unlike the Hindi: catalog rows stored before Odia
+   * existed have none, and an Odia reader of such a row reads the English.
+   */
+  titleOr: z.string().trim().min(1).max(200).optional(),
   hintEn: z.string().trim().min(1).max(300),
   hintHi: z.string().trim().min(1).max(300),
+  hintOr: z.string().trim().min(1).max(300).optional(),
   confirmEn: z.string().trim().min(1).max(200),
   confirmHi: z.string().trim().min(1).max(200),
+  confirmOr: z.string().trim().min(1).max(200).optional(),
   periodKind: documentPeriodKindSchema,
   freeform: z.boolean(),
   recurring: z.boolean(),
@@ -708,10 +715,13 @@ export const updateDocumentKindSchema = z
     srNo: z.number().int().min(0).max(100_000).optional(),
     titleEn: z.string().trim().min(1).max(200).optional(),
     titleHi: z.string().trim().min(1).max(200).optional(),
+    titleOr: z.string().trim().min(1).max(200).optional(),
     hintEn: z.string().trim().min(1).max(300).optional(),
     hintHi: z.string().trim().min(1).max(300).optional(),
+    hintOr: z.string().trim().min(1).max(300).optional(),
     confirmEn: z.string().trim().min(1).max(200).optional(),
     confirmHi: z.string().trim().min(1).max(200).optional(),
+    confirmOr: z.string().trim().min(1).max(200).optional(),
     recurring: z.boolean().optional(),
     serviceId: z.string().trim().min(1).max(120).nullable().optional(),
     requiresService: z.boolean().optional(),

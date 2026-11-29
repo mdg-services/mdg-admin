@@ -42,6 +42,7 @@ import {
   useUpdateStaffWorkItem,
 } from '@/hooks/api/useStaffWorkCatalog';
 import { ApiError } from '@/lib/api';
+import { odiaPatch, odiaText, ODIA_LABEL_NOTE } from '@/lib/dealerLangs';
 import {
   distributionLabel,
   domainLabel,
@@ -460,7 +461,14 @@ function CreateWorkItemDialog({
 
   const submit = handleSubmit(async (values) => {
     try {
-      await create.mutateAsync(stripDerivedPoints(values));
+      // An Odia box left empty stays out of what is sent: the Odia reader then sees the English.
+      await create.mutateAsync(
+        stripDerivedPoints({
+          ...values,
+          labelOr: odiaText(values.labelOr),
+          unitLabelOr: odiaText(values.unitLabelOr),
+        }),
+      );
       toast.success('Work item created');
       onClose();
     } catch (err) {
@@ -557,6 +565,7 @@ function EditWorkItemDialog({
         titleHi: item.titleHi,
         labelEn: item.labelEn,
         labelHi: item.labelHi,
+        labelOr: item.labelOr ?? '',
         points: item.points,
         distribution: item.distribution,
         pricingMode: item.pricingMode,
@@ -567,10 +576,12 @@ function EditWorkItemDialog({
         unit: item.unit,
         unitLabelEn: item.unitLabelEn,
         unitLabelHi: item.unitLabelHi,
+        unitLabelOr: item.unitLabelOr ?? '',
         domain: item.domain,
         requiresApproval: item.requiresApproval,
         notesEn: item.notesEn,
         notesHi: item.notesHi,
+        notesOr: item.notesOr,
         active: item.active,
       });
     }
@@ -594,7 +605,15 @@ function EditWorkItemDialog({
   const submit = handleSubmit(async (values) => {
     if (!item) return;
     try {
-      await update.mutateAsync({ code: item.code, ...stripDerivedPoints(values) });
+      // The Odia boxes go only when they changed; an empty string clears a stored line.
+      await update.mutateAsync({
+        code: item.code,
+        ...stripDerivedPoints({
+          ...values,
+          labelOr: odiaPatch(values.labelOr, item.labelOr),
+          unitLabelOr: odiaPatch(values.unitLabelOr, item.unitLabelOr),
+        }),
+      });
       toast.success('Work item updated');
       onClose();
     } catch (err) {
@@ -719,6 +738,14 @@ function FormFieldsShared({
           <Input id="wi-labelHi" invalid={!!errors.labelHi} {...register('labelHi')} />
           <FieldError message={errors.labelHi?.message} />
         </div>
+      </div>
+      <div>
+        <Label htmlFor="wi-labelOr" hint="optional">
+          Label (Odia)
+        </Label>
+        <Input id="wi-labelOr" lang="or" invalid={!!errors.labelOr} {...register('labelOr')} />
+        <FieldError message={errors.labelOr?.message} />
+        <p className="mt-1 text-xs text-text-subtle">{ODIA_LABEL_NOTE}</p>
       </div>
 
       <div className="grid gap-3 md:grid-cols-3">
@@ -885,6 +912,12 @@ function FormFieldsShared({
           <div>
             <Label htmlFor="wi-unitLabelHi">Unit label (Hi)</Label>
             <Input id="wi-unitLabelHi" {...register('unitLabelHi')} />
+          </div>
+          <div className="md:col-span-3">
+            <Label htmlFor="wi-unitLabelOr" hint="optional">
+              Unit label (Odia)
+            </Label>
+            <Input id="wi-unitLabelOr" lang="or" {...register('unitLabelOr')} />
           </div>
         </div>
       ) : null}

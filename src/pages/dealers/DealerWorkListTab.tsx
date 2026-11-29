@@ -96,6 +96,7 @@ function stripLocal(items: EditableCustomItem[]): DealerCustomWorkItemInput[] {
     code: x.code,
     labelEn: x.labelEn,
     labelHi: x.labelHi,
+    labelOr: x.labelOr,
     // Labour points are derived server-side, so leave `points` off a labour item
     // (JSON drops the undefined key); incentive items keep their typed value.
     points: x.pricingMode === 'labour' ? undefined : x.points,
@@ -108,6 +109,7 @@ function stripLocal(items: EditableCustomItem[]): DealerCustomWorkItemInput[] {
     unit: x.unit,
     unitLabelEn: x.unitLabelEn,
     unitLabelHi: x.unitLabelHi,
+    unitLabelOr: x.unitLabelOr,
     domain: x.domain,
     active: x.active,
   }));

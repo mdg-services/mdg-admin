@@ -9,8 +9,10 @@
  *
  * The words are written ONCE and shown to everyone as written: they are
  * Hinglish on purpose, so there is no Hindi/English pair like a report has.
+ * (The card's top strip has an Odia set for Odia readers: `announcementToneLabel`.)
  * A line may carry `*bold*` (WhatsApp's own marks); nothing else is formatting.
  */
+import type { DealerLang } from './dealerLanguage';
 import type { ShareAudience } from './share';
 
 /** The colour and label of the card. `new` = something MDG now does, `important` = act on it. */
@@ -23,6 +25,22 @@ export const ANNOUNCEMENT_TONE_LABELS: Record<AnnouncementTone, string> = {
   notice: 'Soochna',
   important: 'Zaroori soochna',
 };
+
+/**
+ * The same strip for an Odia (ଓଡ଼ିଆ) reader, in Odia: "ନୂଆ ସୁବିଧା" (a new facility),
+ * "ସୂଚନା" (notice), "ଜରୁରୀ ସୂଚନା" (important notice). The three English-letter labels
+ * above are the Hindi and Hinglish readers' and stay as they are.
+ */
+export const ANNOUNCEMENT_TONE_LABELS_OR: Record<AnnouncementTone, string> = {
+  new: 'ନୂଆ ସୁବିଧା',
+  notice: 'ସୂଚନା',
+  important: 'ଜରୁରୀ ସୂଚନା',
+};
+
+/** The card's top strip for a reader: Odia for an Odia reader, the Hinglish label for everybody else. */
+export function announcementToneLabel(tone: AnnouncementTone, lang: DealerLang): string {
+  return lang === 'or' ? ANNOUNCEMENT_TONE_LABELS_OR[tone] : ANNOUNCEMENT_TONE_LABELS[tone];
+}
 
 /** What an announcement message carries beside its body: the title and the card's tone. */
 export interface MessageAnnouncement {

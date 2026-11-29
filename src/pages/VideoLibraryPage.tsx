@@ -82,7 +82,7 @@ export function VideoLibraryPage() {
     <div>
       <PageHeader
         title="Video library"
-        subtitle="Every MDG video: the dealer guides, the public pump explainers and the team's walkthroughs. Search in Hindi or English."
+        subtitle="Every MDG video: the dealer guides, the public pump explainers and the team's walkthroughs. Search in Hindi, English or Odia."
       />
 
       <div className="mb-4 grid gap-2 md:flex md:items-center md:gap-3">
@@ -137,7 +137,7 @@ export function VideoLibraryPage() {
         hits.length === 0 ? (
           <EmptyState
             title="No video matches"
-            description="Try a shorter word, or the same thing in Hindi or English."
+            description="Try a shorter word, or the same thing in Hindi, English or Odia."
           />
         ) : (
           <section aria-label="Search results">

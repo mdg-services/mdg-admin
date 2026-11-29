@@ -38,6 +38,8 @@
  */
 import { EXPIRY_STATES, expiryState, type ExpiryState } from '../lib/expiry';
 import type { Dealer, DealerProfileEntry } from '../types/dealer';
+import type { LabelLang } from '../lib/labelLang';
+import { orDate } from '../lib/odiaCalendar';
 
 /**
  * How a value is captured and rendered.
@@ -520,9 +522,15 @@ export function dealerProfileExpiryState(
  * ICU data it does not carry. A date that prints as its raw key is survivable;
  * a screen that does not render is not.
  */
-export function dealerProfileDateLabel(isoDay: string, lang: 'hi' | 'en'): string {
+export function dealerProfileDateLabel(isoDay: string, lang: LabelLang): string {
   const t = Date.parse(`${isoDay}T12:00:00Z`);
   if (Number.isNaN(t)) return isoDay;
+  // Odia is spelled from `odiaCalendar`, not `Intl` (no `or-IN` data on some phones):
+  // "31 ଡିସେମ୍ବର 2027", the year always there.
+  if (lang === 'or') {
+    const d = new Date(t);
+    return orDate(d.getUTCDate(), d.getUTCMonth(), d.getUTCFullYear());
+  }
   try {
     return new Intl.DateTimeFormat(lang === 'hi' ? 'hi-IN' : 'en-IN', {
       day: 'numeric',

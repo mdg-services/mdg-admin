@@ -30,12 +30,14 @@ export const CARD_INNER = CARD_W - CARD_PAD * 2;
 const SCALE = 2;
 
 /**
- * Devanagari named at the END, after every Latin fallback.
+ * Devanagari (and Odia) named at the END, after every Latin fallback.
  *
  * A canvas resolves a stack per GLYPH, exactly as CSS does, so a Devanagari face
  * listed last is still the one that draws Hindi — Kohinoor on macOS, Nirmala on
  * Windows, Noto on Android. Naming them at all is the fix for tofu boxes on a
- * machine with no Devanagari default.
+ * machine with no Devanagari default. The Odia faces follow for the same reason
+ * (Noto on Android and Linux, Kalinga on Windows, Oriya Sangam on macOS): a card
+ * that quotes an Odia dealer's own words must not come out as boxes.
  *
  * The ORDER is not cosmetic, and the Credit & DOD card's server-side stack
  * (which puts Devanagari first) is the wrong model here. This app never actually
@@ -48,7 +50,8 @@ const SCALE = 2;
 const FONT =
   "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, " +
   "'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', " +
-  "'Devanagari Sangam MN', sans-serif";
+  "'Devanagari Sangam MN', " +
+  "'Noto Sans Oriya', 'Kalinga', 'Oriya Sangam MN', sans-serif";
 
 /** Where a card's content sits. `inset` is 0 for a card drawn edge to edge. */
 export interface CardGeometry {

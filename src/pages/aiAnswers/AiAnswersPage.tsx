@@ -629,10 +629,16 @@ function TurnCard({
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] lg:gap-6">
         <div className="grid min-w-0 content-start gap-1.5">
-          <FieldLabel>They asked</FieldLabel>
+          <FieldLabel>{turn.questionTeam ? 'They asked (machine translation from Odia)' : 'They asked'}</FieldLabel>
           <p className="min-w-0 break-words text-sm text-text-muted">
-            {turn.question ? `“${turn.question}”` : '—'}
+            {turn.question ? `“${turn.questionTeam ?? turn.question}”` : '—'}
           </p>
+          {/* The dealer's own Odia words stay on the card, under the reading: it can be wrong. */}
+          {turn.questionTeam && turn.question ? (
+            <p className="min-w-0 break-words text-xs text-text-subtle" lang="or" data-testid="question-original">
+              {`Original: “${turn.question}”`}
+            </p>
+          ) : null}
           <AsksCell turn={turn} />
           <Lookups turn={turn} />
         </div>
@@ -653,9 +659,9 @@ function TurnCard({
   );
 }
 
-/** Is this `$group` key one of the two languages this build has words for? */
+/** Is this `$group` key one of the languages this build has words for (Hindi, English, Odia)? */
 function isLang(value: string): value is AiFirstLineLang {
-  return value === 'hi' || value === 'en';
+  return Object.prototype.hasOwnProperty.call(AI_LANG_LABEL, value);
 }
 
 /**
@@ -744,7 +750,7 @@ function DayBand({
               .map((lang) => {
                 const s = aiWriterSplit(counts.writerByLangIn24h[lang]);
                 // The key comes off a Mongo `$group`, so it is a string and not
-                // necessarily one of the two languages this build knows about.
+                // necessarily one of the languages this build knows about.
                 const name = isLang(lang) ? AI_LANG_LABEL[lang] : lang;
                 return `${name}: ${s.prose} written · ${s.fallback} refused`;
               })

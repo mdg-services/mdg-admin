@@ -125,6 +125,8 @@ export function bandParts(v: DsrVariationSummary): BandParts {
 export interface Consequence {
   hi: string;
   en: string;
+  /** Odia (ଓଡ଼ିଆ). Read with `sayIn(consequence, lang)`: Hinglish reads the English. */
+  or?: string;
 }
 
 /**
@@ -139,10 +141,12 @@ export const CONSEQUENCE: Record<'LOW' | 'HIGH', Consequence> = {
   HIGH: {
     hi: 'सीमा से ज़्यादा (+) वेरिएशन पर सैंपल लैब भेजा जाता है और सभी उत्पादों की बिक्री व सप्लाई तुरंत रोक दी जाती है।',
     en: 'A positive variation beyond the limit: samples are drawn for lab testing and sales & supplies of all products are suspended immediately.',
+    or: 'ସୀମାଠାରୁ ଅଧିକ (+) ଭେରିଏସନ୍ ହେଲେ ଲ୍ୟାବ୍ ଯାଞ୍ଚ ପାଇଁ ସାମ୍ପଲ୍ ନିଆଯାଏ ଏବଂ ସମସ୍ତ ଉତ୍ପାଦର ବିକ୍ରି ଓ ସପ୍ଲାଇ ତୁରନ୍ତ ବନ୍ଦ କରିଦିଆଯାଏ।',
   },
   LOW: {
     hi: 'सीमा से ज़्यादा (−) वेरिएशन पर सैंपल जाँच के लिए भेजा जाता है और डीलर से लिखित स्पष्टीकरण माँगा जाता है; जवाब संतोषजनक न होने पर सप्लाई रोक दी जाती है।',
     en: 'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.',
+    or: 'ସୀମାଠାରୁ ଅଧିକ (−) ଭେରିଏସନ୍ ହେଲେ ଯାଞ୍ଚ ପାଇଁ ସାମ୍ପଲ୍ ନିଆଯାଏ ଏବଂ ଡିଲରଙ୍କଠାରୁ ସ୍ପଷ୍ଟୀକରଣ ମାଗାଯାଏ; ଉତ୍ତର ସନ୍ତୋଷଜନକ ନ ହେଲେ ସପ୍ଲାଇ ବନ୍ଦ କରିଦିଆଯାଏ।',
   },
 };
 

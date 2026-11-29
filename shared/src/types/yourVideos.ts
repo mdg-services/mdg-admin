@@ -18,7 +18,7 @@
  * over (the player counts them; the server checks the figure against the video's
  * real length).
  */
-import type { SomeDealerWords } from './dealerLanguage';
+import type { DealerLang, SomeDealerWords } from './dealerLanguage';
 import type { GuideVideoText } from './videoLibrary';
 
 /**
@@ -60,6 +60,8 @@ export interface YourVideoRow {
    * bucket, or null when it is not there (the app then draws a plain play mark). Absent from an older server.
    */
   posterUrl?: string | null;
+  /** The languages the video has its own narrated cut in (Hindi, the default, is implied). Absent from an older server. */
+  langs?: DealerLang[];
   /** This reader has played enough of it. */
   watched: boolean;
   watchedAt: string | null;

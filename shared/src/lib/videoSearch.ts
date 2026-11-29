@@ -1,6 +1,6 @@
 /**
- * Search over the video library, as the admin types it: in Hindi, in English or
- * in Hindi typed with Latin letters, often half a word ("manag", "रजिस्टर",
+ * Search over the video library, as the admin types it: in Hindi, in English, in
+ * Odia or in Hindi typed with Latin letters, often half a word ("manag", "रजिस्टर",
  * "variation zyada").
  *
  * WHAT IS SEARCHED. Everything a video says about itself, in both languages
@@ -24,17 +24,18 @@
 
 export interface SearchableChapter {
   startSec: number;
-  label: { hi: string; en: string };
+  label: { hi: string; en: string; or?: string | undefined };
   text?: string;
 }
 
+/** Odia (`or`) is optional everywhere: a video with no Odia words is found by its Hindi and English. */
 export interface SearchableVideo {
-  title: { hi: string; en: string };
-  summary: { hi: string; en: string };
+  title: { hi: string; en: string; or?: string | undefined };
+  summary: { hi: string; en: string; or?: string | undefined };
   aliases?: readonly string[];
   sendWhen?: readonly string[];
   chapters: readonly SearchableChapter[];
-  transcript?: { hi: string; en: string } | null;
+  transcript?: { hi: string; en: string; or?: string | undefined } | null;
 }
 
 export interface VideoSearchHit<T> {
@@ -115,6 +116,14 @@ const STOP_WORDS = new Set([
   'करना',
   'वीडियो',
   'भी',
+  // Odia: how, what, why, when, where, and, video.
+  'କିପରି',
+  'କଣ',
+  'କାହିଁକି',
+  'କେବେ',
+  'କେଉଁଠି',
+  'ଏବଂ',
+  'ଭିଡିଓ',
 ]);
 
 /**
@@ -165,17 +174,21 @@ function fieldsOf(v: SearchableVideo): Field[] {
   return [
     ...f(WEIGHT.title, v.title.hi),
     ...f(WEIGHT.title, v.title.en),
+    ...f(WEIGHT.title, v.title.or),
     ...(v.aliases ?? []).flatMap((a) => f(WEIGHT.alias, a)),
     ...(v.sendWhen ?? []).flatMap((s) => f(WEIGHT.sendWhen, s)),
     ...f(WEIGHT.summary, v.summary.hi),
     ...f(WEIGHT.summary, v.summary.en),
+    ...f(WEIGHT.summary, v.summary.or),
     ...v.chapters.flatMap((c) => [
       ...f(WEIGHT.chapterLabel, c.label.hi),
       ...f(WEIGHT.chapterLabel, c.label.en),
+      ...f(WEIGHT.chapterLabel, c.label.or),
       ...f(WEIGHT.chapterText, c.text),
     ]),
     ...f(WEIGHT.transcript, v.transcript?.hi),
     ...f(WEIGHT.transcript, v.transcript?.en),
+    ...f(WEIGHT.transcript, v.transcript?.or),
   ];
 }
 
@@ -184,7 +197,7 @@ function bestChapter(v: SearchableVideo, terms: readonly string[]): SearchableCh
   let best: SearchableChapter | null = null;
   let bestCount = 0;
   for (const c of v.chapters.slice(1)) {
-    const text = normaliseForSearch(`${c.label.hi} ${c.label.en} ${c.text ?? ''}`);
+    const text = normaliseForSearch(`${c.label.hi} ${c.label.en} ${c.label.or ?? ''} ${c.text ?? ''}`);
     const count = terms.filter((t) => text.includes(t)).length;
     if (count > bestCount) {
       best = c;

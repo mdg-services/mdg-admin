@@ -19,10 +19,12 @@ import { chipClass } from '@/features/inbox/chips';
 import { TICKET_CHIPS, type TicketChip } from '@/features/inbox/desk';
 import { PlannerBadge } from '@/features/planner/PlannerBadge';
 import { cn } from '@/lib/cn';
+import { scriptLangOf } from '@/lib/dealerLangs';
 import { isPlannerCode, PLANNER_BADGE_LABEL } from '@/lib/planner';
+import { teamPreviewOf } from '@/lib/teamReading';
 import type { Intent } from '@/lib/statusIntent';
 import { aiInboxChip, dealerCodeLabel, ticketFlagLevel } from '@dk/shared';
-import type { AiInboxChip, Conversation, InboxTab } from '@dk/shared';
+import type { AiInboxChip, Conversation, DealerLang, InboxTab } from '@dk/shared';
 
 /*
  * The conversation list's parts: the two tabs at its top and one row per
@@ -61,9 +63,13 @@ export function formatRelative(iso?: string | null): string {
   return d.toLocaleDateString(undefined, { month: 'short', day: '2-digit' });
 }
 
-/** Devanagari text is marked Hindi, so the browser picks the right shaping and line height. */
-export function langOf(text: string | undefined | null): 'hi' | undefined {
-  return text && /[ऀ-ॿ]/.test(text) ? 'hi' : undefined;
+/**
+ * Devanagari text is marked Hindi, Odia text Odia, Bengali text Bengali and so on for each
+ * script of the language registry, so the browser picks the right font, shaping and line
+ * height for each.
+ */
+export function langOf(text: string | undefined | null): DealerLang | undefined {
+  return scriptLangOf(text);
 }
 
 /**
@@ -168,7 +174,11 @@ export const ConversationRow = React.memo(function ConversationRow({
 }) {
   const people = chatPeople(c);
   const unread = c.unreadByAdmin;
-  const preview = c.lastMessagePreview || 'No messages yet';
+  // The last message of a dealer who typed in a language the team cannot read (Odia, Bengali, Tamil...)
+  // is shown in English for the team (a machine's reading), with the dealer's own line when there is
+  // none yet or a newer message has come. The row carries no language name, so the tooltip names none.
+  const team = teamPreviewOf(c);
+  const preview = team.text || 'No messages yet';
   // A New Pump Guide chat (ADR 0058) answers itself from the rule books; the
   // badge tells the desk it needs no reply. Read from the code (P1, P2, …)
   // because the row carries no dealer status.
@@ -216,11 +226,14 @@ export const ConversationRow = React.memo(function ConversationRow({
         <span className="mt-1 flex items-center gap-2">
           <span
             lang={langOf(preview)}
+            title={team.translated ? 'Machine translation into English' : undefined}
             className={cn(
               'min-w-0 flex-1 truncate text-[13px] leading-5',
               unread ? 'text-text' : 'text-text-muted',
             )}
           >
+            {/* A visible cue, not only a tooltip: a phone has no hover. */}
+            {team.translated ? <span className="mr-1 font-medium text-text-muted">Translated:</span> : null}
             {preview}
           </span>
           {unread ? (

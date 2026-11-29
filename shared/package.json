@@ -18,6 +18,14 @@
     "./schemas": {
       "types": "./src/schemas/index.ts",
       "default": "./dist/schemas/index.js"
+    },
+    "./words": {
+      "types": "./src/words/all.ts",
+      "default": "./dist/words/all.js"
+    },
+    "./words/*": {
+      "types": "./src/words/*.ts",
+      "default": "./dist/words/*.js"
     }
   },
   "files": [

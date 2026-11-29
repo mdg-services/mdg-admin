@@ -100,6 +100,8 @@ import {
   sortDeskTickets,
 } from '@/features/inbox/desk';
 import { TicketRows } from '@/features/inbox/TicketRows';
+import { LangFilterSelect, ReaderLangChips } from '@/features/language/LangChip';
+import { ComposerLangNote, ThreadLangsContext } from '@/features/language/SentInLanguage';
 import { PlannerBadge } from '@/features/planner/PlannerBadge';
 import {
   ReplyHelperPane,
@@ -115,6 +117,7 @@ import { useConversationCounts, useConversations } from '@/hooks/api/useConversa
 import { useMessages } from '@/hooks/api/useMessages';
 import { useDeleteMessage } from '@/hooks/api/useDeleteMessage';
 import { useReactToMessage } from '@/hooks/api/useReactToMessage';
+import { readersOf, useDealersReaders, useThreadReaders } from '@/hooks/api/useReaderLangs';
 import {
   usePendingReplyHelperAsk,
   useReplyHelperThread,
@@ -152,6 +155,18 @@ import {
   type ColumnPrefs,
 } from '@/lib/columnLayout';
 import { isPlannerCode, isPlannerStatus } from '@/lib/planner';
+import {
+  chatReaders,
+  composerNote,
+  filterByLang,
+  langFilterLabel,
+  optionalLangsOf,
+  parseLangFilter,
+  ticketReaders,
+  unplacedNote,
+  verdictOf,
+  type LangFilter,
+} from '@/lib/readerLangs';
 import { urgentActionLabel } from '@/pages/tickets/format';
 import { useAuthStore } from '@/store/auth';
 import {
@@ -165,6 +180,7 @@ import type {
   Attachment,
   Conversation,
   Dealer,
+  DealerLang,
   DealerOpenRequest,
   InboxTab,
   Message,
@@ -457,6 +473,11 @@ function ThreadComposer({
   );
 }
 
+/** "No chat has a reader in Bengali." / "... for “1e”." — what an empty language filter says. */
+function noReaderLine(lang: DealerLang, search: string, noun: 'chat' | 'ticket'): string {
+  return `No ${noun} has a reader in ${langFilterLabel(lang)}${search ? ` for “${search}”` : ''}.`;
+}
+
 export function InboxPage() {
   useInboxSocket();
 
@@ -700,24 +721,67 @@ export function InboxPage() {
   // narrows whichever list is up, and is kept across the two tabs.
   const [search, setSearch] = React.useState('');
   const searching = search.trim().length > 0;
-  const shownChats = React.useMemo(
+  const searchedChats = React.useMemo(
     () => (searching ? conversations.filter((c) => chatMatches(c, search)) : conversations),
     [conversations, search, searching],
   );
-  const shownTickets = React.useMemo(
+  const searchedTickets = React.useMemo(
     () => (searching ? visibleTickets.filter((t) => ticketMatches(t, search)) : visibleTickets),
     [visibleTickets, search, searching],
   );
+  // The language filter under the search box: only the chats (or tickets) that have a reader of
+  // one language. Neither list carries a language, so while a language is chosen each listed
+  // outlet's members are read (one request per outlet, kept for a minute); a row whose outlet is
+  // not read yet is left out and counted, and the list says so. Like the search, it narrows
+  // whichever list is up and is kept across the two tabs.
+  const [langFilter, setLangFilter] = React.useState<DealerLang | undefined>(undefined);
+  const listedDealerIds = React.useMemo(
+    () =>
+      !langFilter
+        ? []
+        : tab === 'tickets'
+          ? searchedTickets.map((t) => t.dealerId)
+          : searchedChats.map((c) => c.dealerId),
+    [langFilter, tab, searchedTickets, searchedChats],
+  );
+  const readerLookups = useDealersReaders(listedDealerIds, !!langFilter);
+  const chatsByLang = React.useMemo(
+    () =>
+      filterByLang(searchedChats, langFilter, (c, lang) =>
+        verdictOf(readerLookups.get(c.dealerId), lang, (r) => chatReaders(c, r)),
+      ),
+    [searchedChats, langFilter, readerLookups],
+  );
+  const ticketsByLang = React.useMemo(
+    () =>
+      filterByLang(searchedTickets, langFilter, (t, lang) =>
+        verdictOf(readerLookups.get(t.dealerId), lang, (r) => ticketReaders(t, r)),
+      ),
+    [searchedTickets, langFilter, readerLookups],
+  );
+  const shownChats = chatsByLang.shown;
+  const shownTickets = ticketsByLang.shown;
   // The chats come 100 at a time. While a search is typed the older pages are
   // read too, one after another, so a chat past the first page is still found.
   const { hasNextPage: moreChats, isFetchingNextPage: fetchingChats, fetchNextPage: nextChats } =
     conversationsQ;
   React.useEffect(() => {
-    if (searching && tab === 'chats' && moreChats && !fetchingChats) void nextChats();
-  }, [searching, tab, moreChats, fetchingChats, nextChats]);
+    if ((searching || !!langFilter) && tab === 'chats' && moreChats && !fetchingChats) void nextChats();
+  }, [searching, langFilter, tab, moreChats, fetchingChats, nextChats]);
 
   const selectedQ = useConversation(selectedId);
   const conversation = selectedQ.data ?? null;
+
+  // Who reads this chat, and in what language: a chip each in the header, a note above the
+  // reply box when one reads an optional language, and a line under each message the team typed.
+  // The languages come from the outlet's member list (the conversation carries none).
+  const threadReaders = useThreadReaders(conversation);
+  const readerList = React.useMemo(() => readersOf(threadReaders), [threadReaders]);
+  const optionalLangs = React.useMemo(() => optionalLangsOf(readerList), [readerList]);
+  const languageNote = React.useMemo(() => {
+    const note = composerNote(readerList);
+    return note ? <ComposerLangNote note={note} readers={readerList} /> : undefined;
+  }, [readerList]);
 
   // The AI chrome and the composer, published together as the thread's bottom
   // bar below md — see where it is attached. Only while a thread is drawn: the
@@ -1611,6 +1675,15 @@ export function InboxPage() {
               tab === 'tickets' ? 'Search outlet code or ticket' : 'Search outlet code or name'
             }
           />
+          {/* The language filter: a native select, so the keyboard and a phone's picker work. */}
+          <div className="mt-2">
+            <LangFilterSelect
+              value={langFilter}
+              onChange={(next: LangFilter) => setLangFilter(parseLangFilter(next))}
+              label={tab === 'tickets' ? 'Show tickets of dealers who read' : 'Show chats of dealers who read'}
+              className="rounded-lg bg-surface-2"
+            />
+          </div>
         </InboxTabs>
         {/* overscroll-contain: index.css deliberately leaves html/body alone so
             the shell's pull-to-refresh survives, and contains the inner
@@ -1640,11 +1713,18 @@ export function InboxPage() {
                 title={emptyTickets(chip).title}
                 description={emptyTickets(chip).description}
               />
+            ) : shownTickets.length === 0 && ticketsByLang.loading > 0 ? (
+              // Still reading the outlets' languages: not "no ticket", which could be wrong.
+              <ConversationListSkeleton />
             ) : shownTickets.length === 0 ? (
               <EmptyState
                 icon={<Search width={26} height={26} strokeWidth={1.5} />}
                 title="No ticket matches"
-                description={`Nothing here for “${search.trim()}”. Try the outlet code, like 1E.`}
+                description={
+                  langFilter
+                    ? `${noReaderLine(langFilter, searching ? search.trim() : '', 'ticket')} ${unplacedNote(ticketsByLang, { one: 'outlet', many: 'outlets' })}`.trim()
+                    : `Nothing here for “${search.trim()}”. Try the outlet code, like 1E.`
+                }
               />
             ) : (
               <>
@@ -1662,6 +1742,11 @@ export function InboxPage() {
                     }
                   />
                 </ul>
+                {langFilter && (ticketsByLang.loading > 0 || ticketsByLang.failed > 0) ? (
+                  <p className="px-4 py-2 text-xs text-text-muted" aria-live="polite">
+                    {unplacedNote(ticketsByLang, { one: 'outlet', many: 'outlets' })}
+                  </p>
+                ) : null}
                 {chip === 'closed' && ticketListQ.hasNextPage ? (
                   <div className="flex justify-center p-3">
                     <Button
@@ -1699,13 +1784,17 @@ export function InboxPage() {
               }
             />
           ) : shownChats.length === 0 ? (
-            moreChats ? (
+            moreChats || chatsByLang.loading > 0 ? (
               <ConversationListSkeleton />
             ) : (
               <EmptyState
                 icon={<Search width={26} height={26} strokeWidth={1.5} />}
                 title="No chat matches"
-                description={`Nothing for “${search.trim()}”. Try the outlet code, like 1E, or part of a name.`}
+                description={
+                  langFilter
+                    ? `${noReaderLine(langFilter, searching ? search.trim() : '', 'chat')} ${unplacedNote(chatsByLang, { one: 'outlet', many: 'outlets' })}`.trim()
+                    : `Nothing for “${search.trim()}”. Try the outlet code, like 1E, or part of a name.`
+                }
               />
             )
           ) : (
@@ -1722,6 +1811,11 @@ export function InboxPage() {
                   </li>
                 ))}
               </ul>
+              {langFilter && (chatsByLang.loading > 0 || chatsByLang.failed > 0) ? (
+                <p className="px-4 py-2 text-xs text-text-muted" aria-live="polite">
+                  {unplacedNote(chatsByLang, { one: 'outlet', many: 'outlets' })}
+                </p>
+              ) : null}
               {/* A chat with no ticket is found only here, so the list goes back
                   as far as the server has them, a page at a time. */}
               {conversationsQ.hasNextPage ? (
@@ -1907,6 +2001,9 @@ export function InboxPage() {
                       <span className="inline-flex shrink-0">
                         <TicketFlagBadge conversation={conversation} now={now} />
                       </span>
+                      {/* The language each reader of this chat reads: one chip per distinct
+                          language, so a group shows each of its languages. */}
+                      <ReaderLangChips lookup={threadReaders} names className="shrink-0" />
                     </p>
                   </div>
 
@@ -2083,32 +2180,34 @@ export function InboxPage() {
                       <Spinner size={20} />
                     </div>
                   ) : (
-                    <MessageList
-                      key={conversation.id}
-                      messages={messages}
-                      currentUserId={currentUserId}
-                      dealerId={conversation.dealerId}
-                      memberRole={conversation.memberRole}
-                      group={isSharedChat(conversation)}
-                      dealerMemberIds={
-                        conversation.participantUserIds?.length
-                          ? conversation.participantUserIds
-                          : [conversation.userId]
-                      }
-                      hasEarlier={messagesQ.hasNextPage}
-                      loadingEarlier={messagesQ.isFetchingNextPage}
-                      onLoadEarlier={messagesQ.fetchNextPage}
-                      onReply={handleReply}
-                      onToggleReaction={handleToggleReaction}
-                      onOpenReactions={handleOpenReactions}
-                      onOpenInfo={handleOpenInfo}
-                      onMarkReceived={handleMarkReceivedForMessage}
-                      onSendBack={handleSendBackForMessage}
-                      onDelete={canDeleteMessages ? handleDelete : undefined}
-                      pendingAnswers={pendingAnswers}
-                      askStatuses={askStatuses}
-                      jumpTo={jumpTo}
-                    />
+                    <ThreadLangsContext.Provider value={optionalLangs}>
+                      <MessageList
+                        key={conversation.id}
+                        messages={messages}
+                        currentUserId={currentUserId}
+                        dealerId={conversation.dealerId}
+                        memberRole={conversation.memberRole}
+                        group={isSharedChat(conversation)}
+                        dealerMemberIds={
+                          conversation.participantUserIds?.length
+                            ? conversation.participantUserIds
+                            : [conversation.userId]
+                        }
+                        hasEarlier={messagesQ.hasNextPage}
+                        loadingEarlier={messagesQ.isFetchingNextPage}
+                        onLoadEarlier={messagesQ.fetchNextPage}
+                        onReply={handleReply}
+                        onToggleReaction={handleToggleReaction}
+                        onOpenReactions={handleOpenReactions}
+                        onOpenInfo={handleOpenInfo}
+                        onMarkReceived={handleMarkReceivedForMessage}
+                        onSendBack={handleSendBackForMessage}
+                        onDelete={canDeleteMessages ? handleDelete : undefined}
+                        pendingAnswers={pendingAnswers}
+                        askStatuses={askStatuses}
+                        jumpTo={jumpTo}
+                      />
+                    </ThreadLangsContext.Provider>
                   )}
                 </div>
 
@@ -2132,6 +2231,7 @@ export function InboxPage() {
                     onCancelReply={handleCancelReply}
                     onSuggest={handleSuggest}
                     moreActions={composerActions}
+                    languageNote={languageNote}
                     insert={
                       composerInsert?.conversationId === conversation.id
                         ? composerInsert

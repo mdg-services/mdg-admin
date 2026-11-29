@@ -5,6 +5,8 @@ import { ImageLightbox } from '@/components/ui/ImageLightbox';
 import { Spinner } from '@/components/ui/Spinner';
 import { useToast } from '@/components/ui/Toast';
 import { transcriptOf } from '@/lib/chatTranscript';
+import { scriptLangOf } from '@/lib/dealerLangs';
+import { teamReadingLabels } from '@/lib/teamReading';
 import { cn } from '@/lib/cn';
 import { downloadAttachment } from '@/lib/downloadAttachment';
 import { formatDuration } from '@/lib/uploadAttachment';
@@ -96,6 +98,12 @@ function VoiceMessage({ attachment }: { attachment: Attachment }) {
   // where a wrong transcript is as easy to see as the audio is to play.
   const words = transcriptOf(attachment);
   const { lang } = React.useContext(DealerViewContext);
+  // An Odia dealer's words come with a machine's English reading for the team: shown first, labelled,
+  // with what was heard one tap away. Local to this player.
+  const reading = attachment.transcriptTeam;
+  const [showOriginal, setShowOriginal] = React.useState(false);
+  const readingShown = !!words && !!reading && !showOriginal;
+  const shownLang = readingShown ? 'en' : words ? scriptLangOf(words) : undefined;
 
   return (
     <div className="w-[min(68vw,264px)] max-w-full px-1">
@@ -163,10 +171,27 @@ function VoiceMessage({ attachment }: { attachment: Attachment }) {
         />
       </div>
       {words ? (
-        <p className="mb-1 select-text whitespace-pre-wrap break-words rounded-md bg-black/[0.04] px-2 py-1.5 text-[12px] leading-snug text-wa-meta">
-          <span className="font-medium">{dealerWord(lang, 'transcript')}: </span>
-          {words}
+        <p
+          lang={shownLang}
+          className={cn(
+            'mb-1 select-text whitespace-pre-wrap break-words rounded-md bg-black/[0.04] px-2 py-1.5 text-[12px] text-wa-meta',
+            // Odia marks above and below the line collide at the tight leading Latin text gets.
+            shownLang === 'or' ? 'leading-[1.6]' : 'leading-snug',
+          )}
+        >
+          <span className="font-medium">{readingShown ? 'Transcript' : dealerWord(lang, 'transcript')}: </span>
+          {readingShown ? reading.en : words}
         </p>
+      ) : null}
+      {words && reading ? (
+        <button
+          type="button"
+          onClick={() => setShowOriginal((v) => !v)}
+          data-testid="voice-reading-toggle"
+          className="mb-1 block w-full px-2 text-left text-[11px] font-medium text-wa-accent-strong hover:underline"
+        >
+          {showOriginal ? teamReadingLabels(reading.from).original : teamReadingLabels(reading.from).translated}
+        </button>
       ) : null}
     </div>
   );

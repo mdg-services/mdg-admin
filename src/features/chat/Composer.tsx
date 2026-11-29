@@ -119,6 +119,12 @@ interface ComposerProps {
     attachments: Attachment[];
     audience: ShareAudience;
   }) => Promise<void>;
+  /**
+   * A note above the box for a chat whose reader reads an optional language ("The dealer reads
+   * Bengali: your words are translated for them..."). Shown only while there are words typed
+   * and the message goes to THIS chat: the readers of an outlet-wide send are not this chat's.
+   */
+  languageNote?: React.ReactNode;
 }
 
 /** Where the composer's message goes: this chat, or one of the outlet choices. */
@@ -163,6 +169,7 @@ export function Composer({
   suggesting = false,
   moreActions,
   onShareToOutlet,
+  languageNote,
 }: ComposerProps) {
   const [body, setBody] = React.useState('');
   // A helper draft is in the box: the tag shows until it is sent or emptied.
@@ -622,6 +629,9 @@ export function Composer({
         />
       ) : (
         <div className="grid gap-2">
+          {/* The dealer reads an optional language: what happens to these words. Only while
+              something is typed, and only for this chat. */}
+          {languageNote && body.trim() && target === 'chat' ? languageNote : null}
           {/* Whose words these are, until they are sent or the box is emptied:
               a machine's draft never leaves without the admin being told. */}
           {fromHelper ? (

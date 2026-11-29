@@ -44,6 +44,12 @@ export interface FestivalDefinition {
   greetingHi: string;
   /** The English twin, printed smaller beside it. */
   greetingEn: string;
+  /**
+   * The greeting in Odia (ଓଡ଼ିଆ), for a reader whose language is Odia. Optional: a
+   * festival added without it prints its English twin for an Odia reader. The
+   * admin-facing `label` / `labelHi` stay as they are — only MDG's team reads them.
+   */
+  greetingOr?: string;
   bandStyle: FestivalBandStyle;
   /** Exactly three colours, top→bottom for `stripes`, left→right for `gradient`. */
   colors: readonly [string, string, string];

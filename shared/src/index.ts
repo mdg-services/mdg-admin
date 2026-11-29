@@ -78,6 +78,14 @@ export * from './lib/chatSuggestions';
 // The mobile number a person signs in with: the app's sign-in, the admin's Add member,
 // the member routes and an approved registration all hold a number to this one rule.
 export * from './lib/mobile';
+// Odia (ଓଡ଼ିଆ): the calendar and clock words spelled out in code (no `Intl` data needed on
+// the phone), and the rule that turns a reader's language into the hi/en/or the by-hand
+// label code is written in. Shared because the server's cards and the app's screens read
+// the same words.
+export * from './lib/odiaCalendar';
+export * from './lib/calendarWords';
+export * from './lib/videoCut';
+export * from './lib/labelLang';
 // The one rule that decides whether a dealer may be shown their Kavach figure.
 // Shared because the page, the API serializer and the AI first line's Kavach
 // lookup all have to answer it the same way.

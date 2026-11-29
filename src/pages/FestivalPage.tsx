@@ -15,6 +15,7 @@ import {
   HowThisWorks,
   Input,
   Label,
+  SegmentedControl,
   Select,
   Skeleton,
   StickyActionBar,
@@ -61,6 +62,20 @@ function nextOccurrence(observedOn: string, today: string): string {
 }
 
 /**
+ * Whose card the band is drawn for. The server draws ONE greeting in the card's
+ * language (Hindi on a Hindi card, English on an English or Hinglish one, Odia on an
+ * Odia one; a festival with no Odia line prints its English there). `both` is the
+ * older two-language band, the way a card with no language still prints it.
+ */
+type BandLang = 'both' | 'hi' | 'en' | 'or';
+const BAND_LANG_OPTIONS: Array<{ value: BandLang; label: string }> = [
+  { value: 'both', label: 'Hindi + English' },
+  { value: 'hi', label: 'Hindi' },
+  { value: 'en', label: 'English' },
+  { value: 'or', label: 'Odia' },
+];
+
+/**
  * What the dealer will actually see, drawn from the same catalog entry the
  * server renders from — the greeting, the colours, the emblem, the proportions.
  *
@@ -74,6 +89,7 @@ function BandPreview({ festival }: { festival: FestivalDefinition }) {
   const wrapRef = React.useRef<HTMLDivElement>(null);
   const [fitScale, setFitScale] = React.useState(1);
   const isMd = useMediaQuery('(min-width: 768px)');
+  const [bandLang, setBandLang] = React.useState<BandLang>('both');
 
   React.useLayoutEffect(() => {
     const el = wrapRef.current;
@@ -112,6 +128,19 @@ function BandPreview({ festival }: { festival: FestivalDefinition }) {
 
   return (
     <>
+      <SegmentedControl
+        value={bandLang}
+        onChange={setBandLang}
+        options={BAND_LANG_OPTIONS}
+        aria-label="Whose card to preview"
+        className="mb-3"
+      />
+      {bandLang === 'or' && !festival.greetingOr ? (
+        <p className="mb-3 text-xs text-text-subtle">
+          This festival has no Odia greeting yet, so an Odia reader&apos;s card prints the
+          English one.
+        </p>
+      ) : null}
       {/* `overflow-hidden` first and `overflow-x-auto` after it: Tailwind emits
           the axis utilities later, so this resolves to `overflow-x: auto` with
           `overflow-y: hidden`, and `md:overflow-x-hidden` puts the desktop box
@@ -157,11 +186,26 @@ function BandPreview({ festival }: { festival: FestivalDefinition }) {
                   dangerouslySetInnerHTML={{ __html: festival.emblemSvg }}
                 />
               ) : null}
-              <span style={{ fontSize: 27, fontWeight: 800 }}>{festival.greetingHi}</span>
-              <span style={{ fontSize: 22, fontWeight: 700, opacity: 0.45 }}>·</span>
-              <span style={{ fontSize: 20, fontWeight: 700, opacity: 0.82 }}>
-                {festival.greetingEn}
-              </span>
+              {bandLang === 'both' ? (
+                <>
+                  <span style={{ fontSize: 27, fontWeight: 800 }}>{festival.greetingHi}</span>
+                  <span style={{ fontSize: 22, fontWeight: 700, opacity: 0.45 }}>·</span>
+                  <span style={{ fontSize: 20, fontWeight: 700, opacity: 0.82 }}>
+                    {festival.greetingEn}
+                  </span>
+                </>
+              ) : (
+                <span
+                  lang={bandLang === 'or' ? 'or' : bandLang === 'hi' ? 'hi' : undefined}
+                  style={{ fontSize: 27, fontWeight: 800 }}
+                >
+                  {bandLang === 'hi'
+                    ? festival.greetingHi
+                    : bandLang === 'or'
+                      ? (festival.greetingOr ?? festival.greetingEn)
+                      : festival.greetingEn}
+                </span>
+              )}
               {festival.emblemSvg ? (
                 <span
                   style={{ display: 'flex', alignItems: 'center' }}

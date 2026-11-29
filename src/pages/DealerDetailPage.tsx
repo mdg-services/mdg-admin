@@ -27,6 +27,7 @@ import {
   StatusChip,
   Tabs,
 } from '@/components/ui';
+import { DealerReaderChips } from '@/features/language/DealerReaderChips';
 import { DealerSetupChip } from '@/features/onboarding/DealerSetupChip';
 import { PlannerBadge } from '@/features/planner/PlannerBadge';
 import { YourVideosAdminCard } from '@/features/yourVideos/YourVideosAdminCard';
@@ -612,6 +613,8 @@ export function DealerDetailPage() {
         actions={
           <div className="flex flex-wrap items-center gap-2">
             {dealer.archivedAt ? <Badge intent="danger">Deleted</Badge> : null}
+            {/* The language each of the outlet's people reads (they may differ). */}
+            <DealerReaderChips dealerId={dealer.id} />
             {isPlanner ? (
               // The badge says what the PLANNING status chip would, in the
               // words the rest of the app uses. No setup chip (a planner has no

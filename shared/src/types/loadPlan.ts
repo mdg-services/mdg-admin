@@ -343,7 +343,7 @@ export interface LoadPlan {
   /** Plain-English problems with the inputs, shown to the admin before approving. */
   warnings: string[];
   /** The one line the card leads with. */
-  headline: { en: string; hi: string };
+  headline: { en: string; hi: string; or?: string };
   approvedAt: string | null;
   approvedBy: string | null;
   dismissedAt: string | null;

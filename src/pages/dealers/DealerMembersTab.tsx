@@ -33,6 +33,7 @@ import {
   Table,
   useToast,
 } from '@/components/ui';
+import { UserLangChip } from '@/features/language/LangChip';
 import { ReachLine } from '@/features/users/ReachLine';
 import { ResetPasswordDialog } from '@/features/users/ResetPasswordDialog';
 import {
@@ -252,6 +253,7 @@ export function DealerMembersTab({ dealer }: Props) {
                   <TRow>
                     <TH>Name</TH>
                     <TH>Role / title</TH>
+                    <TH>Language</TH>
                     <TH>Sign-in</TH>
                     <TH>Status</TH>
                     <TH className="text-right">Actions</TH>
@@ -271,6 +273,10 @@ export function DealerMembersTab({ dealer }: Props) {
                         {alsoRunsLine(u.alsoRuns) ? (
                           <span className="block text-xs text-text-subtle">{alsoRunsLine(u.alsoRuns)}</span>
                         ) : null}
+                      </TD>
+                      {/* Each person's own: an owner and a manager may read different languages. */}
+                      <TD>
+                        <UserLangChip user={u} />
                       </TD>
                       <TD className="font-mono text-xs">{memberLogin(u) || '—'}</TD>
                       <TD>
@@ -354,6 +360,9 @@ export function DealerMembersTab({ dealer }: Props) {
                       </span>
                     ) : null}
                     <ReachLine reach={u.reach} />
+                    <span className="mt-1 block font-normal">
+                      <UserLangChip user={u} />
+                    </span>
                   </span>
                 ),
                 primaryRight:

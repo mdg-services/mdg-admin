@@ -18,7 +18,12 @@ import type { PortalId } from './portalLogin';
 export const OIL_COMPANIES = ['iocl', 'bpcl', 'hpcl'] as const;
 export type OilCompanyId = (typeof OIL_COMPANIES)[number];
 
-/** What a dealer calls each company, in both app languages. The short name is on every pump's board. */
+/**
+ * What a dealer calls each company, in both app languages. The short name is on every pump's board.
+ * There is no Odia column on purpose: a company's name is a brand (the Odia house style leaves
+ * "Indian Oil", "Bharat Petroleum" and "Hindustan Petroleum" in English letters), so an Odia
+ * reader reads `en` — `sayIn(OIL_COMPANY_NAMES[id], lang)` already does that.
+ */
 export const OIL_COMPANY_NAMES: Readonly<
   Record<OilCompanyId, { hi: string; en: string; short: string }>
 > = {

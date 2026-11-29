@@ -44,6 +44,26 @@ export interface ServerToClientEvents {
     bodyLang: DealerLang;
     bodyByLang: SomeDealerWords;
   }) => void;
+  /**
+   * ADMINS ONLY. A dealer's message was typed in a language the MDG team cannot read
+   * (Odia) and its English reading is ready (`Message.teamReading`). It arrives a few
+   * seconds after the message; the inbox swaps the thread's bubble and, when this message
+   * is still the conversation's last, its list preview (`Conversation.lastMessagePreviewTeam`).
+   * Sent to the admins' inbox room only, never to a dealer.
+   */
+  'message:teamReading': (payload: {
+    conversationId: string;
+    messageId: string;
+    en: string;
+    from: DealerLang;
+    preview?: { for: string; text: string };
+    /**
+     * Set when the reading is of a VOICE NOTE's transcript rather than of the message's typed
+     * words: the note's storage key, so the inbox puts it on that attachment
+     * (`Attachment.transcriptTeam`) and not on the message.
+     */
+    storageKey?: string;
+  }) => void;
   'conversation:updated': (payload: { conversation: Conversation }) => void;
   /**
    * This person played a guide video far enough for it to count as watched

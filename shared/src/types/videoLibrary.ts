@@ -24,12 +24,40 @@
  *    in Dealer Kavach offers them on its own — not the app's Help, not the chat
  *    assistant, not the Reply helper.
  */
+import type { DealerLang } from './dealerLanguage';
 import type { OilCompanyId } from './oilCompany';
 
+/** The language a video file is NARRATED in. Hindi is the default cut and the fallback for every language; others come as `variants`. */
 export type GuideVideoLang = 'hi' | 'en';
-export interface GuideVideoText {
-  hi: string;
-  en: string;
+/**
+ * Words about a video (its title, a one-line summary, a chapter's label), in each
+ * language the library writes them in. Hindi and English are always there; every
+ * other language (`or` Odia, `bn` Bengali, ...) is OPTIONAL: library files and stored
+ * entries written before a language existed have none, and the video's own narration
+ * stays Hindi until that language's cut is uploaded (`GuideVideoEntry.variants`). Read for
+ * a reader with `sayIn(text, lang)`; a reader of an entry with no line for their language
+ * reads the English.
+ */
+export type GuideVideoText = { hi: string; en: string } & Partial<Record<DealerLang, string>>;
+
+/**
+ * One language's own cut of a video (ADR 0062, docs/ADR/0062): the file is narrated in that
+ * language. Hindi is NOT a variant: it is the default cut every entry has. The bucket keys follow the
+ * Hindi convention: `guides/<slug>-<code>-v<n>.mp4` and `.webp`.
+ */
+export interface GuideVideoVariant {
+  storageKey: string;
+  posterKey: string;
+  filename: string;
+  durationMs: number;
+  /** Title and one-line summary in that language (also merged into the entry's `title`/`summary` text). */
+  title: string;
+  summary: string;
+  /** Chapters of THIS cut (the narration is longer or shorter than the Hindi one); empty = no 'jump to'. */
+  chapters: GuideVideoChapter[];
+  /** Which language the screens inside the picture show (`hi` when the screens are still Hindi). */
+  ui: DealerLang;
+  storageVersion: number;
 }
 
 /** The phones a video can be limited to. */
@@ -139,6 +167,11 @@ export interface GuideVideoEntry extends Omit<GuideVideoLibraryFile, 'family'> {
   slug: string;
   /** `guides/<slug>-hi-v<n>.mp4` in the bucket (an explainer: `guides/<slug>-hi-<content hash>.mp4`). */
   storageKey: string;
+  /**
+   * Cuts narrated in other languages, by language code (see {@link GuideVideoVariant}). Absent or without a
+   * language = that language plays the Hindi cut above.
+   */
+  variants?: Partial<Record<DealerLang, GuideVideoVariant>>;
   filename: string;
   durationMs: number;
   /** Absent = `guide`. */
@@ -173,6 +206,8 @@ export interface GuideVideoListItem {
   service: string | null;
   /** False until the video is uploaded: the list shows it greyed, or not at all. */
   available: boolean;
+  /** The languages this video has its own narrated cut in (Hindi, the default, is always implied). */
+  langs?: DealerLang[];
 }
 
 /** A chapter as the admin's library shows and searches it: also what is said in it. */
@@ -219,6 +254,8 @@ export interface GuideVideoPlay {
   /** Signed, short-lived. */
   url: string;
   durationMs: number;
+  /** The language of the cut being played: the reader's own when it exists, else `hi`. */
+  lang?: DealerLang;
   /** Where to start, in seconds: the chapter asked for, else 0. */
   startSec: number;
   /** The chapters, so a player can offer "jump to". */

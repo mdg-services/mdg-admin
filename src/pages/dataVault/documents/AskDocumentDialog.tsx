@@ -247,7 +247,7 @@ export function AskDocumentDialog({
       onClose={onClose}
       title="Ask for a document"
       help={<HowThisWorks surface="admin-ask-document" label="Ask for a document" variant="icon" />}
-      description="The dealer gets a message in their chat straight away, in Hindi, with a Send photo button on it and your words under it. They answer there."
+      description="The dealer gets a message in their chat straight away, with a Send photo button on it and your words under it. The app words are in the language the dealer chose (Hindi, Hinglish, English or Odia); your own words show exactly as you type them. They answer there."
       size="lg"
       footer={
         <>
@@ -371,7 +371,8 @@ export function AskDocumentDialog({
             />
             <p className="mt-1 text-xs text-text-muted">
               These are the only words the dealer sees, and two requests made on the same day
-              are told apart by them. Hindi is fine.
+              are told apart by them. Hindi is fine. Every dealer reads them as typed, an Odia
+              reader too, so a plain word that a pump owner in Odisha knows is best.
             </p>
           </div>
         ) : null}

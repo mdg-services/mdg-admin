@@ -37,10 +37,15 @@
 export const OUTLET_DETAIL_KINDS = ['state', 'choice', 'text', 'number', 'yesno', 'date'] as const;
 export type OutletDetailKind = (typeof OUTLET_DETAIL_KINDS)[number];
 
-/** Words in both languages the app speaks. The app picks by the reader's language. */
+/**
+ * Words in each language the app speaks. The app picks by the reader's language
+ * (`sayIn(words, lang)`). `or` (Odia, ଓଡ଼ିଆ) is OPTIONAL so a question defined
+ * before Odia existed stays valid; an Odia reader of one without it reads the English.
+ */
 export interface OutletDetailWords {
   hi: string;
   en: string;
+  or?: string;
 }
 
 export interface OutletDetailOption {

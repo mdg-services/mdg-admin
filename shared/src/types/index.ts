@@ -67,6 +67,7 @@ export * from './laptopBridge';
 export * from './extension';
 export * from './fuelIndent';
 export * from './dealerLanguage';
+export * from '../words/overlay';
 export * from './yourVideos';
 export * from './complaints';
 export * from './workPermits';

@@ -34,6 +34,8 @@
  */
 import { compareDealerCodes } from '../dealer/code';
 import type { ExpiryState } from '../lib/expiry';
+import type { LabelLang } from '../lib/labelLang';
+import { OR_MONTHS, orDate } from '../lib/odiaCalendar';
 
 import type { Attachment } from './conversation';
 
@@ -135,15 +137,23 @@ export interface DocumentKind {
   code: string;
   /** Display order in the admin catalog and on the dealer's list. */
   srNo: number;
-  /** What the paper is called. Both required: every dealer-facing surface is Hindi-first. */
+  /**
+   * What the paper is called. English and Hindi are required: every dealer-facing
+   * surface is Hindi-first. `titleOr` (Odia, ଓଡ଼ିଆ) is OPTIONAL, like `hintOr` and
+   * `confirmOr`, so catalog rows stored before Odia existed stay valid; an Odia
+   * reader of a row without it reads the English (`sayIn(titleWordsOf(kind), lang)`).
+   */
   titleEn: string;
   titleHi: string;
+  titleOr?: string;
   /** One sentence: what a good photograph of it actually shows. */
   hintEn: string;
   hintHi: string;
+  hintOr?: string;
   /** The question the confirm sheet asks before it sends. */
   confirmEn: string;
   confirmHi: string;
+  confirmOr?: string;
   /** What period this paper belongs to, and therefore the shape of its key. */
   periodKind: DocumentPeriodKind;
   /**
@@ -597,8 +607,12 @@ export function isValidPeriodKey(periodKind: DocumentPeriodKind, key: string): b
   }
 }
 
-/** The two languages every dealer-facing surface speaks. Mirrors `User.lang`. */
-export type DocumentAskLang = 'en' | 'hi';
+/**
+ * The languages these labels are written in by hand: Hindi, English and Odia.
+ * Hinglish readers read the English. Get it from a reader's language with
+ * `labelLangOf(lang)` (never `baseLangOf`, which would hand an Odia reader English).
+ */
+export type DocumentAskLang = LabelLang;
 
 /**
  * The ONE formatter that turns a period into words a dealer reads.
@@ -660,8 +674,8 @@ export function documentPeriodLabel(
     return formatIst(`${base}-01`, lang, { month: 'long', year: 'numeric' }, base);
   }
 
-  if (base === today) return lang === 'hi' ? 'आज' : 'Today';
-  if (base === previousDay(today)) return lang === 'hi' ? 'कल' : 'Yesterday';
+  if (base === today) return lang === 'hi' ? 'आज' : lang === 'or' ? 'ଆଜି' : 'Today';
+  if (base === previousDay(today)) return lang === 'hi' ? 'कल' : lang === 'or' ? 'ଗତକାଲି' : 'Yesterday';
   return formatIst(base, lang, { day: 'numeric', month: lang === 'hi' ? 'long' : 'short' }, base);
 }
 
@@ -670,6 +684,20 @@ function previousDay(istDate: string): string {
   const t = Date.parse(`${istDate}T12:00:00Z`);
   if (Number.isNaN(t)) return '';
   return new Date(t - 86_400_000).toISOString().slice(0, 10);
+}
+
+/**
+ * The Odia spelling of the two shapes this file formats — a day (`14 ନଭେମ୍ବର`) and
+ * a month with its year (`ନଭେମ୍ବର 2026`) — from the month names in `odiaCalendar`,
+ * not from `Intl`: a phone without `or-IN` data would print English, and CLDR puts
+ * the month first. `date` is the midday-UTC anchor, so its UTC parts are the day.
+ */
+function orFormatIst(date: Date, options: Intl.DateTimeFormatOptions): string {
+  const day = date.getUTCDate();
+  const month = date.getUTCMonth();
+  const year = date.getUTCFullYear();
+  if (options.day === undefined) return `${OR_MONTHS[month] ?? ''} ${year}`;
+  return options.year === undefined ? orDate(day, month) : orDate(day, month, year);
 }
 
 /**
@@ -684,6 +712,7 @@ function formatIst(
 ): string {
   const t = Date.parse(`${isoDay}T12:00:00Z`);
   if (Number.isNaN(t)) return fallback;
+  if (lang === 'or') return orFormatIst(new Date(t), options);
   try {
     return new Intl.DateTimeFormat(lang === 'hi' ? 'hi-IN' : 'en-IN', {
       ...options,
@@ -744,13 +773,21 @@ export interface DealerDocumentAskRow {
   submitVia: string;
   /** The catalog code, or the Kavach template code for a projected row. */
   kindCode: string;
-  /** Frozen at the ask, live from the catalog for a projected or owed row. */
+  /**
+   * Frozen at the ask, live from the catalog for a projected or owed row. The
+   * `…Or` (Odia) fields are absent on an ask frozen before Odia existed and on a
+   * kind with no Odia words: read through `sayIn(titleWordsOf(row), lang)` and the
+   * Odia reader falls back to the English.
+   */
   titleEn: string;
   titleHi: string;
+  titleOr?: string;
   hintEn: string;
   hintHi: string;
+  hintOr?: string;
   confirmEn: string;
   confirmHi: string;
+  confirmOr?: string;
   periodKind: DocumentPeriodKind;
   periodKey: string;
   /** The period in words, in this dealer's language. Never a raw `2026-09-02`. */
@@ -815,10 +852,13 @@ export interface DealerDocumentKindOption {
   code: string;
   titleEn: string;
   titleHi: string;
+  titleOr?: string;
   hintEn: string;
   hintHi: string;
+  hintOr?: string;
   confirmEn: string;
   confirmHi: string;
+  confirmOr?: string;
   periodKind: DocumentPeriodKind;
   freeform: boolean;
   srNo: number;

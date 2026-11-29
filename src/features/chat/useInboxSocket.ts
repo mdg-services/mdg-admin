@@ -62,11 +62,21 @@ export function useInboxSocket() {
       });
     };
 
+    // An Odia dealer's last message now has an English reading for the list line: read the list
+    // (and the thread's own header) again. Only when the reading is for the list's line.
+    const onTeamReading = (payload: { conversationId: string; preview?: unknown }) => {
+      if (!payload?.preview) return;
+      void qc.invalidateQueries({ queryKey: ['conversations'] });
+      void qc.invalidateQueries({ queryKey: conversationKey(payload.conversationId) });
+    };
+
     socket.on('conversation:updated', onUpdated);
     socket.on('message:new', onMessage);
+    socket.on('message:teamReading', onTeamReading);
     return () => {
       socket.off('conversation:updated', onUpdated);
       socket.off('message:new', onMessage);
+      socket.off('message:teamReading', onTeamReading);
       settleTimers.forEach((t) => window.clearTimeout(t));
       settleTimers.clear();
     };

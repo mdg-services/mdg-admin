@@ -8,6 +8,7 @@
  */
 import type { AiHandoffReason } from '../types/aiFirstLine';
 import { sayIn, type DealerLang, type DealerWords } from '../types/dealerLanguage';
+import { orClock, orDate, orDayPart } from './odiaCalendar';
 import type {
   TicketDealerView,
   TicketState,
@@ -252,7 +253,7 @@ function hiDayPart(h: number, latin = false): string {
 /**
  * An "on it until" time the way a person says it, in IST: "6:00 pm",
  * "tomorrow 10:00 am", "2 Nov, 10:00 am" — or "आज शाम 6 बजे", "कल सुबह 10 बजे",
- * "2 नवंबर सुबह 10 बजे". Relative to `now`'s IST day.
+ * "2 नवंबर सुबह 10 बजे" — or, in Odia, "ଆଜି ସନ୍ଧ୍ୟା 6ଟା", "ଆସନ୍ତାକାଲି ସକାଳ 10ଟା". Relative to `now`'s IST day.
  *
  * PAST MIDNIGHT FROM AN EVENING IS "TONIGHT". "1 hour" picked at 11:30 pm lands
  * at 12:30 am on the next calendar day, and "कल रात 12:30" reads as tomorrow
@@ -281,6 +282,13 @@ export function promiseTimeText(iso: string, lang: DealerLang, now: Date = new D
     const day = p.dayKey === today ? 'aaj' : p.dayKey === tomorrow ? 'kal' : `${p.day} ${EN_MONTHS[p.m]}`;
     return `${day} ${hiDayPart(p.h, true)} ${clock}`;
   }
+  if (lang === 'or') {
+    // "ଆଜି ସନ୍ଧ୍ୟା 6ଟା", "ଆସନ୍ତାକାଲି ସକାଳ 10ଟା", "2 ନଭେମ୍ବର ସକାଳ 10ଟା". Words, not Intl: see odiaCalendar.ts.
+    const clock = orClock(h12, p.min);
+    if (tonight) return `ଆଜି ରାତି ${clock}`;
+    const day = p.dayKey === today ? 'ଆଜି' : p.dayKey === tomorrow ? 'ଆସନ୍ତାକାଲି' : orDate(p.day, p.m);
+    return `${day} ${orDayPart(p.h)} ${clock}`;
+  }
   const clock = `${h12}:${mm} ${p.h < 12 ? 'am' : 'pm'}`;
   if (p.dayKey === today) return clock;
   if (tonight) return `${clock} tonight`;
@@ -291,7 +299,15 @@ export function promiseTimeText(iso: string, lang: DealerLang, now: Date = new D
 /** "update by 6:00 pm" / "आज शाम 6 बजे तक अपडेट" — the tail of the dealer's `working` line. */
 export function ticketDealerUpdateBy(iso: string, lang: DealerLang, now: Date = new Date()): string {
   const when = promiseTimeText(iso, lang, now);
-  return sayIn({ hi: `${when} तक अपडेट`, hl: `${when} tak update`, en: `update by ${when}` }, lang);
+  return sayIn(
+    {
+      hi: `${when} तक अपडेट`,
+      hl: `${when} tak update`,
+      en: `update by ${when}`,
+      or: `${when} ପର୍ଯ୍ୟନ୍ତ ଅପଡେଟ୍`,
+    },
+    lang,
+  );
 }
 
 /* ───────────────────────── The ticket desk (ADR 0026) ───────────────────────── */
@@ -459,7 +475,7 @@ export const TICKET_BAR_TEXT: Record<TicketBarPhase, DealerWords> = {
     hi: 'थोड़ा और समय लग रहा है',
     hl: 'Thoda aur time lag raha hai',
   },
-  closed: { en: 'Done ✓', hi: 'पूरा हुआ ✓', hl: 'Pura hua ✓' },
+  closed: { en: 'Done ✓', hi: 'पूरा हुआ ✓', hl: 'Pura hua ✓', or: 'ହୋଇଗଲା ✓' },
 };
 
 /** "हम इस पर काम कर रहे हैं · आज शाम 6 बजे तक अपडेट" — the whole bar line, with no ticket number. */
@@ -469,7 +485,7 @@ export function ticketBarText(
   lang: DealerLang,
   now: Date = new Date(),
 ): string {
-  const words = TICKET_BAR_TEXT[phase][lang];
+  const words = sayIn(TICKET_BAR_TEXT[phase], lang);
   const when = t.promiseUntil ? promiseTimeText(t.promiseUntil, lang, now) : '';
   return words.replace('{when}', when);
 }

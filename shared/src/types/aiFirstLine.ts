@@ -42,20 +42,21 @@
  */
 
 /**
- * The two languages the dealer app speaks, and therefore the only two the first
- * line may answer in.
+ * The languages the dealer app speaks, and therefore the only ones the first line
+ * may answer in: `hi` (Hindi, and Hindi in English letters), `en` and `or` (Odia,
+ * ଓଡ଼ିଆ — added with the fourth reader language).
  *
  * NOT `ASSIST_LANGS`. That list belongs to the landing-page assistant, whose
  * audience is an anonymous visitor on mdgservices.in; this one belongs to a
- * logged-in dealer. They happen to hold the same two values today, and importing
- * one into the other would tie a dealer's support reply to a decision made about
- * a marketing widget.
+ * logged-in dealer. They held the same two values until Odia was added here (the
+ * marketing widget stays Hindi and English), and importing one into the other
+ * would tie a dealer's support reply to a decision made about a marketing widget.
  *
  * It is also NOT `User.lang`, which is the language the dealer set in the app.
  * This is the language of THIS message: an owner whose app is in English still
  * types "aaj ka DSR aaya kya" and should be answered the way they asked.
  */
-export const AI_FIRSTLINE_LANGS = ['hi', 'en'] as const;
+export const AI_FIRSTLINE_LANGS = ['hi', 'en', 'or'] as const;
 export type AiFirstLineLang = (typeof AI_FIRSTLINE_LANGS)[number];
 
 /**
@@ -863,6 +864,12 @@ export interface AiTurn {
    * archive.
    */
   question?: string;
+  /**
+   * ADMIN SCREENS ONLY, joined at read time (never stored on the turn). The English reading of
+   * `question` when the dealer typed it in Odia and the team has one (`Message.teamReading`), with
+   * any typed login masked. The review card shows it as the question and keeps the Odia words beside it.
+   */
+  questionTeam?: string;
   answer?: string;
   /** The model id actually called, so a regression can be pinned to a version. */
   model?: string;

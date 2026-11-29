@@ -183,7 +183,7 @@ export function RemindAllDialog({ open, onClose, rows }: RemindAllDialogProps) {
               ) : null}
             </ul>
             <p className="text-xs text-text-subtle">
-              Each dealer gets one message in their chat, in Hindi, with a Send photo button on it.
+              Each dealer gets one message in their chat, in the language they chose, with a Send photo button on it.
               Anyone reminded within the last hour is refused and will be named below.
             </p>
           </>

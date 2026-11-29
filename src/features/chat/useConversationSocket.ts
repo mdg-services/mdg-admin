@@ -8,6 +8,8 @@ import { conversationKey } from '@/hooks/api/useConversation';
 import { withoutMessage } from '@/hooks/api/useDeleteMessage';
 import { messagesKey } from '@/hooks/api/useMessages';
 import { applyTranscript, type TranscriptEvent } from '@/lib/chatTranscript';
+import { applyTranslated, type TranslatedEvent } from '@/lib/readerLangs';
+import { applyTeamReading, type TeamReadingEvent } from '@/lib/teamReading';
 import { getSocket } from '@/lib/socket';
 import { useAuthStore } from '@/store/auth';
 import type { Conversation, Message, MessageReaction } from '@dk/shared';
@@ -148,6 +150,37 @@ export function useConversationSocket(conversationId: string | null) {
       );
     };
 
+    // The server read a dealer's Odia words for the team and the English reading is ready. The
+    // open thread drops a repeated `message:new` as a duplicate, so this event is how the bubble
+    // learns it. Idempotent: a repeat, or a message this thread does not hold, changes nothing.
+    const onTeamReading = (payload: TeamReadingEvent) => {
+      if (payload.conversationId !== conversationId) return;
+      qc.setQueryData<InfiniteData<Message[]>>(
+        messagesKey(conversationId),
+        (curr) => {
+          if (!curr) return curr;
+          const pages = applyTeamReading(curr.pages, payload);
+          return pages === curr.pages ? curr : { ...curr, pages };
+        },
+      );
+    };
+
+    // The server translated words the team typed, for the readers of an optional language. The
+    // message is already in the thread as typed; this puts the stored translation on it, so the
+    // "Sent in Bengali as: ..." line under it appears without a reload. Idempotent: a repeat, or a
+    // message this thread does not hold, changes nothing.
+    const onTranslated = (payload: TranslatedEvent) => {
+      if (payload.conversationId !== conversationId) return;
+      qc.setQueryData<InfiniteData<Message[]>>(
+        messagesKey(conversationId),
+        (curr) => {
+          if (!curr) return curr;
+          const pages = applyTranslated(curr.pages, payload);
+          return pages === curr.pages ? curr : { ...curr, pages };
+        },
+      );
+    };
+
     const onTyping = (payload: {
       conversationId: string;
       userId: string;
@@ -194,6 +227,8 @@ export function useConversationSocket(conversationId: string | null) {
     socket.on('message:reaction', onReaction);
     socket.on('message:transcript', onTranscript);
     socket.on('message:deleted', onDeleted);
+    socket.on('message:teamReading', onTeamReading);
+    socket.on('message:translated', onTranslated);
     socket.on('typing', onTyping);
     socket.on('delivered', onDelivered);
     socket.on('notified', onNotified);
@@ -204,6 +239,8 @@ export function useConversationSocket(conversationId: string | null) {
       socket.off('message:reaction', onReaction);
       socket.off('message:transcript', onTranscript);
       socket.off('message:deleted', onDeleted);
+      socket.off('message:teamReading', onTeamReading);
+      socket.off('message:translated', onTranslated);
       socket.off('typing', onTyping);
       socket.off('delivered', onDelivered);
       socket.off('notified', onNotified);

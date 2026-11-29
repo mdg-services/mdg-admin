@@ -360,10 +360,11 @@ export const AI_WRITER_SKIP_LABEL: Record<AiWriterSkip, string> = {
   fallback_breaker: 'The writer had been failing its own checks too often',
 };
 
-/** The two languages, for a count split by language. */
+/** The languages the first line answers in, for a count split by language. */
 export const AI_LANG_LABEL: Record<AiFirstLineLang, string> = {
   hi: 'Hindi',
   en: 'English',
+  or: 'Odia',
 };
 
 /* ──────────────────────── How the reply was produced ────────────────────── */

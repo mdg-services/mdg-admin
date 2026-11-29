@@ -44,6 +44,8 @@ export interface DeclarationKindInfo {
   portalName: string;
   titleEn: string;
   titleHi: string;
+  /** Odia (ଓଡ଼ିଆ); read with `sayIn(titleWordsOf(info), lang)`. Absent: the Odia reader gets the English. */
+  titleOr?: string;
   rule: DeclarationRule;
 }
 
@@ -53,6 +55,7 @@ export const DECLARATION_INFO: Record<DeclarationKind, DeclarationKindInfo> = {
     portalName: 'Safety Declaration',
     titleEn: 'Safety declaration',
     titleHi: 'सेफ्टी डिक्लेरेशन',
+    titleOr: 'ସେଫ୍ଟି ଘୋଷଣା',
     rule: 'daily',
   },
   washroom: {
@@ -60,6 +63,7 @@ export const DECLARATION_INFO: Record<DeclarationKind, DeclarationKindInfo> = {
     portalName: 'Washroom Cleanliness',
     titleEn: 'Washroom cleanliness',
     titleHi: 'वॉशरूम की सफ़ाई',
+    titleOr: 'ୱାଶରୁମ୍ ସଫେଇ',
     rule: 'weekly',
   },
   standard: {
@@ -67,6 +71,7 @@ export const DECLARATION_INFO: Record<DeclarationKind, DeclarationKindInfo> = {
     portalName: 'MDG&Cust Service Std',
     titleEn: 'MDG & Customer Service Standard',
     titleHi: 'MDG और कस्टमर सर्विस स्टैंडर्ड',
+    titleOr: 'MDG ଏବଂ କଷ୍ଟମର ସର୍ଭିସ୍ ଷ୍ଟାଣ୍ଡାର୍ଡ',
     rule: 'once',
   },
   branded: {
@@ -74,6 +79,7 @@ export const DECLARATION_INFO: Record<DeclarationKind, DeclarationKindInfo> = {
     portalName: 'Branded Fuels',
     titleEn: 'Branded fuels',
     titleHi: 'ब्रांडेड फ्यूल',
+    titleOr: 'ବ୍ରାଣ୍ଡେଡ୍ ଫ୍ୟୁଲ୍',
     rule: 'admin',
   },
 };

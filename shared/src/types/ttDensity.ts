@@ -181,6 +181,8 @@ export interface TtInvoiceProduct extends TtInvoiceItem {
   productKey: string;
   labelEn: string;
   labelHi: string;
+  /** Odia (ଓଡ଼ିଆ); absent for a brand or an unknown product (reads the English). */
+  labelOr?: string;
   family: DsrProductFamily;
   /** True when neither the material code nor the description was recognised. */
   provisional: boolean;
@@ -269,6 +271,8 @@ export interface TtInvoiceSummary {
     productKey: string;
     labelEn: string;
     labelHi: string;
+    /** Odia (ଓଡ଼ିଆ); absent for a brand or an unknown product (reads the English). */
+    labelOr?: string;
     density15: number | null;
     density15Raw: string | null;
     tankNo: string | null;
@@ -297,6 +301,8 @@ export interface TtLatestDensity {
   productKey: string;
   labelEn: string;
   labelHi: string;
+  /** Odia (ଓଡ଼ିଆ); absent for a brand or an unknown product (reads the English). */
+  labelOr?: string;
   family: DsrProductFamily;
   provisional: boolean;
   /** The SAP material code the invoice printed, e.g. `16730`. */

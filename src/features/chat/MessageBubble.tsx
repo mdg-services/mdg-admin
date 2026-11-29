@@ -1,8 +1,11 @@
 import { BellRing, Check, CheckCheck, CheckCircle2, ChevronDown, Clock } from 'lucide-react';
 import * as React from 'react';
 
+import { SentInLanguage } from '@/features/language/SentInLanguage';
 import { requestLabel } from '@/lib/chatAsk';
 import { cn } from '@/lib/cn';
+import { scriptLangOf } from '@/lib/dealerLangs';
+import { readingIsMissing, teamReadingLabels, voiceNotHeardIsMissing, voiceReadingIsMissing } from '@/lib/teamReading';
 import { linkify, richText } from '@/lib/linkify';
 import { useLongPress } from '@/lib/useLongPress';
 import {
@@ -216,6 +219,10 @@ export const MessageBubble = React.memo(function MessageBubble({
   // summary under the words. Old messages (no snapshot) keep their pictures and get none.
   const reportSummary = React.useMemo(() => summarizeReport(report), [report]);
 
+  // An Odia dealer's words come with a machine's English reading for the team: shown first,
+  // labelled, with the dealer's own words one tap away. Local to this bubble.
+  const [showOriginal, setShowOriginal] = React.useState(false);
+
   // The retired services question: the app draws nothing for it, so neither do we.
   if (isRetiredSetupCard(message)) return null;
   // A LIVING CARD (ADR 0059): the dealer sees the card itself, not a bubble — so does the team.
@@ -233,6 +240,21 @@ export const MessageBubble = React.memo(function MessageBubble({
 
   const { images, voices, videos, docs } = splitAttachments(message.attachments);
   const hasBody = !!message.body;
+  // The English reading, only on what the dealer typed (MDG's own words are never read for the team).
+  const reading = !mdgSide ? message.teamReading : undefined;
+  const readingShown = !!reading && !showOriginal;
+  const shownBody = readingShown ? reading.en : message.body;
+  // Which part has no reading and will not get one, said for that part: the typed words, the voice
+  // note's words, or a note nobody listened to.
+  const missingNote =
+    !reading && readingIsMissing(message)
+      ? 'No English reading available for this message'
+      : voiceReadingIsMissing(message)
+        ? 'No English reading available for this voice note'
+        : voiceNotHeardIsMissing(message, lang)
+          ? 'Voice note not transcribed, so there is no English reading'
+          : null;
+  const bodyLang = readingShown ? 'en' : scriptLangOf(message.body);
   const hasMedia = images.length > 0;
   const hasOther = voices.length > 0 || videos.length > 0 || docs.length > 0;
   // A picture with no caption carries its time ON the picture.
@@ -430,15 +452,19 @@ export const MessageBubble = React.memo(function MessageBubble({
           {/* A tanker card replaces its words, as in the dealer's chat (they are its plain copy). */}
           {hasBody && !message.fuelCard ? (
             <div
+              lang={bodyLang}
               className={cn(
                 // `anywhere`, not `break-words`: only it lowers the bubble's
                 // minimum width, so a 55-character invoice number wraps inside
                 // the bubble instead of running out of it.
-                'whitespace-pre-wrap [overflow-wrap:anywhere] text-[15px] leading-[1.35] [&_a]:text-wa-accent-strong [&_a]:underline',
+                'whitespace-pre-wrap [overflow-wrap:anywhere] text-[15px] [&_a]:text-wa-accent-strong [&_a]:underline',
+                // Odia letters stand taller than Latin ones, with marks above and below:
+                // squeezed to 1.35 the lines touch, so Odia text gets more room.
+                bodyLang === 'or' ? 'leading-[1.6]' : 'leading-[1.35]',
                 hasMedia || hasOther ? 'px-[6px] pb-0.5 pt-1' : '',
               )}
             >
-              {announcement ? richText(message.body!) : linkify(message.body!)}
+              {announcement ? richText(message.body!) : linkify(shownBody!)}
               {/* The trailing spacer: as wide as the time (and ticks) in the
                   bottom-right corner, so the last line of words stops short of
                   them — or wraps to a line of its own — as the app's does. */}
@@ -449,6 +475,35 @@ export const MessageBubble = React.memo(function MessageBubble({
                 />
               )}
             </div>
+          ) : null}
+
+          {/* A machine's English reading of the dealer's Odia words: the label says so, and the
+              tap shows the dealer's own words. The right padding keeps it clear of the time. */}
+          {reading ? (
+            <button
+              type="button"
+              onClick={() => setShowOriginal((v) => !v)}
+              data-testid="team-reading-toggle"
+              className="block w-full pb-1 pl-[6px] pr-[76px] text-left text-[11px] font-medium text-wa-accent-strong hover:underline"
+            >
+              {showOriginal ? teamReadingLabels(reading.from).original : teamReadingLabels(reading.from).translated}
+            </button>
+          ) : null}
+
+          {/* What the dealer reads of the words the team typed, for a reader of an optional language:
+              the stored translation, "Translating...", or "Not translated". Draws nothing for any
+              other message, and for every chat whose readers all read Hindi, Hinglish or English. */}
+          {mdgSide && !message.fuelCard ? <SentInLanguage message={message} /> : null}
+
+          {/* An Odia message that got no reading (it failed, was refused, or is switched off): say so,
+              or the team waits for words that are not coming. */}
+          {missingNote ? (
+            <p
+              data-testid="team-reading-missing"
+              className="pb-1 pl-[6px] pr-[76px] text-[11px] text-text-muted"
+            >
+              {missingNote}
+            </p>
           ) : null}
 
           {portalLogin ? (

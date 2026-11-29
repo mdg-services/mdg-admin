@@ -240,7 +240,7 @@ export function SendGuideVideoDialog({ open, onClose, target, initialVideoId, in
   const list = searching ? (
     hits.length === 0 ? (
       <p className="text-sm text-muted-foreground">
-        No video matches. Try a shorter word, or Hindi or English.
+        No video matches. Try a shorter word, or Hindi, English or Odia.
       </p>
     ) : (
       <ul className="space-y-2" role="radiogroup" aria-label="Matching videos">
@@ -347,7 +347,7 @@ export function SendGuideVideoDialog({ open, onClose, target, initialVideoId, in
       description={
         wa
           ? 'A short Hindi video goes into this WhatsApp chat, with its title under it. WhatsApp plays it from the start.'
-          : 'A short Hindi video goes into this chat. The dealer taps it to play.'
+          : 'A short Hindi video goes into this chat. The dealer taps it to play. The voice is Hindi for every dealer, an Odia reader too (there is no Odia voice yet); the title shows in Odia where the library has one.'
       }
       size="lg"
       footer={

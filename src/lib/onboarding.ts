@@ -672,7 +672,7 @@ export function billBody(v: { amountText: string; dueOn: string; messageLang?: S
  * What the "Message language" choice calls each language a WhatsApp message can be
  * in: Hindi written in English letters, or English. One language per message, never
  * both. `hi` is the template language code Meta is given for Hinglish. The app's
- * own screens are not part of this: they stay in Devanagari Hindi and English.
+ * own screens are not part of this: they follow the reader's own choice (Hindi, English or Odia).
  */
 export const MESSAGE_LANG_LABEL: Record<SetupMessageLang, string> = {
   hi: 'Hinglish',

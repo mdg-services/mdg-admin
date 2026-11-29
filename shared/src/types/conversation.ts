@@ -153,6 +153,13 @@ export interface Conversation {
   flagged?: boolean;
   lastMessageAt?: string;
   lastMessagePreview?: string;
+  /**
+   * ADMIN ONLY. What an Odia dealer's last message says, in English, for the MDG team
+   * (nobody on the team reads Odia). `for` is the exact `lastMessagePreview` it was made
+   * from, so a newer message, which rewrites that line, makes this stale and it is simply
+   * not shown. Never sent to a dealer's app.
+   */
+  lastMessagePreviewTeam?: { for: string; text: string };
   unreadByAdmin: boolean;
   /** Coarse "any dealer participant has unread" flag (admin-side display + legacy). */
   unreadByDealer: boolean;
@@ -300,6 +307,14 @@ export interface Attachment {
    * hi "लिखा हुआ" / en "Transcript"); until it is saved the bubble has none.
    */
   transcript?: string;
+  /**
+   * ADMIN ONLY. A MACHINE TRANSLATION, into English, of `transcript` when the dealer spoke a
+   * language the MDG team cannot read (Odia): `transcript` stays exactly what was heard. `from`
+   * is the language it was spoken in. Shown under the player labelled "Translated", with the
+   * original one tap away; never sent to a dealer's app (`Message.teamReading` is the same thing
+   * for typed words).
+   */
+  transcriptTeam?: { en: string; from: DealerLang };
   /** Signed download URL, populated by the API when returning messages. */
   url?: string;
 }
@@ -377,6 +392,15 @@ export interface Message {
    * language rather than translated.
    */
   bodyLang?: DealerLang;
+  /**
+   * ADMIN ONLY. A MACHINE TRANSLATION, into English, of words a dealer typed in a language
+   * the MDG team cannot read (Odia): `body` stays exactly what they typed. `from` is the
+   * language it was typed in. The admin inbox shows it labelled "Translated", with a tap back
+   * to the original. It is kept apart from `bodyByLang` on purpose: that one is what every
+   * reader in the dealer's own chat sees, and what an owner and a manager type to each other
+   * stays as typed. Never sent to a dealer's app.
+   */
+  teamReading?: { en: string; from: DealerLang };
   attachments: Attachment[];
   /**
    * The same pictures drawn in each reader's language (a card drawn once in

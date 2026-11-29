@@ -320,6 +320,8 @@ export const dealerCustomWorkItemSchema = z
     code: z.string().trim().min(1).max(120).optional(),
     labelEn: z.string().trim().min(1).max(200),
     labelHi: z.string().trim().min(1).max(200),
+    /** OPTIONAL Odia label (an empty string clears a stored one); without it an Odia reader reads `labelEn`. */
+    labelOr: z.string().trim().max(200).optional(),
     /** Typed for incentive works; server-derived from the factors for labour works. */
     points: z.number().min(0).max(100_000).optional(),
     distribution: staffPointDistributionSchema,
@@ -331,6 +333,7 @@ export const dealerCustomWorkItemSchema = z
     unit: staffWorkUnitSchema.optional(),
     unitLabelEn: z.string().trim().max(80).optional(),
     unitLabelHi: z.string().trim().max(80).optional(),
+    unitLabelOr: z.string().trim().max(80).optional(),
     domain: staffWorkDomainSchema,
     active: z.boolean().optional().default(true),
   })
@@ -362,6 +365,8 @@ export const createStaffWorkItemSchema = z
     titleHi: z.string().trim().min(1).max(300),
     labelEn: z.string().trim().min(1).max(200),
     labelHi: z.string().trim().min(1).max(200),
+    /** OPTIONAL Odia label (an empty string clears a stored one); without it an Odia reader reads `labelEn`. */
+    labelOr: z.string().trim().max(200).optional(),
     /** Typed for incentive works; server-derived from the factors for labour works. */
     points: z.number().min(0).max(100_000).optional(),
     distribution: staffPointDistributionSchema,
@@ -373,10 +378,12 @@ export const createStaffWorkItemSchema = z
     unit: staffWorkUnitSchema.optional(),
     unitLabelEn: z.string().trim().max(80).optional(),
     unitLabelHi: z.string().trim().max(80).optional(),
+    unitLabelOr: z.string().trim().max(80).optional(),
     domain: staffWorkDomainSchema,
     requiresApproval: z.boolean().optional().default(false),
     notesEn: z.string().trim().max(500).optional(),
     notesHi: z.string().trim().max(500).optional(),
+    notesOr: z.string().trim().max(500).optional(),
   })
   .superRefine(refineWorkItemPricing);
 export type CreateStaffWorkItemInput = z.infer<typeof createStaffWorkItemSchema>;
@@ -389,6 +396,7 @@ export const updateStaffWorkItemSchema = z
     titleHi: z.string().trim().min(1).max(300).optional(),
     labelEn: z.string().trim().min(1).max(200).optional(),
     labelHi: z.string().trim().min(1).max(200).optional(),
+    labelOr: z.string().trim().max(200).optional(),
     points: z.number().min(0).max(100_000).optional(),
     distribution: staffPointDistributionSchema.optional(),
     pricingMode: staffPricingModeSchema.optional(),
@@ -399,10 +407,12 @@ export const updateStaffWorkItemSchema = z
     unit: staffWorkUnitSchema.optional(),
     unitLabelEn: z.string().trim().max(80).optional(),
     unitLabelHi: z.string().trim().max(80).optional(),
+    unitLabelOr: z.string().trim().max(80).optional(),
     domain: staffWorkDomainSchema.optional(),
     requiresApproval: z.boolean().optional(),
     notesEn: z.string().trim().max(500).optional(),
     notesHi: z.string().trim().max(500).optional(),
+    notesOr: z.string().trim().max(500).optional(),
     active: z.boolean().optional(),
   })
   .refine((v) => Object.values(v).some((x) => x !== undefined), {

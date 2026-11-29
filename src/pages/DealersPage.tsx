@@ -30,6 +30,7 @@ import { HeldMessagesSection } from '@/features/onboarding/HeldMessagesSection';
 import { MonthlyPriceTool } from '@/features/onboarding/MonthlyPriceTool';
 import { OnboardingFunnel } from '@/features/onboarding/OnboardingFunnel';
 import { PasswordHelpSection } from '@/features/onboarding/PasswordHelpSection';
+import { LangFilterSelect, ReaderLangChips } from '@/features/language/LangChip';
 import { PlannerBadge } from '@/features/planner/PlannerBadge';
 import { useSentinel } from '@/features/whatsapp/useInView';
 import {
@@ -39,6 +40,7 @@ import {
 } from '@/hooks/api/useDealers';
 import { useHeldMessagesQuery } from '@/hooks/api/useHeldMessages';
 import { useOnboardingBoardQuery } from '@/hooks/api/useOnboarding';
+import { useDealersReaders } from '@/hooks/api/useReaderLangs';
 import { useIsSuperAdmin } from '@/hooks/useIsSuperAdmin';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { ApiError } from '@/lib/api';
@@ -53,6 +55,15 @@ import {
   type RosterRow,
 } from '@/lib/onboardingNext';
 import { isPlannerStatus } from '@/lib/planner';
+import {
+  filterByLang,
+  langFilterLabel,
+  parseLangFilter,
+  unplacedNote,
+  verdictOf,
+  type LangFilter,
+  type ReadersLookup,
+} from '@/lib/readerLangs';
 import {
   dealerCodeLabel,
   ROSTER_SERVICES,
@@ -107,6 +118,8 @@ export function DealersPage() {
   const isMd = useMediaQuery('(min-width: 768px)');
   const searchTerm = search.get('q') ?? '';
   const status = (search.get('status') as DealerStatus | null) ?? undefined;
+  // The language filter, in the URL like the status filter, so Back and a shared link keep it.
+  const langFilter = parseLangFilter(search.get('lang'));
   // New Pump Guide accounts have no services, so their list has its own columns
   // (who and when) instead of a row of service chips that could only be dashes.
   const planningList = isPlannerStatus(status);
@@ -238,6 +251,24 @@ export function DealersPage() {
   );
   const total = pages?.pages[0]?.total ?? 0;
 
+  // ── the language each outlet's people read ── the list carries none, so each outlet's member
+  // list is read behind the rows (a request per outlet, shared with the Members tab's cache). A
+  // language filter narrows the rows loaded so far: the server's pages are not language-aware, so
+  // the list keeps loading pages while the filter is on (the sentinel below stays in view).
+  const readerLookups = useDealersReaders(
+    React.useMemo(() => items.map((d) => d.id), [items]),
+    view === 'services',
+  );
+  const byLang = React.useMemo(
+    () => filterByLang(items, langFilter, (d, lang) => verdictOf(readerLookups.get(d.id), lang)),
+    [items, langFilter, readerLookups],
+  );
+  const shownItems = byLang.shown;
+  const filterNote = langFilter
+    ? `Showing ${shownItems.length} that read ${langFilterLabel(langFilter)}, of ${items.length} loaded so far (${total} dealers in all).`
+    : undefined;
+  const unplaced = unplacedNote(byLang, { one: 'dealer', many: 'dealers' });
+
   // The end of the list: reaching it asks for the next page. A failed page
   // stops the sentinel (`isError`) instead of retrying in a tight loop.
   const sentinelRef = useSentinel<HTMLDivElement>(
@@ -282,6 +313,13 @@ export function DealersPage() {
     const params = new URLSearchParams(search);
     if (next) params.set('status', next);
     else params.delete('status');
+    setSearch(params, { replace: true });
+  }
+
+  function setLang(next: LangFilter) {
+    const params = new URLSearchParams(search);
+    if (next) params.set('lang', next);
+    else params.delete('lang');
     setSearch(params, { replace: true });
   }
 
@@ -451,6 +489,17 @@ export function DealersPage() {
               ) : null}
             </div>
           ) : null}
+          {/* The language the dealer's people read. On its own line below md, where the status
+              and "Show deleted" already share one. */}
+          {view === 'services' ? (
+            <div className="min-w-0 md:w-52 md:flex-none">
+              <LangFilterSelect
+                label="Which language the dealers read"
+                value={langFilter}
+                onChange={setLang}
+              />
+            </div>
+          ) : null}
         </CardContent>
       </Card>
 
@@ -480,6 +529,18 @@ export function DealersPage() {
               title="Could not load dealers"
               description={(error as Error).message}
             />
+          ) : pages &&
+            langFilter &&
+            items.length > 0 &&
+            shownItems.length === 0 &&
+            !hasNextPage &&
+            byLang.loading === 0 ? (
+            // Every page is loaded and every outlet read: nobody reads it. Said once, plainly.
+            <EmptyState
+              icon={<Building2 width={28} height={28} strokeWidth={1.75} />}
+              title={`No dealer reads ${langFilterLabel(langFilter)}`}
+              description={unplaced || 'Choose another language, or All languages, to see the list again.'}
+            />
           ) : pages && items.length === 0 && planningList ? (
             <EmptyState
               icon={<Building2 width={28} height={28} strokeWidth={1.75} />}
@@ -488,7 +549,8 @@ export function DealersPage() {
             />
           ) : pages && planningList ? (
             <PlannerList
-              items={items}
+              items={shownItems}
+              lookups={readerLookups}
               onOpen={(id) => navigate(`/dealers/${id}`)}
               footer={
                 <>
@@ -499,6 +561,8 @@ export function DealersPage() {
                     onRetry={() => void fetchNextPage()}
                     shown={items.length}
                     total={total}
+                    filterNote={filterNote}
+                    unplaced={unplaced}
                   />
                 </>
               }
@@ -525,13 +589,14 @@ export function DealersPage() {
                   <THead>
                     <TRow>
                       <TH>Code</TH>
+                      <TH>Language</TH>
                       {ROSTER_SERVICES.map((spec) => (
                         <TH key={spec.id}>{spec.label}</TH>
                       ))}
                     </TRow>
                   </THead>
                   <TBody>
-                    {items.map((d) => (
+                    {shownItems.map((d) => (
                       <TRow
                         key={d.id}
                         clickable
@@ -549,6 +614,9 @@ export function DealersPage() {
                           ) : (
                             <SettingUpBadge item={settingUp.get(d.id)} className="ml-2" />
                           )}
+                        </TD>
+                        <TD>
+                          <ReaderLangChips lookup={readerLookups.get(d.id)} />
                         </TD>
                         {ROSTER_SERVICES.map((spec) => {
                           const entry = servicesByDealer
@@ -580,7 +648,7 @@ export function DealersPage() {
                   the screen edge instead of 59px. */}
               <MobileCardList
                 variant="rows"
-                cards={items.map((d) => {
+                cards={shownItems.map((d) => {
                   const entries = servicesByDealer.get(d.id);
                   // Why a service FAILED or needs a RESEND. On desktop the
                   // reason is the cell's tooltip; a tooltip does not exist
@@ -623,17 +691,23 @@ export function DealersPage() {
                     // card was 268px against the board's ~203px for the same
                     // five answers, and a page of dealers scrolled a third
                     // longer than it needed to.
-                    kv: ROSTER_SERVICES.map((spec) => ({
-                      label: spec.shortLabel,
-                      value: (
-                        <ServiceStateChip
-                          entry={entries?.get(spec.id)}
-                          spec={spec}
-                          loading={!servicesKnown(d.id)}
-                          layout="inline"
-                        />
-                      ),
-                    })),
+                    kv: [
+                      {
+                        label: 'Language',
+                        value: <ReaderLangChips lookup={readerLookups.get(d.id)} />,
+                      },
+                      ...ROSTER_SERVICES.map((spec) => ({
+                        label: spec.shortLabel,
+                        value: (
+                          <ServiceStateChip
+                            entry={entries?.get(spec.id)}
+                            spec={spec}
+                            loading={!servicesKnown(d.id)}
+                            layout="inline"
+                          />
+                        ),
+                      })),
+                    ],
                     // Under the rows rather than under each chip: a reason as
                     // long as a portal's error message, right-aligned in the
                     // value column, squeezed the service names to nothing.
@@ -663,6 +737,8 @@ export function DealersPage() {
                 onRetry={() => void fetchNextPage()}
                 shown={items.length}
                 total={total}
+                filterNote={filterNote}
+                unplaced={unplaced}
               />
             </>
           ) : null}
@@ -724,12 +800,18 @@ function ListFooter({
   onRetry,
   shown,
   total,
+  filterNote,
+  unplaced,
 }: {
   loadingMore: boolean;
   failed: boolean;
   onRetry: () => void;
   shown: number;
   total: number;
+  /** With a language filter on: how many rows it left, of how many are loaded. Replaces "Showing x of y". */
+  filterNote?: string;
+  /** With a language filter on: rows whose language is still being read, or could not be. */
+  unplaced?: string;
 }) {
   return (
     <p className="px-3 py-3 text-sm text-text-muted" aria-live="polite">
@@ -747,7 +829,10 @@ function ListFooter({
           </button>
         </>
       ) : (
-        `Showing ${shown} of ${total}`
+        <>
+          {filterNote ?? `Showing ${shown} of ${total}`}
+          {unplaced ? ` ${unplaced}` : ''}
+        </>
       )}
     </p>
   );
@@ -760,10 +845,13 @@ function ListFooter({
  */
 function PlannerList({
   items,
+  lookups,
   onOpen,
   footer,
 }: {
   items: Dealer[];
+  /** Each account's language, by dealer id (read behind the rows). */
+  lookups: ReadonlyMap<string, ReadersLookup>;
   onOpen: (id: string) => void;
   footer: React.ReactNode;
 }) {
@@ -777,6 +865,7 @@ function PlannerList({
               <TH>Code</TH>
               <TH>Name</TH>
               <TH>Mobile</TH>
+              <TH>Language</TH>
               <TH>Signed up</TH>
             </TRow>
           </THead>
@@ -800,6 +889,9 @@ function PlannerList({
                 </TD>
                 <TD>{d.ownerContact?.name ?? '-'}</TD>
                 <TD className="tabular-nums">{mobileOf(d)}</TD>
+                <TD>
+                  <ReaderLangChips lookup={lookups.get(d.id)} />
+                </TD>
                 <TD>{formatDate(d.createdAt)}</TD>
               </TRow>
             ))}
@@ -820,6 +912,7 @@ function PlannerList({
           kv: [
             { label: 'Name', value: d.ownerContact?.name ?? '-' },
             { label: 'Mobile', value: mobileOf(d) },
+            { label: 'Language', value: <ReaderLangChips lookup={lookups.get(d.id)} /> },
             { label: 'Signed up', value: formatDate(d.createdAt) },
           ],
         }))}

@@ -41,6 +41,7 @@ import {
   Table,
   useToast,
 } from '@/components/ui';
+import { LangFilterSelect, UserLangChip } from '@/features/language/LangChip';
 import { PlannerBadge } from '@/features/planner/PlannerBadge';
 import {
   useAllUsers,
@@ -51,8 +52,17 @@ import {
 import { ApiError } from '@/lib/api';
 import { copyText } from '@/lib/clipboard';
 import { cn } from '@/lib/cn';
+import { DEALER_LANG_CHOICES } from '@/lib/dealerLangs';
+import { formatDate } from '@/lib/format';
 import { generatePassword } from '@/lib/password';
 import { isPlannerStatus } from '@/lib/planner';
+import {
+  langChosenNote,
+  langFilterLabel,
+  parseLangFilter,
+  readerOf,
+  type LangFilter,
+} from '@/lib/readerLangs';
 import { selectUser, useAuthStore } from '@/store/auth';
 import {
   ACCOUNT_WIPE_AFTER_DAYS,
@@ -92,6 +102,22 @@ function UserStatusBadge({ user: u }: { user: User }) {
   return <Badge intent="neutral">Suspended</Badge>;
 }
 
+/**
+ * A login's language as a chip. A platform admin reads no dealer app, so there is nothing to
+ * show; a dealer member who was suspended or deleted still has the language they last had.
+ */
+function UserLanguage({ user: u }: { user: User }) {
+  if (u.role === 'admin') {
+    return (
+      <span className="text-xs text-text-subtle" title="Platform admins do not read the dealer app">
+        <span aria-hidden>—</span>
+        <span className="sr-only">Platform admins do not read the dealer app</span>
+      </span>
+    );
+  }
+  return <UserLangChip user={u} />;
+}
+
 function DealerStatusBadge({ status }: { status: string }) {
   if (status === 'ACTIVE') return <Badge intent="success">Active</Badge>;
   if (status === 'ONBOARDING') return <Badge intent="info">Onboarding</Badge>;
@@ -105,6 +131,9 @@ export function AllUsersPage() {
   const currentUserId = useAuthStore(selectUser)?.id ?? null;
   const [query, setQuery] = React.useState('');
   const [showArchived, setShowArchived] = React.useState(false);
+  // The language filter beside the search: only the people who read one language. A platform
+  // admin reads no dealer app, so no language includes one.
+  const [langFilter, setLangFilter] = React.useState<DealerLang | undefined>(undefined);
   const [manageUser, setManageUser] = React.useState<User | null>(null);
 
   // Keep the open dialog's data fresh after a mutation refetches the roster.
@@ -128,6 +157,9 @@ export function AllUsersPage() {
     return all
       .map((g) => {
         let users = showArchived ? g.users : g.users.filter((u) => !u.archivedAt);
+        if (langFilter) {
+          users = users.filter((u) => u.role !== 'admin' && readerOf(u).lang === langFilter);
+        }
         if (q) {
           const dealerMatch = !!g.dealer && g.dealer.code.toLowerCase().includes(q);
           if (!dealerMatch) {
@@ -142,7 +174,7 @@ export function AllUsersPage() {
         return { ...g, users };
       })
       .filter((g) => g.users.length > 0);
-  }, [groups, query, showArchived]);
+  }, [groups, query, showArchived, langFilter]);
 
   const liveUsers = (groups ?? []).reduce(
     (n, g) => n + g.users.filter((u) => !u.archivedAt).length,
@@ -180,6 +212,13 @@ export function AllUsersPage() {
             className="pl-9"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
+          />
+        </div>
+        <div className="w-full md:w-56">
+          <LangFilterSelect
+            label="Show users who read"
+            value={langFilter}
+            onChange={(next: LangFilter) => setLangFilter(parseLangFilter(next))}
           />
         </div>
         {archivedCount > 0 ? (
@@ -230,11 +269,13 @@ export function AllUsersPage() {
           <CardContent padding="none" className="md:p-4 md:pt-6">
             <EmptyState
               icon={<Users width={28} height={28} strokeWidth={1.5} />}
-              title={query ? 'No matching users' : 'No users yet'}
+              title={query || langFilter ? 'No matching users' : 'No users yet'}
               description={
-                query
-                  ? 'Try a different name, email, dealer, or code.'
-                  : 'Users appear here as dealers and admins are created.'
+                langFilter
+                  ? `Nobody here reads ${langFilterLabel(langFilter)}${query ? ' with that search' : ''}. Choose All languages to see everyone.`
+                  : query
+                    ? 'Try a different name, email, dealer, or code.'
+                    : 'Users appear here as dealers and admins are created.'
               }
             />
           </CardContent>
@@ -311,6 +352,7 @@ function GroupCard({
                 <TH>Name</TH>
                 <TH>Email</TH>
                 <TH>Role</TH>
+                <TH>Language</TH>
                 <TH>Status</TH>
                 <TH className="text-right">Actions</TH>
               </TRow>
@@ -332,6 +374,9 @@ function GroupCard({
                       {ROLE_LABEL[u.role]}
                       {u.isSuperAdmin ? ' · Super' : ''}
                     </Badge>
+                  </TD>
+                  <TD>
+                    <UserLanguage user={u} />
                   </TD>
                   <TD>
                     <UserStatusBadge user={u} />
@@ -390,7 +435,12 @@ function GroupCard({
             // truncated email in a <div> can be neither read in full nor
             // selected to recover the rest. Two lines is the cheaper failure.
             secondary: <span className="block break-all font-mono">{u.email}</span>,
-            meta: <UserStatusBadge user={u} />,
+            meta: (
+              <span className="flex flex-wrap items-center gap-1.5">
+                <UserStatusBadge user={u} />
+                <UserLanguage user={u} />
+              </span>
+            ),
             // `wrap`, not a full-width row: "Manage" is one word and this
             // stack is six or more users deep, so a 328px bar each cost a
             // screenful. `Button`'s own `min-h-11` keeps the 44px target.
@@ -442,11 +492,7 @@ const detailsFormSchema = z.object({
 type DetailsForm = z.infer<typeof detailsFormSchema>;
 
 /** How the team reads each dealer language (`shared/types/dealerLanguage.ts`). */
-const LANG_LABEL: Record<DealerLang, string> = {
-  hi: 'Hindi (हिंदी)',
-  hl: 'Hinglish (Hindi in English letters)',
-  en: 'English',
-};
+const LANG_LABEL = DEALER_LANG_CHOICES;
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return (
@@ -845,7 +891,11 @@ function ManageUserDialog({
               </div>
               <div>
                 <Label htmlFor="manage-lang">Language (app, messages, cards, AI)</Label>
-                <Select id="manage-lang" {...registerDetails('lang')}>
+                <Select
+                  id="manage-lang"
+                  aria-describedby={user && isDealerMember ? 'manage-lang-note' : undefined}
+                  {...registerDetails('lang')}
+                >
                   <option value="">Not chosen (opens in Hindi)</option>
                   {DEALER_LANGS.map((code) => (
                     <option key={code} value={code}>
@@ -853,6 +903,12 @@ function ManageUserDialog({
                     </option>
                   ))}
                 </Select>
+                {/* Whether the person picked it themselves: the chip's tooltip, in words. */}
+                {user && isDealerMember ? (
+                  <p id="manage-lang-note" className="mt-1 text-xs text-text-subtle">
+                    {langChosenNote(user, formatDate)}
+                  </p>
+                ) : null}
               </div>
               <div>
                 <Button

@@ -1,3 +1,4 @@
+import { DEALER_LANG_NAMES } from '@/lib/dealerLangs';
 import { inrFormat } from '@/lib/format';
 import { istStamp } from '@/lib/intake';
 import { ASSIST_PRODUCT_LABELS } from '@dk/shared';
@@ -12,6 +13,7 @@ import type {
   AssistProduct,
   AssistSessionGrievance,
   AssistSessionStatus,
+  DealerLang,
 } from '@dk/shared';
 
 /**
@@ -90,8 +92,13 @@ export function channelLabel(channel: AssistChannel): string {
   }
 }
 
-export function langLabel(lang: AssistLang): string {
-  return lang === 'hi' ? 'Hindi' : 'English';
+/**
+ * The language a visitor talked in. The assistant speaks Hindi and English; a
+ * language recorded beside them (Odia, say) is named by the dealer-language table
+ * instead of being printed as "English".
+ */
+export function langLabel(lang: AssistLang | DealerLang): string {
+  return DEALER_LANG_NAMES[lang] ?? 'English';
 }
 
 /**

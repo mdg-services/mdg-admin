@@ -42,6 +42,7 @@
  * arithmetic.
  */
 import { daysToExpiry, expiryState, type ExpiryState } from '../lib/expiry';
+import type { LabelLang } from '../lib/labelLang';
 
 import { periodKeyFor } from './documentAsk';
 
@@ -205,16 +206,17 @@ export function documentDaysToExpiry(validUntil: string | undefined, today: stri
  * YEAR, and never `documentPeriodLabel`, which deliberately omits it: a licence
  * good until 31 December 2027 shown as "31 Dec" reads as this year to anybody.
  */
-export function documentValidityLabel(daysLeft: number | null, lang: 'en' | 'hi'): string {
+export function documentValidityLabel(daysLeft: number | null, lang: LabelLang): string {
   if (daysLeft === null) return '—';
   if (daysLeft < 0) {
     const n = Math.abs(daysLeft);
     if (lang === 'hi') return `${n} दिन पहले ख़त्म`;
+    if (lang === 'or') return `${n} ଦିନ ଆଗେ ମିଆଦ ଶେଷ`;
     return n === 1 ? 'Expired 1 day ago' : `Expired ${n} days ago`;
   }
-  if (daysLeft === 0) return lang === 'hi' ? 'आज ख़त्म' : 'Expires today';
-  if (daysLeft === 1) return lang === 'hi' ? '1 दिन बाकी' : '1 day left';
-  return lang === 'hi' ? `${daysLeft} दिन बाकी` : `${daysLeft} days left`;
+  if (daysLeft === 0) return lang === 'hi' ? 'आज ख़त्म' : lang === 'or' ? 'ଆଜି ମିଆଦ ଶେଷ' : 'Expires today';
+  if (daysLeft === 1) return lang === 'hi' ? '1 दिन बाकी' : lang === 'or' ? '1 ଦିନ ବାକି' : '1 day left';
+  return lang === 'hi' ? `${daysLeft} दिन बाकी` : lang === 'or' ? `${daysLeft} ଦିନ ବାକି` : `${daysLeft} days left`;
 }
 
 /**

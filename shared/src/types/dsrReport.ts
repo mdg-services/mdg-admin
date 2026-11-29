@@ -238,6 +238,8 @@ export interface DsrAdvisory {
   messageHi: string;
   /** English mirror of the guidance. */
   messageEn: string;
+  /** The guidance in Odia (ଓଡ଼ିଆ), for an Odia reader's card. Absent on a report made before Odia existed (read the English). */
+  messageOr?: string;
 }
 
 /**
@@ -307,6 +309,8 @@ export interface DsrProductReport {
   productKey: string;
   productLabelEn: string;
   productLabelHi: string;
+  /** Odia (ଓଡ଼ିଆ), from the product config's `labelOr`; absent reads the English. */
+  productLabelOr?: string;
   /**
    * The label the ledger's tank column used to be headed with, e.g. `TANK -1`.
    *
@@ -506,6 +510,11 @@ export interface DsrProductConfig {
   key: string;
   labelEn: string;
   labelHi: string;
+  /**
+   * Odia (ଓଡ଼ିଆ). Optional: configs stored before Odia existed have none, and a
+   * brand grade has no Odia form. Absent reads the English label.
+   */
+  labelOr?: string;
   tankLabel: string;
   /** IRAS product code(s) this product maps to, e.g. `["HS"]`. */
   prodCodes: string[];

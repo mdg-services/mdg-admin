@@ -44,7 +44,8 @@ export function MessageLangField({
           ? `Pre-set to ${messageLangLabel(fallback)}: the language they use in the app, write to us in, or registered in. `
           : `You changed it from ${messageLangLabel(fallback)}. `}
         The message goes in this one language, never both. Hinglish is Hindi written in English
-        letters.
+        letters. There is no Odia here: WhatsApp has no approved Odia message yet, so an owner who
+        reads Odia in the app is sent the English one.
       </p>
     </div>
   );

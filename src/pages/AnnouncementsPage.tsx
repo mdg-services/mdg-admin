@@ -27,6 +27,7 @@ import {
   useSendAnnouncement,
 } from '@/hooks/api/useAnnouncements';
 import { ApiError } from '@/lib/api';
+import { ANNOUNCEMENT_ODIA_NOTE } from '@/lib/dealerLangs';
 import {
   ANNOUNCEMENT_LIMITS,
   ANNOUNCEMENT_TONE_LABELS,
@@ -275,6 +276,7 @@ export function AnnouncementsPage() {
                 onChange={(e) => setBody(e.target.value)}
                 placeholder={'Aaj se agar aap bhool gaye to raat ko *hamari team* mark kar degi…'}
               />
+              <p className="mt-1 text-xs text-text-subtle">{ANNOUNCEMENT_ODIA_NOTE}</p>
             </div>
             <div>
               <Label hint="Optional">Line on the phone&apos;s lock screen</Label>

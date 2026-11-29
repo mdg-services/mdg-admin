@@ -59,6 +59,12 @@ export interface DsrProductProfile {
   key: string;
   labelEn: string;
   labelHi: string;
+  /**
+   * Odia (ଓଡ଼ିଆ). Optional: a brand name (XTRAPREMIUM, XTRAGREEN, SPEED) has no
+   * Odia form and an unknown product is only its code, so an Odia reader falls
+   * back to the English label — `sayIn(labelWordsOf(profile), lang)`.
+   */
+  labelOr?: string;
   family: DsrProductFamily;
   /** Evaporation allowance (% of throughput), or null when unclassified. */
   leakagePct: number | null;
@@ -81,6 +87,7 @@ const CATALOG: Record<string, Omit<DsrProductProfile, 'prodCode' | 'provisional'
     key: 'HSD',
     labelEn: 'HIGH SPEED DIESEL',
     labelHi: 'हाई स्पीड डीजल',
+    labelOr: 'ହାଇ ସ୍ପିଡ୍ ଡିଜେଲ୍',
     family: 'DIESEL',
     leakagePct: DSR_LEAKAGE_PCT_BY_FAMILY.DIESEL,
   },
@@ -88,6 +95,7 @@ const CATALOG: Record<string, Omit<DsrProductProfile, 'prodCode' | 'provisional'
     key: 'MS',
     labelEn: 'MOTOR SPIRIT',
     labelHi: 'मोटर स्पिरीट',
+    labelOr: 'ମୋଟର ସ୍ପିରିଟ୍',
     family: 'PETROL',
     leakagePct: DSR_LEAKAGE_PCT_BY_FAMILY.PETROL,
   },
@@ -120,6 +128,7 @@ const CATALOG: Record<string, Omit<DsrProductProfile, 'prodCode' | 'provisional'
     key: 'HSD',
     labelEn: 'HIGH SPEED DIESEL',
     labelHi: 'हाई स्पीड डीजल',
+    labelOr: 'ହାଇ ସ୍ପିଡ୍ ଡିଜେଲ୍',
     family: 'DIESEL',
     leakagePct: DSR_LEAKAGE_PCT_BY_FAMILY.DIESEL,
   },
@@ -127,6 +136,7 @@ const CATALOG: Record<string, Omit<DsrProductProfile, 'prodCode' | 'provisional'
     key: 'MS',
     labelEn: 'MOTOR SPIRIT',
     labelHi: 'मोटर स्पिरीट',
+    labelOr: 'ମୋଟର ସ୍ପିରିଟ୍',
     family: 'PETROL',
     leakagePct: DSR_LEAKAGE_PCT_BY_FAMILY.PETROL,
   },

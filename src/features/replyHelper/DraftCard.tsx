@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/Button';
 import { useToast } from '@/components/ui/Toast';
 import { copyText } from '@/lib/clipboard';
 import { cn } from '@/lib/cn';
+import { scriptLangOf } from '@/lib/dealerLangs';
 import {
   draftSegments,
   hasRedWarning,
@@ -40,7 +41,10 @@ function Text({ draft }: { draft: ReplyHelperDraft }) {
     [draft.text, draft.highlights, draft.warnings],
   );
   return (
-    <p className="min-w-0 whitespace-pre-wrap break-words text-sm leading-relaxed text-text">
+    <p
+      lang={scriptLangOf(draft.text)}
+      className="min-w-0 whitespace-pre-wrap break-words text-sm leading-relaxed text-text"
+    >
       {segments.map((seg, i) =>
         seg.severity === null ? (
           <React.Fragment key={i}>{seg.text}</React.Fragment>

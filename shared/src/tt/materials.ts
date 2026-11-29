@@ -41,6 +41,8 @@ export interface TtProductProfile {
   key: string;
   labelEn: string;
   labelHi: string;
+  /** Odia (ଓଡ଼ିଆ); absent for a brand or an unknown product — see `DsrProductProfile.labelOr`. */
+  labelOr?: string;
   family: DsrProductFamily;
   /**
    * True when neither the code nor the description was recognised and everything
@@ -55,7 +57,7 @@ const MATERIAL_CATALOG: Record<
   Omit<TtProductProfile, 'materialCode' | 'description' | 'provisional'>
 > = {
   /** Ethanol Blended Motor Spirit — ordinary petrol. Verified: 727.300 kg/m³. */
-  '16730': { key: 'MS', labelEn: 'MOTOR SPIRIT', labelHi: 'मोटर स्पिरीट', family: 'PETROL' },
+  '16730': { key: 'MS', labelEn: 'MOTOR SPIRIT', labelHi: 'मोटर स्पिरीट', labelOr: 'ମୋଟର ସ୍ପିରିଟ୍', family: 'PETROL' },
   /**
    * XtraPremium 95 — the branded petrol, invoiced as `EBMS-XP95`.
    *
@@ -77,6 +79,7 @@ const MATERIAL_CATALOG: Record<
     key: 'HSD',
     labelEn: 'HIGH SPEED DIESEL',
     labelHi: 'हाई स्पीड डीजल',
+    labelOr: 'ହାଇ ସ୍ପିଡ୍ ଡିଜେଲ୍',
     family: 'DIESEL',
   },
 };
@@ -112,12 +115,13 @@ const DESCRIPTION_LADDER: readonly {
       key: 'HSD',
       labelEn: 'HIGH SPEED DIESEL',
       labelHi: 'हाई स्पीड डीजल',
+      labelOr: 'ହାଇ ସ୍ପିଡ୍ ଡିଜେଲ୍',
       family: 'DIESEL',
     },
   },
   {
     re: /^ebms\b|^ms\b|motor\s*spirit|petrol/i,
-    profile: { key: 'MS', labelEn: 'MOTOR SPIRIT', labelHi: 'मोटर स्पिरीट', family: 'PETROL' },
+    profile: { key: 'MS', labelEn: 'MOTOR SPIRIT', labelHi: 'मोटर स्पिरीट', labelOr: 'ମୋଟର ସ୍ପିରିଟ୍', family: 'PETROL' },
   },
 ];
 

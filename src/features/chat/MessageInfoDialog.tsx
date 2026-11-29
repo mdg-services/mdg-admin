@@ -4,6 +4,7 @@ import * as React from 'react';
 
 import { Dialog } from '@/components/ui/Dialog';
 import { api } from '@/lib/api';
+import { languagesNote } from '@/lib/dealerLangs';
 import { formatDateTime } from '@/lib/format';
 import type { Conversation, Message } from '@dk/shared';
 
@@ -180,6 +181,11 @@ export function MessageInfoDialog({ message, conversation, onClose }: MessageInf
             <Check width={14} height={14} strokeWidth={2} className="text-text-subtle" />
             Sent {when(info.data?.sentAt ?? message.createdAt)}
           </p>
+          {languagesNote(message) ? (
+            <p className="text-xs text-text-muted" data-testid="message-languages">
+              {languagesNote(message)}
+            </p>
+          ) : null}
           {info.isLoading ? (
             <p className="text-sm text-text-muted">Loading…</p>
           ) : info.isError ? (
