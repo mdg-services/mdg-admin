@@ -34,6 +34,7 @@
  */
 import type { SomeDealerWords } from '../types/dealerLanguage';
 import type { SetupStage } from '../types/outletSetup';
+
 import { YOUR_VIDEOS } from './yourVideos';
 
 /** What `GET /me/chat-suggestions` answers. */
@@ -259,10 +260,15 @@ export function chatSuggestions(input: ChatSuggestionsInput): ChatSuggestions {
   const used = new Set(input.used);
   const core = LIVE_CORE_CHIPS.filter((c) => attached.has(c.service));
   const coreServices = new Set(LIVE_CORE_CHIPS.map((c) => c.service));
-  const mine = liveCandidates().filter((c) => attached.has(c.service) && !coreServices.has(c.service));
+  const mine = liveCandidates().filter(
+    (c) => attached.has(c.service) && !coreServices.has(c.service),
+  );
   // The ones never asked for lead; the rest follow, so the row is never empty for a
   // dealer who has tried everything.
-  const ranked = [...mine.filter((c) => !used.has(c.service)), ...mine.filter((c) => used.has(c.service))];
+  const ranked = [
+    ...mine.filter((c) => !used.has(c.service)),
+    ...mine.filter((c) => used.has(c.service)),
+  ];
   const items = [...core, ...ranked].slice(0, MAX_SUGGESTIONS).map((c) => c.words);
   if (items.length < MAX_SUGGESTIONS) items.push(ASK_SERVICES);
   if (items.length < MAX_SUGGESTIONS) items.unshift(ASK_NEXT);
