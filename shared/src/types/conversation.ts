@@ -5,9 +5,10 @@ import type { MessageAsk } from './chatAsk';
 import type { MessageComplaint } from './complaints';
 import type { DealerLang, SomeDealerWords } from './dealerLanguage';
 import type { MessageDeclarations } from './declarations';
+import type { MessageDsrMonthTotal } from './dsrMonthTotal';
 import type { MessageDuOtpAck } from './duOtpAck';
-import type { FuelOrderCard, MessageFuelIndent } from './fuelIndent';
 import type { MessageFlowCard } from './flowCard';
+import type { FuelOrderCard, MessageFuelIndent } from './fuelIndent';
 import type { MessageMockDrill } from './mockDrill';
 import type { MessageOutletDetails } from './outletDetails';
 import type { MessageSetupCard } from './outletSetup';
@@ -507,6 +508,12 @@ export interface Message {
    * answers NOW. See `outletDetails.ts`.
    */
   outletDetails?: MessageOutletDetails;
+  /**
+   * Set on an MDG message that carries the month total box: the dealer's own
+   * litres sold this month before our first DSR day, per fuel. The app draws it
+   * from `GET /me/dsr-month-total` — the figures NOW. See `dsrMonthTotal.ts`.
+   */
+  dsrMonthTotal?: MessageDsrMonthTotal;
   /**
    * Set on an MDG message that carries the "your videos" list: a video for each
    * service, with the sentences to type to it and a tick on the ones this reader

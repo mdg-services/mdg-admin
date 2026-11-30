@@ -129,3 +129,37 @@ export function dsrCumulativeBefore(args: {
     (Number.isFinite(before) ? before : 0)
   );
 }
+
+/**
+ * The first day a month's CUMULATIVE SALES actually counts from, when that is NOT
+ * the 1st and nothing fills the days before it — else null.
+ *
+ * `firstLedgerDate` is the earliest day this product has a ledger row for. Only
+ * the month it falls in can start late: every month after it begins with a ledger
+ * row on the 1st. A configured opening that reaches into that month fills the
+ * days before, so the month is whole (a gap between the two is a separate
+ * warning, not this one).
+ *
+ * The report prints this as "+ before 20 Nov" beside the total, so a dealer who
+ * keeps their own register sees why our figure is lower than theirs, instead of
+ * reading a part-month under a whole-month heading.
+ */
+export function dsrMonthStartsLate(
+  monthOpening: DsrMonthOpening | undefined | null,
+  firstLedgerDate: string | null | undefined,
+): string | null {
+  if (!firstLedgerDate || firstLedgerDate === dsrMonthStart(firstLedgerDate)) return null;
+  if (dsrMonthOpeningApplies(monthOpening, firstLedgerDate)) return null;
+  return firstLedgerDate;
+}
+
+/**
+ * Whether a row's printed cumulative is missing the days before `startsOn` —
+ * the row falls in the same month, on or after it.
+ */
+export function dsrRowMissesMonthStart(
+  startsOn: string | null | undefined,
+  businessDate: string,
+): boolean {
+  return !!startsOn && dsrSameMonth(startsOn, businessDate) && businessDate >= startsOn;
+}

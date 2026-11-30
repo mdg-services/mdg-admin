@@ -348,6 +348,14 @@ export interface DsrProductReport {
    */
   ledger?: DsrDayRow[];
   variation: DsrVariationSummary;
+  /**
+   * Set when this month's CUMULATIVE SALES counts only from this day
+   * (`YYYY-MM-DD`): the ledger began part-way through the month and the dealer has
+   * not yet given what they sold before it (`dsrMonthStartsLate`). Rows of that
+   * month print their total with a visible "+ before <day>". Absent when the month
+   * is whole.
+   */
+  cumulativeStartsOn?: string;
 }
 
 /** Why a tank's stock could not be filled in, when it could not. */
