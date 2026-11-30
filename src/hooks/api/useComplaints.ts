@@ -8,6 +8,7 @@ import type {
   ComplaintRoute,
   ComplaintsAdminList,
   ComplaintsDealerAdminView,
+  ComplaintsMeView,
 } from '@dk/shared';
 import type { ComplaintSettleInput } from '@dk/shared/schemas';
 
@@ -28,6 +29,7 @@ export const complaintsKeys = {
   list: (view: ComplaintsListView, route?: ComplaintRoute, dealerId?: string) =>
     ['complaints', 'list', view, route ?? null, dealerId ?? null] as const,
   dealer: (dealerId: string | undefined) => ['complaints', 'dealer', dealerId] as const,
+  boxes: (dealerId: string | undefined) => ['complaints', 'boxes', dealerId] as const,
   badge: ['complaints', 'badge'] as const,
 };
 
@@ -53,6 +55,23 @@ export function useComplaintsDealerView(dealerId: string | undefined) {
     enabled: !!dealerId,
     queryFn: () => api.get<ComplaintsDealerAdminView>(`/complaints/dealers/${dealerId}`),
     staleTime: 20_000,
+  });
+}
+
+/** The outlet's complaint boxes as the dealer's app draws them, and the language the dealer reads. */
+export type ComplaintBoxes = ComplaintsMeView & { lang: string };
+
+/**
+ * `GET /complaints/dealers/:dealerId/boxes`: what the dealer's app shows for each complaint
+ * (the open question with its answer buttons, the summary, the steps), so the thread can draw
+ * the same box read-only. Asked for only when the thread holds a complaint message.
+ */
+export function useComplaintBoxes(dealerId: string | undefined) {
+  return useQuery({
+    queryKey: complaintsKeys.boxes(dealerId),
+    enabled: !!dealerId,
+    queryFn: () => api.get<ComplaintBoxes>(`/complaints/dealers/${dealerId}/boxes`),
+    staleTime: 10_000,
   });
 }
 

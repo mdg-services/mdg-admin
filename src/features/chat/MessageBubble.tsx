@@ -21,6 +21,7 @@ import {
   AskFooterPreview,
   AskHeader,
   DealerViewContext,
+  ComplaintPreview,
   DeclarationsPreview,
   MockDrillPreview,
   OutletDetailsPreview,
@@ -265,6 +266,7 @@ export const MessageBubble = React.memo(function MessageBubble({
   const wemmisLogin = message.wemmisLogin;
   const mockDrill = message.mockDrill;
   const declarations = message.declarations;
+  const complaint = message.complaint;
   const outletDetails = message.outletDetails;
   const videoList = message.videoList;
   const setupCard = message.setupCard;
@@ -273,7 +275,7 @@ export const MessageBubble = React.memo(function MessageBubble({
   const hasSetupBody = !!setupCard && setupCardHasBody(setupCard.card);
   // A request, a login box, a setup card or a video is as wide as a picture, as in the app.
   const wide =
-    hasMedia || videos.length > 0 || !!message.fuelCard || !!reportSummary || !!ask || !!portalLogin || !!wemmisLogin || !!mockDrill || !!declarations || !!outletDetails || !!videoList || hasSetupBody;
+    hasMedia || videos.length > 0 || !!message.fuelCard || !!reportSummary || !!ask || !!portalLogin || !!wemmisLogin || !!mockDrill || !!declarations || !!complaint || !!outletDetails || !!videoList || hasSetupBody;
 
   // Where the time goes (a small "AI" chip, below, takes the row's left side on a
   // machine-written message — the dealer's app shows nothing, ADR 0055, but the
@@ -283,7 +285,7 @@ export const MessageBubble = React.memo(function MessageBubble({
   // in something with no last line of text (a voice note, a document, a card).
   const metaInFlow =
     !timeOnPicture &&
-    (!!message.ai || !!report || !hasBody || !!message.fuelCard || !!ask || !!portalLogin || !!wemmisLogin || !!mockDrill || !!declarations || !!outletDetails || !!videoList || hasSetupBody);
+    (!!message.ai || !!report || !hasBody || !!message.fuelCard || !!ask || !!portalLogin || !!wemmisLogin || !!mockDrill || !!declarations || !!complaint || !!outletDetails || !!videoList || hasSetupBody);
   // Every admin who opens a thread is stamped into readBy/deliveredTo. With the
   // dealer's members known the ticks count only them, so every MDG message —
   // a teammate's, the first line's, a notice or a report card — carries them.
@@ -523,6 +525,15 @@ export const MessageBubble = React.memo(function MessageBubble({
           {mockDrill ? <MockDrillPreview mockDrill={view.mockDrill} /> : null}
 
           {declarations ? <DeclarationsPreview declarations={view.declarations} /> : null}
+
+          {complaint ? (
+            <ComplaintPreview
+              complaintId={complaint.complaintId}
+              messageId={message.id}
+              boxes={view.complaints}
+              fallbackLang={view.lang}
+            />
+          ) : null}
 
           {outletDetails ? <OutletDetailsPreview outletDetails={view.outletDetails} /> : null}
           {videoList ? <YourVideosPreview videoList={view.videoList} /> : null}

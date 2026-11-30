@@ -2,6 +2,7 @@ import { X } from 'lucide-react';
 import * as React from 'react';
 
 import { useToast } from '@/components/ui/Toast';
+import { useComplaintBoxes, useComplaintsLive } from '@/hooks/api/useComplaints';
 import { useDeclarationsAdminView, useDeclarationsLive } from '@/hooks/api/useDeclarations';
 import { useMockDrillAdminView, useMockDrillLive } from '@/hooks/api/useMockDrill';
 import { useOutletSetupQuery } from '@/hooks/api/useOnboarding';
@@ -245,6 +246,9 @@ export function MessageList({
   const needsDeclarations = React.useMemo(() => ordered.some((m) => !!m.declarations), [ordered]);
   const declarationsQ = useDeclarationsAdminView(needsDeclarations ? dealerId : undefined);
   useDeclarationsLive(needsDeclarations ? dealerId : undefined);
+  const needsComplaints = React.useMemo(() => ordered.some((m) => !!m.complaint), [ordered]);
+  const complaintsQ = useComplaintBoxes(needsComplaints ? dealerId : undefined);
+  useComplaintsLive(needsComplaints ? dealerId : undefined);
   const needsOutletDetails = React.useMemo(() => ordered.some((m) => !!m.outletDetails), [ordered]);
   const outletDetailsQ = useOutletDetails(needsOutletDetails ? dealerId : undefined);
   const needsVideoList = React.useMemo(() => ordered.some((m) => !!m.videoList), [ordered]);
@@ -267,6 +271,9 @@ export function MessageList({
       declarations: !needsDeclarations
         ? undefined
         : declarationsQ.data ?? (declarationsQ.isError ? null : undefined),
+      complaints: !needsComplaints
+        ? undefined
+        : complaintsQ.data ?? (complaintsQ.isError ? null : undefined),
       // `null` from the hook is a server without the form: a plain label, not a spinner.
       outletDetails: !needsOutletDetails
         ? undefined
@@ -295,6 +302,9 @@ export function MessageList({
       setupQ.data,
       loginsQ.isError,
       loginsQ.data,
+      needsComplaints,
+      complaintsQ.data,
+      complaintsQ.isError,
       needsMockDrill,
       mockDrillQ.data,
       mockDrillQ.isError,

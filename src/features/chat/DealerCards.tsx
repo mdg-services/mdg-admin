@@ -10,6 +10,8 @@ import {
   Lock,
   PlayCircle,
   Siren,
+  Wrench,
+  X,
 } from 'lucide-react';
 import * as React from 'react';
 
@@ -18,6 +20,7 @@ import { cn } from '@/lib/cn';
 import { formatYmd } from '@/lib/format';
 import { completionWords } from '@/lib/outletDetails';
 import {
+  DEALER_LANGUAGES,
   GST_STATES,
   OIL_COMPANIES,
   OIL_COMPANY_NAMES,
@@ -28,6 +31,8 @@ import {
   TANKER_PORTAL,
   langEntry,
   sayIn,
+  type ComplaintDealerView,
+  type ComplaintStep,
   type DeclarationScreen,
   type DeclarationsAdminView,
   type Message,
@@ -88,6 +93,8 @@ export interface DealerViewValue {
   mockDrill: MockDrillAdminView | null | undefined;
   /** The outlet's Declarations view. `undefined` while loading or not asked for; `null` when it could not be read. */
   declarations: DeclarationsAdminView | null | undefined;
+  /** The outlet's complaint boxes as the dealer sees them. `undefined` while loading or not asked for; `null` when they could not be read. */
+  complaints: { complaints: ComplaintDealerView[]; lang: string } | null | undefined;
   /** The outlet's Pump details form. `undefined` while loading or not asked for; `null` when it could not be read. */
   outletDetails: OutletDetailsView | null | undefined;
   /** The outlet's "your videos" list as the team sees it. `undefined` while loading or not asked for; `null` when it could not be read. */
@@ -111,6 +118,7 @@ export const DealerViewContext = React.createContext<DealerViewValue>({
   portalLoginsFailed: false,
   mockDrill: undefined,
   declarations: undefined,
+  complaints: undefined,
   outletDetails: undefined,
   videoList: undefined,
   canEdit: true,
@@ -1186,5 +1194,238 @@ export function SetupJourneyPreview({
         })}
       </ol>
     </section>
+  );
+}
+
+// ── The complaint box (`message.complaint`, ADR 0052) ──────────────────────
+
+/** The few words of the box that are the app's own (everything else comes from the complaint, already in the dealer's language). */
+const CW = {
+  file: { hi: 'शिकायत दर्ज करें', hl: 'Complaint darj karein', en: 'File complaint' },
+  change: { hi: 'बदलें', hl: 'Badlein', en: 'Change' },
+  leave: { hi: 'रहने दें', hl: 'Rehne do', en: 'Leave it' },
+  ack: { hi: 'क्या अब ठीक चल रहा है?', hl: 'Kya ab theek chal raha hai?', en: 'Is it working now?' },
+  yes: { hi: 'हाँ, ठीक हो गया', hl: 'Haan, theek ho gaya', en: "Yes, it's fixed" },
+  no: { hi: 'नहीं, अभी भी ख़राब है', hl: 'Nahi, abhi bhi kharab hai', en: 'No, still not working' },
+  number: { hi: 'शिकायत नंबर', hl: 'Complaint number', en: 'Complaint number' },
+  engineer: { hi: 'इंजीनियर', hl: 'Engineer', en: 'Engineer' },
+  type: { hi: 'या यहाँ लिखें', hl: 'Ya yahan likhein', en: 'Or type the answer' },
+  filing: { hi: 'शिकायत दर्ज हो रही है। एक मिनट लगेगा।', hl: 'Complaint darj ho rahi hai. Ek minute lagega.', en: 'Filing your complaint. This takes a minute.' },
+  telling: { hi: 'इंडियन ऑयल को बताया जा रहा है। ज़रा रुकिए।', hl: 'IndianOil ko bataya ja raha hai. Zara rukiye.', en: 'Telling IndianOil. One moment.' },
+  checkNow: { hi: 'अभी देखें', hl: 'Abhi dekhein', en: 'Check now' },
+} as const;
+
+const COMPLAINT_CAPTION =
+  'Complaint box. This is the dealer’s screen now, with the answers they can tap.';
+const COMPLAINT_MAIL_CAPTION = 'The dealer also sees the e-mail to send under this.';
+
+function ComplaintSteps({ steps, lang }: { steps: ComplaintStep[]; lang: DealerLang }) {
+  if (steps.length === 0) return null;
+  return (
+    <ol className="m-0 flex list-none flex-col rounded-md bg-wa-in px-2.5 py-2">
+      {steps.map((st, i) => {
+        const last = i === steps.length - 1;
+        return (
+          <li key={st.key} data-complaint-step={st.key} data-state={st.state} className="flex gap-2.5">
+            <span className="flex flex-col items-center">
+              <span
+                aria-hidden
+                className={cn(
+                  'flex size-5 shrink-0 items-center justify-center rounded-full border',
+                  st.state === 'done' && 'border-success bg-success text-white',
+                  st.state === 'current' && 'border-wa-accent bg-wa-in',
+                  st.state === 'todo' && 'border-wa-divider bg-wa-in',
+                  st.state === 'failed' && 'border-danger bg-danger text-white',
+                )}
+              >
+                {st.state === 'done' ? <Check width={12} strokeWidth={3} /> : null}
+                {st.state === 'failed' ? <X width={12} strokeWidth={3} /> : null}
+                {st.state === 'current' ? <span className="size-2 rounded-full bg-wa-accent" /> : null}
+              </span>
+              {last ? null : (
+                <span
+                  aria-hidden
+                  className={cn('my-0.5 w-px flex-1', st.state === 'done' ? 'bg-success' : 'bg-wa-divider')}
+                />
+              )}
+            </span>
+            <span className={cn('flex min-w-0 flex-col pb-2', last && 'pb-0')}>
+              <span
+                className={cn(
+                  'min-w-0 break-words text-[13px] leading-5',
+                  st.state === 'current' && 'font-medium',
+                  st.state === 'todo' && 'text-wa-meta',
+                  st.state === 'failed' && 'font-medium text-danger',
+                )}
+              >
+                {sayIn(st.label, lang)}
+              </span>
+              {st.at ? (
+                <span className="text-[12px] leading-snug text-wa-meta">{shortDay(st.at, lang)}</span>
+              ) : null}
+            </span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/** The open question: its words, then every answer the dealer can tap, as the app draws them. */
+function ComplaintQuestionPreview({
+  question,
+  lang,
+}: {
+  question: NonNullable<ComplaintDealerView['question']>;
+  lang: DealerLang;
+}) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <p className="break-words text-[14px] leading-snug">{sayIn(question.prompt, lang)}</p>
+      {question.options.map((o) => (
+        <FakeButton
+          key={o.id}
+          className="flex min-h-11 w-full flex-col justify-center rounded-lg border border-wa-divider bg-wa-chip px-3 py-2 text-start text-[15px] text-wa-bubble-text"
+        >
+          <span className="min-w-0 break-words font-medium leading-snug">{sayIn(o.label, lang)}</span>
+          {o.hint ? (
+            <span className="min-w-0 break-words text-[12px] font-normal leading-snug text-wa-meta">
+              {sayIn(o.hint, lang)}
+            </span>
+          ) : null}
+        </FakeButton>
+      ))}
+      {question.input ? (
+        <span
+          aria-hidden
+          className="flex h-11 w-full items-center rounded-lg border border-wa-divider bg-wa-in px-3 text-[14px] text-wa-meta"
+        >
+          {sayIn(CW.type, lang)}
+        </span>
+      ) : null}
+    </div>
+  );
+}
+
+/**
+ * The complaint box under an MDG message (`message.complaint`): the dealer's own box, drawn read-only
+ * with the same parts in the same order. Like the app, only the message the complaint names as its live
+ * box draws it; every other message of the complaint keeps just its words. The words of the box come
+ * from the complaint in the language the dealer reads (`boxes.lang`).
+ */
+export function ComplaintPreview({
+  complaintId,
+  messageId,
+  boxes,
+  fallbackLang,
+}: {
+  complaintId: string;
+  messageId: string;
+  boxes: DealerViewValue['complaints'];
+  fallbackLang: DealerLang;
+}) {
+  if (!boxes) return null;
+  const view = boxes.complaints.find((c) => c.id === complaintId);
+  if (!view || view.liveMessageId !== messageId) return null;
+  const lang = (boxes.lang in DEALER_LANGUAGES ? boxes.lang : fallbackLang) as DealerLang;
+  const status = sayIn(view.statusLine, lang);
+  const screen = view.screen;
+  return (
+    <div data-complaint data-screen={screen} title={PREVIEW_TITLE} className="mt-1 flex flex-col gap-1.5">
+      <Block>
+        <div className="flex items-start gap-2">
+          <span
+            aria-hidden
+            className="mt-px flex size-7 shrink-0 items-center justify-center rounded-full bg-wa-in text-wa-accent-strong"
+          >
+            <Wrench width={15} strokeWidth={2} />
+          </span>
+          <div className="flex min-w-0 flex-1 flex-col">
+            <span className="text-[12px] leading-snug text-wa-meta">
+              {sayIn(view.routeLabel, lang)}
+              {view.number ? ` · ${sayIn(CW.number, lang)} ${view.number}` : ''}
+            </span>
+            <span className="min-w-0 break-words text-[14px] font-medium leading-snug">
+              {sayIn(view.title, lang)}
+            </span>
+          </div>
+        </div>
+
+        <div className="mt-2.5 flex flex-col gap-2">
+          {screen === 'asking' || screen === 'ack_reason' ? (
+            view.question ? <ComplaintQuestionPreview question={view.question} lang={lang} /> : null
+          ) : null}
+
+          {screen === 'confirm' ? (
+            <>
+              {view.summary?.length ? (
+                <dl className="m-0 flex flex-col divide-y divide-wa-divider rounded-md bg-wa-in px-2.5 py-0.5">
+                  {view.summary.map((row, i) => (
+                    <div key={i} className="flex flex-col gap-0.5 py-1.5">
+                      <dt className="text-[12px] leading-snug text-wa-meta">{sayIn(row.label, lang)}</dt>
+                      <dd className="m-0 min-w-0 break-words text-[13px] leading-snug">
+                        {sayIn(row.value, lang)}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : null}
+              <FakeButton className={PRIMARY_BUTTON}>{sayIn(CW.file, lang)}</FakeButton>
+              <FakeButton className={SECONDARY_BUTTON}>{sayIn(CW.change, lang)}</FakeButton>
+              <FakeButton className="flex h-9 w-full items-center justify-center text-[14px] text-wa-accent-strong">
+                {sayIn(CW.leave, lang)}
+              </FakeButton>
+            </>
+          ) : null}
+
+          {screen === 'filing' ? <p className="text-[13px] leading-snug text-wa-meta">{status || sayIn(CW.filing, lang)}</p> : null}
+          {screen === 'acknowledging' ? (
+            <p className="text-[13px] leading-snug text-wa-meta">{status || sayIn(CW.telling, lang)}</p>
+          ) : null}
+
+          {screen === 'ack' ? (
+            <>
+              <ComplaintSteps steps={view.steps} lang={lang} />
+              <EngineerLine view={view} lang={lang} />
+              <p className="break-words text-[14px] leading-snug">{sayIn(CW.ack, lang)}</p>
+              <FakeButton className={PRIMARY_BUTTON}>{sayIn(CW.yes, lang)}</FakeButton>
+              <FakeButton className={SECONDARY_BUTTON}>{sayIn(CW.no, lang)}</FakeButton>
+            </>
+          ) : null}
+
+          {screen === 'tracking' || screen === 'done' || screen === 'failed' || screen === 'cancelled' ? (
+            <>
+              <ComplaintSteps steps={view.steps} lang={lang} />
+              {screen === 'tracking' ? <EngineerLine view={view} lang={lang} /> : null}
+              {status ? <p className="break-words text-[13px] leading-snug">{status}</p> : null}
+              {screen === 'tracking' && view.question ? (
+                <ComplaintQuestionPreview question={view.question} lang={lang} />
+              ) : null}
+              {screen === 'tracking' && view.canCheckNow ? (
+                <span aria-hidden className="self-start text-[13px] font-medium text-wa-accent-strong">
+                  {sayIn(CW.checkNow, lang)}
+                </span>
+              ) : null}
+            </>
+          ) : null}
+        </div>
+      </Block>
+      <AdminCaption>
+        {COMPLAINT_CAPTION}
+        {view.vendorMail || view.reminderMail ? ` ${COMPLAINT_MAIL_CAPTION}` : ''}
+      </AdminCaption>
+    </div>
+  );
+}
+
+function EngineerLine({ view, lang }: { view: ComplaintDealerView; lang: DealerLang }) {
+  const e = view.engineer;
+  if (!e || (!e.name && !e.phone && !e.etaHours)) return null;
+  return (
+    <div className="flex flex-col gap-0.5 rounded-md bg-wa-in px-2.5 py-1.5">
+      <span className="text-[12px] leading-snug text-wa-meta">{sayIn(CW.engineer, lang)}</span>
+      {e.name ? <span className="break-words text-[13px] font-medium leading-snug">{e.name}</span> : null}
+      {e.phone ? <span className="select-text break-all text-[13px] leading-snug tabular-nums">{e.phone}</span> : null}
+    </div>
   );
 }
