@@ -73,6 +73,40 @@ export interface DsrPnlResponse {
   products: PnlProductInput[];
 }
 
+/**
+ * `GET /dsr/dealers/:dealerId/day-book` — every day between two dates as one long
+ * table, rendered and stored by the server, plus the same table as Excel.
+ */
+export interface DsrDayBookResponse {
+  dealerId: string;
+  outletCode: string | null;
+  from: string;
+  to: string;
+  /** First and last day that actually has a ledger row inside the window. */
+  firstDay: string | null;
+  lastDay: string | null;
+  /** How many days each grade has in the window. */
+  products: Array<{ productKey: string; productLabelEn: string; days: number }>;
+  /** Signed, short-lived: the table to show inline. */
+  htmlUrl: string;
+  /** Signed, short-lived: the Excel, saved under `xlsxFilename`. */
+  xlsxUrl: string;
+  xlsxFilename: string;
+}
+
+/** What the report before this one said about each grade's stock variation. */
+export interface DsrPreviousVariation {
+  /** The earlier report's day, `YYYY-MM-DD`. Usually yesterday; older when a day has no report. */
+  businessDate: string;
+  products: Array<{
+    productKey: string;
+    /** Litres, meter minus dip; negative means short. */
+    variation: number;
+    /** Litres outside the permissible band; 0 when inside it. */
+    variationNotWithinLimit: number;
+  }>;
+}
+
 /** `GET /dsr/overview`. */
 export interface DsrOverviewResponse {
   dealers: DsrOverviewDealerRow[];
@@ -105,6 +139,12 @@ export interface DsrReportView {
   stale?: DsrReportStale | null;
   runId?: string | null;
   generatedAt: string;
+  /**
+   * The report before this one, so today's stock variation can be read against
+   * yesterday's. Null on a dealer's first report, or when the lookup failed;
+   * absent from a server that predates it.
+   */
+  previousVariation?: DsrPreviousVariation | null;
   htmlUrl?: string;
   jsonUrl?: string;
   /** Downloadable Excel (.xlsx) mirroring the dealer's DSR workbook. */
@@ -280,6 +320,8 @@ export const dsrKeys = {
     ['dsr', 'setup-draft', dealerId] as const,
   pnl: (dealerId: string | undefined, from: string, to: string) =>
     ['dsr', 'pnl', dealerId, from, to] as const,
+  dayBook: (dealerId: string | undefined, from: string, to: string) =>
+    ['dsr', 'day-book', dealerId, from, to] as const,
 };
 
 /** A missing report (404) is a normal state here, and a client error never
@@ -412,6 +454,31 @@ export function useDsrPnl(
     // phone the admin's own control vanishes from under their finger. Keeping
     // the previous window's figures up while the next loads is what the rest of
     // this admin does for the same reason.
+    placeholderData: (prev) => prev,
+  });
+}
+
+/**
+ * Every day between two dates, as one table and one Excel file.
+ *
+ * The urls are signed for a short while, so a result is kept for a minute only:
+ * a tab left open overnight asks again rather than offering a dead link.
+ */
+export function useDsrDayBook(
+  dealerId: string | undefined,
+  from: string,
+  to: string,
+  enabled = true,
+) {
+  return useQuery({
+    queryKey: dsrKeys.dayBook(dealerId, from, to),
+    queryFn: () =>
+      api.get<DsrDayBookResponse>(`/dsr/dealers/${dealerId}/day-book`, { from, to }),
+    enabled: !!dealerId && enabled,
+    retry: retryUnlessClientError,
+    staleTime: 60_000,
+    // Keep the last window up while the next one builds, so the date picker does
+    // not vanish under the admin's finger on every change.
     placeholderData: (prev) => prev,
   });
 }

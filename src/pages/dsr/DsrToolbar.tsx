@@ -1,4 +1,4 @@
-import { ExternalLink, IndianRupee, MoreHorizontal, SlidersHorizontal } from 'lucide-react';
+import { ExternalLink, IndianRupee, MoreHorizontal, SlidersHorizontal, Table2 } from 'lucide-react';
 import * as React from 'react';
 import { useNavigate } from 'react-router-dom';
 
@@ -85,6 +85,25 @@ function FuelPnlButton({ dealerId, className }: { dealerId: string; className?: 
   );
 }
 
+/**
+ * Every day between two dates, on screen and as Excel. Beside Fuel P&L for the
+ * same reason: the report is one day, and both of these are the ledger read over
+ * a longer stretch.
+ */
+function DayBookButton({ dealerId, className }: { dealerId: string; className?: string }) {
+  const navigate = useNavigate();
+  return (
+    <Button
+      variant="secondary"
+      className={className}
+      leftIcon={<Table2 width={16} height={16} strokeWidth={1.75} />}
+      onClick={() => navigate(`/dsr/dealers/${dealerId}/day-book`)}
+    >
+      Day book
+    </Button>
+  );
+}
+
 export function DsrDateToolbar({
   dealerId,
   reports,
@@ -159,6 +178,7 @@ export function DsrDateToolbar({
               dealerId={dealerId}
               businessDate={businessDate}
             />
+            <DayBookButton dealerId={dealerId} />
             <FuelPnlButton dealerId={dealerId} />
             <HowThisWorks
               surface="admin-dsr-toolbar"
@@ -219,6 +239,7 @@ export function DsrDateToolbar({
               businessDate={businessDate}
               className="w-full"
             />
+            <DayBookButton dealerId={dealerId} className="w-full" />
             <FuelPnlButton dealerId={dealerId} className="w-full" />
             <HowThisWorks
               surface="admin-dsr-toolbar"

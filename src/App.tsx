@@ -127,6 +127,13 @@ const DsrPnlView = React.lazy(
     })),
   ),
 );
+const DsrDayBookView = React.lazy(
+  retryImport(() =>
+    import('@/pages/dsr/DsrDayBookView').then((m) => ({
+      default: m.DsrDayBookView,
+    })),
+  ),
+);
 const DsrVaultPage = React.lazy(
   retryImport(() =>
     import('@/pages/DsrVaultPage').then((m) => ({ default: m.DsrVaultPage })),
@@ -550,6 +557,16 @@ export default function App() {
             element={
               <LazyPage>
                 <DsrPnlView />
+              </LazyPage>
+            }
+          />
+          {/* Every day between two dates for one outlet, on screen and as Excel —
+              the longer view the daily report (last week only) cannot give. */}
+          <Route
+            path="dsr/dealers/:dealerId/day-book"
+            element={
+              <LazyPage>
+                <DsrDayBookView />
               </LazyPage>
             }
           />

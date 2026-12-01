@@ -33,7 +33,11 @@ import {
 } from '@/components/ui';
 import { useAiCheck } from '@/hooks/api/useAiCheck';
 import { useAssuranceReport } from '@/hooks/api/useAssurance';
-import { useDsrShareStatus, type DsrReportView } from '@/hooks/api/useDsr';
+import {
+  useDsrShareStatus,
+  type DsrPreviousVariation,
+  type DsrReportView,
+} from '@/hooks/api/useDsr';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { aiShareBlockReason } from '@/lib/aiCheck';
 import { isHolding, shareBlockedReason } from '@/lib/assurance';
@@ -272,7 +276,11 @@ export function DsrReportPanel({
           </p>
           <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
             {digest.products.map((p) => (
-              <VariationCard key={p.productKey} variation={p.variation} />
+              <VariationCard
+                key={p.productKey}
+                variation={p.variation}
+                previous={report.previousVariation}
+              />
             ))}
           </div>
         </div>
@@ -385,6 +393,7 @@ function DsrFigureList({
             key={p.productKey}
             product={p}
             businessDate={digest.businessDate}
+            previous={report.previousVariation}
           />
         ))}
       </div>
@@ -451,9 +460,11 @@ function cm(n: number): string {
 function ProductFigures({
   product,
   businessDate,
+  previous,
 }: {
   product: DsrProductReport;
   businessDate: string;
+  previous?: DsrPreviousVariation | null;
 }) {
   const rows = product.rows ?? [];
   // The report's own day, not simply the last row: `rows` is a window
@@ -664,6 +675,9 @@ function ProductFigures({
             </Badge>
           </div>
           <KeyValueList items={variationItems} inlineBelowMd />
+          <div className="mt-3">
+            <VariationComparison variation={v} previous={previous} />
+          </div>
           <p className="mt-2 text-xs text-text-subtle">{bandNote(v)}</p>
           {/* The one sentence that says what to DO about the figures above.
               It used to live only on `VariationCard`, which is now desktop
@@ -1084,13 +1098,142 @@ function bandNote(variation: DsrVariationSummary): string {
   return `${stock} + ${rate}evaporation (${formatLitres(Math.round(b.leakageLitres))})`;
 }
 
+/** `YYYY-MM-DD` minus one calendar day. */
+function dayBefore(iso: string): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - 1);
+  return d.toISOString().slice(0, 10);
+}
+
+/**
+ * Today's stock variation set against the previous report's, side by side.
+ *
+ * The variation is cumulative since the last inspection, so its level on its own
+ * says little about today; what an admin checks before sending is how far it
+ * MOVED in a day. Returns nothing when there is no earlier report for this grade
+ * to compare with — a dealer's first report, or a grade added since.
+ *
+ * "Yesterday" is only said when the earlier report really is yesterday's. After
+ * a gap (a day that was never generated) the column carries the date alone,
+ * because calling a three-day-old figure "yesterday" is exactly the mistake this
+ * comparison exists to prevent.
+ */
+function variationComparison(
+  variation: DsrVariationSummary,
+  previous: DsrPreviousVariation | null | undefined,
+): {
+  previousHead: string;
+  previousDate: string;
+  todayDate: string;
+  rows: Array<{ key: string; label: string; before: number; today: number }>;
+} | null {
+  if (!previous) return null;
+  const before = previous.products.find((p) => p.productKey === variation.productKey);
+  if (!before) return null;
+  const isYesterday = previous.businessDate === dayBefore(variation.currentDate);
+  return {
+    previousHead: isYesterday ? 'Yesterday' : 'Previous',
+    previousDate: previous.businessDate,
+    todayDate: variation.currentDate,
+    rows: [
+      {
+        key: 'variation',
+        label: 'Variation',
+        before: before.variation,
+        today: variation.variation,
+      },
+      {
+        key: 'outside',
+        label: 'Outside the band',
+        before: before.variationNotWithinLimit,
+        today: variation.variationNotWithinLimit,
+      },
+    ],
+  };
+}
+
+/** `30 Nov`, for a column heading that has little room. */
+function shortDay(iso: string): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+}
+
+/**
+ * Yesterday and today in one small table — the figure, how much of it is outside
+ * the permissible band, and the move between them — so the two can be read across
+ * a row instead of being held in the head from two separate lines.
+ */
+function VariationComparison({
+  variation,
+  previous,
+}: {
+  variation: DsrVariationSummary;
+  previous?: DsrPreviousVariation | null;
+}) {
+  const cmp = variationComparison(variation, previous);
+  if (!cmp) {
+    return (
+      <p className="text-xs text-text-subtle">
+        {previous
+          ? 'The previous report has no figure for this grade to compare with.'
+          : 'No earlier report to compare with.'}
+      </p>
+    );
+  }
+  const num = 'whitespace-nowrap px-1.5 py-1 text-right tabular-nums';
+  return (
+    <div className="overflow-x-auto rounded-md border border-border">
+      <table className="w-full text-xs">
+        <thead>
+          <tr className="text-text-subtle">
+            <th className="px-1.5 py-1 text-left font-normal" />
+            <th className="px-1.5 py-1 text-right font-medium">
+              {cmp.previousHead}
+              <span className="block font-normal">{shortDay(cmp.previousDate)}</span>
+            </th>
+            <th className="px-1.5 py-1 text-right font-medium">
+              Today
+              <span className="block font-normal">{shortDay(cmp.todayDate)}</span>
+            </th>
+            <th className="px-1.5 py-1 text-right font-medium">
+              Moved
+              <span className="block font-normal">&nbsp;</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {cmp.rows.map((r) => (
+            <tr key={r.key} className="border-t border-border">
+              <th className="px-1.5 py-1 text-left font-normal text-text-subtle">{r.label}</th>
+              <td className={num}>{formatLitres(r.before, { sign: r.key === 'variation' })}</td>
+              <td className={cn(num, 'font-semibold text-text')}>
+                {formatLitres(r.today, { sign: r.key === 'variation' })}
+              </td>
+              <td className={cn(num, 'font-medium text-text')}>
+                {formatLitres(r.today - r.before, { sign: true })}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 /**
  * The per-product variation card — rendered from md up only. Below md the same
  * figures, the same band note and the same advisory are part of
  * {@link ProductFigures}, where they sit with the day's own numbers instead of
  * repeating them a second time further down the page.
  */
-function VariationCard({ variation }: { variation: DsrVariationSummary }) {
+function VariationCard({
+  variation,
+  previous,
+}: {
+  variation: DsrVariationSummary;
+  previous?: DsrPreviousVariation | null;
+}) {
   const kind = variation.advisory.kind;
   const intent = ADVISORY_INTENT[kind];
   const withinLimit = variation.variationNotWithinLimit === 0;
@@ -1143,6 +1286,8 @@ function VariationCard({ variation }: { variation: DsrVariationSummary }) {
               is my band 1,145?" call is reading the identical breakdown. */}
           <p className="mt-0.5 text-xs text-text-subtle">{bandNote(variation)}</p>
         </div>
+
+        <VariationComparison variation={variation} previous={previous} />
 
         {/* One column below md: each cell is itself a label/value row, and at
             360px a two-column split leaves ~118px for "Receipts" + "6,06,000 L". */}
