@@ -58,6 +58,8 @@ interface MessageListProps {
   onSendBack?: (message: Message) => void;
   /** Delete a message for everyone (message menu). Super admins only: leave it out for anyone else. */
   onDelete?: (message: Message) => void;
+  /** Have the AI answer a dealer's message now (message menu, "Ask AI to answer…"). */
+  onAskAi?: (message: Message) => void;
   /**
    * The requests a dealer has answered and MDG has not yet checked, by the id of
    * the message that carried the answer. Computed once for the thread, so no
@@ -109,6 +111,7 @@ export function MessageList({
   onMarkReceived,
   onSendBack,
   onDelete,
+  onAskAi,
   pendingAnswers,
   askStatuses,
   jumpTo,
@@ -469,6 +472,7 @@ export function MessageList({
           onMarkReceived={onMarkReceived}
           onSendBack={onSendBack}
           onDelete={onDelete}
+          onAskAi={onAskAi}
           onClose={closeMenu}
         />
       ) : null}

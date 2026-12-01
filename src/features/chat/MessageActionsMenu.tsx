@@ -1,4 +1,4 @@
-import { CheckCircle2, Copy, Download, Info, Reply, Trash2, Undo2 } from 'lucide-react';
+import { CheckCircle2, Copy, Download, Info, Reply, Sparkles, Trash2, Undo2 } from 'lucide-react';
 import * as React from 'react';
 
 import { Portal } from '@/components/ui/Portal';
@@ -36,6 +36,11 @@ interface MessageActionsMenuProps {
   onSendBack?: (message: Message) => void;
   /** Delete the message for everyone. Passed only to a super admin; absent, the row is not drawn. */
   onDelete?: (message: Message) => void;
+  /**
+   * Have the AI answer this dealer message now, optionally with an instruction only the
+   * team sees. Drawn on a dealer's message only; absent, the row is not drawn.
+   */
+  onAskAi?: (message: Message) => void;
   onClose: () => void;
 }
 
@@ -83,6 +88,7 @@ export function MessageActionsMenu({
   onMarkReceived,
   onSendBack,
   onDelete,
+  onAskAi,
   onClose,
 }: MessageActionsMenuProps) {
   const toast = useToast();
@@ -244,6 +250,17 @@ export function MessageActionsMenu({
           onClick={() => {
             onClose();
             onSendBack(message);
+          }}
+        />
+      ) : null}
+      {/* A dealer's message only: MDG's own lines are never answered by the AI. */}
+      {!isTemp && onAskAi && message.senderRole !== 'admin' ? (
+        <MenuRow
+          icon={<Sparkles width={15} height={15} strokeWidth={1.75} />}
+          label="Ask AI to answer…"
+          onClick={() => {
+            onClose();
+            onAskAi(message);
           }}
         />
       ) : null}

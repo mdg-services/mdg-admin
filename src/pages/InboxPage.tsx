@@ -43,6 +43,7 @@ import { useToast } from '@/components/ui/Toast';
 import { AiFirstLineLog } from '@/features/chat/AiFirstLineStrip';
 import { AiQuietLine } from '@/features/chat/AiQuietLine';
 import { AnsweredOutsideDialog } from '@/features/chat/AnsweredOutsideDialog';
+import { AskAiToAnswerDialog } from '@/features/chat/AskAiToAnswerDialog';
 import { AskPortalLoginDialog } from '@/features/chat/AskPortalLoginDialog';
 import { Composer, type ComposerInsert } from '@/features/chat/Composer';
 import {
@@ -953,6 +954,10 @@ export function InboxPage() {
     [],
   );
   const handleDelete = React.useCallback((m: Message) => setDeleteTarget(m), []);
+  // "Ask AI to answer…" on a dealer's message: the dialog takes an optional instruction.
+  const [askAiTarget, setAskAiTarget] = React.useState<Message | null>(null);
+  const handleAskAi = React.useCallback((m: Message) => setAskAiTarget(m), []);
+  const closeAskAi = React.useCallback(() => setAskAiTarget(null), []);
   const confirmDelete = React.useCallback(() => {
     if (!deleteTarget) return;
     deleteMessage.mutate(
@@ -2203,6 +2208,7 @@ export function InboxPage() {
                         onMarkReceived={handleMarkReceivedForMessage}
                         onSendBack={handleSendBackForMessage}
                         onDelete={canDeleteMessages ? handleDelete : undefined}
+                        onAskAi={handleAskAi}
                         pendingAnswers={pendingAnswers}
                         askStatuses={askStatuses}
                         jumpTo={jumpTo}
@@ -2314,6 +2320,8 @@ export function InboxPage() {
               confirmLabel="Delete"
               confirmVariant="danger"
             />
+
+            <AskAiToAnswerDialog message={askAiTarget} onClose={closeAskAi} />
 
             <ReceiveAskDialog
               target={receiveTarget}
