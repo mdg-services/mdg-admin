@@ -10,8 +10,8 @@
  * The extension signs in as its own device (`surface: 'extension'`), so a
  * dealer's phone stays signed in beside it.
  */
-import type { ShareAudience } from './share';
 import type { SummonPortal } from './laptopBridge';
+import type { ShareAudience } from './share';
 
 /** Where a sign-in came from. Only the extension names itself; every other sign-in is the app's one slot. */
 export const SIGN_IN_SURFACES = ['extension'] as const;
