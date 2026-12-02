@@ -1,3 +1,5 @@
+import { DEFAULT_OIL_COMPANY, type OilCompanyId } from './oilCompany';
+
 /**
  * The laptop bridge (ADR 0030): a browser on a super-admin's own laptop that the
  * server drives instead of its own, through a tunnel the laptop opens to the
@@ -41,8 +43,19 @@ export interface LaptopBridgeStatus {
   since: string | null;
 }
 
-/** The portals Summon can sign a super-admin in to. */
-export const SUMMON_PORTALS = ['sdms', 'iras', 'wemmis', 'partners'] as const;
+/**
+ * The portals Summon can sign a super-admin in to. The last three are the oil
+ * companies' own: BPCL's IoT portal and BROMA/eConnect, and HPCL's Business Portal.
+ */
+export const SUMMON_PORTALS = [
+  'sdms',
+  'iras',
+  'wemmis',
+  'partners',
+  'bpcl',
+  'econnect',
+  'hpcl',
+] as const;
 export type SummonPortal = (typeof SUMMON_PORTALS)[number];
 
 export const SUMMON_PORTAL_LABEL: Record<SummonPortal, string> = {
@@ -50,7 +63,33 @@ export const SUMMON_PORTAL_LABEL: Record<SummonPortal, string> = {
   iras: 'IRAS',
   wemmis: 'eMaaptaul',
   partners: 'IndianOil Partners',
+  // The names a dealer knows them by (`PORTAL_NAMES`), the same as the login box.
+  bpcl: 'BPCL portal',
+  econnect: 'BROMA/eConnect',
+  hpcl: 'HPCL portal',
 };
+
+/**
+ * The portals a Summon button is offered for, by the outlet's oil company: an outlet's own
+ * company's portals and nothing else. eMaaptaul (the calibration claim) is Indian Oil's
+ * only, like SDMS and IRAS. IndianOil Partners is not here: it is opened by the tanker
+ * worker (ADR 0044), not by a Summon button.
+ */
+export const SUMMON_PORTALS_BY_COMPANY: Readonly<Record<OilCompanyId, readonly SummonPortal[]>> = {
+  iocl: ['sdms', 'iras', 'wemmis'],
+  bpcl: ['bpcl', 'econnect'],
+  hpcl: ['hpcl'],
+};
+
+/**
+ * The Summon portals for an outlet of this company. An outlet with no company on record is
+ * Indian Oil, as everywhere else (`DEFAULT_OIL_COMPANY`).
+ */
+export function summonPortalsFor(
+  company: OilCompanyId | null | undefined,
+): readonly SummonPortal[] {
+  return SUMMON_PORTALS_BY_COMPANY[company ?? DEFAULT_OIL_COMPANY];
+}
 
 /**
  * What the server hands the Dealer Kavach Summon extension for one summon (ADR

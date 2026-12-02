@@ -630,7 +630,7 @@ export function DealerDetailPage() {
                   <StatusChip kind="dealer" value={dealer.status} />
                 )}
                 {/* Every admin; a deleted outlet's logins are locked. */}
-                {isArchived ? null : <SummonMenu dealerId={dealer.id} />}
+                {isArchived ? null : <SummonMenu dealerId={dealer.id} company={setup?.company ?? null} />}
               </>
             )}
           </div>
