@@ -6,6 +6,7 @@ import { useNewEnrolmentCount } from './api/useEnrolments';
 import { useOpenGrievanceCount } from './api/useGrievances';
 import { useKavachWaitingCount } from './api/useKavach';
 import { useLeadsTodoCount } from './api/useLeads';
+import { useMockDrillBadgeCount } from './api/useMockDrill';
 import { useNeedsUsCount } from './api/useTickets';
 import { useWhatsAppUnreadChats } from './api/useWhatsAppInbox';
 import { useWorkPermitsBadgeCount } from './api/useWorkPermits';
@@ -58,6 +59,9 @@ export function useNavBadges(): Record<string, number> {
   // Kavach photos the outlets sent that nobody at MDG has checked yet: the same
   // by-point list the review page draws, so a second caller costs no request.
   const kavachWaiting = useKavachWaitingCount();
+  // Mock drill reports that need a person: an owner's photos to approve first, then a
+  // refused or unfiled one. Counts only, and it follows the socket's `mockDrill:changed`.
+  const mockDrillsWaiting = useMockDrillBadgeCount();
   return {
     '/inbox': ticketsNeedingUs,
     '/alerts': openAlerts,
@@ -67,6 +71,7 @@ export function useNavBadges(): Record<string, number> {
     '/callbacks': newCallbacks,
     '/complaints': complaintsToWatch,
     '/work-permits': permitsToWatch,
+    '/mock-drills': mockDrillsWaiting,
     '/leads': leadsToDo,
     '/whatsapp': whatsappUnread,
     '/kavach': kavachWaiting,

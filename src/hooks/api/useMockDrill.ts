@@ -157,3 +157,65 @@ export function useMockDrillConfig(dealerId: string | undefined) {
     },
   });
 }
+
+/** One outlet whose Mock Drill report needs a person (`GET /mock-drill/waiting`). */
+export interface MockDrillWaitingItem {
+  dealerId: string;
+  dealerCode: string | null;
+  dealerName: string | null;
+  state: string;
+  subject: string;
+  body: string;
+  scenario: string | null;
+  since: string;
+  needsApproval: boolean;
+}
+
+export interface MockDrillWaiting {
+  count: number;
+  approvals: number;
+  items: MockDrillWaitingItem[];
+}
+
+export const mockDrillWaitingKey = ['mockDrill', 'waiting'] as const;
+
+/** The list behind the "Mock drills" page. The same request as the badge asks for, with the rows. */
+export function useMockDrillWaiting() {
+  return useQuery({
+    queryKey: [...mockDrillWaitingKey, 'list'],
+    queryFn: () => api.get<MockDrillWaiting>('/mock-drill/waiting'),
+    staleTime: 15_000,
+    refetchInterval: 60_000,
+  });
+}
+
+/**
+ * The sidebar badge: outlets whose Mock Drill report needs a person. Counts only
+ * (`limit=0`), and it re-reads the moment the server says any outlet's drill moved
+ * (`mockDrill:changed`) — an owner's upload reaching review shows up without a refresh.
+ */
+export function useMockDrillBadgeCount(): number {
+  const qc = useQueryClient();
+  const token = useAuthStore((s) => s.token);
+  const q = useQuery({
+    queryKey: [...mockDrillWaitingKey, 'badge'],
+    queryFn: () => api.get<MockDrillWaiting>('/mock-drill/waiting?limit=0'),
+    staleTime: 60_000,
+    refetchInterval: 120_000,
+    retry: false,
+  });
+
+  React.useEffect(() => {
+    const socket = getSocket();
+    if (!socket) return;
+    const onChanged = () => {
+      void qc.invalidateQueries({ queryKey: mockDrillWaitingKey });
+    };
+    socket.on('mockDrill:changed', onChanged);
+    return () => {
+      socket.off('mockDrill:changed', onChanged);
+    };
+  }, [qc, token]);
+
+  return q.data?.count ?? 0;
+}

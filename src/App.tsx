@@ -181,6 +181,13 @@ const WorkPermitsPage = React.lazy(
     })),
   ),
 );
+const MockDrillsPage = React.lazy(
+  retryImport(() =>
+    import('@/pages/mockDrills/MockDrillsPage').then((m) => ({
+      default: m.MockDrillsPage,
+    })),
+  ),
+);
 const KkSigninsPage = React.lazy(
   retryImport(() =>
     import('@/pages/kkSignins/KkSigninsPage').then((m) => ({
@@ -722,6 +729,16 @@ export default function App() {
             element={
               <LazyPage>
                 <WorkPermitsPage />
+              </LazyPage>
+            }
+          />
+          {/* Mock drill reports that wait on a person, for every outlet (ADR 0034), behind the
+              `mock_drill` alert. Any admin. Keep in step with navItems.ts. */}
+          <Route
+            path="mock-drills"
+            element={
+              <LazyPage>
+                <MockDrillsPage />
               </LazyPage>
             }
           />

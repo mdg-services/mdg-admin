@@ -29,6 +29,7 @@ import {
   ScrollText,
   ShieldAlert,
   ShieldCheck,
+  Siren,
   Target,
   ToggleRight,
   UserCog,
@@ -199,6 +200,10 @@ export const NAV_ITEMS: NavItem[] = [
   // Non-Critical work permits MDG issues on SDMS from the dealer's chat (ADR 0053), behind the
   // `work_permit_attention` alert. Not `superAdminOnly`; the badge counts the ones that need a person.
   { to: '/work-permits', label: 'Work permits', icon: HardHat },
+  // Mock drill reports that wait on a person, across every outlet — above all an owner's photos
+  // to approve (ADR 0034), behind the `mock_drill` alert. Not `superAdminOnly`; the badge counts
+  // the outlets that need a person. Falls into the More sheet.
+  { to: '/mock-drills', label: 'Mock drills', icon: Siren },
   // Every ask for a Khata Kavach WhatsApp code and what became of it: who, for what, whether
   // WhatsApp delivered it, whether they got in. Behind the `kk_code_not_delivered` alert.
   // Super-admin: it shows pump owners' numbers.
