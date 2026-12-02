@@ -23,7 +23,7 @@ export const EXTENSION_STORE_ID = 'fdeceedgoipgpnkcodehalppchjndped';
 /** One line in the badge's list: a thread with something new in it. */
 export interface ExtensionBadgeItem {
   conversationId: string;
-  /** Dealer mode: the thread's name as the app shows it ("Support", "Manager chat", in Hindi unless the member chose English). Admin mode: the outlet's code. */
+  /** Dealer mode: the thread's name as the app shows it ("Owner chat", "Manager chat", in Hindi unless the member chose English). Admin mode: the outlet's code. */
   title: string;
   /** The newest message, plain text, at most 120 characters ("Photo", "PDF" for an attachment). */
   preview: string;
