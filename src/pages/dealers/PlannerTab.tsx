@@ -78,12 +78,17 @@ export function PlannerTab({ dealer }: { dealer: Dealer }) {
 
 function PlanCard({ query }: { query: ReturnType<typeof useAdminPlannerQuery> }) {
   const view = query.data;
+  const free = view?.freeOffer === true;
   return (
     <Card>
       <CardHeader>
         <div className="min-w-0">
           <CardTitle>The plan</CardTitle>
-          <CardSubtitle>₹199 + 18% GST a month, paid before the first answer.</CardSubtitle>
+          <CardSubtitle>
+            {free
+              ? 'Special sale: free for a limited time. The usual price is ₹199 + 18% GST a month.'
+              : '₹199 + 18% GST a month, paid before the first answer.'}
+          </CardSubtitle>
         </div>
       </CardHeader>
       <CardContent>
@@ -120,19 +125,23 @@ function PlanDetails({ view }: { view: PlannerView }) {
         items={[
           {
             key: 'price',
-            label: 'Price',
-            value: `${formatPaise(view.priceTotalPaise)} a month (${formatPaise(view.priceBeforeGstPaise)} + GST)`,
+            label: view.freeOffer ? 'Usual price' : 'Price',
+            value: `${formatPaise(view.priceTotalPaise)} a month (${formatPaise(view.priceBeforeGstPaise)} + GST)${view.freeOffer ? ', free during the sale' : ''}`,
           },
-          {
-            key: 'paidThrough',
-            label: 'Paid through',
-            value: view.paidThrough ? formatYmd(view.paidThrough) : 'Not paid yet',
-          },
-          {
-            key: 'autopay',
-            label: 'Autopay',
-            value: view.bill.autopay ? 'On' : 'Off',
-          },
+          ...(view.freeOffer
+            ? []
+            : [
+                {
+                  key: 'paidThrough',
+                  label: 'Paid through',
+                  value: view.paidThrough ? formatYmd(view.paidThrough) : 'Not paid yet',
+                },
+                {
+                  key: 'autopay',
+                  label: 'Autopay',
+                  value: view.bill.autopay ? 'On' : 'Off',
+                },
+              ]),
           {
             key: 'questions',
             label: 'Questions today',

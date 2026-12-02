@@ -14,8 +14,9 @@ import {
 /*
  * New Pump Guide (ADR 0058) as the team app shows it.
  *
- * A planner is a person who is planning to open a petrol pump and pays ₹199 + GST
- * a month for the rule-book chat. On the server they are an ordinary dealer record
+ * A planner is a person who is planning to open a petrol pump and uses the
+ * rule-book chat: usually ₹199 + GST a month, free for a limited time since the
+ * sale of 2 Dec 2026. On the server they are an ordinary dealer record
  * with status PLANNING, so every admin screen that lists dealers could show one.
  * The words and checks here keep those screens telling a planner apart from a
  * running outlet in the same way.
@@ -99,6 +100,17 @@ export function planStateWords(view: PlannerView): PlanStateWords {
       label: 'Switched to Dealer Kavach',
       intent: 'info',
       detail: `Switched on ${formatDate(view.convertedAt)}. Kavach Shuruaat has stopped for this account.`,
+    };
+  }
+  // The sale (`PLANNER_FREE_OFFER`): free for a limited time, so nobody is billed and everyone
+  // is active. An earlier sign-up had its fee removed and was told in the chat.
+  if (view.freeOffer === true) {
+    return {
+      label: view.feeRemoved ? 'Free · fee removed' : 'Free (special sale)',
+      intent: 'success',
+      detail: view.feeRemoved
+        ? 'Signed up before the sale: the fee was removed, their open bill and autopay approval were withdrawn, and the chat told them so. Answers are open to them. Nothing is billed.'
+        : 'Kavach Shuruaat is free for a limited time as a special sale. Nothing is billed and answers are open. The usual price shows struck through to the person.',
     };
   }
   if (view.active) {

@@ -18,6 +18,8 @@ function view(over: Partial<PlannerView> = {}): PlannerView {
     paidThrough: null,
     bill: { state: 'none', amountPaise: 23482, autopay: false },
     resendInApp: false,
+    freeOffer: false,
+    feeRemoved: false,
     priceBeforeGstPaise: 19900,
     priceTotalPaise: 23482,
     stateCode: '06',
@@ -50,6 +52,20 @@ describe('telling a planner apart', () => {
     expect(plannerStateLabel('06')).toBe('Haryana (06)');
     expect(plannerStateLabel('00')).toBe('00');
     expect(plannerStateLabel(null)).toBe('-');
+  });
+});
+
+describe('planStateWords during the sale', () => {
+  it('everyone reads Free, with nothing billed', () => {
+    const w = planStateWords(view({ active: true, freeOffer: true }));
+    expect(w).toMatchObject({ label: 'Free (special sale)', intent: 'success' });
+    expect(w.detail).toContain('Nothing is billed');
+  });
+
+  it('an earlier sign-up reads "fee removed" and the detail says what was withdrawn', () => {
+    const w = planStateWords(view({ active: true, freeOffer: true, feeRemoved: true }));
+    expect(w.label).toBe('Free · fee removed');
+    expect(w.detail).toContain('bill and autopay approval were withdrawn');
   });
 });
 
