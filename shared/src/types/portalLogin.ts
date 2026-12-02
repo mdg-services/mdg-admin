@@ -270,6 +270,11 @@ export interface PortalLoginsView {
   sdmsReset?: SdmsResetView | null;
   /** The same for the old SDMS's "Forgot password?". Absent from a server that predates it. */
   sdmsOldReset?: SdmsResetView | null;
+  /**
+   * The outlet's SAP code (read from its saved SDMS ID), which is also its IRAS user ID.
+   * The IRAS form opens with it filled in. Null when no SDMS login is on record.
+   */
+  irasUserIdHint?: string | null;
 }
 
 /**
