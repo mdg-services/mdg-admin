@@ -25,6 +25,7 @@ export const LAPTOP_RUN_SERVICE_IDS: readonly string[] = [
   'tt-density',
   'ro-supply-status',
   'calibration-claim',
+  'darpan',
 ];
 
 export function canRunOnLaptop(serviceId: string): boolean {
