@@ -484,6 +484,8 @@ export interface Message {
    * answer is never misread. Shown only while the question is the newest message.
    */
   replyChoices?: MessageReplyChoices;
+  /** Set on a Darpan intake prompt: the dealer app draws repeatable name/mobile rows. */
+  darpanForm?: MessageDarpanForm;
   /** A tanker message drawn as a card (ADR 0041). Absent on every other message. */
   fuelCard?: FuelOrderCard;
   /**
@@ -596,4 +598,9 @@ export interface MessageReplyChoices {
   key: string;
   /** Each answer: the value the server takes, and its words in each dealer language. */
   options: { value: string; label: SomeDealerWords }[];
+}
+
+/** Repeatable name/mobile intake rows for a Darpan prompt. */
+export interface MessageDarpanForm {
+  v: 1;
 }
