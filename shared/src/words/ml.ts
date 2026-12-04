@@ -442,4 +442,21 @@ export const words: Readonly<Record<string, string>> = {
   '{0} days ago': '{0} ദിവസം മുൻപ്',
   '{0}% used': '{0}% ഉപയോഗിച്ചു',
   '{0}% left': '{0}% ബാക്കി',
+  'Deadline passed {0} day ago — payment may not be posted yet':
+    'സമയപരിധി കഴിഞ്ഞിട്ട് {0} ദിവസമായി — പേയ്മെന്റ് ഇതുവരെ കാണിക്കുന്നത് ഇല്ല എന്ന് വരാം',
+  'Deadline passed {0} days ago — payment may not be posted yet':
+    'സമയപരിധി കഴിഞ്ഞിട്ട് {0} ദിവസമായി — പേയ്മെന്റ് ഇതുവരെ കാണിക്കുന്നത് ഇല്ല എന്ന് വരാം',
+  'Deadline passed at least {0} day ago — payment may not be posted yet':
+    'സമയപരിധി കഴിഞ്ഞിട്ട് കുറഞ്ഞത് {0} ദിവസമായി — പേയ്മെന്റ് ഇതുവരെ കാണിക്കുന്നത് ഇല്ല എന്ന് വരാം',
+  'Deadline passed at least {0} days ago — payment may not be posted yet':
+    'സമയപരിധി കഴിഞ്ഞിട്ട് കുറഞ്ഞത് {0} ദിവസമായി — പേയ്മെന്റ് ഇതുവരെ കാണിക്കുന്നത് ഇല്ല എന്ന് വരാം',
+  'Overdue by {0} day — deposit now': '{0} ദിവസം വൈകി — ഇപ്പോൾ നിക്ഷേപിക്കൂ',
+  'Overdue by {0} days — deposit now': '{0} ദിവസം വൈകി — ഇപ്പോൾ നിക്ഷേപിക്കൂ',
+  'Overdue by at least {0} day — deposit now': 'കുറഞ്ഞത് {0} ദിവസം വൈകി — ഇപ്പോൾ നിക്ഷേപിക്കൂ',
+  'Overdue by at least {0} days — deposit now': 'കുറഞ്ഞത് {0} ദിവസം വൈകി — ഇപ്പോൾ നിക്ഷേപിക്കൂ',
+  'Overdue by {0} day': '{0} ദിവസം വൈകി',
+  'Overdue by {0} days': '{0} ദിവസം വൈകി',
+  'Due today': 'അവസാന തീയതി ഇന്ന്',
+  'Due tomorrow': 'അവസാന തീയതി നാളെ',
+  '{0} days left': '{0} ദിവസം ബാക്കി',
 };

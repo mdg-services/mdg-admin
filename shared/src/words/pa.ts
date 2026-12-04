@@ -445,4 +445,21 @@ export const words: Readonly<Record<string, string>> = {
   '{0} days ago': '{0} ਦਿਨ ਪਹਿਲਾਂ',
   '{0}% used': '{0}% ਵਰਤਿਆ',
   '{0}% left': '{0}% ਬਾਕੀ',
+  'Deadline passed {0} day ago — payment may not be posted yet':
+    'ਅੰਤਿਮ ਤਾਰੀਖ਼ {0} ਦਿਨ ਪਹਿਲਾਂ ਲੰਘ ਗਈ ਸੀ — ਭੁਗਤਾਨ ਸ਼ਾਇਦ ਅਜੇ ਦਰਜ ਨਾ ਹੋਇਆ ਹੋਵੇ',
+  'Deadline passed {0} days ago — payment may not be posted yet':
+    'ਅੰਤਿਮ ਤਾਰੀਖ਼ {0} ਦਿਨ ਪਹਿਲਾਂ ਲੰਘ ਗਈ ਸੀ — ਭੁਗਤਾਨ ਸ਼ਾਇਦ ਅਜੇ ਦਰਜ ਨਾ ਹੋਇਆ ਹੋਵੇ',
+  'Deadline passed at least {0} day ago — payment may not be posted yet':
+    'ਅੰਤਿਮ ਤਾਰੀਖ਼ ਘੱਟੋ-ਘੱਟ {0} ਦਿਨ ਪਹਿਲਾਂ ਲੰਘ ਗਈ ਸੀ — ਭੁਗਤਾਨ ਸ਼ਾਇਦ ਅਜੇ ਦਰਜ ਨਾ ਹੋਇਆ ਹੋਵੇ',
+  'Deadline passed at least {0} days ago — payment may not be posted yet':
+    'ਅੰਤਿਮ ਤਾਰੀਖ਼ ਘੱਟੋ-ਘੱਟ {0} ਦਿਨ ਪਹਿਲਾਂ ਲੰਘ ਗਈ ਸੀ — ਭੁਗਤਾਨ ਸ਼ਾਇਦ ਅਜੇ ਦਰਜ ਨਾ ਹੋਇਆ ਹੋਵੇ',
+  'Overdue by {0} day — deposit now': '{0} ਦਿਨ ਦੀ ਦੇਰੀ — ਹੁਣੇ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Overdue by {0} days — deposit now': '{0} ਦਿਨ ਦੀ ਦੇਰੀ — ਹੁਣੇ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Overdue by at least {0} day — deposit now': 'ਘੱਟੋ-ਘੱਟ {0} ਦਿਨ ਦੀ ਦੇਰੀ — ਹੁਣੇ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Overdue by at least {0} days — deposit now': 'ਘੱਟੋ-ਘੱਟ {0} ਦਿਨ ਦੀ ਦੇਰੀ — ਹੁਣੇ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Overdue by {0} day': '{0} ਦਿਨ ਦੀ ਦੇਰੀ',
+  'Overdue by {0} days': '{0} ਦਿਨ ਦੀ ਦੇਰੀ',
+  'Due today': 'ਅੱਜ ਅੰਤਿਮ ਤਾਰੀਖ਼ ਹੈ',
+  'Due tomorrow': 'ਭਲਕੇ ਅੰਤਿਮ ਤਾਰੀਖ਼ ਹੈ',
+  '{0} days left': '{0} ਦਿਨ ਬਾਕੀ',
 };

@@ -448,4 +448,21 @@ export const words: Readonly<Record<string, string>> = {
   '{0} days ago': '{0} ದಿನಗಳ ಹಿಂದೆ',
   '{0}% used': '{0}% ಬಳಕೆ',
   '{0}% left': '{0}% ಉಳಿದಿದೆ',
+  'Deadline passed {0} day ago — payment may not be posted yet':
+    'ಗಡುವು ಮುಗಿದು {0} ದಿನ ಆಗಿದೆ — ಪಾವತಿ ಇನ್ನೂ ಕಾಣಿಸುತ್ತಾ ಇಲ್ಲ ಇರಬಹುದು',
+  'Deadline passed {0} days ago — payment may not be posted yet':
+    'ಗಡುವು ಮುಗಿದು {0} ದಿನಗಳಾಗಿವೆ — ಪಾವತಿ ಇನ್ನೂ ಕಾಣಿಸುತ್ತಾ ಇಲ್ಲ ಇರಬಹುದು',
+  'Deadline passed at least {0} day ago — payment may not be posted yet':
+    'ಗಡುವು ಮುಗಿದು ಕನಿಷ್ಠ {0} ದಿನ ಆಗಿದೆ — ಪಾವತಿ ಇನ್ನೂ ಕಾಣಿಸುತ್ತಾ ಇಲ್ಲ ಇರಬಹುದು',
+  'Deadline passed at least {0} days ago — payment may not be posted yet':
+    'ಗಡುವು ಮುಗಿದು ಕನಿಷ್ಠ {0} ದಿನಗಳಾಗಿವೆ — ಪಾವತಿ ಇನ್ನೂ ಕಾಣಿಸುತ್ತಾ ಇಲ್ಲ ಇರಬಹುದು',
+  'Overdue by {0} day — deposit now': '{0} ದಿನ ತಡವಾಗಿದೆ — ಈಗ ಜಮಾ ಮಾಡಿ',
+  'Overdue by {0} days — deposit now': '{0} ದಿನಗಳು ತಡವಾಗಿದೆ — ಈಗ ಜಮಾ ಮಾಡಿ',
+  'Overdue by at least {0} day — deposit now': 'ಕನಿಷ್ಠ {0} ದಿನ ತಡವಾಗಿದೆ — ಈಗ ಜಮಾ ಮಾಡಿ',
+  'Overdue by at least {0} days — deposit now': 'ಕನಿಷ್ಠ {0} ದಿನಗಳು ತಡವಾಗಿದೆ — ಈಗ ಜಮಾ ಮಾಡಿ',
+  'Overdue by {0} day': '{0} ದಿನ ತಡವಾಗಿದೆ',
+  'Overdue by {0} days': '{0} ದಿನಗಳು ತಡವಾಗಿದೆ',
+  'Due today': 'ಇಂದು ಕೊನೆಯ ದಿನ',
+  'Due tomorrow': 'ನಾಳೆ ಕೊನೆಯ ದಿನ',
+  '{0} days left': '{0} ದಿನಗಳು ಬಾಕಿ ಇವೆ',
 };
