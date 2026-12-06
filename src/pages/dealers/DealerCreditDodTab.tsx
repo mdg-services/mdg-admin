@@ -92,20 +92,14 @@ export function DealerCreditDodTab({ dealer }: Props) {
   );
 }
 
-/** "2 of 3 generations left · resets 4:15 PM", or nothing for a super-admin. */
 function QuotaLine({ quota }: { quota: CreditDodQuota | undefined }) {
-  if (!quota || quota.exempt) return null;
+  if (!quota) return null;
   const exhausted = quota.remaining === 0;
   return (
     <span className={exhausted ? 'font-medium text-warning' : 'text-text-subtle'}>
       {exhausted
-        ? 'No generations left this hour'
-        : `${quota.remaining} of ${quota.limit} generation${
-            quota.limit === 1 ? '' : 's'
-          } left this hour`}
-      {exhausted && quota.resetAt
-        ? ` · next slot ${formatDateTime(quota.resetAt)}`
-        : ''}
+        ? 'Daily run limit reached. Resets at midnight IST.'
+        : `${quota.remaining} of ${quota.limit} runs left today`}
     </span>
   );
 }
@@ -113,8 +107,7 @@ function QuotaLine({ quota }: { quota: CreditDodQuota | undefined }) {
 /**
  * Generate a report — today's, or reconstructed as of a past date. A back-dated
  * run is stateless (it never touches the maintained ledger); today's run is the
- * incremental one. Both are throttled per dealer, because both are a live SDMS
- * login.
+ * incremental one. Both count toward the outlet's daily run limit.
  */
 function GenerateCard({ dealerId }: { dealerId: string }) {
   const toast = useToast();
@@ -125,7 +118,7 @@ function GenerateCard({ dealerId }: { dealerId: string }) {
   );
   const runNow = useRunNow(dealerId);
   const { data: quota } = useCreditDodQuota(dealerId);
-  const outOfQuota = !!quota && !quota.exempt && quota.remaining === 0;
+  const outOfQuota = quota?.remaining === 0;
 
   const [date, setDate] = React.useState('');
   const [activeRunId, setActiveRunId] = React.useState<string | null>(null);
@@ -339,7 +332,7 @@ function GenerateCard({ dealerId }: { dealerId: string }) {
             Reports are never sent automatically — you review, then share.
           </span>
         )}
-        <QuotaLine quota={quota} />
+        {creditDodDs && <QuotaLine quota={quota} />}
       </div>
     </Card>
   );
