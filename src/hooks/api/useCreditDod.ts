@@ -140,22 +140,13 @@ export function useCreditDodSnapshots(
   });
 }
 
-/**
- * How many manual generations this dealer has left. Refetched after a run is
- * triggered so the counter is honest without a page reload.
- */
+/** The daily run count can change from the scheduler or owner chat while this tab is open. */
 export function useCreditDodQuota(dealerId: string | undefined) {
   return useQuery({
     queryKey: ['creditDodQuota', dealerId],
     enabled: !!dealerId,
     queryFn: () =>
       api.get<CreditDodQuota>(`/credit-dod/dealers/${dealerId}/quota`),
-    // The window is ROLLING, so an exhausted quota heals on its own. Poll while
-    // it is empty; otherwise the Generate button stays disabled for an admin
-    // sitting on the tab until they reload the page.
-    refetchInterval: (query) =>
-      query.state.data && !query.state.data.exempt && query.state.data.remaining === 0
-        ? 60_000
-        : false,
+    refetchInterval: 60_000,
   });
 }
