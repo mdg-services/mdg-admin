@@ -468,4 +468,67 @@ export const words: Readonly<Record<string, string>> = {
   'Due today': 'آج آخری تاریخ ہے',
   'Due tomorrow': 'آئندہ کل آخری تاریخ ہے',
   '{0} days left': '{0} دن باقی',
+  'The safety declaration is filed': 'حفاظتی اعلان درج کر دیا گیا ہے',
+  "Today's safety declaration is filed": 'آج کا حفاظتی اعلان درج کر دیا گیا ہے',
+  "This week's washroom declaration is filed": 'اس ہفتے کا واش روم کا اعلان درج کر دیا گیا ہے',
+  'The washroom declaration is filed': 'واش روم کا اعلان درج کر دیا گیا ہے',
+  'Filed every day': 'ہر روز داخل کیا جاتا ہے',
+  'Filed every {everyDays} days': 'ہر {everyDays} دن بعد داخل کیا جاتا ہے',
+  'Next: tomorrow': 'اگلا: آئندہ کل',
+  Outside: 'باہر',
+  Inside: 'اندر',
+  "Filed by MDG's team on IndianOil's portal for you":
+    'MDG ٹیم نے آپ کے لیے IndianOil کے پورٹل پر داخل کیا',
+  'Photo not available': 'تصویر دستیاب نہیں',
+  'We filed the safety declaration.': 'ہم نے حفاظتی اعلان درج کر دیا۔',
+  "We filed today's safety declaration.": 'ہم نے آج کا حفاظتی اعلان درج کر دیا۔',
+  "We filed this week's washroom declaration.": 'ہم نے اس ہفتے کا واش روم کا اعلان درج کر دیا۔',
+  'We filed the washroom declaration.': 'ہم نے واش روم کا اعلان درج کر دیا۔',
+  "The washroom declaration is already on IndianOil's portal.":
+    'واش روم کا اعلان پہلے سے IndianOil کے پورٹل پر موجود ہے۔',
+  'We filed your washroom declaration': 'ہم نے آپ کا واش روم کا اعلان درج کر دیا',
+  'Entries other than fuel and payments': 'ایندھن اور ادائیگیوں کے علاوہ اندراجات',
+  'Nothing unusual': 'کچھ غیر معمولی نہیں',
+  'Nothing came up outside fuel, your deposits and your card sales {p}.':
+    'ایندھن، آپ کی جمع اور آپ کی کارڈ فروخت {p} کے علاوہ کچھ نہیں آیا۔',
+  'Nothing outside the usual — only fuel, your deposits and your card sales.':
+    'معمول سے ہٹ کر کچھ نہیں، صرف ایندھن، آپ کی جمع اور آپ کی کارڈ فروخت۔',
+  'Entries other than fuel and your deposits': 'ایندھن اور آپ کی جمع کے علاوہ اندراجات',
+  'The last {n} {n2} on your account that were not fuel, not your deposit and not your card sales.':
+    'آپ کے کھاتے کے آخری {n} {n2}، جو نہ ایندھن تھے، نہ آپ کی جمع اور نہ آپ کی کارڈ فروخت۔',
+  '{n} of {m} · full list in the app': '{m} میں سے {n} · مکمل فہرست ایپ میں',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'آپ کے کھاتے کے وہ اندراجات {p}، جو نہ ایندھن تھے، نہ آپ کی جمع اور نہ آپ کی کارڈ فروخت، کل {all}۔',
+  'Showing the {shown} most recent of {all} — the totals below cover all {all2}':
+    'کل {all} میں سے سب سے حالیہ {shown} دکھائے جا رہے ہیں — نیچے کے کل میں سب {all2} شامل ہیں',
+  charged: 'چارج کیا گیا',
+  'paid to you': 'آپ کو ادا کیا گیا',
+  'Charged, of these {n}': 'چارج کیا گیا، ان {n} میں سے',
+  'Paid to you, of these {n}': 'آپ کو ادا کیا گیا، ان {n} میں سے',
+  'This is not your DOD deposit amount': 'یہ آپ کی DOD جمع کی رقم نہیں ہے',
+  'on {from}': '{from} کے دن',
+  'between {from} and {to}': '{from} اور {to} کے درمیان',
+  'There {n1} on your account {n2}besides fuel, deposits and card sales. Please have a look at the report.':
+    'آپ کے کھاتے میں {n1} {n2}ایندھن، جمع اور کارڈ فروخت کے علاوہ ہیں۔ براہ کرم رپورٹ دیکھیں۔',
+  'For the mock drill report, choose below which emergency you practised and send 2 photos. We will fill in the rest.':
+    'ماک ڈرل رپورٹ کے لیے نیچے منتخب کریں کہ آپ نے کون سی ایمرجنسی کی مشق کی، اور 2 تصویریں بھیجیں۔ باقی ہم بھر دیں گے۔',
+  'Please send the mock drill report': 'براہ کرم ماک ڈرل رپورٹ بھیجیں',
+  'Send 2 photos for the mock drill report and we will fill in the rest':
+    'ماک ڈرل رپورٹ کے لیے 2 تصویریں بھیجیں اور باقی ہم بھر دیں گے',
+  'Please send the mock drill photos again. {reason}':
+    'براہ کرم ماک ڈرل کی تصویریں دوبارہ بھیجیں۔ {reason}',
+  'Please send the mock drill photos again': 'براہ کرم ماک ڈرل کی تصویریں دوبارہ بھیجیں',
+  'The mock drill photos need to be sent again, please open the chat':
+    'ماک ڈرل کی تصویریں دوبارہ بھیجنی ہیں، براہ کرم چیٹ کھولیں',
+  'We have your mock drill report. We are checking the photos, and after that we will file it on the IndianOil portal.':
+    'ہمیں آپ کی ماک ڈرل رپورٹ مل گئی ہے۔ ہم تصویریں جانچ رہے ہیں، اس کے بعد اسے IndianOil پورٹل پر داخل کریں گے۔',
+  'We have your mock drill report': 'ہمیں آپ کی ماک ڈرل رپورٹ مل گئی ہے',
+  'We have filed the mock drill report on the IndianOil portal. Now we are waiting for the Field Officer’s approval.':
+    'ہم نے ماک ڈرل رپورٹ IndianOil پورٹل پر داخل کر دی ہے۔ اب ہم فیلڈ آفیسر کی منظوری کا انتظار کر رہے ہیں۔',
+  'We filed the mock drill report': 'ہم نے ماک ڈرل رپورٹ داخل کر دی',
+  'We filed your mock drill report on the IndianOil portal':
+    'ہم نے آپ کی ماک ڈرل رپورٹ IndianOil پورٹل پر داخل کر دی',
+  Date: 'تاریخ',
+  'What it was': 'یہ کیا تھا',
+  Amount: 'رقم',
 };
