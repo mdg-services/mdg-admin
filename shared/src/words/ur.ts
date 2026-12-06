@@ -3196,4 +3196,5 @@ export const words: Readonly<Record<string, string>> = {
   SHORT: 'کم',
   'ON PORTAL': 'پورٹل پر',
   'EMERGENCY NUMBERS': 'ہنگامی نمبر',
+  FILED: 'فائل ہو گیا',
 };
