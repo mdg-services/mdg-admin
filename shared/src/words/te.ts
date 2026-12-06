@@ -1128,4 +1128,2005 @@ export const words: Readonly<Record<string, string>> = {
     '{en} నాటి నీటి పరిశీలన రిపోర్ట్ సిద్ధంగా ఉంది. ఇప్పటివరకు {totalSlots} విండోలలో {recordedSlots} నమోదయ్యాయి.',
   'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded.':
     '{en} నాటి నీటి పరిశీలన రిపోర్ట్ సిద్ధంగా ఉంది. {totalSlots} విండోలలో {recordedSlots} నమోదయ్యాయి.',
+  'simple English': 'సరళమైన ఇంగ్లీష్',
+  'We have our own tanker': 'మాకు సొంత ట్యాంకర్ ఉంది',
+  'Hired tanker': 'అద్దె ట్యాంకర్',
+  'Our own tanker': 'మా సొంత ట్యాంకర్',
+  Yes: 'అవును',
+  No: 'కాదు',
+  'Yes, one more': 'అవును, ఇంకొకటి',
+  'No, that is enough': 'కాదు, అది చాలు',
+  'One more': 'ఇంకొకటి',
+  'Cancel one, place new': 'ఒకటి రద్దు చేసి కొత్తది ఇవ్వండి',
+  'That is enough': 'అది చాలు',
+  'Sorry, I did not quite get that. Please pick one below:':
+    'క్షమించండి, నాకు సరిగ్గా అర్థం కాలేదు. దయచేసి కింద ఉన్నవాటిలో ఒకటి ఎంచుకోండి:',
+  'To order this, reply "yes". The whole order is shown once more after that.':
+    'దీన్ని ఆర్డర్ ఇవ్వడానికి "అవును" అని బదులివ్వండి. ఆ తర్వాత మొత్తం ఆర్డర్ మరొకసారి చూపిస్తాము.',
+  'To order this, reply "yes" — and say the day. The whole order is shown once more after that.':
+    'దీన్ని ఆర్డర్ ఇవ్వడానికి "అవును" అని బదులివ్వండి, రోజు కూడా చెప్పండి. ఆ తర్వాత మొత్తం ఆర్డర్ మరొకసారి చూపిస్తాము.',
+  'Order no.': 'ఆర్డర్ నంబర్',
+  'Delivery date': 'డెలివరీ తేదీ',
+  'Cancel this order — please check:': 'ఈ ఆర్డర్ రద్దు చేయండి, దయచేసి పరిశీలించండి:',
+  'Last time the portal did not cancel it: "{earlier}"':
+    'గత సారి పోర్టల్ దీన్ని రద్దు చేయలేదు: "{earlier}"',
+  'Once cancelled it cannot be undone.': 'రద్దు చేసిన తర్వాత దాన్ని వెనక్కి తీసుకోలేము.',
+  'Reply "yes" to cancel it': 'దీన్ని రద్దు చేయడానికి "అవును" అని బదులివ్వండి',
+  '{length} orders went on the portal{n2}': '{length} ఆర్డర్లు పోర్టల్ లో పెట్టబడ్డాయి{n2}',
+  'Orders already there are taken off: {n1}': 'ఇప్పటికే ఉన్న ఆర్డర్లు తీసివేయబడ్డాయి: {n1}',
+  'The portal said: "{how}"': 'పోర్టల్ ఇలా చెప్పింది: "{how}"',
+  '⚠ Last time the funds were short — it goes through only if the money is in':
+    '⚠ గత సారి డబ్బు సరిపోలేదు — డబ్బు ఉంటేనే ఇది వెళ్తుంది',
+  'You asked for {was} a while ago. Should that stay in this order too? Reply "yes", or say what to drop.':
+    'మీరు కొంత సేపటి క్రితం {was} అడిగారు. అది కూడా ఈ ఆర్డర్ లో ఉండాలా? "అవును" అని బదులివ్వండి, లేదా ఏది తీసివేయాలో చెప్పండి.',
+  "Okay — we're placing your order on IndianOil's portal now. We'll tell you here what the portal says. To stop it, write \"stop\" now.":
+    'సరే, మేము ఇప్పుడు మీ ఆర్డర్ ను IndianOil పోర్టల్ లో ఇస్తున్నాము. పోర్టల్ ఏం చెబుతుందో ఇక్కడే మీకు చెబుతాము. దీన్ని ఆపాలంటే ఇప్పుడే "stop" అని రాయండి.',
+  'Done — the cancel is stopped. The order stays as it was.':
+    'సరే, రద్దు చేయడం ఆపేశాము. ఆర్డర్ ఉన్నట్లే ఉంది.',
+  "The cancel has already gone to the portal and cannot be stopped now. The portal's answer will come here.":
+    'రద్దు అభ్యర్థన ఇప్పటికే పోర్టల్ కి వెళ్ళిపోయింది, ఇప్పుడు దాన్ని ఆపలేము. పోర్టల్ సమాధానం ఇక్కడికి వస్తుంది.',
+  'Order {sapOrderNo} has already gone to the portal and cannot be stopped. To cancel it, write "cancel".':
+    'ఆర్డర్ {sapOrderNo} ఇప్పటికే పోర్టల్ కి వెళ్ళిపోయింది, దాన్ని ఆపలేము. రద్దు చేయడానికి "cancel" అని రాయండి.',
+  'The order is being placed on the portal right now and cannot be stopped. When its answer comes, the option to cancel appears here.':
+    'ఆర్డర్ ఇప్పుడే పోర్టల్ లో ఇవ్వబడుతోంది, దాన్ని ఆపలేము. దాని సమాధానం వచ్చినప్పుడు రద్దు చేసే ఎంపిక ఇక్కడ కనిపిస్తుంది.',
+  'Fine — the order was not placed.': 'సరే, ఆర్డర్ ఇవ్వలేదు.',
+  'No order is being placed right now, so there is nothing to stop.':
+    'ఇప్పుడు ఏ ఆర్డర్ ఇవ్వడం లేదు, కాబట్టి ఆపడానికి ఏమీ లేదు.',
+  "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
+    'సరే, మేము ఇప్పుడు IndianOil పోర్టల్ లో ఆర్డర్ ను రద్దు చేస్తున్నాము. పోర్టల్ ఏం చెబుతుందో ఇక్కడే మీకు చెబుతాము.',
+  'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
+    'దాని స్థానంలో కొత్త ఆర్డర్ కోసం ఫ్యూయల్, KL, రోజు రాయండి. ఆర్డర్ {sapOrderNo} రద్దు అయిన తర్వాతే అది ఇవ్వబడుతుంది.',
+  'Which fuel and how many KL — {n1}?': 'ఏ ఫ్యూయల్, ఎన్ని KL, {n1}?',
+  'Which fuel — {n1}?': 'ఏ ఫ్యూయల్, {n1}?',
+  'How many KL?': 'ఎన్ని KL?',
+  'Which day should it be delivered? Please pick one of: {days}.':
+    'ఏ రోజు డెలివరీ కావాలి? దయచేసి వీటిలో ఒకటి ఎంచుకోండి: {days}.',
+  '{dateWords} cannot be ordered on the portal right now. ':
+    '{dateWords} కి ఇప్పుడు పోర్టల్ లో ఆర్డర్ ఇవ్వలేము. ',
+  'Do you have your own tanker, or does the load come on a hired one?':
+    'మీకు సొంత ట్యాంకర్ ఉందా, లేక లోడ్ అద్దె ట్యాంకర్ లో వస్తుందా?',
+  'Should this load come on your own tanker or a hired one?':
+    'ఈ లోడ్ మీ సొంత ట్యాంకర్ లో రావాలా లేక అద్దె ట్యాంకర్ లోనా?',
+  'Your earlier order was sent to the portal and its answer is still being checked. Until that is clear, a new order cannot be taken — the same load could go in twice. We will tell you here the moment it is settled.':
+    'మీ ముందటి ఆర్డర్ పోర్టల్ కి పంపబడింది, దాని సమాధానం ఇంకా పరిశీలనలో ఉంది. అది తేలే వరకు కొత్త ఆర్డర్ తీసుకోలేము — అదే లోడ్ రెండు సార్లు వెళ్ళిపోవచ్చు. అది తేలిన వెంటనే మేము ఇక్కడ చెబుతాము.',
+  'To cancel the order, reply "yes". If not, reply "no".':
+    'ఆర్డర్ ను రద్దు చేయడానికి "అవును" అని బదులివ్వండి. వద్దంటే "కాదు" అని బదులివ్వండి.',
+  'To place the order, reply "yes". If anything should change, say what.':
+    'ఆర్డర్ ఇవ్వడానికి "అవును" అని బదులివ్వండి. ఏదైనా మార్చాలంటే ఏమిటో చెప్పండి.',
+  'To place this as one more load, reply "yes, one more". If not, reply "no".':
+    'దీన్ని ఇంకొక లోడ్ గా ఇవ్వడానికి "అవును, ఇంకొకటి" అని బదులివ్వండి. వద్దంటే "కాదు" అని బదులివ్వండి.',
+  '{n1}This would be ONE MORE load on top of it — to place it, reply "yes, one more".':
+    '{n1}ఇది దాని మీద ఇంకొక లోడ్ అవుతుంది. దీన్ని ఇవ్వడానికి "అవును, ఇంకొకటి" అని బదులివ్వండి.',
+  '{desc} is still open.': '{desc} ఇంకా తెరిచే ఉంది.',
+  'These orders are still open:': 'ఈ ఆర్డర్లు ఇంకా తెరిచే ఉన్నాయి:',
+  'Do you still want one more load?': 'మీకు ఇంకా ఇంకొక లోడ్ కావాలా?',
+  'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
+    'మీకు కొత్త లోడ్ కూడా కావాలా (ఇంకొకటి), లేక ఒకదాని స్థానంలో (పాతది రద్దు చేసి కొత్తది ఇవ్వడం), లేక అది చాలా?',
+  'Which order should be cancelled? Reply with its number:':
+    'ఏ ఆర్డర్ రద్దు చేయాలి? దాని నంబర్ తో బదులివ్వండి:',
+  'Number {n1}': 'నంబర్ {n1}',
+  'to do': 'చేయవలసినవి',
+  'outstanding and late': 'బాకీ ఉంది, ఆలస్యం అయింది',
+  'MDG asked for it again': 'MDG మళ్లీ అడిగింది',
+  'MDG is checking it': 'MDG పరిశీలిస్తోంది',
+  "Orders can be placed only from the owners' chat. Please ask an owner to write it there.":
+    'ఆర్డర్లు యజమానుల చాట్ నుండి మాత్రమే ఇవ్వగలరు. దయచేసి అక్కడ రాయమని ఒక యజమానిని అడగండి.',
+  'The manager asked for an order: "{quote}"': 'మేనేజర్ ఆర్డర్ అడిగారు: "{quote}"',
+  and: 'మరియు',
+  'Your Kavach Shuruaat plan is not active yet. It starts as soon as the payment is done, and until then there are no answers here. The payment details were sent to your WhatsApp and SMS.':
+    'మీ Kavach Shuruaat ప్లాన్ ఇంకా మొదలు కాలేదు. పేమెంట్ పూర్తయిన వెంటనే మొదలవుతుంది, అప్పటి వరకు ఇక్కడ సమాధానాలు ఉండవు. పేమెంట్ వివరాలు మీ WhatsApp కి, SMS కి పంపాము.',
+  ' If you cannot find them, tap "Send the payment details again" in the app.':
+    ' అవి మీకు కనిపించకపోతే, యాప్ లో "పేమెంట్ వివరాలను మళ్ళీ పంపండి" నొక్కండి.',
+  'Your Kavach Shuruaat plan is not active right now. We have sent the payment details to your {where}. Please complete the payment: as soon as it is done, answers to your questions start here.':
+    'మీ Kavach Shuruaat ప్లాన్ ఇప్పుడు మొదలు కాలేదు. పేమెంట్ వివరాలను మీ {where} కి పంపాము. దయచేసి పేమెంట్ పూర్తి చేయండి: పూర్తయిన వెంటనే మీ ప్రశ్నలకు సమాధానాలు ఇక్కడ మొదలవుతాయి.',
+  'Your Kavach Shuruaat plan is not active right now. Sorry, we could not send the payment details just now.':
+    'మీ Kavach Shuruaat ప్లాన్ ఇప్పుడు మొదలు కాలేదు. క్షమించండి, పేమెంట్ వివరాలను ఇప్పుడు పంపలేకపోయాము.',
+  ' In a little while, tap the button in the app that sends the payment details again.':
+    ' కొంత సేపటి తర్వాత, పేమెంట్ వివరాలను మళ్ళీ పంపే బటన్ ను యాప్ లో నొక్కండి.',
+  'Your Kavach Shuruaat plan is paused because the payment did not come.':
+    'పేమెంట్ రాలేదు కాబట్టి మీ Kavach Shuruaat ప్లాన్ తాత్కాలికంగా ఆగింది.',
+  ' Whenever you want to start again, write anything here or tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS again.':
+    ' మీరు మళ్ళీ మొదలుపెట్టాలనుకున్నప్పుడు, ఇక్కడ ఏదైనా రాయండి లేదా యాప్ లో "పేమెంట్ వివరాలను మళ్ళీ తీసుకోండి" నొక్కండి, పేమెంట్ వివరాలు మళ్ళీ మీ WhatsApp కి, SMS కి వస్తాయి.',
+  ' To start again, tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' మళ్ళీ మొదలుపెట్టడానికి యాప్ లో "పేమెంట్ వివరాలను మళ్ళీ తీసుకోండి" నొక్కండి, పేమెంట్ వివరాలు మీ WhatsApp కి, SMS కి వస్తాయి.',
+  'Your Kavach Shuruaat plan has ended, so there are no answers here for now.':
+    'మీ Kavach Shuruaat ప్లాన్ ముగిసింది, కాబట్టి ప్రస్తుతం ఇక్కడ సమాధానాలు ఉండవు.',
+  ' To start it again, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' మళ్ళీ మొదలుపెట్టడానికి యాప్ లో "మళ్ళీ మొదలుపెట్టండి" నొక్కండి, పేమెంట్ వివరాలు మీ WhatsApp కి, SMS కి వస్తాయి.',
+  'Your Kavach Shuruaat plan is not running, so there are no answers here for now.':
+    'మీ Kavach Shuruaat ప్లాన్ నడవడం లేదు, కాబట్టి ప్రస్తుతం ఇక్కడ సమాధానాలు ఉండవు.',
+  ' To start it, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' దాన్ని మొదలుపెట్టడానికి యాప్ లో "మళ్ళీ మొదలుపెట్టండి" నొక్కండి, పేమెంట్ వివరాలు మీ WhatsApp కి, SMS కి వస్తాయి.',
+  "You have asked all {limit} of today's questions. You can ask again from tomorrow.":
+    'ఈ రోజు అడగగలిగిన మొత్తం {limit} ప్రశ్నలను మీరు అడిగేశారు. రేపటి నుండి మళ్ళీ అడగవచ్చు.',
+  "I can't read photos or files. Please type your question.":
+    'నేను ఫోటోలు, ఫైళ్లు చదవలేను. దయచేసి మీ ప్రశ్న రాయండి.',
+  "I couldn't make out the voice note. Please type the question or record it again.":
+    'వాయిస్ మెసేజ్ నాకు అర్థం కాలేదు. దయచేసి ప్రశ్న రాయండి లేదా మళ్లీ రికార్డ్ చేయండి.',
+  'I answer questions about opening and running a petrol pump. Please ask yours.':
+    'నేను పెట్రోల్ బంక్ ను తెరవడం, నడపడం గురించిన ప్రశ్నలకు సమాధానం ఇస్తాను. దయచేసి మీ ప్రశ్న అడగండి.',
+  "Sorry, I couldn't put the answer together just now. Please ask again in a little while.":
+    'క్షమించండి, ఇప్పుడు సమాధానం సిద్ధం చేయలేకపోయాను. దయచేసి కొంత సేపటి తర్వాత మళ్లీ అడగండి.',
+  '1 day ago': '1 రోజు క్రితం',
+  '{d} days ago': '{d} రోజుల క్రితం',
+  '{p}% used': '{p}% వాడారు',
+  '{p}% left': '{p}% మిగిలింది',
+  '{amount} will be taken by autopay on {when}. Nothing to do.':
+    '{amount} ను {when} న ఆటోపే ద్వారా తీసుకుంటాము. మీరు చేయాల్సింది ఏమీ లేదు.',
+  '{now} taken for the first month. {amount} from {from}, then every month. Nothing to do.':
+    'మొదటి నెలకు {now} తీసుకున్నాము. {from} నుండి {amount}, ఆ తర్వాత ప్రతి నెలా. మీరు చేయాల్సింది ఏమీ లేదు.',
+  '{amount} will be taken each month by itself. Nothing to do.':
+    '{amount} ప్రతి నెలా దానంతట అదే తీసుకుంటాము. మీరు చేయాల్సింది ఏమీ లేదు.',
+  'Nothing more will be taken automatically. Dealer Kavach works till {till}.':
+    'ఇక ఏమీ ఆటోమేటిక్ గా తీసుకోబడదు. Dealer Kavach {till} వరకు పని చేస్తుంది.',
+  'Nothing more will be taken automatically.': 'ఇక ఏమీ ఆటోమేటిక్ గా తీసుకోబడదు.',
+  'The {amount} autopay did not go through. Please check your bank balance. It will be tried again in the next few days.':
+    '{amount} ఆటోపే వెళ్ళలేదు. దయచేసి మీ బ్యాంక్ బ్యాలెన్స్ ను పరిశీలించండి. రాబోయే కొన్ని రోజుల్లో మళ్ళీ ప్రయత్నిస్తాము.',
+  "Autopay has ended. We have sent you a message about this month's payment.":
+    'ఆటోపే ముగిసింది. ఈ నెల పేమెంట్ గురించి మీకు మెసేజ్ పంపాము.',
+  'Autopay has ended.': 'ఆటోపే ముగిసింది.',
+  'Your first month of {amount} has been refunded.': 'మీ మొదటి నెల {amount} తిరిగి ఇవ్వబడింది.',
+  'This is done: {named}.': 'ఇది పూర్తయింది: {named}.',
+  '📷 {n} photos': '📷 {n} ఫోటోలు',
+  '🎤 {n} voice messages': '🎤 {n} వాయిస్ మెసేజ్‌లు',
+  '📎 {n} attachments': '📎 {n} అటాచ్‌మెంట్లు',
+  'The reset could not start: {reason}': 'రీసెట్ మొదలుపెట్టలేకపోయాము: {reason}',
+  "MDG read today's register page.": 'MDG ఈ రోజు రిజిస్టర్ పేజీని చదివింది.',
+  "Not done yet: today's DSR has not come in.": 'ఇంకా పూర్తి కాలేదు: ఈ రోజు DSR రాలేదు.',
+  'We could not start this just now and will look into it. Please try again later, or tell us here.':
+    'దీన్ని ఇప్పుడు మొదలుపెట్టలేకపోయాము, మేము దీన్ని చూస్తాము. దయచేసి కొంతసేపటి తర్వాత మళ్లీ ప్రయత్నించండి, లేదా ఇక్కడ మాకు చెప్పండి.',
+  'The code ran out of time. Tap Send OTP to get a new one.':
+    'కోడ్ గడువు ముగిసిపోయింది. కొత్తది పొందడానికి Send OTP నొక్కండి.',
+  'This mobile number is not registered on the weights and measures website. Check the number and try again.':
+    'ఈ మొబైల్ నంబర్ తూనికలు, కొలతల వెబ్‌సైట్‌లో నమోదు కాలేదు. నంబర్ పరిశీలించి మళ్లీ ప్రయత్నించండి.',
+  'The website did not accept that code. Please try again.':
+    'వెబ్‌సైట్ ఆ కోడ్‌ను అంగీకరించలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.',
+  'The website did not send a code. Please try again in a few minutes.':
+    'వెబ్‌సైట్ కోడ్ పంపలేదు. దయచేసి కొన్ని నిమిషాల తర్వాత మళ్లీ ప్రయత్నించండి.',
+  'The website has locked this login. We will help you open it.':
+    'వెబ్ సైట్ ఈ లాగిన్ ను లాక్ చేసింది. దాన్ని తెరవడానికి మేము సహాయం చేస్తాము.',
+  'The password could not be reset this time. Please try again, or tell us here.':
+    'ఈసారి పాస్వర్డ్ రీసెట్ కాలేదు. దయచేసి మళ్ళీ ప్రయత్నించండి, లేదా ఇక్కడ మాకు చెప్పండి.',
+  '1. Download the letter and print it.\n2. Sign it and put your stamp on it.\n3. Send a photo or a scan of the signed letter here, with the button below.\nNo printer? Reply here and our team will help.':
+    '1. లేఖను డౌన్‌లోడ్ చేసి ప్రింట్ తీయండి.\n2. దానిపై సంతకం చేసి మీ స్టాంప్ వేయండి.\n3. సంతకం చేసిన లేఖ ఫోటో లేదా స్కాన్‌ను కింద ఉన్న బటన్‌తో ఇక్కడ పంపండి.\nప్రింటర్ లేదా? ఇక్కడ రిప్లై ఇవ్వండి, మా టీమ్ సహాయం చేస్తుంది.',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.\n{en2}':
+    '{en} కోసం మీ క్యాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్‌కు మీరు సంతకం చేసిన లేఖ కావాలి. మేము మీ కోసం లేఖను తయారు చేసాము — ఇది ఈ మెసేజ్‌కు జతచేయబడింది.\n{en2}',
+  'Please sign the calibration claim letter ({en}) and send it back':
+    'దయచేసి క్యాలిబ్రేషన్ క్లెయిమ్ లేఖ ({en}) పై సంతకం చేసి తిరిగి పంపండి',
+  'Print the calibration claim letter ({en}), sign it and send it back.':
+    'క్యాలిబ్రేషన్ క్లెయిమ్ లేఖ ({en}) ను ప్రింట్ తీసి, సంతకం చేసి తిరిగి పంపండి.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).\n{en2}':
+    'గుర్తుచేస్తున్నాము — క్యాలిబ్రేషన్ క్లెయిమ్ ({en}) కోసం మీరు సంతకం చేసిన లేఖ కోసం మేము ఇంకా ఎదురుచూస్తున్నాము.\n{en2}',
+  'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
+    'దయచేసి సంతకం చేసిన క్యాలిబ్రేషన్ క్లెయిమ్ లేఖ ({en}) ను మళ్లీ పంపండి. {reason}\n{en2}',
+  'Still waiting for the signed calibration claim letter ({en}).':
+    'సంతకం చేసిన క్యాలిబ్రేషన్ క్లెయిమ్ లేఖ ({en}) కోసం ఇంకా ఎదురుచూస్తున్నాము.',
+  'Signed letter: {reason}': 'సంతకం చేసిన లేఖ: {reason}',
+  'Calibration certificate ({en})': 'క్యాలిబ్రేషన్ సర్టిఫికెట్ ({en})',
+  'Calibration fee receipt ({en})': 'కాలిబ్రేషన్ ఫీజు రసీదు ({en})',
+  'the calibration certificate from the weights and measures office (the Certificate of Verification)':
+    'తూనికలు, కొలతల కార్యాలయం నుండి క్యాలిబ్రేషన్ సర్టిఫికెట్ (Certificate of Verification)',
+  'the receipt for the calibration fee you paid (the treasury receipt)':
+    'మీరు చెల్లించిన కాలిబ్రేషన్ ఫీజు రసీదు (ట్రెజరీ రసీదు)',
+  'Reminder — for your calibration subsidy claim ({en}) we are still waiting for {en2}.':
+    'గుర్తుచేస్తున్నాము — మీ క్యాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్ ({en}) కోసం {en2} కోసం మేము ఇంకా ఎదురుచూస్తున్నాము.',
+  'For your calibration subsidy claim ({en}), we need {en2}.':
+    'మీ క్యాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్ ({en}) కోసం మాకు {en2} కావాలి.',
+  'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
+    'మీ వార్షిక కాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్ కోసం, మీ కాలిబ్రేషన్ సర్టిఫికెట్, ఫీజు రసీదు డౌన్లోడ్ చేయడానికి మాకు మీ eMaaptaul (బీహార్ తూనికలు, కొలతల శాఖ) లాగిన్ కావాలి. దాన్ని కింద నింపండి.\nపాస్వర్డ్ మర్చిపోయారా? “పాస్వర్డ్ మర్చిపోయారా” నొక్కండి, మీ రిజిస్టర్డ్ మొబైల్ కి వచ్చే OTP తో మేము దాన్ని రీసెట్ చేస్తాము.',
+  'We need your eMaaptaul login': 'మాకు మీ eMaaptaul లాగిన్ కావాలి',
+  'We need your eMaaptaul login for the calibration claim':
+    'కాలిబ్రేషన్ క్లెయిమ్ కోసం మాకు మీ eMaaptaul లాగిన్ కావాలి',
+  "We have submitted your calibration subsidy claim for {en} on IndianOil's portal: {nozzleCount} nozzles, {total}.{n4}":
+    '{en} కోసం మీ క్యాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్‌ను IndianOil పోర్టల్‌లో సమర్పించాము: {nozzleCount} నాజిల్స్, {total}.{n4}',
+  'We submitted your calibration claim, {total}':
+    'మేము మీ క్యాలిబ్రేషన్ క్లెయిమ్‌ను సమర్పించాము, {total}',
+  'Opening the weights and measures site…': 'తూనికలు, కొలతల సైట్ తెరుస్తున్నాము…',
+  'Checking the OTP…': 'OTP ని పరిశీలిస్తున్నాము…',
+  'That OTP did not match. Type the latest OTP again.':
+    'ఆ OTP సరిపోలేదు. తాజా OTP ని మళ్ళీ టైప్ చేయండి.',
+  'Type the OTP and the letters you see in the picture.':
+    'OTP ని, ఫోటోలో కనిపించే అక్షరాలను టైప్ చేయండి.',
+  'Several logins use this mobile. Pick the one for your pump.':
+    'ఈ మొబైల్ నంబర్ తో చాలా లాగిన్ లు ఉన్నాయి. మీ పెట్రోల్ బంక్ ది ఎంచుకోండి.',
+  'Setting the new password…': 'కొత్త పాస్వర్డ్ ను పెడుతున్నాము…',
+  'Done. Your login is saved and we will take it from here.':
+    'అయింది. మీ లాగిన్ సేవ్ అయింది, ఇక మేము చూసుకుంటాము.',
+  'The reset did not work. Please try again in a few minutes.':
+    'రీసెట్ పని చేయలేదు. దయచేసి కొన్ని నిమిషాల తర్వాత మళ్లీ ప్రయత్నించండి.',
+  'The OTP timed out. Send a new one.': 'OTP గడువు ముగిసింది. కొత్తది పంపండి.',
+  'An OTP was sent to {mobileMasked}. Type it here within 2 minutes.':
+    '{mobileMasked} కి OTP పంపాము. 2 నిమిషాల లోపు ఇక్కడ టైప్ చేయండి.',
+  'An OTP was sent to your registered mobile. Type it here within 2 minutes.':
+    'మీ రిజిస్టర్డ్ మొబైల్ కి OTP పంపాము. 2 నిమిషాల లోపు ఇక్కడ టైప్ చేయండి.',
+  'The safety declaration is filed': 'భద్రత డిక్లరేషన్ దాఖలు అయింది',
+  "Today's safety declaration is filed": 'ఈ రోజు భద్రత డిక్లరేషన్ దాఖలు అయింది',
+  "This week's washroom declaration is filed": 'ఈ వారం వాష్‌రూమ్ డిక్లరేషన్ దాఖలు అయింది',
+  'The washroom declaration is filed': 'వాష్‌రూమ్ డిక్లరేషన్ దాఖలు అయింది',
+  'Filed every day': 'ప్రతి రోజు ఫైల్ చేస్తాము',
+  'Filed every {everyDays} days': 'ప్రతి {everyDays} రోజులకు ఫైల్ చేస్తాము',
+  'Next: tomorrow': 'తర్వాత: రేపు',
+  Outside: 'బయట',
+  Inside: 'లోపల',
+  "Filed by MDG's team on IndianOil's portal for you":
+    'మీ కోసం MDG టీమ్ IndianOil పోర్టల్‌లో ఫైల్ చేసింది',
+  'Photo not available': 'ఫోటో అందుబాటులో లేదు',
+  'We filed the safety declaration.': 'మేము భద్రత డిక్లరేషన్ దాఖలు చేసాము.',
+  "We filed today's safety declaration.": 'మేము ఈ రోజు భద్రత డిక్లరేషన్ దాఖలు చేసాము.',
+  "We filed this week's washroom declaration.": 'మేము ఈ వారం వాష్‌రూమ్ డిక్లరేషన్ దాఖలు చేసాము.',
+  'We filed the washroom declaration.': 'మేము వాష్‌రూమ్ డిక్లరేషన్ దాఖలు చేసాము.',
+  "The washroom declaration is already on IndianOil's portal.":
+    'వాష్‌రూమ్ డిక్లరేషన్ ఇప్పటికే IndianOil పోర్టల్ లో ఉంది.',
+  'We filed your washroom declaration': 'మేము మీ వాష్‌రూమ్ డిక్లరేషన్ దాఖలు చేసాము',
+  'We are still waiting for the 2 washroom photos, one from outside and one from inside. Send them below and we will file the rest.':
+    'వాష్‌రూమ్ ఫోటోలు 2 కోసం మేము ఇంకా ఎదురుచూస్తున్నాము, ఒకటి బయట నుండి, ఒకటి లోపల నుండి. వాటిని కింద పంపండి, మిగతాది మేము ఫైల్ చేస్తాము.',
+  'IndianOil needs 2 photos of your washroom this week for the cleanliness declaration, one from outside and one from inside. Send them below and we will file the rest.':
+    'పరిశుభ్రత డిక్లరేషన్ కోసం IndianOil కి ఈ వారం మీ వాష్‌రూమ్ ఫోటోలు 2 కావాలి, ఒకటి బయట నుండి, ఒకటి లోపల నుండి. వాటిని కింద పంపండి, మిగిలినది మేము దాఖలు చేస్తాము.',
+  'Please send the 2 washroom photos': 'దయచేసి వాష్‌రూమ్ ఫోటోలు 2 పంపండి',
+  'We need 2 washroom photos': 'మాకు వాష్‌రూమ్ ఫోటోలు 2 కావాలి',
+  'We are still waiting for the 2 washroom photos':
+    'వాష్‌రూమ్ ఫోటోలు 2 కోసం మేము ఇంకా ఎదురుచూస్తున్నాము',
+  'Send 2 washroom photos and we will file the rest':
+    'వాష్‌రూమ్ ఫోటోలు 2 పంపండి, మిగతాది మేము ఫైల్ చేస్తాము',
+  'That photo was not uploaded for this outlet. Send it again.':
+    'ఆ ఫోటో ఈ పెట్రోల్ బంక్ కోసం అప్‌లోడ్ కాలేదు. దాన్ని మళ్లీ పంపండి.',
+  'The photo did not arrive. Send it again.': 'ఫోటో రాలేదు. దాన్ని మళ్లీ పంపండి.',
+  'That file is not a picture. Send a photo of the washroom.':
+    'ఆ ఫైల్ చిత్రం కాదు. వాష్‌రూమ్ ఫోటో పంపండి.',
+  'That file is not a JPEG picture, and IndianOil’s page only takes JPEG. Take a photo of the washroom with the camera and send it.':
+    'ఆ ఫైల్ JPEG చిత్రం కాదు, IndianOil పేజీ JPEG మాత్రమే తీసుకుంటుంది. కెమెరాతో వాష్‌రూమ్ ఫోటో తీసి పంపండి.',
+  'We are not waiting for washroom photos from this outlet right now.':
+    'ఈ పెట్రోల్ బంక్ నుండి వాష్‌రూమ్ ఫోటోల కోసం మేము ఇప్పుడు ఎదురుచూడడం లేదు.',
+  'The photos have already been sent. We are filing the declaration.':
+    'ఫోటోలు ఇప్పటికే పంపారు. మేము డిక్లరేషన్ దాఖలు చేస్తున్నాము.',
+  'We could not file the last declaration and we are looking into it. Nothing is needed from you yet.':
+    'మేము చివరి డిక్లరేషన్ దాఖలు చేయలేకపోయాము, దాన్ని చూస్తున్నాము. ఇప్పటికి మీరు ఏమీ చేయాల్సిన అవసరం లేదు.',
+  'Send both photos first, one from outside and one from inside the washroom.':
+    'ముందుగా రెండు ఫోటోలు పంపండి, ఒకటి వాష్‌రూమ్ బయట నుండి, ఒకటి లోపల నుండి.',
+  'Please confirm that the photos were taken today of your own washroom, then send them.':
+    'దయచేసి ఫోటోలు ఈ రోజు మీ సొంత వాష్‌రూమ్‌వే తీసినవని నిర్ధారించి, ఆ తర్వాత పంపండి.',
+  'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
+    'ఫోటోలలో ఒకటి ఇంతకు ముందు రోజుది. దయచేసి రెండు ఫోటోలను ఈ రోజు మళ్లీ తీయండి, లేదా “Use the same photos” నొక్కండి.',
+  'There are no photos from last time to use. Please send new photos.':
+    'వాడడానికి గత సారి ఫోటోలు లేవు. దయచేసి కొత్త ఫోటోలు పంపండి.',
+  'The photos from last time are gone. Please send new photos.':
+    'గత సారి ఫోటోలు పోయాయి. దయచేసి కొత్త ఫోటోలు పంపండి.',
+  'The declarations service is not switched on for this outlet.':
+    'ఈ పెట్రోల్ బంక్ కి డిక్లరేషన్ల సర్వీస్ ఆన్ చేయలేదు.',
+  'That just changed. Try again.': 'అది ఇప్పుడే మారింది. మళ్లీ ప్రయత్నించండి.',
+  "We could not file it on IndianOil's portal. We are looking into it.":
+    'దీన్ని IndianOil పోర్టల్‌లో ఫైల్ చేయలేకపోయాము. మేము దీన్ని చూస్తున్నాము.',
+  'We have sent the document you asked for in your chat.':
+    'మీరు అడిగిన పత్రాన్ని మీ చాట్‌లో పంపాము.',
+  'PRODUCT : {en}': 'ప్రొడక్ట్ : {en}',
+  '{rate} of tank stock ({l} L)': 'ట్యాంక్ స్టాక్‌లో {rate} ({l} L)',
+  '{rate}evaporation & handling on sales ({l} L)': 'అమ్మకాలపై ఆవిరి, హ్యాండ్లింగ్ {rate} ({l} L)',
+  'Guideline {ref} — {rate} of tank stock plus the evaporation/handling allowance on sales':
+    'మార్గదర్శకం {ref} — ట్యాంక్ స్టాక్‌లో {rate}, దానితో పాటు అమ్మకాలపై ఆవిరి/హ్యాండ్లింగ్ అనుమతి',
+  'MDG GUIDELINE {ref}': 'MDG మార్గదర్శకం {ref}',
+  'Top up ≈ {off} L from the DU into the underground tank':
+    'DU నుండి భూగర్భ ట్యాంక్‌లోకి ≈ {off} L నింపండి',
+  'Account for ≈ {off} L (show testing / draw off) before the next decant':
+    'తదుపరి డికాంట్ కంటే ముందు ≈ {off} L లెక్క చూపండి (టెస్టింగ్ చూపండి / తీసిన దానికి)',
+  'Total receipt from {d}': '{d} నుండి మొత్తం రిసీట్',
+  'Total test from {d}': '{d} నుండి మొత్తం టెస్ట్',
+  '+ sales before {d}': '+ {d} కి ముందు అమ్మకాలు',
+  "This month's total counts from {d}; sales before that are not in it. Send your own figure in the chat and the full total will show.":
+    'ఈ నెల మొత్తం {d} నుండి లెక్కిస్తుంది; దానికి ముందు అమ్మకాలు అందులో లేవు. మీ సొంత లెక్కను చాట్‌లో పంపండి, అప్పుడు పూర్తి మొత్తం కనిపిస్తుంది.',
+  Kavach: 'కవచ్',
+  "IndianOil's portal shows no open electrical audit point right now, so there was nothing to submit.":
+    'IndianOil పోర్టల్‌లో ఇప్పుడు ఓపెన్ ఎలక్ట్రికల్ ఆడిట్ పాయింట్ ఏదీ కనిపించడం లేదు, కాబట్టి సమర్పించడానికి ఏమీ లేదు.',
+  'The SDMS portal did not accept your login, so the electrical audit compliance could not be done. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'SDMS పోర్టల్ మీ లాగిన్ ను అంగీకరించలేదు, అందువల్ల ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్ చేయలేకపోయాము. పోర్టల్ లో ఏమీ సమర్పించలేదు. మేము దాన్ని చూస్తున్నాము, ఇక్కడే మీకు తెలియజేస్తాము.',
+  'The electrical audit compliance could not be done just now. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్ ఇప్పుడు చేయడం కుదరలేదు. పోర్టల్‌లో ఏదీ సమర్పించలేదు. మేము దాన్ని చూస్తున్నాము, ఇక్కడే మీకు తెలియజేస్తాము.',
+  'The electrical audit compliance stopped part-way: some points were saved, but the submit is not confirmed. We will check the portal and tell you here.':
+    'ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్ మధ్యలో ఆగిపోయింది: కొన్ని పాయింట్లు సేవ్ అయ్యాయి, కానీ సమర్పణ నిర్ధారణ కాలేదు. మేము పోర్టల్‌ను పరిశీలించి ఇక్కడే మీకు చెబుతాము.',
+  'The electrical audit compliance is being worked on right now. Please ask again in a little while.':
+    'ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్ పని ఇప్పుడే జరుగుతోంది. దయచేసి కొంత సేపటి తర్వాత మళ్లీ అడగండి.',
+  'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
+    'ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్ ఈ రోజు ఇప్పటికే చాలాసార్లు నడిచింది. మేము దాన్ని చూస్తున్నాము, ఇక్కడే జవాబు ఇస్తాము.',
+  'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
+    'ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్ సమర్పించాము. IndianOil పోర్టల్‌లో {what} యొక్క {n} పాయింట్(లు) "అవును" (పాటించినవి)గా, తీసుకున్న చర్యగా "పూర్తయింది" తో గుర్తించి, సేవ్ చేసి, సమర్పించాము.',
+  'audit no.': 'ఆడిట్ నం.',
+  'The portal still shows some points as open. We will check and tell you here.':
+    'పోర్టల్‌లో ఇంకా కొన్ని పాయింట్లు ఓపెన్‌గా కనిపిస్తున్నాయి. మేము పరిశీలించి ఇక్కడే మీకు చెబుతాము.',
+  Page: 'పేజీ',
+  'New fuel order': 'కొత్త ఫ్యూయల్ ఆర్డర్',
+  'How much?': 'ఎంత?',
+  'For which day?': 'ఏ రోజుకి?',
+  'Does the pump own a tanker?': 'పెట్రోల్ బంక్‌కి సొంత ట్యాంకర్ ఉందా?',
+  'Which tanker?': 'ఏ ట్యాంకర్?',
+  'An order for this day is already there': 'ఆ రోజుకి ఆర్డర్ ఇప్పటికే ఉంది',
+  'Place order': 'ఆర్డర్ ఇవ్వండి',
+  'Not now': 'ఇప్పుడు కాదు',
+  'Start a new order': 'కొత్త ఆర్డర్ మొదలుపెట్టండి',
+  'Talk to MDG': 'MDG తో మాట్లాడండి',
+  'I want to talk to the MDG team about the fuel order.':
+    'ఫ్యూయల్ ఆర్డర్ గురించి నేను MDG టీమ్‌తో మాట్లాడాలనుకుంటున్నాను.',
+  'Stop it': 'ఆపండి',
+  'Placing the order on the portal…': 'పోర్టల్‌లో ఆర్డర్ ఇస్తున్నాము…',
+  'It takes two or three minutes. The answer comes in this card.':
+    'దీనికి రెండు మూడు నిమిషాలు పడుతుంది. జవాబు ఈ కార్డ్‌లోనే వస్తుంది.',
+  'We will tell you here as soon as a tanker is assigned.':
+    'ట్యాంకర్ కేటాయించగానే మేము ఇక్కడే మీకు చెబుతాము.',
+  'This order was not placed.': 'ఈ ఆర్డర్ ఇవ్వలేదు.',
+  'This order did not go through. The new one is below.':
+    'ఈ ఆర్డర్ వెళ్ళలేదు. కొత్తది క్రింద ఉంది.',
+  'This order was left unfinished.': 'ఈ ఆర్డర్ అసంపూర్తిగా ఆగిపోయింది.',
+  'An order for this fuel is being placed right now. Place a new one after its answer comes.':
+    'ఈ ఫ్యూయల్ కి ఆర్డర్ ఇప్పుడే ఇస్తున్నాము. దాని సమాధానం వచ్చిన తర్వాత కొత్తది ఇవ్వండి.',
+  'Order number {no}': 'ఆర్డర్ నంబర్ {no}',
+  'Your tanker: {ch} KL': 'మీ ట్యాంకర్: {ch} KL',
+  '₹{v} lakh': '₹{v} లక్షలు',
+  'This order was not found.': 'ఈ ఆర్డర్ కనిపించలేదు.',
+  'The portal did not take the order — the account is {en} short.':
+    'పోర్టల్ ఆర్డర్ తీసుకోలేదు — ఖాతాలో {en} తక్కువగా ఉంది.',
+  'Deposit the money, then try again.': 'డబ్బు డిపాజిట్ చేసి, మళ్లీ ప్రయత్నించండి.',
+  'The portal did not take the order — the account is short of money.':
+    'పోర్టల్ ఆర్డర్ ను తీసుకోలేదు — ఖాతాలో డబ్బు తక్కువగా ఉంది.',
+  "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
+    'పోర్టల్ ఆర్డర్ తీసుకోలేదు — డిపో ట్యాంకర్ {kl} KL కంటే పెద్దది.',
+  'Increase the total and try again.': 'మొత్తం పెంచి మళ్ళీ ప్రయత్నించండి.',
+  'The portal did not take the order. Nothing was ordered.':
+    'పోర్టల్ ఆర్డర్ తీసుకోలేదు. ఏదీ ఆర్డర్ కాలేదు.',
+  'Our team is looking into it.': 'మా టీమ్ దీన్ని చూస్తోంది.',
+  'The portal said: "{said}"': 'పోర్టల్ ఇలా చెప్పింది: "{said}"',
+  'We could not tell whether the order went through — our team is checking the portal.':
+    'ఆర్డర్ వెళ్ళిందో లేదో మేము చెప్పలేకపోయాము — మా టీమ్ పోర్టల్ ని పరిశీలిస్తోంది.',
+  'The portal did not open in time, so the order was not placed.':
+    'పోర్టల్ సమయానికి తెరుచుకోలేదు, అందుకే ఆర్డర్ ఇవ్వలేదు.',
+  'Only an owner can place an order.': 'ఆర్డర్ ఇవ్వడం యజమాని మాత్రమే చేయగలరు.',
+  'This order can no longer be changed.': 'ఈ ఆర్డర్ ను ఇక మార్చలేరు.',
+  'That day can no longer be ordered. Pick another day.':
+    'ఆ రోజుకి ఇక ఆర్డర్ ఇవ్వలేరు. వేరే రోజు ఎంచుకోండి.',
+  'The portal does not offer this fuel for this pump.':
+    'ఈ బంక్ కి ఈ ఫ్యూయల్ ను పోర్టల్ ఇవ్వడం లేదు.',
+  'One order cannot carry more than 100 KL.': 'ఒక ఆర్డర్ లో 100 KL కంటే ఎక్కువ ఉండకూడదు.',
+  'That amount cannot be ordered: 1 to 100 KL.': 'ఆ మొత్తానికి ఆర్డర్ ఇవ్వలేము: 1 నుండి 100 KL.',
+  'That answer was not understood.': 'ఆ సమాధానం అర్థం కాలేదు.',
+  'It can no longer be stopped.': 'దీన్ని ఇక ఆపలేరు.',
+  'The order has gone to the portal; it can no longer be stopped.':
+    'ఆర్డర్ పోర్టల్ కి వెళ్ళింది; దీన్ని ఇక ఆపలేరు.',
+  'That button was not understood.': 'ఆ బటన్ అర్థం కాలేదు.',
+  'This order has already moved on.': 'ఈ ఆర్డర్ ఇప్పటికే ముందుకు వెళ్ళింది.',
+  'The order has changed. Please check the card again.':
+    'ఆర్డర్ మారింది. దయచేసి కార్డ్ ను మళ్ళీ చూడండి.',
+  'First tell us: is this one more load?': 'ముందు మాకు చెప్పండి: ఇది ఇంకో లోడ్ ఆ?',
+  'The order is not complete or has changed. Please check the card.':
+    'ఆర్డర్ పూర్తి కాలేదు లేదా మారింది. దయచేసి కార్డ్ ను చూడండి.',
+  'An order for this fuel is being placed now. Place this one after its answer.':
+    'ఈ ఫ్యూయల్ కి ఆర్డర్ ఇప్పుడు ఇస్తున్నాము. దాని సమాధానం వచ్చిన తర్వాత దీన్ని ఇవ్వండి.',
+  'The last order’s answer is still coming. We will tell you here.':
+    'చివరి ఆర్డర్ సమాధానం ఇంకా వస్తోంది. మేము మీకు ఇక్కడే చెబుతాము.',
+  'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
+    'SDMS లాగిన్ పని చేయడం లేదు, అందువల్ల ఆర్డర్ ఇవ్వలేము. "SDMS login" అని రాయండి.',
+  'A new order for this day has appeared. Please check the card again.':
+    'ఆ రోజుకి కొత్త ఆర్డర్ కనిపించింది. దయచేసి కార్డ్ ను మళ్ళీ చూడండి.',
+  'Placing orders through us is off right now. Please talk to our team.':
+    'మా ద్వారా ఆర్డర్లు ఇవ్వడం ప్రస్తుతం ఆపివేసి ఉంది. దయచేసి మా టీమ్ తో మాట్లాడండి.',
+  'This order is too old. Start a new one.': 'ఈ ఆర్డర్ చాలా పాతది. కొత్తది మొదలుపెట్టండి.',
+  'The order could not be placed just now. Please talk to our team.':
+    'ఆర్డర్ ఇప్పుడు ఇవ్వలేకపోయాము. దయచేసి మా టీమ్ తో మాట్లాడండి.',
+  'This order is still open.': 'ఈ ఆర్డర్ ఇంకా తెరిచే ఉంది.',
+  'This order’s chat was not found.': 'ఈ ఆర్డర్ చాట్ కనిపించలేదు.',
+  'New fuel order — choose in the card below and tap "Place order".':
+    'కొత్త ఫ్యూయల్ ఆర్డర్ — క్రింది కార్డ్ లో ఎంచుకుని "Place order" నొక్కండి.',
+  'The same order is ready again — check it once and tap "Place order".':
+    'అదే ఆర్డర్ మళ్ళీ సిద్ధంగా ఉంది — ఒకసారి చూసి "Place order" నొక్కండి.',
+  'The card could not be made just now. Please try again shortly.':
+    'కార్డ్ ను ఇప్పుడు తయారు చేయలేకపోయాము. దయచేసి కాసేపటి తర్వాత మళ్ళీ ప్రయత్నించండి.',
+  'Fuel order — please check:': 'ఫ్యూయల్ ఆర్డర్ — దయచేసి పరిశీలించండి:',
+  'Fuel order — pump {code} — please check:': 'ఫ్యూయల్ ఆర్డర్ — బంక్ {code} — దయచేసి పరిశీలించండి:',
+  'your own tanker': 'మీ సొంత ట్యాంకర్',
+  'a hired tanker (IndianOil assigns one)': 'అద్దె ట్యాంకర్ (IndianOil ఒకటి కేటాయిస్తుంది)',
+  'Split load: yes': 'లోడ్ విభజన: అవును',
+  Total: 'మొత్తం',
+  'Reply "yes" to place it': 'ఆర్డర్ ఇవ్వడానికి "అవును" అని జవాబు ఇవ్వండి',
+  'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
+    'ఈ ఆర్డర్ పైన ఉన్నదానికి అదనంగా ఇంకో లోడ్. దీన్ని ఇవ్వడానికి "అవును, ఇంకొకటి" అని జవాబు ఇవ్వండి',
+  today: 'ఈ రోజు',
+  tomorrow: 'రేపు',
+  'day after tomorrow': 'ఎల్లుండి',
+  'It is placed only after the old order {no} is cancelled':
+    'పాత ఆర్డర్ {no} రద్దు అయిన తర్వాత మాత్రమే ఇది ఇస్తాము',
+  'Another order for that day': 'ఆ రోజుకి ఇంకో ఆర్డర్',
+  'An order for a day nearby': 'దగ్గరి రోజుకి ఒక ఆర్డర్',
+  'Being cancelled': 'రద్దు అవుతోంది',
+  'being placed now': 'ఇప్పుడు ఇస్తున్నాము',
+  'order {no}': 'ఆర్డర్ {no}',
+  'your order': 'మీ ఆర్డర్',
+  "The portal's order list was last read at {at}; it is read again before placing":
+    'పోర్టల్ ఆర్డర్ జాబితా చివరిగా {at} కి చదివాము; ఆర్డర్ ఇచ్చే ముందు మళ్ళీ చదువుతాము',
+  "The portal's order list has not been read yet; it is read before placing":
+    'పోర్టల్ ఆర్డర్ జాబితాను ఇంకా చదవలేదు; ఆర్డర్ ఇచ్చే ముందు చదువుతాము',
+  'Understood from a voice note — please check the figures':
+    'వాయిస్ నోట్ నుండి అర్థం చేసుకున్నాము — దయచేసి లెక్కలు పరిశీలించండి',
+  'Please check the {en} once more': 'దయచేసి {en} ను ఇంకోసారి పరిశీలించండి',
+  date: 'తేదీ',
+  fuel: 'ఫ్యూయల్',
+  quantity: 'పరిమాణం',
+  tanker: 'ట్యాంకర్',
+  'split load': 'లోడ్ విభజన',
+  pump: 'బంక్',
+  order: 'ఆర్డర్',
+  '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
+    '{fuel}: {k} KL ట్యాంకులు మొత్తం పట్టే పరిమాణం ({k2} KL) కంటే ఎక్కువ',
+  '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
+    '{fuel}: ఆ రోజు సుమారు {k} KL కి చోటు ఉంటుంది ({asOf} లోడ్ ప్లాన్ ప్రకారం); ఆర్డర్ {k2} KL',
+  '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
+    '{fuel}: {k} KL గత 2 నెలల్లో అతి పెద్ద ఆర్డర్ ({k2} KL) కంటే చాలా ఎక్కువ',
+  '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
+    'మొత్తం {k} KL మీ మామూలు ట్యాంకర్ ({k2} KL) కంటే తక్కువ — ప్లాంట్ తిరస్కరించవచ్చు',
+  'The depot is closed on {day} — the load may leave on the next open day':
+    '{day} న డిపో మూసి ఉంది — లోడ్ తర్వాతి తెరిచే రోజున బయలుదేరవచ్చు',
+  'The portal has been failing since {at} — placing it may take longer':
+    'పోర్టల్ {at} నుండి పని చేయడం లేదు — ఆర్డర్ ఇవ్వడానికి ఎక్కువ సమయం పట్టవచ్చు',
+  'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
+    '{at} కి IndianOil సరఫరా నిలిపివేసినట్లు చూపింది{said} — ఇంకా అలాగే ఉంటే ఆర్డర్ తిరస్కరించబడుతుంది',
+  'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
+    'చివరి ఆర్డర్ డబ్బు తక్కువగా ఉండటంతో తిరస్కరించారు, ఆ తర్వాత క్రెడిట్ రిపోర్ట్ రాలేదు — ఖాతాలో డబ్బు ఉంటేనే అది వెళ్తుంది',
+  'The portal said: "{text}"': 'పోర్టల్ ఇలా చెప్పింది: "{text}"',
+  'A tanker had been assigned — {no} (seen on the portal just now).':
+    'ట్యాంకర్ కేటాయించబడింది — {no} (ఇప్పుడే పోర్టల్ లో కనిపించింది).',
+  'Tanker assigned — {no}.': 'ట్యాంకర్ కేటాయించబడింది — {no}.',
+  'Tanker number: *{tt}*': 'ట్యాంకర్ నంబర్: *{tt}*',
+  'Tanker assigned: {tt}': 'ట్యాంకర్ కేటాయించబడింది: {tt}',
+  'Tanker was assigned': 'ట్యాంకర్ కేటాయించారు',
+  Delivery: 'డెలివరీ',
+  'It was tanker {oldTt} before.': 'ముందు ఇది ట్యాంకర్ {oldTt} గా ఉండేది.',
+  "This order is already on IndianOil's portal ({no}), so it was not placed again.":
+    'ఈ ఆర్డర్ ఇప్పటికే IndianOil పోర్టల్‌లో ఉంది ({no}), అందుకే మళ్ళీ ఇవ్వలేదు.',
+  "Your fuel order went through on IndianOil's portal — it is on the order list ({no}).":
+    'మీ ఫ్యూయల్ ఆర్డర్ IndianOil పోర్టల్‌లో చేరింది — అది ఆర్డర్ జాబితాలో ఉంది ({no}).',
+  "Your fuel order is placed on IndianOil's portal{n1}.":
+    'మీ ఫ్యూయల్ ఆర్డర్ IndianOil పోర్టల్‌లో ఇవ్వబడింది{n1}.',
+  'You asked to stop it, but it was already placed. To cancel it, write "cancel" — it is cancelled only after your "yes".':
+    'మీరు దాన్ని ఆపమని అడిగారు, కానీ అది అప్పటికే ఇవ్వబడింది. రద్దు చేయడానికి "cancel" అని రాయండి — మీరు "అవును" అన్న తర్వాతే అది రద్దవుతుంది.',
+  "IndianOil's portal did not accept your fuel order. Nothing was ordered.":
+    'IndianOil పోర్టల్ మీ ఫ్యూయల్ ఆర్డర్‌ను అంగీకరించలేదు. ఏదీ ఆర్డర్ కాలేదు.',
+  'Short by: {rupees}': 'తక్కువ ఉన్నది: {rupees}',
+  'available limit {v}': 'అందుబాటులో ఉన్న లిమిట్ {v}',
+  'due {v}{n2}': 'బాకీ {v}{n2}',
+  'overdue {v}': 'గడువు దాటిన బాకీ {v}',
+  'paid in advance {v}': 'ముందుగా చెల్లించినది {v}',
+  'Your last credit report ({asOf}): {list}.': 'మీ చివరి క్రెడిట్ రిపోర్ట్ ({asOf}): {list}.',
+  'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
+    'మీ ఖాతా Cash & Carry లో ఉంది — క్రెడిట్ లేదు; ఆర్డర్ కు ముందే డబ్బు జమ చేయాలి.',
+  "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
+    'మీ క్రెడిట్ లిమిట్ రివ్యూ తేదీ దాటిపోయింది — IndianOil లిమిట్ ను హోల్డ్ లో పెట్టవచ్చు; దయచేసి సేల్స్ ఆఫీసర్ తో మాట్లాడండి.',
+  'Deposit that amount, then ask for the order again — it will be read back to you and placed after your "yes".':
+    'ఆ మొత్తాన్ని డిపాజిట్ చేసి, తర్వాత మళ్లీ ఆర్డర్ అడగండి — అది మీకు చదివి వినిపిస్తాము, మీ "అవును" తర్వాత ఇస్తాము.',
+  "The plant's smallest tanker is bigger than this order — {total} KL in all is too little.{n2} and order again.":
+    'ప్లాంట్‌లోని అతి చిన్న ట్యాంకర్ ఈ ఆర్డర్ కంటే పెద్దది — మొత్తం {total} KL చాలా తక్కువ.{n2} మళ్ళీ ఆర్డర్ ఇవ్వండి.',
+  'Our team is looking into it; if needed, speak to the sales officer.':
+    'మా టీమ్ దీన్ని చూస్తోంది; అవసరమైతే సేల్స్ ఆఫీసర్‌తో మాట్లాడండి.',
+  "Your fuel order was sent to the portal, but the portal's answer could not be read. We are checking the portal's order list and will tell you here.":
+    'మీ ఫ్యూయల్ ఆర్డర్ పోర్టల్‌కు పంపబడింది, కానీ పోర్టల్ ఇచ్చిన సమాధానం చదవడం కుదరలేదు. మేము పోర్టల్ ఆర్డర్ జాబితాను పరిశీలిస్తున్నాము, ఇక్కడే మీకు చెబుతాము.',
+  'Until then, please do not place the same order on the portal yourself.':
+    'అప్పటి వరకు, దయచేసి అదే ఆర్డర్ ను మీరే పోర్టల్ లో ఇవ్వకండి.',
+  'it could not be placed on the portal within 30 minutes of your "yes"':
+    'మీరు "అవును" అన్న తర్వాత 30 నిమిషాల్లో దాన్ని పోర్టల్‌లో ఇవ్వడం కుదరలేదు',
+  'placing orders is switched off just now': 'ఆర్డర్లు ఇవ్వడం ఇప్పుడు ఆపివేయబడి ఉంది',
+  "the portal's form did not match your order, so Submit was not pressed":
+    'పోర్టల్ ఫారం మీ ఆర్డర్‌తో సరిపోలేదు, అందుకే Submit నొక్కలేదు',
+  'the portal does not offer that fuel for your outlet':
+    'మీ బంక్ కోసం పోర్టల్ ఆ ఫ్యూయల్‌ను ఇవ్వడం లేదు',
+  'the portal did not accept the delivery date': 'పోర్టల్ డెలివరీ తేదీని అంగీకరించలేదు',
+  'the portal did not accept the quantity': 'పోర్టల్ పరిమాణాన్ని అంగీకరించలేదు',
+  "the portal's order screen did not look the way it should":
+    'పోర్టల్ ఆర్డర్ స్క్రీన్ ఉండాల్సిన విధంగా కనిపించలేదు',
+  'the portal was too slow': 'పోర్టల్ మరీ నెమ్మదిగా ఉండింది',
+  'the last check before pressing Submit did not allow it':
+    'Submit నొక్కే ముందు చేసిన చివరి పరిశీలన దీన్ని అనుమతించలేదు',
+  "IndianOil refused the pump's SDMS password":
+    'పెట్రోల్ బంక్ SDMS పాస్వర్డ్ ను IndianOil తిరస్కరించింది',
+  "we do not have the pump's SDMS login": 'పెట్రోల్ బంక్ SDMS లాగిన్ మా దగ్గర లేదు',
+  'fuel ordering is paused for this pump on our side':
+    'ఈ పెట్రోల్ బంక్ కోసం ఫ్యూయల్ ఆర్డర్ ఇవ్వడం మా వైపు నుండి ఆపి ఉంచాము',
+  'placing orders through us is not switched on for this pump yet':
+    'మా ద్వారా ఆర్డర్లు ఇవ్వడం ఈ పెట్రోల్ బంక్ కోసం ఇంకా ఆన్ చేయలేదు',
+  'ordering through us is not set up for this pump':
+    'మా ద్వారా ఆర్డర్ ఇవ్వడం ఈ పెట్రోల్ బంక్ కోసం సెట్ చేయలేదు',
+  'we have paused placing orders for now': 'ఆర్డర్లు ఇవ్వడం ప్రస్తుతానికి ఆపి ఉంచాము',
+  'the portal did not open in the 30 minutes after your "yes"':
+    'మీరు "అవును" అన్న తర్వాత 30 నిమిషాల్లో పోర్టల్ తెరుచుకోలేదు',
+  'the portal\'s captcha could not be passed in the 30 minutes after your "yes"':
+    'మీరు "అవును" అన్న తర్వాత 30 నిమిషాల్లో పోర్టల్ captcha దాటడం కుదరలేదు',
+  'the portal had this login on hold for a while': 'పోర్టల్ ఈ లాగిన్ ను కొంతసేపు నిలిపి ఉంచింది',
+  'someone was working on the portal with the same login':
+    'ఎవరో అదే లాగిన్ తో పోర్టల్ లో పని చేస్తున్నారు',
+  'the delivery date passed before it could be placed':
+    'ఆర్డర్ ఇవ్వకముందే డెలివరీ తేదీ దాటిపోయింది',
+  "the portal's order list did not reach that date, so a duplicate could not be ruled out":
+    'పోర్టల్ ఆర్డర్ జాబితా ఆ తేదీ వరకు రాలేదు, అందుకే ఇది డూప్లికేట్ అయ్యే అవకాశం లేదని చెప్పలేకపోయాము',
+  'after your "yes", another order of the same kind appeared on the portal':
+    'మీరు "అవును" అన్న తర్వాత, అదే రకమైన మరో ఆర్డర్ పోర్టల్‌లో కనిపించింది',
+  'the old order was not cancelled, so the new one was not placed':
+    'పాత ఆర్డర్ రద్దు కాలేదు, అందుకే కొత్తది ఇవ్వలేదు',
+  'we could not confirm the old order was cancelled, so the new one was not placed':
+    'పాత ఆర్డర్ రద్దయిందని నిర్ధారించలేకపోయాము, అందుకే కొత్తది ఇవ్వలేదు',
+  'you asked to stop it': 'మీరు దాన్ని ఆపమని అడిగారు',
+  'our team checked the portal: this order was not placed':
+    'మా టీమ్ పోర్టల్‌ను పరిశీలించింది: ఈ ఆర్డర్ ఇవ్వబడలేదు',
+  'your earlier order was sent to the portal and its answer is still being checked; so that the same order is not placed twice, this one was not sent. Our team will check and tell you here':
+    'మీ ముందటి ఆర్డర్ పోర్టల్‌కు పంపబడింది, దాని సమాధానం ఇంకా పరిశీలనలో ఉంది; అదే ఆర్డర్ రెండుసార్లు ఇవ్వకుండా ఉండటానికి, దీన్ని పంపలేదు. మా టీమ్ పరిశీలించి ఇక్కడే మీకు చెబుతుంది',
+  'Put the new password in the SDMS password box in the chat (write "SDMS password"), then ask for the order again. Meanwhile you can place it on the portal yourself.':
+    'చాట్ లోని SDMS పాస్వర్డ్ బాక్స్ లో కొత్త పాస్వర్డ్ ను పెట్టండి ("SDMS password" అని రాయండి), తర్వాత మళ్లీ ఆర్డర్ అడగండి. ఈలోగా మీరే పోర్టల్ లో ఆర్డర్ ఇవ్వవచ్చు.',
+  'You can place it on the portal yourself, or tell us here.':
+    'మీరే దాన్ని పోర్టల్‌లో ఇవ్వవచ్చు, లేదా ఇక్కడ మాకు చెప్పండి.',
+  'If it is urgent, place it on the portal yourself; otherwise ask again in a while.':
+    'అత్యవసరమైతే, మీరే పోర్టల్‌లో ఇవ్వండి; లేకపోతే కొంత సేపటి తర్వాత మళ్ళీ అడగండి.',
+  'If you want one more load, ask again — the order already there will be shown first.':
+    'ఇంకో లోడ్ కావాలంటే, మళ్ళీ అడగండి — ఇప్పటికే ఉన్న ఆర్డర్ ముందుగా చూపిస్తాము.',
+  'Ask again if you still need it.': 'ఇది ఇంకా అవసరమైతే మళ్ళీ అడగండి.',
+  'Your fuel order was NOT placed{n1}. Nothing was ordered.':
+    'మీ ఫ్యూయల్ ఆర్డర్ ఇవ్వబడలేదు{n1}. ఏదీ ఆర్డర్ కాలేదు.',
+  'Already on the portal: {n1}': 'ఇప్పటికే పోర్టల్‌లో ఉంది: {n1}',
+  '{No} is cancelled on the portal.': '{No} పోర్టల్‌లో రద్దయింది.',
+  'The portal did not cancel {no}.': 'పోర్టల్ {no} ను రద్దు చేయలేదు.',
+  "Cancel was pressed for {no}, but the portal's answer could not be read. We will check the order list and tell you.":
+    '{no} కోసం రద్దు నొక్కడం జరిగింది, కానీ పోర్టల్ ఇచ్చిన సమాధానం చదవడం కుదరలేదు. మేము ఆర్డర్ జాబితాను పరిశీలించి మీకు చెబుతాము.',
+  '{No} was not cancelled — the portal could not be reached within 30 minutes.':
+    '{No} రద్దు కాలేదు — 30 నిమిషాల్లో పోర్టల్‌ను చేరుకోలేకపోయాము.',
+  "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    '{No} ఇప్పుడు IndianOil ఆర్డర్ జాబితాలో లేదు, కాబట్టి రద్దు చేయడానికి ఏమీ మిగలలేదు. మేము ఏమీ మార్చలేదు.',
+  '{No} was not cancelled — {en}. Nothing changed.': '{No} రద్దు కాలేదు — {en}. ఏమీ మారలేదు.',
+  '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    '{No} రద్దు కాలేదు — దాన్ని రద్దు చేసే అవకాశాన్ని పోర్టల్ ఇవ్వలేదు, లేదా మేము ఎంచుకోగల కారణం ఇవ్వలేదు. ఏమీ మారలేదు.',
+  'If needed, you can cancel it on the portal yourself.':
+    'అవసరమైతే, మీరే పోర్టల్‌లో దాన్ని రద్దు చేయవచ్చు.',
+  'a tanker is already on it, and it is not certain a cancel would stop the tanker':
+    'దానిపై ఇప్పటికే ట్యాంకర్ ఉంది, రద్దు చేస్తే ట్యాంకర్ ఆగుతుందని ఖచ్చితంగా చెప్పలేము',
+  'Please speak to the depot or the sales officer at once; our team is looking too.':
+    'దయచేసి వెంటనే డిపో లేదా సేల్స్ ఆఫీసర్‌తో మాట్లాడండి; మా టీమ్ కూడా చూస్తోంది.',
+  "the portal's list of cancel reasons had none that we could pick on your behalf":
+    'పోర్టల్ రద్దు కారణాల జాబితాలో మేము మీ తరఫున ఎంచుకోగల కారణం ఏదీ లేదు',
+  "We'll look into it and tell you here. If you need to, you can also cancel it on the portal yourself.":
+    'మేము దీన్ని చూసి ఇక్కడే మీకు చెబుతాము. అవసరమైతే, మీరు కూడా పోర్టల్‌లో దాన్ని రద్దు చేయవచ్చు.',
+  "this order is no longer on the portal's list — it may already be gone":
+    'ఈ ఆర్డర్ ఇప్పుడు పోర్టల్ జాబితాలో లేదు — అది ఇప్పటికే పోయి ఉండవచ్చు',
+  "We'll check the portal and tell you here.": 'మేము పోర్టల్‌ను పరిశీలించి ఇక్కడే మీకు చెబుతాము.',
+  'Write "SDMS password" in the chat and put in the new one. Meanwhile you can cancel it on the portal yourself.':
+    'చాట్ లో "SDMS password" అని రాసి కొత్త పాస్వర్డ్ ను పెట్టండి. ఈలోగా మీరే పోర్టల్ లో దాన్ని రద్దు చేయవచ్చు.',
+  'This order': 'ఈ ఆర్డర్',
+  ' — as checked at {seen}': ' — {seen} నాటికి పరిశీలించినట్లు',
+  '{no} was NOT placed on the portal{n2} ({what})': '{no} పోర్టల్‌లో ఇవ్వబడలేదు{n2} ({what})',
+  '{no} was sent to the portal but its answer could not be read ({what}) — the order list is being checked; please do not place it again meanwhile':
+    '{no} పోర్టల్ కు పంపాము కానీ దాని సమాధానం చదవలేకపోయాము ({what}) — ఆర్డర్ జాబితాను పరిశీలిస్తున్నాము; దయచేసి ఈలోగా దాన్ని మళ్లీ ఇవ్వకండి',
+  '{no} is being placed on the portal now ({what}) — the answer comes here in a few minutes':
+    '{no} ఇప్పుడు పోర్టల్‌లో ఇవ్వబడుతోంది ({what}) — సమాధానం కొన్ని నిమిషాల్లో ఇక్కడికి వస్తుంది',
+  'shipment {ship}': 'షిప్‌మెంట్ {ship}',
+  '{no} is invoiced (invoice {n2}{n3}{n4}) ({what}){checked}':
+    '{no} కి ఇన్వాయిస్ అయింది (ఇన్వాయిస్ {n2}{n3}{n4}) ({what}){checked}',
+  '{no} is closed on the portal{status} — we did not cancel it ({what}){checked}':
+    '{no} పోర్టల్‌లో మూసివేయబడింది{status} — మేము దాన్ని రద్దు చేయలేదు ({what}){checked}',
+  'The portal did not accept this order ({what}){n2}':
+    'పోర్టల్ ఈ ఆర్డర్‌ను అంగీకరించలేదు ({what}){n2}',
+  'If needed, speak to the sales officer.': 'అవసరమైతే, సేల్స్ ఆఫీసర్‌తో మాట్లాడండి.',
+  '{orderLabel} — delivery is today, but no tanker was assigned by the 3 pm check.':
+    '{orderLabel} — డెలివరీ ఈ రోజే, కానీ మధ్యాహ్నం 3 గంటల పరిశీలన నాటికి ట్యాంకర్ కేటాయించలేదు.',
+  'If needed, speak to the depot or the sales officer. We will tell you here as soon as a tanker is assigned.':
+    'అవసరమైతే, డిపో లేదా సేల్స్ ఆఫీసర్‌తో మాట్లాడండి. ట్యాంకర్ కేటాయించగానే ఇక్కడే మీకు చెబుతాము.',
+  'Status on the portal: "{status}"': 'పోర్టల్‌లో స్థితి: "{status}"',
+  'If you no longer need it, write "cancel" — it is cancelled only after your "yes". If you do, speak to the sales officer.':
+    'ఇక మీకు అవసరం లేకపోతే, "cancel" అని రాయండి — మీరు "అవును" అన్న తర్వాతే అది రద్దవుతుంది. ఇంకా అవసరమైతే, సేల్స్ ఆఫీసర్‌తో మాట్లాడండి.',
+  '{orderLabel} was closed on the portal — we did not cancel it.':
+    '{orderLabel} పోర్టల్‌లో మూసివేయబడింది — మేము దాన్ని రద్దు చేయలేదు.',
+  'If you still need the fuel, ask for a new order, or speak to the sales officer.':
+    'మీకు ఇంకా ఫ్యూయల్ కావాలంటే, కొత్త ఆర్డర్ అడగండి, లేదా సేల్స్ ఆఫీసర్‌తో మాట్లాడండి.',
+  'Tanker number now: {tt}{n2}': 'ఇప్పుడు ట్యాంకర్ నంబర్: {tt}{n2}',
+  'Shipment: {ship}': 'షిప్‌మెంట్: {ship}',
+  'More details are in for the tanker on {orderLabel}.':
+    '{orderLabel} లోని ట్యాంకర్ గురించి మరిన్ని వివరాలు వచ్చాయి.',
+  'Note: the portal has two open orders for the same day and fuel — {orderLabel} and order {other}.':
+    'గమనిక: పోర్టల్‌లో ఒకే రోజు, ఒకే ఫ్యూయల్ కోసం రెండు ఓపెన్ ఆర్డర్లు ఉన్నాయి — {orderLabel} మరియు ఆర్డర్ {other}.',
+  'If you want both, nothing to do. If one is a mistake, tell us — we never cancel anything by ourselves.':
+    'మీకు రెండూ కావాలంటే, ఏమీ చేయనవసరం లేదు. ఒకటి పొరపాటు అయితే, మాకు చెప్పండి — మేము ఎప్పుడూ మా అంతట ఏదీ రద్దు చేయము.',
+  "the portal's captcha is not getting through": 'పోర్టల్ captcha దాటడం లేదు',
+  'the portal has put the login on hold for a while': 'పోర్టల్ ఈ లాగిన్ ను కొంతసేపు నిలిపి ఉంచింది',
+  'someone is working on the portal with the same login':
+    'ఎవరో అదే లాగిన్ తో పోర్టల్ లో పని చేస్తున్నారు',
+  'the portal is not opening just now': 'పోర్టల్ ఇప్పుడే తెరుచుకోవడం లేదు',
+  'Your fuel order is not placed yet — {en}.': 'మీ ఫ్యూయల్ ఆర్డర్ ఇంకా ఇవ్వలేదు — {en}.',
+  "The pump's SDMS password is not working, so we cannot look at your open orders on the portal — you will not hear about tankers for now.":
+    'పెట్రోల్ బంక్ SDMS పాస్వర్డ్ పని చేయడం లేదు, అందువల్ల పోర్టల్ లో మీ ఓపెన్ ఆర్డర్లను మేము చూడలేము — ప్రస్తుతానికి ట్యాంకర్ల గురించి మీకు ఎలాంటి సమాచారం రాదు.',
+  'Write "SDMS password" in the chat and put in the new one; the checks start again by themselves.':
+    'చాట్ లో "SDMS password" అని రాసి కొత్త పాస్వర్డ్ ను పెట్టండి; పరిశీలనలు మళ్లీ వాటంతట అవే మొదలవుతాయి.',
+  'Meanwhile you can check the portal yourself, or tell us here.':
+    'ఈ లోపు మీరే పోర్టల్ ను చూడవచ్చు, లేదా ఇక్కడ మాకు చెప్పండి.',
+  'The portal did not open just now{n1}.': 'పోర్టల్ ఇప్పుడే తెరుచుకోలేదు{n1}.',
+  'Checked the portal just now ({istClock}):': 'ఇప్పుడే పోర్టల్ ను పరిశీలించాము ({istClock}):',
+  'There is no open order.': 'తెరిచి ఉన్న ఆర్డర్ ఏదీ లేదు.',
+  'Next check: {nextWords}': 'తదుపరి పరిశీలన: {nextWords}',
+  Opening: 'ఓపెనింగ్',
+  'DSR book — figures of {label}': 'DSR బుక్ — {label} గణాంకాలు',
+  Time: 'సమయం',
+  'Floor clean': 'నేల శుభ్రం',
+  'Soap / tissue': 'సబ్బు / టిష్యూ',
+  'Cleaned by': 'శుభ్రం చేసినవారు',
+  Signature: 'సంతకం',
+  'Toilet inspection sheet — {shortDate}': 'టాయిలెట్ తనిఖీ షీట్ — {shortDate}',
+  Cleaned: 'శుభ్రం చేశారు',
+  Sign: 'సంతకం చేయండి',
+  'Bathroom cleaning sheet — display on the door': 'వాష్‌రూమ్ శుభ్రత షీట్ — తలుపు మీద ఉంచండి',
+  'Outlet phone': 'పెట్రోల్ బంక్ ఫోన్',
+  'Waiting for the DSR of {label}.': '{label} DSR కోసం ఎదురుచూస్తున్నాము.',
+  'The DSR of {label} is being made again.': '{label} DSR ను మళ్లీ తయారు చేస్తున్నాము.',
+  'The DSR of {label} is being checked.': '{label} DSR ను పరిశీలిస్తున్నాము.',
+  'The DSR of {label} has no figures yet.': '{label} DSR లో ఇంకా గణాంకాలు లేవు.',
+  'Variation is outside the limit for {names} on {label}.':
+    '{label} నాడు {names} కి తేడా పరిమితికి మించి ఉంది.',
+  'All products within the limit on {label}.': '{label} లో అన్ని ఉత్పత్తులు పరిమితి లోపలే ఉన్నాయి.',
+  'Register page of {label} received.': '{label} రిజిస్టర్ పేజీ అందింది.',
+  'Waiting for the register page photo of {label}.':
+    '{label} రిజిస్టర్ పేజీ ఫోటో కోసం ఎదురుచూస్తున్నాము.',
+  'DTO trade licence': 'DTO ట్రేడ్ లైసెన్స్',
+  'Weights & measures certificate': 'తూనికలు, కొలతల సర్టిఫికెట్',
+  'PESO licence': 'PESO లైసెన్స్',
+  'Your {en} expiry date is not filled in yet.': 'మీ {en} గడువు తేదీ ఇంకా నింపలేదు.',
+  'Your {en} expiry date could not be read.': 'మీ {en} గడువు తేదీ చదవడం కుదరలేదు.',
+  'Your {en} ran out on {expiresOn}. Renew it.':
+    'మీ {en} గడువు {expiresOn} న ముగిసింది. రెన్యూ చేయండి.',
+  'No mock drill has been filed yet.': 'ఇంకా ఏ మాక్ డ్రిల్ నమోదు చేయలేదు.',
+  'The last mock drill is too old. A new one is due.':
+    'చివరి మాక్ డ్రిల్ మరీ పాతది. కొత్తది చేయాల్సి ఉంది.',
+  'Mock drill filed on {istDateKey}.': 'మాక్ డ్రిల్ {istDateKey} న నమోదు చేశారు.',
+  'The safety declaration of {label} is not filed yet.':
+    '{label} భద్రతా డిక్లరేషన్ ఇంకా ఫైల్ చేయలేదు.',
+  'Safety declaration of {label} filed.': '{label} భద్రతా డిక్లరేషన్ ఫైల్ అయింది.',
+  'The safety declaration of {label} did not go through. MDG is looking at it.':
+    '{label} భద్రతా డిక్లరేషన్ వెళ్ళలేదు. MDG దీన్ని చూస్తోంది.',
+  'MDG is checking this.': 'MDG దీన్ని పరిశీలిస్తోంది.',
+  'Entries other than fuel and payments': 'ఫ్యూయల్, పేమెంట్లు కాకుండా ఇతర ఎంట్రీలు',
+  'Nothing unusual': 'అసాధారణంగా ఏమీ లేదు',
+  'Nothing came up outside fuel, your deposits and your card sales {p}.':
+    'ఫ్యూయల్, మీ డిపాజిట్లు, మీ కార్డ్ అమ్మకాలు తప్ప మరేదీ కనిపించలేదు {p}.',
+  'Nothing outside the usual — only fuel, your deposits and your card sales.':
+    'మామూలు వాటికి బయట ఏమీ లేదు — ఫ్యూయల్, మీ డిపాజిట్లు, మీ కార్డ్ అమ్మకాలు మాత్రమే ఉన్నాయి.',
+  'Entries other than fuel and your deposits': 'ఫ్యూయల్, మీ డిపాజిట్లు కాకుండా ఇతర ఎంట్రీలు',
+  '{n} of {m} · full list in the app': '{m} లో {n} · పూర్తి జాబితా యాప్ లో ఉంది',
+  'Showing the {shown} most recent of {all} — the totals below cover all {all2}':
+    'మొత్తం {all} లో ఇటీవలి {shown} చూపుతున్నాము — కింది మొత్తాలు అన్ని {all2} ను కలిపి ఉన్నాయి',
+  charged: 'చార్జ్ చేసినవి',
+  'paid to you': 'మీకు చెల్లించినవి',
+  'Charged, of these {n}': 'వీటిలో చార్జ్ చేసినవి {n}',
+  'Paid to you, of these {n}': 'వీటిలో మీకు చెల్లించినవి {n}',
+  'This is not your DOD deposit amount': 'ఇది మీ DOD డిపాజిట్ మొత్తం కాదు',
+  'There {n1} on your account {n2}besides fuel, deposits and card sales. Please have a look at the report.':
+    'మీ ఖాతాలో {n2}ఫ్యూయల్, డిపాజిట్లు, కార్డ్ అమ్మకాలు కాకుండా {n1}. దయచేసి రిపోర్ట్ చూడండి.',
+  'This code works for {MINUTES} minutes.': 'ఈ కోడ్ {MINUTES} నిమిషాలు పని చేస్తుంది.',
+  'Do not share this code with anyone.': 'ఈ కోడ్ ను ఎవరికీ చెప్పకండి.',
+  'If you did not ask for a code, ignore this email. Your password stays as it is.':
+    'మీరు కోడ్ అడగకపోతే, ఈ ఈమెయిల్ ను పట్టించుకోకండి. మీ పాస్వర్డ్ అలాగే ఉంటుంది.',
+  'Alright, I did not file a new one. {n1} now: {en}.':
+    'సరే, కొత్తది నమోదు చేయలేదు. ఇప్పుడు {n1}: {en}.',
+  'That complaint is already being filed again. Check the summary above and say yes there.':
+    'ఆ ఫిర్యాదు ఇప్పటికే మళ్లీ నమోదు అవుతోంది. పైన సారాంశాన్ని చూసి అక్కడ అవును అని చెప్పండి.',
+  'That question is closed now. Please look at the box above.':
+    'ఆ ప్రశ్న ఇప్పుడు ముగిసింది. దయచేసి పైన ఉన్న బాక్స్ చూడండి.',
+  'Your yes came too late, so nothing was filed. Tell me again if you still want it.':
+    'మీ అవును చాలా ఆలస్యంగా వచ్చింది, అందుకే ఏదీ నమోదు చేయలేదు. మీకు ఇంకా కావాలంటే మళ్ళీ చెప్పండి.',
+  'There was no answer in 30 minutes, so nothing was filed. Tell me again if you still want it.':
+    '30 నిమిషాల్లో సమాధానం రాలేదు, అందుకే ఏదీ నమోదు చేయలేదు. మీకు ఇంకా కావాలంటే మళ్ళీ చెప్పండి.',
+  'XP petrol': 'XP పెట్రోల్',
+  'Dispenser {label}': 'డిస్పెన్సర్ {label}',
+  'Tank {no}': 'ట్యాంక్ {no}',
+  'Card machine {s}': 'కార్డ్ మెషిన్ {s}',
+  'Dispenser {en}': 'డిస్పెన్సర్ {en}',
+  Dispenser: 'డిస్పెన్సర్',
+  Complaint: 'ఫిర్యాదు',
+  'Goes to': 'ఎవరికి వెళ్తుంది',
+  'Which machine': 'ఏ మెషిన్',
+  'E-mail to the card machine company': 'కార్డ్ మెషిన్ కంపెనీకి ఇ-మెయిల్',
+  'We sent it on {en}': 'మేము దీన్ని {en} న పంపాము',
+  'Sent by you on {en}': 'మీరు {en} న పంపారు',
+  'Nozzles not working': 'నాజిల్స్ పని చేయడం లేదు',
+  'Product dip': 'ప్రొడక్ట్ డిప్',
+  'Sales stopped': 'అమ్మకాలు ఆగిపోయాయి',
+  Fuels: 'ఫ్యూయల్స్',
+  'Dispensers closed': 'డిస్పెన్సర్లు మూసివేశారు',
+  'Nozzles closed': 'నాజిల్స్ మూసివేశారు',
+  'You said': 'మీరు చెప్పింది',
+  'If there is a leak or fire risk right now, stop sales first.':
+    'ఇప్పుడు లీకేజీ లేదా అగ్ని ప్రమాదం ఉంటే, ముందు అమ్మకాలు ఆపండి.',
+  'Is this right? Shall I file it? Write "yes" or tap the button.':
+    'ఇది సరైనదేనా? నేను దీన్ని నమోదు చేయమంటారా? "అవును" అని రాయండి లేదా బటన్ నొక్కండి.',
+  'Complaint ready: {en}': 'ఫిర్యాదు సిద్ధంగా ఉంది: {en}',
+  'Complaint filed again{n1}.': 'ఫిర్యాదు మళ్ళీ నమోదు చేశాము{n1}.',
+  'Complaint filed{n1}.': 'ఫిర్యాదు నమోదు చేశాము{n1}.',
+  'I will tell you as soon as an engineer is on it.':
+    'ఒక ఇంజనీర్ దీని మీద ఉన్నారని తెలియగానే మీకు చెబుతాను.',
+  'Complaint filed{n1}': 'ఫిర్యాదు నమోదు చేశాము{n1}',
+  'This complaint is already filed{n1}{n2}.': 'ఈ ఫిర్యాదు ఇప్పటికే నమోదు అయింది{n1}{n2}.',
+  'Now: {en}. I am following that one.': 'ఇప్పుడు: {en}. నేను ఆ ఫిర్యాదును గమనిస్తున్నాను.',
+  'This complaint is already filed': 'ఈ ఫిర్యాదు ఇప్పటికే నమోదు అయింది',
+  'The complaint could not be filed{n1}': 'ఫిర్యాదు నమోదు చేయడం కుదరలేదు{n1}',
+  'The complaint could not be filed': 'ఫిర్యాదు నమోదు చేయడం కుదరలేదు',
+  'Engineer {name}{n2} is on it.': 'ఇంజనీర్ {name}{n2} దీనిపై పని చేస్తున్నారు.',
+  'An engineer is on it.': 'ఒక ఇంజనీర్ దీనిపై పని చేస్తున్నారు.',
+  'He is expected within {etaHours} hours.': 'ఆయన {etaHours} గంటల లోపు వస్తారని అంచనా.',
+  'An engineer is on it': 'ఒక ఇంజనీర్ దీనిపై పని చేస్తున్నారు',
+  'The engineer says "{en}" is fixed.': '"{en}" సరి చేశామని ఇంజనీర్ చెబుతున్నారు.',
+  'Is it working now? If it is still not working, tap "No, still not working" and I will reopen it.':
+    'ఇప్పుడు పని చేస్తోందా? ఇంకా పని చేయకపోతే "కాదు, ఇంకా పని చేయడం లేదు" నొక్కండి, నేను దీన్ని మళ్ళీ తెరుస్తాను.',
+  'Is it working now?': 'ఇప్పుడు పని చేస్తోందా?',
+  'A reminder: is "{en}" working now?': 'గుర్తు చేస్తున్నాము: "{en}" ఇప్పుడు పని చేస్తోందా?',
+  'If there is no answer IndianOil may close it by itself.':
+    'సమాధానం రాకపోతే IndianOil దీన్ని తానే మూసివేయవచ్చు.',
+  'Complaint{n1} has not moved': 'ఫిర్యాదు{n1} ముందుకు కదల్లేదు',
+  'Complaint closed ({en})': 'ఫిర్యాదు మూసివేశారు ({en})',
+  'Complaint closed': 'ఫిర్యాదు మూసివేశారు',
+  'The complaint has been re-opened.': 'ఫిర్యాదు మళ్ళీ తెరిచాము.',
+  'The engineer will come again.': 'ఇంజనీర్ మళ్ళీ వస్తారు.',
+  'Complaint re-opened': 'ఫిర్యాదు మళ్ళీ తెరిచాము',
+  'The vendor sent the complaint back{n1}': 'వెండర్ ఫిర్యాదును వెనక్కి పంపారు{n1}',
+  'Complaint sent back': 'ఫిర్యాదును వెనక్కి పంపారు',
+  'IndianOil will do this work itself.': 'ఈ పనిని IndianOil తానే చేస్తుంది.',
+  'I will keep you posted.': 'మీకు తెలియజేస్తూ ఉంటాను.',
+  "IndianOil's system closed this complaint.": 'IndianOil సిస్టమ్ ఈ ఫిర్యాదును మూసివేసింది.',
+  'Tell me if the problem is still there.': 'సమస్య ఇంకా ఉంటే నాకు చెప్పండి.',
+  'Complaint closed by the system': 'సిస్టమ్ ఫిర్యాదును మూసివేసింది',
+  'Done, we are taking it up now.': 'సరే, ఇప్పుడు దీన్ని చేపడుతున్నాము.',
+  'We already know about this one.': 'ఇది మాకు ఇప్పటికే తెలుసు.',
+  'That did not go through just now. Please try again in a little while.':
+    'అది ఇప్పుడు పూర్తి కాలేదు. దయచేసి కాసేపటి తర్వాత మళ్ళీ ప్రయత్నించండి.',
+  'I have e-mailed the card machine company a reminder. You are in copy.':
+    'నేను కార్డ్ మెషిన్ కంపెనీకి గుర్తు చేస్తూ ఇ-మెయిల్ పంపాను. మీరు కాపీలో ఉన్నారు.',
+  "I do not have the card machine company's address right now.":
+    'కార్డ్ మెషిన్ కంపెనీ చిరునామా ఇప్పుడు నా దగ్గర లేదు.',
+  'I cannot send this e-mail right now. You can send it yourself.':
+    'ఈ ఈమెయిల్ ను ఇప్పుడు నేను పంపలేను. మీరే పంపవచ్చు.',
+  'Noted that you reminded the card machine company. I will keep following it.':
+    'మీరు కార్డ్ మెషిన్ కంపెనీకి గుర్తు చేసినట్లు నమోదు చేశాను. నేను దీన్ని గమనిస్తూనే ఉంటాను.',
+  'Card machine': 'కార్డ్ మెషిన్',
+  Automation: 'ఆటోమేషన్',
+  'Other facility': 'ఇతర సౌకర్యం',
+  'Card (swipe) machine, paper roll, card money':
+    'కార్డ్ (స్వైప్) మెషిన్, పేపర్ రోల్, కార్డ్ డబ్బు',
+  'Automation, BOS computer, tank probe (ATG), UPS, router':
+    'ఆటోమేషన్, BOS కంప్యూటర్, ట్యాంక్ ప్రోబ్ (ATG), UPS, రూటర్',
+  'Dispenser meter, nozzle, motor, display, hose':
+    'డిస్పెన్సర్ మీటర్, నాజిల్, మోటార్, డిస్ప్లే, హోస్',
+  'Tank, pipeline, high mast, hoarding, lights': 'ట్యాంక్, పైప్‌లైన్, హై మాస్ట్, హోర్డింగ్, లైట్లు',
+  'Card machine vendor': 'కార్డ్ మెషిన్ వెండర్',
+  'Automation vendor': 'ఆటోమేషన్ వెండర్',
+  'Dispenser company engineer': 'డిస్పెన్సర్ కంపెనీ ఇంజనీర్',
+  'Card machine fault': 'కార్డ్ మెషిన్ లోపం',
+  'Paper roll': 'పేపర్ రోల్',
+  'Money, changes or help': 'డబ్బు, మార్పులు లేదా సహాయం',
+  'Fleet card (XTRAPOWER)': 'ఫ్లీట్ కార్డ్ (XTRAPOWER)',
+  'Card machine not working': 'కార్డ్ మెషిన్ పని చేయడం లేదు',
+  'Card machine charger problem': 'కార్డ్ మెషిన్ ఛార్జర్ సమస్య',
+  'Card machine screen problem': 'కార్డ్ మెషిన్ స్క్రీన్ సమస్య',
+  'Card machine buttons not working': 'కార్డ్ మెషిన్ బటన్లు పని చేయడం లేదు',
+  'Card machine broken': 'కార్డ్ మెషిన్ పాడైంది',
+  'Card machine not getting network': 'కార్డ్ మెషిన్‌కు నెట్‌వర్క్ రావడం లేదు',
+  'Cards not being accepted': 'కార్డులు అంగీకరించడం లేదు',
+  'Card machine slip not printing': 'కార్డ్ మెషిన్ స్లిప్ ప్రింట్ కావడం లేదు',
+  'Card machine software problem': 'కార్డ్ మెషిన్ సాఫ్ట్‌వేర్ సమస్య',
+  'Card machine locked': 'కార్డ్ మెషిన్ లాక్ అయింది',
+  'Paper roll stuck or print faint': 'పేపర్ రోల్ ఇరుక్కుపోయింది లేదా ప్రింట్ మసకగా ఉంది',
+  'Card machine charger or accessories lost': 'కార్డ్ మెషిన్ ఛార్జర్ లేదా ఉపకరణాలు పోయాయి',
+  'Card machine broken or stolen': 'కార్డ్ మెషిన్ పగిలింది లేదా దొంగిలించబడింది',
+  'Paper rolls needed': 'పేపర్ రోల్స్ కావాలి',
+  'Card settlement problem': 'కార్డ్ సెటిల్‌మెంట్ సమస్య',
+  'Card money received does not match': 'అందిన కార్డ్ డబ్బు సరిపోలడం లేదు',
+  'A card sale is missing from the settlement': 'సెటిల్‌మెంట్‌లో ఒక కార్డ్ అమ్మకం లేదు',
+  'Card money not received by the next day': 'కార్డ్ డబ్బు మరుసటి రోజుకు అందలేదు',
+  'Change the bank account for card settlement': 'కార్డ్ సెటిల్‌మెంట్ కోసం బ్యాంక్ ఖాతాను మార్చండి',
+  'Change the registered mobile number': 'రిజిస్టర్ చేసిన మొబైల్ నంబర్ మార్చండి',
+  'Change the registered email': 'రిజిస్టర్ చేసిన ఈమెయిల్ మార్చండి',
+  'Change of ownership': 'యజమాని మార్పు',
+  'Training on the card machine': 'కార్డ్ మెషిన్ పై శిక్షణ',
+  'Help with the card machine': 'కార్డ్ మెషిన్ విషయంలో సహాయం',
+  'XTRAPOWER card activation problem': 'XTRAPOWER కార్డ్ యాక్టివేషన్ సమస్య',
+  'XTRAPOWER batch settlement problem': 'XTRAPOWER బ్యాచ్ సెటిల్‌మెంట్ సమస్య',
+  'XTRAPOWER transaction problem': 'XTRAPOWER ట్రాన్సాక్షన్ సమస్య',
+  'Other XTRAPOWER problem': 'ఇతర XTRAPOWER సమస్య',
+  'Dispenser stuck in auto mode': 'డిస్పెన్సర్ ఆటో మోడ్‌లో ఇరుక్కుపోయింది',
+  'FCC (automation main unit) not working': 'FCC (ఆటోమేషన్ ప్రధాన యూనిట్) పని చేయడం లేదు',
+  'UPS battery backup problem': 'UPS బ్యాటరీ బ్యాకప్ సమస్య',
+  'Both UPS down': 'రెండు UPS లు పని చేయడం లేదు',
+  'UPS keeps restarting': 'UPS మళ్ళీ మళ్ళీ రీస్టార్ట్ అవుతోంది',
+  'Price not updating on any dispenser': 'ఏ డిస్పెన్సర్ లోనూ ధర అప్డేట్ కావడం లేదు',
+  'Price on all dispensers differs from automation':
+    'అన్ని డిస్పెన్సర్లలో ధర ఆటోమేషన్ తో సరిపోవడం లేదు',
+  'Dispenser not giving fuel in auto mode': 'ఆటో మోడ్‌లో డిస్పెన్సర్ ఫ్యూయల్ ఇవ్వడం లేదు',
+  'Totaliser reading differs from automation': 'టోటలైజర్ రీడింగ్ ఆటోమేషన్ తో సరిపోలడం లేదు',
+  'Price not updating on a dispenser': 'ఒక డిస్పెన్సర్ లో ధర అప్డేట్ కావడం లేదు',
+  'Dispenser price differs from automation': 'డిస్పెన్సర్ ధర ఆటోమేషన్ తో సరిపోవడం లేదు',
+  'Probe not working on any tank': 'ఏ ట్యాంక్ లోనూ ప్రోబ్ పని చేయడం లేదు',
+  'Wrong readings on all tanks': 'అన్ని ట్యాంక్ లలో రీడింగ్ లు తప్పుగా ఉన్నాయి',
+  'Wrong tank reading': 'ట్యాంక్ రీడింగ్ తప్పుగా ఉంది',
+  'Tank probe not working': 'ట్యాంక్ ప్రోబ్ పని చేయడం లేదు',
+  'ATG works but readings do not reach the BOS computer':
+    'ATG పని చేస్తోంది కానీ రీడింగ్లు BOS కంప్యూటర్ కి చేరడం లేదు',
+  'ATG console screen is blank': 'ATG కన్సోల్ స్క్రీన్ ఖాళీగా ఉంది',
+  'ATG console not working': 'ATG కన్సోల్ పని చేయడం లేదు',
+  'Automation software not opening': 'ఆటోమేషన్ సాఫ్ట్‌వేర్ తెరుచుకోవడం లేదు',
+  'BOS computer not working': 'BOS కంప్యూటర్ పని చేయడం లేదు',
+  'FCC communication failure alarm in BOS': 'BOS లో FCC కమ్యూనికేషన్ ఫెయిల్యూర్ అలారం',
+  'FCC keeps rebooting': 'FCC మళ్ళీ మళ్ళీ రీబూట్ అవుతోంది',
+  'Monitor not working': 'మానిటర్ పని చేయడం లేదు',
+  'Cannot mark testing in automation': 'ఆటోమేషన్ లో టెస్టింగ్ ను మార్క్ చేయలేకపోతున్నాము',
+  'Internet dongle not working': 'ఇంటర్నెట్ డాంగిల్ పని చేయడం లేదు',
+  'Router not working': 'రౌటర్ పని చేయడం లేదు',
+  'Totaliser readings on all dispensers differ from automation':
+    'అన్ని డిస్పెన్సర్ల టోటలైజర్ రీడింగ్ లు ఆటోమేషన్ తో సరిపోలడం లేదు',
+  'Dispenser RFID tag reader with display not connecting':
+    'డిస్ప్లే ఉన్న డిస్పెన్సర్ RFID ట్యాగ్ రీడర్ కనెక్ట్ కావడం లేదు',
+  'Tanker delivery recorded wrongly': 'ట్యాంకర్ డెలివరీ తప్పుగా నమోదైంది',
+  'Invoice not available for the TT receipt entry': 'TT రసీదు ఎంట్రీకి ఇన్వాయిస్ అందుబాటులో లేదు',
+  'Hand-held tag reader not working': 'హ్యాండ్‌హెల్డ్ ట్యాగ్ రీడర్ పని చేయడం లేదు',
+  'Nozzle tag reader not working': 'నాజిల్ ట్యాగ్ రీడర్ పని చేయడం లేదు',
+  'Wrong date or time in BOS/FCC': 'BOS/FCC లో తేదీ లేదా సమయం తప్పుగా ఉంది',
+  'Wrong master data in automation': 'ఆటోమేషన్ లో మాస్టర్ డేటా తప్పుగా ఉంది',
+  'Dispenser totaliser mismatch': 'డిస్పెన్సర్ టోటలైజర్ సరిపోలడం లేదు',
+  'New tank not connected to automation': 'కొత్త ట్యాంక్ ఆటోమేషన్ కి కనెక్ట్ కాలేదు',
+  'Payment or loyalty not working from automation data':
+    'ఆటోమేషన్ డేటా నుండి పేమెంట్ లేదా లాయల్టీ పని చేయడం లేదు',
+  'Keyboard not working': 'కీబోర్డ్ పని చేయడం లేదు',
+  'Mouse not working': 'మౌస్ పని చేయడం లేదు',
+  "Data not reaching IndianOil's server": 'డేటా IndianOil సర్వర్ కి చేరడం లేదు',
+  'Thermal printer print not visible': 'థర్మల్ ప్రింటర్ ప్రింట్ కనిపించడం లేదు',
+  'Printer display not working': 'ప్రింటర్ డిస్ప్లే పని చేయడం లేదు',
+  'Printer keypad not working': 'ప్రింటర్ కీప్యాడ్ పని చేయడం లేదు',
+  'Printer paper jammed': 'ప్రింటర్ లో పేపర్ ఇరుక్కుపోయింది',
+  'Printer keeps restarting': 'ప్రింటర్ మళ్ళీ మళ్ళీ రీస్టార్ట్ అవుతోంది',
+  'Thermal printer not working': 'థర్మల్ ప్రింటర్ పని చేయడం లేదు',
+  'One UPS down': 'ఒక UPS పని చేయడం లేదు',
+  'All dispensers stuck in auto mode': 'అన్ని డిస్పెన్సర్లు ఆటో మోడ్‌లో ఇరుక్కుపోయాయి',
+  Meter: 'మీటర్',
+  'Pump and motor': 'పంపు, మోటార్',
+  'Reading and display': 'రీడింగ్, డిస్ప్లే',
+  'Nozzle, hose, printer': 'నాజిల్, హోస్, ప్రింటర్',
+  Vigilance: 'విజిలెన్స్',
+  'Excess delivery': 'ఎక్కువ డెలివరీ',
+  'Short delivery': 'డెలివరీ తక్కువగా వస్తోంది',
+  'Slow delivery': 'డెలివరీ నెమ్మదిగా ఉంది',
+  'Meter variation': 'మీటర్ తేడా',
+  'Leak from the meter dome seal': 'మీటర్ డోమ్ సీల్ నుండి లీక్ అవుతోంది',
+  'Leak at the meter inlet': 'మీటర్ ఇన్లెట్ దగ్గర లీక్ అవుతోంది',
+  'Re-calibration needed': 'మళ్ళీ క్యాలిబ్రేషన్ చేయాలి',
+  'Meter O-ring swollen': 'మీటర్ O-రింగ్ ఉబ్బిపోయింది',
+  'Other meter problem': 'ఇతర మీటర్ సమస్య',
+  'Pump not drawing fuel': 'పంపు ఫ్యూయల్ లాగడం లేదు',
+  'Inlet filter clogged': 'ఇన్లెట్ ఫిల్టర్ మూసుకుపోయింది',
+  'Pump rotor jammed': 'పంపు రోటర్ జామ్ అయింది',
+  'Pump bush worn out': 'పంపు బుష్ అరిగిపోయింది',
+  'Carbon blades worn out': 'కార్బన్ బ్లేడ్లు అరిగిపోయాయి',
+  'Strange noise from the pump': 'పంపు నుండి వింత శబ్దం వస్తోంది',
+  'Leak from the filter cover': 'ఫిల్టర్ కవర్ నుండి లీక్ అవుతోంది',
+  'Micro switch problem': 'మైక్రో స్విచ్ సమస్య',
+  'Toggle switch problem': 'టోగుల్ స్విచ్ సమస్య',
+  '2T dosing pump problem': '2T డోసింగ్ పంపు సమస్య',
+  'Fuel overflowing through the vent': 'వెంట్ ద్వారా ఫ్యూయల్ పొంగిపోతోంది',
+  'Water entered the motor': 'మోటార్ లోకి నీళ్లు వెళ్లాయి',
+  'Motor burnt': 'మోటార్ కాలిపోయింది',
+  'Motor overheating': 'మోటార్ ఎక్కువగా వేడెక్కుతోంది',
+  'Relay failure': 'రిలే ఫెయిల్ అయింది',
+  'MCB problem or tripping': 'MCB సమస్య లేదా ట్రిప్ అవుతోంది',
+  'Other pump unit problem': 'పంప్ యూనిట్‌లో ఇతర సమస్య',
+  'Decimal point jumping on the display': 'డిస్‌ప్లేలో దశాంశ చుక్క (డెసిమల్ పాయింట్) గెంతుతోంది',
+  'Register display not working': 'రిజిస్టర్ డిస్‌ప్లే పని చేయడం లేదు',
+  'Register card failure': 'రిజిస్టర్ కార్డ్ ఫెయిల్ అయింది',
+  'Totaliser not working': 'టోటలైజర్ పని చేయడం లేదు',
+  'Short circuit': 'షార్ట్ సర్క్యూట్',
+  'Motherboard failure': 'మదర్‌బోర్డ్ ఫెయిల్ అయింది',
+  'Other register problem': 'రిజిస్టర్‌లో ఇతర సమస్య',
+  'Nozzle trigger hard to press': 'నాజిల్ ట్రిగ్గర్ నొక్కడం కష్టంగా ఉంది',
+  'Auto nozzle problem': 'ఆటో నాజిల్ సమస్య',
+  'Nozzle or spout leaking': 'నాజిల్ లేదా స్పౌట్ లీక్ అవుతోంది',
+  'Spout damaged': 'స్పౌట్ పాడైంది',
+  'Auto cut-off not working': 'ఆటో కట్-ఆఫ్ పని చేయడం లేదు',
+  'Breakaway coupling problem': 'బ్రేక్‌అవే కప్లింగ్ సమస్య',
+  'Hose pipe damaged': 'హోస్ పైపు పాడైంది',
+  'Other nozzle or hose problem': 'నాజిల్ లేదా హోస్‌లో ఇతర సమస్య',
+  'Dispenser printer not working': 'డిస్పెన్సర్ ప్రింటర్ పని చేయడం లేదు',
+  'Print button not working': 'ప్రింట్ బటన్ పని చేయడం లేదు',
+  'Dispenser printer paper jammed': 'డిస్పెన్సర్ ప్రింటర్‌లో పేపర్ ఇరుక్కుపోయింది',
+  'Print not visible on paper': 'పేపర్ మీద ప్రింట్ కనిపించడం లేదు',
+  'Printout incomplete or wrong': 'ప్రింట్‌అవుట్ అసంపూర్తిగా లేదా తప్పుగా ఉంది',
+  'Pump inspection by vigilance or QRC': 'విజిలెన్స్ లేదా QRC ద్వారా పెట్రోల్ బంక్ తనిఖీ',
+  'Civil or electrical work for automation': 'ఆటోమేషన్ కోసం సివిల్ లేదా ఎలక్ట్రికల్ పని',
+  'Dispenser electrical or pipeline': 'డిస్పెన్సర్ ఎలక్ట్రికల్ లేదా పైప్‌లైన్',
+  'High mast': 'హై మాస్ట్',
+  Hoarding: 'హోర్డింగ్',
+  'Monolith or unipole': 'మోనోలిత్ లేదా యూనిపోల్',
+  Pipeline: 'పైప్‌లైన్',
+  'Storage tank': 'స్టోరేజ్ ట్యాంక్',
+  'CNG maintenance work': 'CNG నిర్వహణ పని',
+  'Dispenser electrical fault': 'డిస్పెన్సర్ ఎలక్ట్రికల్ లోపం',
+  'Dispenser pipeline fault': 'డిస్పెన్సర్ పైప్‌లైన్ లోపం',
+  'Other dispenser problem': 'డిస్పెన్సర్‌లో ఇతర సమస్య',
+  'Electrical audit compliance': 'ఎలక్ట్రికల్ ఆడిట్ కంప్లయన్స్',
+  'High mast panel damaged': 'హై మాస్ట్ ప్యానెల్ పాడైంది',
+  'Other high mast problem': 'హై మాస్ట్‌లో ఇతర సమస్య',
+  'Hoarding structure damaged': 'హోర్డింగ్ నిర్మాణం పాడైంది',
+  'Hoarding lights faulty': 'హోర్డింగ్ లైట్లు సరిగా లేవు',
+  'Other hoarding problem': 'హోర్డింగ్‌లో ఇతర సమస్య',
+  'Monolith lights not working': 'మోనోలిత్ లైట్లు వెలగడం లేదు',
+  'Monolith vinyl faded': 'మోనోలిత్ వినైల్ వెలిసిపోయింది',
+  'Monolith panels damaged': 'మోనోలిత్ ప్యానెల్స్ పాడయ్యాయి',
+  'Monolith granite pedestal damaged': 'మోనోలిత్ గ్రానైట్ పీఠం పాడైంది',
+  'Other monolith problem': 'మోనోలిత్‌లో ఇతర సమస్య',
+  'Product pipeline leaking': 'ప్రొడక్ట్ పైప్‌లైన్ లీక్ అవుతోంది',
+  'Pipeline not drawing fuel': 'పైప్‌లైన్ ఫ్యూయల్ లాగడం లేదు',
+  'Check valve faulty': 'చెక్ వాల్వ్ సరిగా లేదు',
+  'Other pipeline problem': 'పైప్‌లైన్‌లో ఇతర సమస్య',
+  'Water entering the tank': 'ట్యాంక్‌లోకి నీరు వస్తోంది',
+  'Camlock coupling missing': 'క్యామ్‌లాక్ కప్లింగ్ లేదు',
+  'Camlock coupling leaking': 'క్యామ్‌లాక్ కప్లింగ్ లీక్ అవుతోంది',
+  'Earthing or bonding faulty': 'ఎర్తింగ్ లేదా బాండింగ్ సరిగా లేదు',
+  'Vent pipe choked': 'వెంట్ పైపు మూసుకుపోయింది',
+  'Manhole chambers damaged': 'మ్యాన్‌హోల్ ఛాంబర్లు పాడయ్యాయి',
+  'Other tank problem': 'ట్యాంక్‌లో ఇతర సమస్య',
+  'Another fuel': 'మరో ఫ్యూయల్',
+  'Complaint filed': 'ఫిర్యాదు నమోదు చేశాము',
+  'Engineer assigned': 'ఇంజనీర్‌ను నియమించాము',
+  'Engineer says fixed': 'సరి చేశామని ఇంజనీర్ చెబుతున్నారు',
+  'I am asking a few things': 'నేను కొన్ని విషయాలు అడుగుతున్నాను',
+  'Waiting for your yes': 'మీ అవును కోసం ఎదురు చూస్తున్నాము',
+  'Filing the complaint': 'ఫిర్యాదు నమోదు చేస్తున్నాము',
+  'Filed, waiting for an engineer': 'నమోదు అయింది, ఇంజనీర్ కోసం ఎదురు చూస్తున్నాము',
+  'IndianOil approved it, waiting for an engineer':
+    'IndianOil ఆమోదించింది, ఇంజనీర్ కోసం ఎదురు చూస్తున్నాము',
+  'Engineer says it is fixed': 'సరి అయిందని ఇంజనీర్ చెబుతున్నారు',
+  'Sending your answer': 'మీ సమాధానం పంపుతున్నాము',
+  'Re-opened, the engineer will come again': 'మళ్లీ తెరిచాము, ఇంజనీర్ మళ్లీ వస్తారు',
+  'Sent back by the vendor, our team is looking': 'వెండర్ వెనక్కి పంపారు, మా టీమ్ చూస్తోంది',
+  'IndianOil will do this itself': 'దీన్ని IndianOil తానే చేస్తుంది',
+  'Closed by the system': 'సిస్టమ్ మూసివేసింది',
+  'You left it': 'మీరు దీన్ని వదిలేశారు',
+  'Your yes ran out, not filed': 'మీ అవును గడువు ముగిసింది, నమోదు కాలేదు',
+  'Could not be filed, our team is looking': 'నమోదు చేయడం కుదరలేదు, మా టీమ్ చూస్తోంది',
+  'Checking whether it was filed': 'నమోదు అయిందో లేదో పరిశీలిస్తున్నాము',
+  'Already filed': 'ఇప్పటికే నమోదు అయింది',
+  'Checking where it stands': 'ఇప్పుడు ఏ స్థితిలో ఉందో పరిశీలిస్తున్నాము',
+  'Dispensers and automation': 'డిస్పెన్సర్లు, ఆటోమేషన్',
+  'Tanks, probes and ATG': 'ట్యాంకులు, ప్రోబ్‌లు, ATG',
+  'Computer, UPS, internet, printer': 'కంప్యూటర్, UPS, ఇంటర్నెట్, ప్రింటర్',
+  'Wrong data or readings': 'తప్పు డేటా లేదా రీడింగ్‌లు',
+  'Test run: the form was filled and checked, all correct, but not sent to IndianOil yet':
+    'టెస్ట్ రన్: ఫారం నింపి పరిశీలించాము, అన్నీ సరిగ్గా ఉన్నాయి, కానీ ఇంకా IndianOil కి పంపలేదు',
+  'What is the problem with?': 'సమస్య దేనితో ఉంది?',
+  'Which card machine?': 'ఏ కార్డ్ మెషిన్?',
+  'Which dispenser?': 'ఏ డిస్పెన్సర్?',
+  'Which tank?': 'ఏ ట్యాంక్?',
+  'What is the product dip in the tank? Measure with the dip rod and tell me (in mm).':
+    'ట్యాంక్‌లో ప్రొడక్ట్ డిప్ ఎంత? డిప్ రాడ్‌తో కొలిచి నాకు చెప్పండి (mm లో).',
+  'And the water dip? (in mm, 0 if there is no water)': 'మరి నీటి డిప్? (mm లో, నీరు లేకపోతే 0)',
+  'How many nozzles does that dispenser have in all? (write the number)':
+    'ఆ డిస్పెన్సర్‌కి మొత్తం ఎన్ని నాజిల్స్ ఉన్నాయి? (సంఖ్య రాయండి)',
+  'How many nozzles are not working?': 'ఎన్ని నాజిల్స్ పని చేయడం లేదు?',
+  'Has this stopped sales?': 'దీని వల్ల అమ్మకాలు ఆగిపోయాయా?',
+  'Which fuel is not being sold? (pick one or more)':
+    'ఏ ఫ్యూయల్ అమ్మడం లేదు? (ఒకటి లేదా ఎక్కువ ఎంచుకోండి)',
+  'How many dispensers are closed?': 'ఎన్ని డిస్పెన్సర్లు మూసి ఉన్నాయి?',
+  'Send it for me': 'నా కోసం పంపండి',
+  'Your e-mail is copied in': 'మీకు కూడా ఈ-మెయిల్ కాపీ వెళ్తుంది',
+  "I'll send it myself": 'నేనే పంపుకుంటాను',
+  'I write the mail, you just send it': 'మెయిల్ నేను రాస్తాను, మీరు పంపండి',
+  'Our e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'మా ఈ-మెయిల్ ఇప్పటికే వెళ్లి ఉండవచ్చు: మెయిల్ సర్వర్ స్పందించలేదు. మీరు కాపీలో ఉన్నారు, కాబట్టి ముందు మీ ఇన్‌బాక్స్ చూడండి. అక్కడ లేకపోతే, మీరే పంపండి; అది నేను మీకు రాసి ఇస్తాను.',
+  'We could not send the e-mail just now. You can send it yourself; I will write it for you.':
+    'ఇప్పుడు ఈ-మెయిల్ పంపలేకపోయాము. మీరే పంపవచ్చు; అది నేను మీకు రాసి ఇస్తాను.',
+  'IndianOil asks that the card machine company gets an e-mail about this first. How should it be sent?':
+    'దీని గురించి ముందు కార్డ్ మెషిన్ కంపెనీకి ఈ-మెయిల్ పంపాలని IndianOil కోరుతోంది. దాన్ని ఎలా పంపాలి?',
+  'The full e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'పూర్తి ఈ-మెయిల్ కింద ఉంది. మీరు పంపిన తర్వాత నాకు చెప్పండి: పంపారా?',
+  'Yes, sent today': 'అవును, ఈ రోజు పంపాను',
+  'Yes, on another day': 'అవును, వేరే రోజు పంపాను',
+  'Which day did you send it?': 'ఏ రోజు పంపారు?',
+  Yesterday: 'నిన్న',
+  'How many nozzles are closed in all?': 'మొత్తం ఎన్ని నాజిల్స్ మూసి ఉన్నాయి?',
+  'What should change?': 'ఏం మారాలి?',
+  'Add something': 'ఏదైనా జోడించండి',
+  'What should I add? Write it here.': 'నేను ఏం జోడించాలి? ఇక్కడ రాయండి.',
+  'What is still wrong?': 'ఇంకా ఏం తప్పుగా ఉంది?',
+  'Same problem again': 'అదే సమస్య మళ్లీ వచ్చింది',
+  'Better, but not fully fixed': 'మెరుగైంది, కానీ పూర్తిగా సరి కాలేదు',
+  'No engineer came': 'ఇంజనీర్ ఎవరూ రాలేదు',
+  'File a new one anyway': 'అయినా కొత్తది పెట్టండి',
+  'Leave it': 'వదిలేయండి',
+  'Yes, reopen it': 'అవును, మళ్లీ తెరవండి',
+  'I will file the same complaint again, with the same details':
+    'అదే వివరాలతో అదే ఫిర్యాదును మళ్లీ పెడతాను',
+  'No, leave it': 'కాదు, వదిలేయండి',
+  'Remind the card-machine company': 'కార్డ్ మెషిన్ కంపెనీకి గుర్తు చేయండి',
+  'Tell us': 'మాకు చెప్పండి',
+  "I'll wait": 'నేను ఆగుతాను',
+  'Our reminder e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'మా రిమైండర్ ఈ-మెయిల్ ఇప్పటికే వెళ్లి ఉండవచ్చు: మెయిల్ సర్వర్ స్పందించలేదు. మీరు కాపీలో ఉన్నారు, కాబట్టి ముందు మీ ఇన్‌బాక్స్ చూడండి. అక్కడ లేకపోతే, మీరే పంపండి; అది నేను మీకు రాసి ఇస్తాను.',
+  'We could not send the reminder e-mail just now. You can send it yourself; I will write it for you.':
+    'ఇప్పుడు రిమైండర్ ఈ-మెయిల్ పంపలేకపోయాము. మీరే పంపవచ్చు; అది నేను మీకు రాసి ఇస్తాను.',
+  'How should the reminder e-mail to the card machine company be sent?':
+    'కార్డ్ మెషిన్ కంపెనీకి రిమైండర్ ఈ-మెయిల్ ఎలా పంపాలి?',
+  'The reminder e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'రిమైండర్ ఈ-మెయిల్ కింద ఉంది. మీరు పంపిన తర్వాత నాకు చెప్పండి: పంపారా?',
+  'Yes, I sent it': 'అవును, నేను పంపాను',
+  'Checking your machines…': 'మీ మెషిన్లను పరిశీలిస్తున్నాము…',
+  'What is wrong?': 'ఏం తప్పుగా ఉంది?',
+  'Something else': 'మరేదైనా',
+  'The engineer says {n1} ({en}){n3} is fixed, and you have not confirmed it yet. Is it still not working?':
+    '{n1} ({en}){n3} సరి అయిందని ఇంజనీర్ చెబుతున్నారు, మీరు ఇంకా నిర్ధారించలేదు. ఇంకా పని చేయడం లేదా?',
+  'Complaint{num} ({en}) has not moved for {days} days. IndianOil still shows it as: {en2}.':
+    'ఫిర్యాదు{num} ({en}) {days} రోజులుగా ముందుకు కదల్లేదు. IndianOil ఇంకా దీన్ని ఇలా చూపిస్తోంది: {en2}.',
+  string: 'స్ట్రింగ్',
+  'Attach a photo of a cancelled cheque': 'రద్దు చేసిన చెక్కు ఫోటోను జోడించండి',
+  'Attach a screenshot or photo of the missing transaction':
+    'కనిపించని ట్రాన్సాక్షన్ స్క్రీన్‌షాట్ లేదా ఫోటోను జోడించండి',
+  'Engineer {name} is on it.{en}': 'ఇంజనీర్ {name} దీని మీద పని చేస్తున్నారు.{en}',
+  'Already filed, number {number}': 'ఇప్పటికే పెట్టాము, నంబర్ {number}',
+  'Not fixed, so it was filed again': 'సరి కాలేదు, అందుకే మళ్లీ పెట్టాము',
+  'For the mock drill report, choose below which emergency you practised and send 2 photos. We will fill in the rest.':
+    'మాక్ డ్రిల్ రిపోర్ట్ కోసం, మీరు ఏ అత్యవసర పరిస్థితిని అభ్యాసం చేశారో కింద ఎంచుకుని 2 ఫోటోలు పంపండి. మిగతాది మేము నింపుతాము.',
+  'Please send the mock drill report': 'దయచేసి మాక్ డ్రిల్ రిపోర్ట్ పంపండి',
+  'Send 2 photos for the mock drill report and we will fill in the rest':
+    'మాక్ డ్రిల్ రిపోర్ట్ కోసం 2 ఫోటోలు పంపండి, మిగతాది మేము నింపుతాము',
+  'Please send the mock drill photos again. {reason}':
+    'దయచేసి మాక్ డ్రిల్ ఫోటోలను మళ్లీ పంపండి. {reason}',
+  'Please send the mock drill photos again': 'దయచేసి మాక్ డ్రిల్ ఫోటోలను మళ్లీ పంపండి',
+  'The mock drill photos need to be sent again, please open the chat':
+    'మాక్ డ్రిల్ ఫోటోలను మళ్లీ పంపాలి, దయచేసి చాట్ తెరవండి',
+  'We have your mock drill report. We are checking the photos, and after that we will file it on the IndianOil portal.':
+    'మాకు మీ మాక్ డ్రిల్ రిపోర్ట్ అందింది. ఫోటోలను పరిశీలిస్తున్నాము, ఆ తర్వాత IndianOil పోర్టల్‌లో పెడతాము.',
+  'We have your mock drill report': 'మాకు మీ మాక్ డ్రిల్ రిపోర్ట్ అందింది',
+  'We have filed the mock drill report on the IndianOil portal. Now we are waiting for the Field Officer’s approval.':
+    'మాక్ డ్రిల్ రిపోర్ట్‌ను IndianOil పోర్టల్‌లో పెట్టాము. ఇప్పుడు ఫీల్డ్ ఆఫీసర్ ఆమోదం కోసం ఎదురుచూస్తున్నాము.',
+  'We filed the mock drill report': 'మేము మాక్ డ్రిల్ రిపోర్ట్‌ను పెట్టాము',
+  'We filed your mock drill report on the IndianOil portal':
+    'మేము మీ మాక్ డ్రిల్ రిపోర్ట్‌ను IndianOil పోర్టల్‌లో పెట్టాము',
+  'Good news: the fee for Kavach Shuruaat has been removed, and you can use our services. It is a special sale for a limited time, so ask your questions here as you like. There is nothing to pay.':
+    'శుభవార్త: Kavach Shuruaat ఫీజు తీసేశాము, మీరు మా సేవలను వాడుకోవచ్చు. ఇది కొంతకాలం మాత్రమే ఉండే ప్రత్యేక సేల్, కాబట్టి మీ ప్రశ్నలను ఇక్కడ మీకు నచ్చినంత అడగండి. చెల్లించాల్సింది ఏమీ లేదు.',
+  'Payment received, thank you. Your Kavach Shuruaat plan is active until {day}. Ask your first question now.':
+    'పేమెంట్ అందింది, ధన్యవాదాలు. మీ Kavach Shuruaat ప్లాన్ {day} వరకు అమలులో ఉంది. ఇప్పుడే మీ మొదటి ప్రశ్న అడగండి.',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nA special sale is on: Kavach Shuruaat is free for a limited time. There is nothing to pay, and you can start asking now.':
+    '{n1}, Kavach Shuruaat కి స్వాగతం.\n\nపెట్రోల్ బంక్ మొదలుపెట్టడం గురించి ఏ ప్రశ్న అయినా ఇక్కడ అడగండి: స్థలం, దూరం నియమాలు, లైసెన్సులు, డీలర్ ఎంపిక, నిర్మాణం, కమిషనింగ్. సమాధానాలు ఆయిల్ కంపెనీలు, ప్రభుత్వం అధికారిక నియమ పుస్తకాల నుండి వస్తాయి. ఇవి సాధారణ మార్గదర్శకం మాత్రమే, ఆమోదం కాదు: ఆయిల్ కంపెనీ, PESO, హైవే అథారిటీ నిర్ణయిస్తాయి.\n\nప్రత్యేక సేల్ నడుస్తోంది: కొంతకాలం పాటు Kavach Shuruaat ఉచితం. చెల్లించాల్సింది ఏమీ లేదు, మీరు ఇప్పుడే అడగడం మొదలుపెట్టవచ్చు.',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nThe plan is monthly, and it starts as soon as the first payment is done. The payment details have been sent to your WhatsApp and SMS.{en}':
+    '{n1}, Kavach Shuruaat కి స్వాగతం.\n\nపెట్రోల్ బంక్ మొదలుపెట్టడం గురించి ఏ ప్రశ్న అయినా ఇక్కడ అడగండి: స్థలం, దూరం నియమాలు, లైసెన్సులు, డీలర్ ఎంపిక, నిర్మాణం, కమిషనింగ్. సమాధానాలు ఆయిల్ కంపెనీలు, ప్రభుత్వం అధికారిక నియమ పుస్తకాల నుండి వస్తాయి. ఇవి సాధారణ మార్గదర్శకం మాత్రమే, ఆమోదం కాదు: ఆయిల్ కంపెనీ, PESO, హైవే అథారిటీ నిర్ణయిస్తాయి.\n\nప్లాన్ నెలవారీ, మొదటి పేమెంట్ అయిన వెంటనే మొదలవుతుంది. పేమెంట్ వివరాలు మీ WhatsApp, SMS కి పంపాము.{en}',
+  "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
+    '{en} తో పాటు మీ {en2} లాగిన్ (IndianOil Business Login) కూడా నింపండి — ఒక పని కోసం మాకు అది కావాలి.',
+  'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
+    'మీ పెట్రోల్ బంక్ లో ఒక పని కోసం మాకు మీ {en} లాగిన్ (IndianOil Business Login) కావాలి. కింది బాక్స్ లో నింపండి — అది చాట్ లో ఎప్పుడూ కనిపించదు. పాస్వర్డ్ గుర్తు లేదా? "Forgot password?" నొక్కండి — రిజిస్టర్ అయిన మొబైల్ కి OTP వస్తుంది.',
+  'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
+    'మీ పాత {en} పాస్వర్డ్ ఇక పని చేయడం లేదు — అది మారి ఉండవచ్చు. కొత్తది కింది బాక్స్ లో రాయండి.',
+  'Please add your {slash} login': 'దయచేసి మీ {slash} లాగిన్ ను చేర్చండి',
+  'We need your {slash} login': 'మాకు మీ {slash} లాగిన్ కావాలి',
+  'Got your {name} login, thank you. We will use it for the work we asked for.':
+    'మీ {name} లాగిన్ అందింది, ధన్యవాదాలు. మేము అడిగిన పని కోసం దాన్ని వాడతాము.',
+  "Got your {name} login, thank you. We will use it to do your services' work.":
+    'మీ {name} లాగిన్ అందింది, ధన్యవాదాలు. మీ సేవల పని చేయడానికి దాన్ని వాడతాము.',
+  'We got your {name} login': 'మాకు మీ {name} లాగిన్ అందింది',
+  'We entered your {name} login for you.': 'మేము మీ {name} లాగిన్ ను మీ కోసం నమోదు చేశాము.',
+  'We entered your {name} login': 'మేము మీ {name} లాగిన్ ను నమోదు చేశాము',
+  'We tried your {name} login and it works.':
+    'మేము మీ {name} లాగిన్ ను ప్రయత్నించాము, అది పని చేస్తోంది.',
+  'Your {name} login did not work. Please check the ID and password and enter them again.':
+    'మీ {name} లాగిన్ పని చేయలేదు. దయచేసి ID, పాస్వర్డ్ ను పరిశీలించి మళ్ళీ నమోదు చేయండి.',
+  'Your {name} login works': 'మీ {name} లాగిన్ పని చేస్తోంది',
+  'Your {name} login did not work': 'మీ {name} లాగిన్ పని చేయలేదు',
+  'IndianOil has sent a new {name} password to your registered mobile or email. Enter it in the login box when it arrives.':
+    'IndianOil మీ రిజిస్టర్ అయిన మొబైల్ లేదా ఈమెయిల్ కి కొత్త {name} పాస్వర్డ్ పంపింది. అది వచ్చినప్పుడు లాగిన్ బాక్స్ లో నమోదు చేయండి.',
+  'We have asked IndianOil for a new {name} password. If it reaches your registered mobile or email, enter it in the login box.':
+    'మేము IndianOil ను కొత్త {name} పాస్వర్డ్ అడిగాము. అది మీ రిజిస్టర్ అయిన మొబైల్ లేదా ఈమెయిల్ కి వస్తే, లాగిన్ బాక్స్ లో నమోదు చేయండి.',
+  'IndianOil did not recognise that {name} user ID. Check the ID (your vendor SAP code) in the login box and try again.':
+    'ఆ {name} యూజర్ ID ని IndianOil గుర్తించలేదు. లాగిన్ బాక్స్ లో ID (మీ వెండర్ SAP కోడ్) ను పరిశీలించి మళ్ళీ ప్రయత్నించండి.',
+  'We could not reset your {name} password just now. Please try again from the login box in a while.':
+    'మేము ఇప్పుడు మీ {name} పాస్వర్డ్ ను రీసెట్ చేయలేకపోయాము. దయచేసి కొంతసేపటి తర్వాత లాగిన్ బాక్స్ నుండి మళ్ళీ ప్రయత్నించండి.',
+  'A new {name} password was sent': 'కొత్త {name} పాస్వర్డ్ పంపారు',
+  'We asked IndianOil for a new {name} password':
+    'మేము IndianOil ను కొత్త {name} పాస్వర్డ్ అడిగాము',
+  '{name} password was not reset': '{name} పాస్వర్డ్ రీసెట్ కాలేదు',
+  'Stopped: {byName} saved the new password in the box instead.':
+    'ఆపేశాము: {byName} కొత్త పాస్వర్డ్ ను బదులుగా బాక్స్ లో సేవ్ చేశారు.',
+  'A reminder — we have not received your last inspection report yet. Your stock variation sheet cannot be made without it, and your services start only after it.\n{en}\n{en2}':
+    'గుర్తు చేస్తున్నాము — మీ చివరి తనిఖీ రిపోర్ట్ ఇంకా మాకు అందలేదు. అది లేకుండా మీ స్టాక్ తేడా షీట్ తయారు చేయలేము, మీ సేవలు కూడా అది వచ్చాకే మొదలవుతాయి.\n{en}\n{en2}',
+  "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
+    'మీ స్టాక్ తేడా షీట్ తయారు చేయడానికి మాకు మీ చివరి తనిఖీ రిపోర్ట్ కావాలి — పెట్రోల్ బంక్ చివరి తనిఖీ తర్వాత HPCL అధికారి మీకు ఇచ్చిన పత్రం.\n{en}\n{en2}\nరిపోర్ట్ వచ్చాకే మీ సేవలు మొదలవుతాయి.',
+  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    '{en}\nగమనించండి: పోర్టల్ లో లోటు కనిపిస్తోంది. మేము ఏ క్లెయిమ్ ను ఫైల్ చేయలేదు; మార్పు కోసం దయచేసి మీ IndianOil సేల్స్ ఆఫీసర్ తో మాట్లాడండి.',
+  '{n1} hours from now (starts in {START_IN_MINUTES} minutes)':
+    'ఇప్పటి నుండి {n1} గంటల్లో ({START_IN_MINUTES} నిమిషాల్లో మొదలవుతుంది)',
+  'An Aadhaar number has 12 digits. Please type the whole number again.':
+    'ఆధార్ నంబర్ లో 12 అంకెలు ఉంటాయి. దయచేసి మొత్తం నంబర్ ను మళ్ళీ రాయండి.',
+  'Type a 10-digit mobile number, e.g. 9876543210.':
+    '10 అంకెల మొబైల్ నంబర్ రాయండి, ఉదా. 9876543210.',
+  'Type the date of birth like 15/08/1990, or pick it above.':
+    'పుట్టిన తేదీని 15/08/1990 లాగా రాయండి, లేదా పైన ఎంచుకోండి.',
+  'Type the full e-mail, e.g. name@gmail.com.': 'పూర్తి ఈ-మెయిల్ రాయండి, ఉదా. name@gmail.com.',
+  'The person present during the work must be 18 or older. Please type the right date of birth.':
+    'పని సమయంలో అక్కడ ఉన్న వ్యక్తికి 18 ఏళ్లు లేదా అంతకంటే ఎక్కువ ఉండాలి. దయచేసి సరైన పుట్టిన తేదీని రాయండి.',
+  'That photo did not work ({n1}). Please send it again.':
+    'ఆ ఫోటో పని చేయలేదు ({n1}). దయచేసి మళ్ళీ పంపండి.',
+  'Work permit': 'వర్క్ పర్మిట్',
+  'Check the permit details': 'పర్మిట్ వివరాలను పరిశీలించండి',
+  'Permit {number} issued': 'పర్మిట్ {number} జారీ అయింది',
+  "Send the engineer's company vendor code (a 10-digit number — the engineer has it).":
+    'ఇంజనీర్ కంపెనీ వెండర్ కోడ్ పంపండి (10 అంకెల నంబర్ — ఇది ఇంజనీర్ దగ్గర ఉంది).',
+  'SDMS has no company with that code. Ask the engineer again and send it.':
+    'ఆ కోడ్ ఉన్న కంపెనీ SDMS లో లేదు. ఇంజనీర్‌ను మళ్ళీ అడిగి పంపండి.',
+  'What will the engineer do? In your own words — e.g. "repair dispenser 2".':
+    'ఇంజనీర్ ఏ పని చేస్తారు? మీ మాటల్లో రాయండి — ఉదా. "డిస్పెన్సర్ 2 రిపేర్".',
+  'Which of these is the work?': 'వీటిలో ఏది ఈ పని?',
+  'Which complaint is this work for?': 'ఈ పని ఏ ఫిర్యాదు కోసం?',
+  'Which engineer has come?': 'ఏ ఇంజనీర్ వచ్చారు?',
+  'Who from the pump will be present during the work?':
+    'పని సమయంలో పెట్రోల్ బంక్ నుండి ఎవరు ఉంటారు?',
+  'Is there a work order number? Type it, or tap "None".':
+    'వర్క్ ఆర్డర్ నంబర్ ఉందా? దాన్ని రాయండి, లేదా "ఏదీ లేదు" నొక్కండి.',
+  "We make the engineer's letter of authorization and submit it — you don't sign anything. Which letterhead should it be on? (you choose once)":
+    'ఇంజనీర్ అధికార లేఖను మేము తయారు చేసి సమర్పిస్తాము — మీరు దేనిపైనా సంతకం చేయరు. అది ఏ లెటర్ హెడ్ మీద ఉండాలి? (మీరు ఒక్కసారే ఎంచుకుంటారు)',
+  'Send a straight, clear photo of one blank sheet of your letterhead (the whole page).':
+    'మీ లెటర్‌హెడ్ ఖాళీ షీట్ ఒకదాని ఫోటో (పూర్తి పేజీ) నేరుగా, స్పష్టంగా పంపండి.',
+  'Type the full name of the person who will be present.': 'ఉండబోయే వ్యక్తి పూర్తి పేరు రాయండి.',
+  'Their mobile number?': 'వారి మొబైల్ నంబర్?',
+  'Their date of birth?': 'వారి పుట్టిన తేదీ?',
+  'Male or female?': 'పురుషులా లేదా స్త్రీనా?',
+  'Their e-mail?': 'వారి ఈమెయిల్?',
+  'Their Aadhaar number (12 digits). It is only used to add them on SDMS.':
+    'వారి ఆధార్ నంబర్ (12 అంకెలు). ఇది SDMS లో వారిని చేర్చడానికి మాత్రమే వాడుతారు.',
+  "Is the engineer's work finished?": 'ఇంజనీర్ పని పూర్తయిందా?',
+  'Send a photo of your letterhead once and every letter is made on it.':
+    'మీ లెటర్‌హెడ్ ఫోటో ఒక్కసారి పంపండి, ప్రతి లెటర్ దానిపైనే తయారవుతుంది.',
+  "{name}'s SDMS validity ended on {till}.": '{name} SDMS చెల్లుబాటు {till} న ముగిసింది.',
+  'Show more names': 'మరిన్ని పేర్లు చూపండి',
+  "Something else — I'll type it": 'ఇంకేదైనా — నేను రాస్తాను',
+  'Not for a complaint': 'ఫిర్యాదు కోసం కాదు',
+  '{name} — extend by 1 year': '{name} — 1 సంవత్సరం పొడిగించండి',
+  'Someone else will be there': 'వేరే ఎవరో ఉంటారు',
+  Male: 'పురుషుడు',
+  Female: 'స్త్రీ',
+  "MDG's letterhead (with the pump's name and code)":
+    'MDG లెటర్‌హెడ్ (పెట్రోల్ బంక్ పేరు, కోడ్‌తో)',
+  "I'll send a photo of a blank letterhead sheet": 'నేను ఖాళీ లెటర్‌హెడ్ షీట్ ఫోటో పంపుతాను',
+  'Yes, work is done': 'అవును, పని పూర్తయింది',
+  'Needs more time': 'ఇంకా సమయం కావాలి',
+  Company: 'కంపెనీ',
+  Engineer: 'ఇంజనీర్',
+  Work: 'పని',
+  'From the pump': 'పెట్రోల్ బంక్ నుండి',
+  'Work order': 'వర్క్ ఆర్డర్',
+  'A few things are needed for the permit.': 'పర్మిట్ కోసం కొన్ని విషయాలు కావాలి.',
+  'Looking up the company and its engineers on SDMS — a minute or two.':
+    'SDMS లో కంపెనీ, దాని ఇంజనీర్ల కోసం వెతుకుతున్నాము — ఒకటి రెండు నిమిషాలు.',
+  'If all is right, tap "Issue permit".': 'అంతా సరిగ్గా ఉంటే, "పర్మిట్ జారీ చేయండి" నొక్కండి.',
+  'Issuing the permit on SDMS…': 'SDMS లో పర్మిట్ జారీ చేస్తున్నాము…',
+  'Permit {n} is issued — valid till {till}. The PDF is below; show it to the engineer.':
+    'పర్మిట్ {n} జారీ అయింది — {till} వరకు చెల్లుబాటు అవుతుంది. PDF కింద ఉంది; దీన్ని ఇంజనీర్ కు చూపించండి.',
+  'This was a test: the form was filled and checked, but not submitted on SDMS.':
+    'ఇది పరీక్ష: ఫారమ్ నింపి పరిశీలించాము, కానీ SDMS లో సమర్పించలేదు.',
+  'The permit could not be issued. We are looking into it and will tell you.':
+    'పర్మిట్ జారీ కాలేదు. మేము దాన్ని చూస్తున్నాము, మీకు తెలియజేస్తాము.',
+  'Closing the permit on SDMS…': 'SDMS లో పర్మిట్ క్లోజ్ చేస్తున్నాము…',
+  'Permit {n} is closed.': 'పర్మిట్ {n} క్లోజ్ అయింది.',
+  'Okay, no permit was issued.': 'సరే, పర్మిట్ ఏదీ జారీ కాలేదు.',
+  'The permit could not be issued within 30 minutes of your yes. Ask again if you still need it.':
+    'మీరు అవును అన్న 30 నిమిషాల లోపల పర్మిట్ జారీ చేయడం కుదరలేదు. ఇంకా అవసరమైతే మళ్ళీ అడగండి.',
+  "Permit {n}'s time is over. Tell us when the work is done and we'll close it.":
+    'పర్మిట్ {n} సమయం అయిపోయింది. పని పూర్తయినప్పుడు మాకు చెప్పండి, మేము దాన్ని క్లోజ్ చేస్తాము.',
+  'The permit could not be closed on SDMS. We are looking into it — you can tap "Yes, work is done" again.':
+    'SDMS లో పర్మిట్ క్లోజ్ కాలేదు. మేము దాన్ని చూస్తున్నాము — మీరు "అవును, పని పూర్తయింది" ను మళ్లీ నొక్కవచ్చు.',
+  "SDMS did not give the company's details. We are looking into it — if it is urgent, issue the permit on SDMS yourself.":
+    'SDMS కంపెనీ వివరాలను ఇవ్వలేదు. మేము దాన్ని చూస్తున్నాము — అర్జెంట్ అయితే, మీరే SDMS లో పర్మిట్ జారీ చేయండి.',
+  'No engineer of this company is valid on SDMS right now. The company must add its engineer on SDMS — we have been told too.':
+    'ఈ కంపెనీ ఇంజనీర్లలో ఎవరికీ ఇప్పుడు SDMS లో చెల్లుబాటు లేదు. కంపెనీ తమ ఇంజనీర్‌ను SDMS లో చేర్చాలి — ఈ విషయం మాకు కూడా చెప్పారు.',
+  'Here is a short video for each of your services, and sentences you can use to ask in this chat. Watch one to get a ✓.':
+    'మీ ప్రతి సర్వీస్ కోసం ఒక చిన్న వీడియో ఇదిగో, అలాగే ఈ చాట్‌లో అడగడానికి వాడగల వాక్యాలు. ఒకటి చూస్తే ✓ వస్తుంది.',
+  'Your videos': 'మీ వీడియోలు',
+  'Photo is not shown here': 'ఫోటో ఇక్కడ చూపడం లేదు',
+  Copy: 'కాపీ',
+  Copied: 'కాపీ అయింది',
+  'Press and hold to copy': 'కాపీ చేయడానికి నొక్కి పట్టుకోండి',
+  New: 'కొత్త',
+  Notice: 'నోటీసు',
+  Important: 'ముఖ్యమైనది',
+  'From MDG': 'MDG నుండి',
+  'This one is important. Please read it all.': 'ఇది ముఖ్యమైనది. దయచేసి మొత్తం చదవండి.',
+  'opens in the browser': 'బ్రౌజర్‌లో తెరుచుకుంటుంది',
+  'Watch the video': 'వీడియో చూడండి',
+  'Play the video: {title}': 'వీడియో ప్లే చేయండి: {title}',
+  'For outlets with {name}': '{name} ఉన్న పెట్రోల్ బంక్‌ల కోసం',
+  'MDG has something important. Please read it.': 'MDG దగ్గర ముఖ్యమైన విషయం ఉంది. దయచేసి చదవండి.',
+  'A letter from MDG': 'MDG నుండి ఒక లేఖ',
+  'Not in this claim': 'ఈ క్లెయిమ్‌లో లేదు',
+  Dispensers: 'డిస్పెన్సర్లు',
+  'No reference shown by the portal.': 'పోర్టల్ ఏ రిఫరెన్స్ చూపలేదు.',
+  Year: 'సంవత్సరం',
+  'We filed your calibration subsidy claim for {fy}.':
+    '{fy} కోసం మీ క్యాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్ దాఖలు చేశాము.',
+  'In this claim': 'ఈ క్లెయిమ్‌లో',
+  'Already there': 'ఇప్పటికే ఉంది',
+  'Safety declaration': 'సేఫ్టీ డిక్లరేషన్',
+  'Washroom declaration': 'వాష్ రూమ్ డిక్లరేషన్',
+  'Last 14 days': 'చివరి 14 రోజులు',
+  Filed: 'దాఖలు చేసింది',
+  'No filing': 'దాఖలు లేదు',
+  'This report': 'ఈ రిపోర్ట్',
+  'Outside photo': 'బయటి ఫోటో',
+  'Inside photo': 'లోపలి ఫోటో',
+  'Same photos as last time': 'గత సారి లాగే ఫోటోలు',
+  'The photos for this one are not kept here.': 'దీనికి సంబంధించిన ఫోటోలు ఇక్కడ ఉంచలేదు.',
+  "This was already on IndianOil's portal. MDG did not file it.":
+    'ఇది ఇప్పటికే IndianOil పోర్టల్ లో ఉంది. MDG దీన్ని దాఖలు చేయలేదు.',
+  "The safety declaration for {d} is filed on IndianOil's portal.":
+    '{d} నాటి సేఫ్టీ డిక్లరేషన్ IndianOil పోర్టల్ లో ఫైల్ అయింది.',
+  "The washroom declaration for {d} is filed on IndianOil's portal.":
+    '{d} నాటి వాష్ రూమ్ డిక్లరేషన్ IndianOil పోర్టల్ లో ఫైల్ అయింది.',
+  'It was for {forDay}. It went in on {filed}.':
+    'అది {forDay} కోసం ఉండింది. {filed} న దాఖలు అయింది.',
+  'Filed every day.': 'ప్రతి రోజు దాఖలు చేసింది.',
+  'Filed every {days} days.': 'ప్రతి {days} రోజులకు దాఖలు చేసింది.',
+  'Filed {filed}. Next {next}.': '{filed} న దాఖలు చేసింది. తర్వాత {next}.',
+  'Filed {filed}.': '{filed} న దాఖలు చేసింది.',
+  'Already on the portal, {fmtDay}': 'ఇప్పటికే పోర్టల్ లో ఉంది, {fmtDay}',
+  'Filed, {fmtDay}': 'దాఖలు చేసింది, {fmtDay}',
+  '{streak} days in a row': 'వరుసగా {streak} రోజులు',
+  '{n} was already on the portal, {d}': '{n} ఇప్పటికే పోర్టల్ లో ఉండింది, {d}',
+  '{n} filed, {d}': '{n} దాఖలు చేసింది, {d}',
+  "Filed by MDG's team on IndianOil's portal.": 'IndianOil పోర్టల్ లో MDG టీమ్ దాఖలు చేసింది.',
+  Date: 'తేదీ',
+  'Saved, not confirmed': 'సేవ్ చేశాము, నిర్ధారణ కాలేదు',
+  'Not done': 'పూర్తి కాలేదు',
+  'Audit {no}': 'ఆడిట్ {no}',
+  'No audit is open right now.': 'ఇప్పుడు ఏ ఆడిట్ తెరిచి లేదు.',
+  'Audit checklist': 'ఆడిట్ చెక్‌లిస్ట్',
+  "We marked {fmtPoints} as done on IndianOil's portal and submitted them.":
+    '{fmtPoints} ను IndianOil పోర్టల్ లో పూర్తయినవిగా గుర్తించి సమర్పించాము.',
+  'Nothing was open to do.': 'చేయడానికి ఏదీ తెరిచి లేదు.',
+  'We stopped part-way. Points are saved but the submit is not confirmed. We are looking into it.':
+    'మధ్యలో ఆగిపోయాము. పాయింట్లు సేవ్ అయ్యాయి కానీ సమర్పణ నిర్ధారణ కాలేదు. మేము దీన్ని చూస్తున్నాము.',
+  "IndianOil's portal did not accept the login, so nothing was filed. We are looking into it.":
+    'IndianOil పోర్టల్ లాగిన్‌ను అంగీకరించలేదు, అందుకే ఏదీ నమోదు కాలేదు. మేము దాన్ని చూస్తున్నాము.',
+  'The audit did not go through. We are looking into it.':
+    'ఆడిట్ పూర్తి కాలేదు. మేము దీన్ని చూస్తున్నాము.',
+  'Still open on the portal: {fmtPoints}': 'పోర్టల్ లో ఇంకా తెరిచి ఉన్నవి: {fmtPoints}',
+  'Electrical audit filed: {fmtPoints}': 'ఎలక్ట్రికల్ ఆడిట్ దాఖలు అయింది: {fmtPoints}',
+  'Electrical audit: nothing was open': 'ఎలక్ట్రికల్ ఆడిట్: ఏదీ తెరిచి లేకపోయింది',
+  'Electrical audit stopped part-way{n1}': 'ఎలక్ట్రికల్ ఆడిట్ మధ్యలో ఆగిపోయింది{n1}',
+  'Electrical audit did not go through': 'ఎలక్ట్రికల్ ఆడిట్ పూర్తి కాలేదు',
+  'The audit stopped part-way': 'ఆడిట్ మధ్యలో ఆగిపోయింది',
+  'The audit did not go through': 'ఆడిట్ జరగలేదు',
+  'We are looking into it. You do not need to do anything yet.':
+    'మేము దాన్ని చూస్తున్నాము. మీరు ఇప్పుడే ఏమీ చేయనవసరం లేదు.',
+  'Order placed': 'ఆర్డర్ ఇచ్చాము',
+  'Tanker assigned': 'ట్యాంకర్ కేటాయించాము',
+  Loaded: 'లోడ్ అయింది',
+  Delivered: 'డెలివరీ అయింది',
+  Closed: 'ముగిసింది',
+  'Order journey': 'ఆర్డర్ ప్రయాణం',
+  'Step {i} of 4': '4 లో {i}వ దశ',
+  current: 'ఇప్పటిది',
+  done: 'పూర్తయింది',
+  'not yet': 'ఇంకా కాలేదు',
+  'This order did not go further': 'ఈ ఆర్డర్ ముందుకు వెళ్ళలేదు',
+  'Placing the order': 'ఆర్డర్ ఇస్తున్నాము',
+  'Tanker on the way': 'ట్యాంకర్ దారిలో ఉంది',
+  'Order closed': 'ఆర్డర్ ముగిసింది',
+  'Order not taken': 'ఆర్డర్ తీసుకోలేదు',
+  'Order cancelled': 'ఆర్డర్ రద్దు అయింది',
+  'Order not placed': 'ఆర్డర్ ఇవ్వలేదు',
+  '{n} orders': '{n} ఆర్డర్లు',
+  '1 order': '1 ఆర్డర్',
+  'Tanker not assigned yet': 'ట్యాంకర్ ఇంకా కేటాయించలేదు',
+  'Earlier tanker': 'ముందటి ట్యాంకర్',
+  'Delivery day': 'డెలివరీ రోజు',
+  Shipment: 'షిప్‌మెంట్',
+  'Order number': 'ఆర్డర్ నంబర్',
+  'MDG placed this for you': 'దీన్ని MDG మీ కోసం ఆర్డర్ చేసింది',
+  'Placed by you': 'మీరు ఇచ్చిన ఆర్డర్',
+  'Order source': 'ఆర్డర్ ఎక్కడి నుండి',
+  'Seen on the portal just now.': 'ఇప్పుడే పోర్టల్‌లో కనిపించింది.',
+  'Total {kl}': 'మొత్తం {kl}',
+  'KL not shown': 'KL కనిపించలేదు',
+  Status: 'స్థితి',
+  'Not taken': 'తీసుకోలేదు',
+  'Not sure': 'ఖచ్చితంగా తెలియదు',
+  'Not placed': 'ఆర్డర్ కాలేదు',
+  Cancelled: 'రద్దు చేశారు',
+  Cancelling: 'రద్దు అవుతోంది',
+  'Not run': 'నడపలేదు',
+  'No tanker yet': 'ఇంకా ట్యాంకర్ లేదు',
+  Lapsed: 'గడువు తీరిపోయింది',
+  'Tanker changed': 'ట్యాంకర్ మారింది',
+  'Tanker details': 'ట్యాంకర్ వివరాలు',
+  'Maybe a repeat': 'మళ్లీ ఇచ్చినది కావచ్చు',
+  'Taking longer': 'ఇంకా ఎక్కువ సమయం పడుతోంది',
+  'Open orders': 'పెండింగ్ ఆర్డర్లు',
+  'Not following': 'గమనించడం లేదు',
+  "Your fuel order is placed on IndianOil's portal. We will tell you here as soon as a tanker is assigned.":
+    'మీ ఫ్యూయల్ ఆర్డర్ IndianOil పోర్టల్‌లో ఇచ్చాము. ట్యాంకర్ కేటాయించగానే మేము ఇక్కడ చెబుతాము.',
+  'IndianOil did not take your fuel order.': 'IndianOil మీ ఫ్యూయల్ ఆర్డర్ తీసుకోలేదు.',
+  'We could not confirm that the order went through. Please check the portal.':
+    'ఆర్డర్ వెళ్లిందో లేదో మేము నిర్ధారించలేకపోయాము. దయచేసి పోర్టల్ చూడండి.',
+  'Your fuel order was not placed.': 'మీ ఫ్యూయల్ ఆర్డర్ ఇవ్వలేదు.',
+  'Your tanker is assigned: {tt}. Delivery {day}.': 'మీ ట్యాంకర్ కేటాయించారు: {tt}. డెలివరీ {day}.',
+  'Your tanker is assigned: {tt}.': 'మీ ట్యాంకర్ కేటాయించారు: {tt}.',
+  'Your tanker {tt} was assigned earlier.': 'మీ ట్యాంకర్ {tt} ఇంతకు ముందే కేటాయించారు.',
+  'Your tanker is assigned.': 'మీ ట్యాంకర్ కేటాయించారు.',
+  'Your fuel order is cancelled.': 'మీ ఫ్యూయల్ ఆర్డర్ రద్దు అయింది.',
+  'Your fuel order is being cancelled.': 'మీ ఫ్యూయల్ ఆర్డర్ రద్దు అవుతోంది.',
+  'The portal did not let us cancel. The order is still on.':
+    'పోర్టల్ మమ్మల్ని రద్దు చేయనివ్వలేదు. ఆర్డర్ ఇంకా కొనసాగుతోంది.',
+  'We could not confirm that the order was cancelled. Please check the portal.':
+    'ఆర్డర్ రద్దు అయిందో లేదో మేము నిర్ధారించలేకపోయాము. దయచేసి పోర్టల్ చూడండి.',
+  'The order was not cancelled.': 'ఆర్డర్ రద్దు కాలేదు.',
+  'The order had already run out of time.': 'ఆర్డర్ కు సమయం ఇప్పటికే అయిపోయింది.',
+  'IndianOil has not run this order.': 'IndianOil ఈ ఆర్డర్‌ను నడపలేదు.',
+  'No tanker has been assigned to this order by the afternoon.':
+    'మధ్యాహ్నం అయ్యేసరికి ఈ ఆర్డర్‌కు ట్యాంకర్ కేటాయించలేదు.',
+  'The order ran out of time without IndianOil running it.':
+    'IndianOil నడపకుండానే ఆర్డర్ గడువు ముగిసింది.',
+  'This order is closed on the portal.': 'ఈ ఆర్డర్ పోర్టల్‌లో మూసివేశారు.',
+  'Your tanker has changed. The new tanker is {tt}.': 'మీ ట్యాంకర్ మారింది. కొత్త ట్యాంకర్ {tt}.',
+  'Your tanker has changed.': 'మీ ట్యాంకర్ మారింది.',
+  'Tanker details added: {tt}.': 'ట్యాంకర్ వివరాలు చేర్చాము: {tt}.',
+  'Tanker details added.': 'ట్యాంకర్ వివరాలు చేర్చాము.',
+  'This looks like the same order as {other}.': 'ఇది {other} తో ఒకే ఆర్డర్ లా ఉంది.',
+  'This looks like the same order as another one.': 'ఇది మరో ఆర్డర్ తో ఒకే ఆర్డర్ లా ఉంది.',
+  'Placing your order is taking longer than usual.':
+    'మీ ఆర్డర్ ఇవ్వడానికి మామూలు కంటే ఎక్కువ సమయం పడుతోంది.',
+  'We are not able to follow this order.': 'ఈ ఆర్డర్‌ను మేము గమనించలేకపోతున్నాము.',
+  'Your open fuel orders as of {when}.': '{when} నాటికి మీ పెండింగ్ ఫ్యూయల్ ఆర్డర్లు.',
+  'You have no open fuel orders right now.': 'ప్రస్తుతం మీకు ఓపెన్ ఫ్యూయల్ ఆర్డర్లు లేవు.',
+  'Next check {when}': 'తర్వాతి పరిశీలన {when}',
+  'Short by {n}': '{n} తక్కువ',
+  'Your credit limit was not enough for this order.': 'ఈ ఆర్డర్‌కు మీ క్రెడిట్ పరిమితి సరిపోలేదు.',
+  'Your credit position ({when})': 'మీ క్రెడిట్ పరిస్థితి ({when})',
+  'To deposit {n}': 'డిపాజిట్ చేయాల్సింది {n}',
+  'To deposit {n} by {day}': '{day} లోపు డిపాజిట్ చేయాల్సింది {n}',
+  'Overdue {n}': 'గడువు దాటినది {n}',
+  'IndianOil holds your advance {n}': 'IndianOil మీ అడ్వాన్స్ {n} ని ఉంచుకుని ఉంది',
+  'Your usual tanker size is {kl}.': 'మీ మామూలు ట్యాంకర్ సైజు {kl}.',
+  'We could not sign in to IndianOil, so the order was not placed.':
+    'మేము IndianOil లో సైన్ ఇన్ కాలేకపోయాము, అందుకే ఆర్డర్ ఇవ్వలేదు.',
+  'The order ran out of time.': 'ఆర్డర్ గడువు ముగిసింది.',
+  "IndianOil's site asked for a check. We will try again.":
+    'IndianOil సైట్ ఒక పరిశీలన అడిగింది. మేము మళ్లీ ప్రయత్నిస్తాము.',
+  'We are waiting a little before trying again.': 'మళ్లీ ప్రయత్నించే ముందు కొంచెం ఆగుతున్నాము.',
+  "IndianOil's site is busy. We will try again.":
+    'IndianOil సైట్ బిజీగా ఉంది. మేము మళ్లీ ప్రయత్నిస్తాము.',
+  "We cannot reach IndianOil's site right now. We will try again.":
+    'ప్రస్తుతం మేము IndianOil సైట్‌ను అందుకోలేకపోతున్నాము. మేము మళ్ళీ ప్రయత్నిస్తాము.',
+  'We will keep trying until {when}.': '{when} వరకు ప్రయత్నిస్తూనే ఉంటాము.',
+  'The fuel order service is paused, so we are not following this order.':
+    'ఫ్యూయల్ ఆర్డర్ సేవ ఆగి ఉంది, అందుకే ఈ ఆర్డర్‌ను గమనించడం లేదు.',
+  'IndianOil login is not working, so we cannot follow this order.':
+    'IndianOil లాగిన్ పని చేయడం లేదు, అందుకే ఈ ఆర్డర్‌ను మేము ఫాలో చేయలేము.',
+  'Fuel order not placed: short of funds': 'ఫ్యూయల్ ఆర్డర్ ఇవ్వలేదు: డబ్బు తక్కువ పడింది',
+  'IndianOil did not take your fuel order': 'IndianOil మీ ఫ్యూయల్ ఆర్డర్ తీసుకోలేదు',
+  'See the reason in the report.': 'కారణం రిపోర్ట్‌లో చూడండి.',
+  'Fuel order was not placed': 'ఫ్యూయల్ ఆర్డర్ ఇవ్వలేదు',
+  'Not sure the order went through': 'ఆర్డర్ వెళ్లిందో లేదో ఖచ్చితంగా తెలియదు',
+  'Please check the portal.': 'దయచేసి పోర్టల్ చూడండి.',
+  'New tanker {tt}.': 'కొత్త ట్యాంకర్ {tt}.',
+  'We are watching the portal.': 'మేము పోర్టల్‌ను గమనిస్తున్నాము.',
+  'IndianOil has not run the order': 'IndianOil ఆర్డర్‌ను నడపలేదు',
+  'The order ran out of time': 'ఆర్డర్ సమయం అయిపోయింది',
+  'This order may be a repeat': 'ఈ ఆర్డర్ మళ్లీ ఇచ్చినది కావచ్చు',
+  'We cannot follow this order': 'ఈ ఆర్డర్‌ను మేము ఫాలో చేయలేము',
+  'Order {no}': 'ఆర్డర్ {no}',
+  Period: 'కాలం',
+  '{a} to {b}': '{a} నుండి {b} వరకు',
+  'on {a}': '{a} న',
+  'Showing the {shown} newest of {total}. Totals cover all {total}.':
+    'మొత్తం {total} లో కొత్తవి {shown} చూపిస్తున్నాము. మొత్తాలు అన్ని {total} కి సంబంధించినవి.',
+  'Showing the {shown} newest of {total}. The totals below are of these {shown}.':
+    'మొత్తం {total} లో కొత్తవి {shown} చూపిస్తున్నాము. కింది మొత్తాలు ఈ {shown} వాటివి.',
+  'What it was': 'అది ఏమిటి',
+  Amount: 'మొత్తం',
+  Charged: 'ఛార్జ్ చేసినది',
+  'Paid to you': 'మీకు చెల్లించినది',
+  'We are looking into it': 'మేము దాన్ని చూస్తున్నాము',
+  'Charged (of these {n})': 'ఛార్జ్ చేసినది (ఈ {n} లో)',
+  'Paid to you (of these {n})': 'మీకు చెల్లించినది (ఈ {n} లో)',
+  'Charged (all {n})': 'ఛార్జ్ చేసినది (మొత్తం {n})',
+  'Paid to you (all {n})': 'మీకు చెల్లించినది (మొత్తం {n})',
+  'This is not your DOD deposit amount.': 'ఇది మీ DOD డిపాజిట్ మొత్తం కాదు.',
+  '{n} other entries on your account': 'మీ ఖాతాలో ఇతర ఎంట్రీలు {n}',
+  '1 other entry on your account': 'మీ ఖాతాలో మరో ఎంట్రీ 1',
+  '{c} charged, {r} paid to you': '{c} ఛార్జ్ చేశారు, {r} మీకు చెల్లించారు',
+  '{n} other entries: {money}': 'ఇతర {n} ఎంట్రీలు: {money}',
+  '1 other entry: {money}': 'ఇతర 1 ఎంట్రీ: {money}',
+  Fire: 'అగ్ని ప్రమాదం',
+  'Fuel spill': 'ఫ్యూయల్ ఒలికిపోవడం',
+  Leak: 'లీకేజీ',
+  Electrical: 'ఎలక్ట్రికల్',
+  Vehicle: 'వాహనం',
+  Injury: 'గాయం',
+  'Security threat': 'భద్రతా ముప్పు',
+  'Natural disaster': 'ప్రకృతి విపత్తు',
+  Explosion: 'పేలుడు',
+  Siren: 'సైరన్',
+  'Chief controller': 'చీఫ్ కంట్రోలర్',
+  'Site controller': 'సైట్ కంట్రోలర్',
+  'Fire team': 'ఫైర్ టీమ్',
+  'Medical team': 'మెడికల్ టీమ్',
+  Security: 'సెక్యూరిటీ',
+  'Mutual aid': 'పరస్పర సహాయం',
+  'Emergency team': 'ఎమర్జెన్సీ టీమ్',
+  Others: 'ఇతరాలు',
+  'How fast each step started': 'ప్రతి దశ ఎంత త్వరగా మొదలైంది',
+  Expected: 'అనుకున్నది',
+  Actual: 'నిజంగా జరిగింది',
+  'Photo 1': 'ఫోటో 1',
+  'Photo 2': 'ఫోటో 2',
+  'Where it stands': 'ప్రస్తుత స్థితి',
+  Now: 'ఇప్పుడు',
+  Next: 'తర్వాత',
+  'Step {n1}': 'దశ {n1}',
+  'We are checking your photos. Then we file it.':
+    'మేము మీ ఫోటోలను పరిశీలిస్తున్నాము. తర్వాత దాఖలు చేస్తాము.',
+  "We filed your mock drill report on IndianOil's portal.":
+    'మీ మాక్ డ్రిల్ రిపోర్ట్ ను మేము IndianOil పోర్టల్ లో దాఖలు చేశాము.',
+  "IndianOil's officer approves": 'IndianOil అధికారి ఆమోదిస్తారు',
+  "Waiting for IndianOil's officer (as of {day})":
+    'IndianOil అధికారి కోసం ఎదురుచూస్తున్నాము ({day} నాటి స్థితి)',
+  'IndianOil sent it back. Please send the photos again in the chat.':
+    'IndianOil తిప్పి పంపింది. దయచేసి ఫోటోలను చాట్ లో మళ్ళీ పంపండి.',
+  'Your report arrived': 'మీ రిపోర్ట్ అందింది',
+  'We checked the photos': 'మేము ఫోటోలను పరిశీలించాము',
+  'Filed on the portal': 'పోర్టల్ లో దాఖలు చేశాము',
+  'Level {level} drill': 'స్థాయి {level} డ్రిల్',
+  'Mock drill received, checking the photos': 'మాక్ డ్రిల్ అందింది, ఫోటోలను పరిశీలిస్తున్నాము',
+  'Mock drill filed, {d}{len}': 'మాక్ డ్రిల్ దాఖలు చేశాము, {d}{len}',
+  'Send photos again': 'ఫోటోలను మళ్ళీ పంపండి',
+  'Road permit': 'రోడ్ పర్మిట్',
+  'Explosive licence': 'పేలుడు పదార్థాల లైసెన్స్',
+  Insurance: 'బీమా',
+  'Fitness certificate': 'ఫిట్‌నెస్ సర్టిఫికెట్',
+  'Pollution (PUC)': 'కాలుష్య (PUC)',
+  'Date of manufacture': 'తయారీ తేదీ',
+  'days left': 'రోజులు మిగిలి ఉన్నాయి',
+  'day left': 'రోజు మిగిలి ఉంది',
+  'days ago': 'రోజుల క్రితం',
+  'day ago': 'రోజు క్రితం',
+  'Ran out': 'గడువు ముగిసింది',
+  'Last day': 'చివరి రోజు',
+  Papers: 'పత్రాలు',
+  'ran out {fmtDays} ago': '{fmtDays} క్రితం గడువు ముగిసింది',
+  'ends today': 'ఈ రోజు ముగుస్తుంది',
+  'No paper is running out.': 'ఏ పత్రమూ గడువు ముగియడం లేదు.',
+  'Renew with the authority. We will see the new date in our daily read. Nothing to upload.':
+    'అధికారుల దగ్గర రెన్యూ చేయించండి. కొత్త తేదీని మేము మా రోజువారీ పరిశీలనలో చూస్తాము. ఏమీ అప్‌లోడ్ చేయనవసరం లేదు.',
+  'Please send us the new paper. We will file it.':
+    'దయచేసి కొత్త పత్రాన్ని మాకు పంపండి. మేము దాన్ని దాఖలు చేస్తాము.',
+  'Renew it with the authority, then send us the new paper.':
+    'అధికారుల దగ్గర రెన్యూ చేయించి, తర్వాత కొత్త పత్రాన్ని మాకు పంపండి.',
+  'Every paper on this list has run out.': 'ఈ జాబితాలోని ప్రతి పత్రం గడువు ముగిసింది.',
+  'and {more} more {n2}': 'ఇంకా {more} మరిన్ని {n2}',
+  'Days counted from {fmtDay}': '{fmtDay} నుండి లెక్కించిన రోజులు',
+  '+{more} more': '+{more} మరిన్ని',
+  'Renew it with the authority. Nothing to upload.':
+    'అధికారుల దగ్గర రెన్యూ చేయించండి. ఏమీ అప్‌లోడ్ చేయనవసరం లేదు.',
+  'Papers running out (as of {fmtDay})': 'గడువు ముగియబోతున్న పత్రాలు ({fmtDay} నాటి స్థితి)',
+  Pending: 'పెండింగ్',
+  'Pending — needs attention': 'పెండింగ్ — దృష్టి అవసరం',
+  'Carried forward': 'తరువాతికి తీసుకెళ్లారు',
+  confirmed: 'నిర్ధారించబడింది',
+  'Daily target': 'రోజువారీ లక్ష్యం',
+  'No confirmed submissions for this day yet.': 'ఈ రోజుకు నిర్ధారించిన సబ్మిషన్లు ఇంకా లేవు.',
+  'Confirmation screenshots': 'నిర్ధారణ స్క్రీన్షాట్లు',
+  Confirmation: 'నిర్ధారణ',
+  'No confirmation screenshots saved yet.': 'నిర్ధారణ స్క్రీన్షాట్లు ఇంకా సేవ్ కాలేదు.',
+  'Nightly summary sent to your chat.': 'రాత్రి సారాంశం మీ చాట్ కు పంపాము.',
+  'Summary scheduled for 10 pm IST the following day.':
+    'సారాంశం మరుసటి రోజు రాత్రి 10 గంటలకు IST పంపేలా సెట్ చేశాము.',
+  Day: 'రోజు',
+  'Could not load Darpan reports.': 'Darpan రిపోర్ట్ లు లోడ్ చేయలేకపోయాము.',
+  'No Darpan entries for this period.': 'ఈ కాలానికి Darpan ఎంట్రీలు లేవు.',
+  'Density register page': 'సాంద్రత రిజిస్టర్ పేజీ',
+  'One flat photo of that day’s density register page, with the date and every line readable.':
+    'ఆ రోజు సాంద్రత రిజిస్టర్ పేజీ యొక్క ఒక చదునైన ఫోటో, తేదీ, ప్రతి లైన్ స్పష్టంగా చదవగలిగేలా ఉండాలి.',
+  'Send this register page?': 'ఈ రిజిస్టర్ పేజీని పంపాలా?',
+  'Fire NOC': 'ఫైర్ NOC',
+  'Every page of the fire NOC, with the date it is valid until clearly readable.':
+    'ఫైర్ NOC లోని ప్రతి పేజీ, ఏ తేదీ వరకు చెల్లుతుందో స్పష్టంగా చదవగలిగేలా ఉండాలి.',
+  'Send your fire NOC?': 'మీ ఫైర్ NOC ని పంపాలా?',
+  'A document MDG asked for': 'MDG అడిగిన పత్రం',
+  'Photograph the whole paper MDG named, flat and in good light.':
+    'MDG చెప్పిన పత్రం మొత్తాన్ని ఫ్లాట్‌గా, మంచి వెలుతురులో ఫోటో తీయండి.',
+  'Send this document?': 'ఈ పత్రాన్ని పంపాలా?',
+  'Explosive (PESO) licence': 'ఎక్స్‌ప్లోసివ్ (PESO) లైసెన్స్',
+  'Every page of the PESO licence, with the date it runs to clearly readable.':
+    'PESO లైసెన్స్ లోని ప్రతి పేజీ, అది ఎప్పటివరకు ఉందో ఆ తేదీ స్పష్టంగా కనిపించేలా.',
+  'Send your explosive licence?': 'మీ ఎక్స్‌ప్లోసివ్ లైసెన్స్ పంపాలా?',
+  'The whole trade licence, with the date it runs to clearly readable.':
+    'ట్రేడ్ లైసెన్స్ మొత్తం, అది ఎప్పటివరకు ఉందో ఆ తేదీ స్పష్టంగా కనిపించేలా.',
+  'Send your trade licence?': 'మీ ట్రేడ్ లైసెన్స్ పంపాలా?',
+  'Weights & Measures licence': 'తూనికలు & కొలతల లైసెన్స్',
+  'The whole W&M licence, with the date it is valid till clearly readable.':
+    'W&M లైసెన్స్ మొత్తం, అది ఎప్పటివరకు చెల్లుతుందో ఆ తేదీ స్పష్టంగా కనిపించేలా.',
+  'Send your Weights & Measures licence?': 'మీ తూనికలు & కొలతల లైసెన్స్ పంపాలా?',
+  'Signed calibration claim letter': 'సంతకం చేసిన క్యాలిబ్రేషన్ క్లెయిమ్ లేఖ',
+  'The letter MDG sent, printed, signed and stamped by the owner — the whole page, clearly readable.':
+    'MDG పంపిన లేఖను ప్రింట్ తీసి, యజమాని సంతకం చేసి, స్టాంప్ వేసి పంపండి — పేజీ మొత్తం, స్పష్టంగా చదవగలిగేలా.',
+  'Send the signed letter?': 'సంతకం చేసిన లేఖను పంపాలా?',
+  'Happy Independence Day': 'స్వాతంత్ర్య దినోత్సవ శుభాకాంక్షలు',
+  'Happy Republic Day': 'గణతంత్ర దినోత్సవ శుభాకాంక్షలు',
+  'Happy Diwali': 'దీపావళి శుభాకాంక్షలు',
+  'Happy Holi': 'హోలీ శుభాకాంక్షలు',
+  'Happy New Year': 'నూతన సంవత్సర శుభాకాంక్షలు',
+  "Update today's DSR (before 10 am)": 'ఈ రోజు DSR అప్‌డేట్ చేయండి (ఉదయం 10 లోపు)',
+  "Copy yesterday's figures into the DSR book before 10 am. Send a photo of the full page.":
+    'నిన్నటి లెక్కలను ఉదయం 10 లోపు DSR పుస్తకంలో రాయండి. పేజీ మొత్తం ఫోటో పంపండి.',
+  'Update density book (before 10 am)': 'సాంద్రత పుస్తకం అప్‌డేట్ చేయండి (ఉదయం 10 లోపు)',
+  'We read this from the density register page you send each morning. Nothing more to send.':
+    'మీరు రోజూ ఉదయం పంపే సాంద్రత రిజిస్టర్ పేజీ నుండి మేము దీన్ని చదువుతాము. ఇంకేమీ పంపవద్దు.',
+  'Update stock board (by 10 am)': 'స్టాక్ బోర్డు అప్‌డేట్ చేయండి (ఉదయం 10 లోగా)',
+  "Write the morning stock on the board. The photo must show the whole board and today's date.":
+    'ఉదయం స్టాక్ ను బోర్డు మీద రాయండి. ఫోటోలో బోర్డు మొత్తం, ఈ రోజు తేదీ కనిపించాలి.',
+  'Fill toilet inspection sheet': 'టాయిలెట్ తనిఖీ షీట్ నింపండి',
+  'Print the sheet, fill every time slot, sign it. Send a photo showing all rows and the signature.':
+    'షీట్ ప్రింట్ తీసి, ప్రతి సమయం గడిని నింపి, సంతకం చేయండి. అన్ని వరుసలు, సంతకం కనిపించేలా ఫోటో పంపండి.',
+  'Fill bathroom display sheet outside': 'బాత్రూమ్ బయట డిస్‌ప్లే షీట్ నింపండి',
+  'Print the sheet, put it on the bathroom door and fill it. Send a photo with the door in view.':
+    'షీట్ ప్రింట్ తీసి, బాత్రూమ్ తలుపుకు అతికించి, నింపండి. తలుపు కనిపించేలా ఫోటో పంపండి.',
+  'Display PESO licence number': 'PESO లైసెన్స్ నంబర్ ప్రదర్శించండి',
+  'The PESO licence number must be displayed where customers can see it. Photo must show the number clearly.':
+    'PESO లైసెన్స్ నంబర్ కస్టమర్లకు కనిపించే చోట ప్రదర్శించాలి. ఫోటోలో నంబర్ స్పష్టంగా కనిపించాలి.',
+  'Display emergency number outside': 'బయట ఎమర్జెన్సీ నంబర్ ప్రదర్శించండి',
+  'Print the emergency numbers poster and put it up outside. Send a photo of it on the wall.':
+    'ఎమర్జెన్సీ నంబర్ల పోస్టర్ ప్రింట్ తీసి బయట అతికించండి. గోడపై ఉన్నట్లు ఫోటో పంపండి.',
+  'Keep first-aid box stocked': 'ఫస్ట్ ఎయిడ్ బాక్స్ లో సామాగ్రి ఉంచండి',
+  'Open the box and photograph everything inside. Medicines must be in date.':
+    'బాక్స్ తెరిచి లోపల ఉన్నవన్నీ ఫోటో తీయండి. మందులు గడువు తీరనివి అయి ఉండాలి.',
+  'Keep complaint book ready': 'ఫిర్యాదుల పుస్తకం సిద్ధంగా ఉంచండి',
+  'The complaint book must be at the counter. Photo shows the book open at the first page with the outlet name.':
+    'ఫిర్యాదుల పుస్తకం కౌంటర్ దగ్గర ఉండాలి. ఫోటోలో పుస్తకం మొదటి పేజీలో తెరిచి, పెట్రోల్ బంక్ పేరుతో కనిపించాలి.',
+  'Keep stock variation within limit': 'స్టాక్ తేడాను పరిమితిలో ఉంచండి',
+  "We read this from the day's DSR. Every product must be within the permitted variation.":
+    'మేము దీన్ని ఆ రోజు DSR నుండి చదువుతాము. ప్రతి ప్రొడక్ట్ అనుమతించిన తేడా లోపలే ఉండాలి.',
+  'Keep DTO trade licence valid': 'DTO ట్రేడ్ లైసెన్స్ చెల్లుబాటులో ఉంచండి',
+  'We read the expiry date from your pump papers. Keep it renewed and the date filled in.':
+    'మేము గడువు తేదీని మీ బంక్ పత్రాల నుండి చదువుతాము. దాన్ని రెన్యూ చేసి, తేదీని నింపి ఉంచండి.',
+  'Keep weights & measures certificate valid': 'తూనికలు & కొలతల సర్టిఫికెట్ చెల్లుబాటులో ఉంచండి',
+  'We read the valid-till date from your pump papers. Keep it renewed and the date filled in.':
+    'మేము చెల్లుబాటు తేదీని మీ బంక్ పత్రాల నుండి చదువుతాము. దాన్ని రెన్యూ చేసి, తేదీని నింపి ఉంచండి.',
+  'Upload TDS certificate to IOCL portal': 'TDS సర్టిఫికెట్ ను IOCL పోర్టల్ లో అప్‌లోడ్ చేయండి',
+  'Upload the TDS certificate on the IOCL portal. Send the portal page that shows it was uploaded.':
+    'TDS సర్టిఫికెట్ ను IOCL పోర్టల్ లో అప్‌లోడ్ చేయండి. అప్‌లోడ్ అయినట్లు చూపించే పోర్టల్ పేజీని పంపండి.',
+  'File subsidy & claim in SDMS': 'SDMS లో సబ్సిడీ & క్లెయిమ్ దాఖలు చేయండి',
+  'When you file a subsidy or claim in SDMS, send the page showing it was filed.':
+    'మీరు SDMS లో సబ్సిడీ లేదా క్లెయిమ్ దాఖలు చేసినప్పుడు, అది దాఖలైనట్లు చూపించే పేజీని పంపండి.',
+  'Service the air compressor': 'ఎయిర్ కంప్రెసర్ కు సర్వీస్ చేయించండి',
+  'Send a photo of the service slip or the compressor with the service sticker. The date must be readable.':
+    'సర్వీస్ స్లిప్ ఫోటో లేదా సర్వీస్ స్టిక్కర్ ఉన్న కంప్రెసర్ ఫోటో పంపండి. తేదీ చదవగలిగేలా ఉండాలి.',
+  'Clean the underground tank chamber': 'భూగర్భ ట్యాంక్ చాంబర్ శుభ్రం చేయండి',
+  'Open the tank chamber lid and photograph the inside. It must be clean and dry.':
+    'ట్యాంక్ చాంబర్ మూత తెరిచి లోపల ఫోటో తీయండి. అది శుభ్రంగా, పొడిగా ఉండాలి.',
+  'Clean the water cooler area': 'వాటర్ కూలర్ ప్రాంతం శుభ్రం చేయండి',
+  'Photograph the water cooler and the floor around it after cleaning.':
+    'శుభ్రం చేసిన తర్వాత వాటర్ కూలర్, దాని చుట్టూ ఉన్న నేల ఫోటో తీయండి.',
+  'Clean the solar panels': 'సోలార్ ప్యానెళ్లు శుభ్రం చేయండి',
+  'Photograph the solar panels after cleaning. No dust or bird droppings on them.':
+    'శుభ్రం చేసిన తర్వాత సోలార్ ప్యానెళ్ల ఫోటో తీయండి. వాటిపై దుమ్ము, పక్షుల రెట్ట ఉండకూడదు.',
+  'Display Servo neatly on island': 'ఐలాండ్ మీద Servo ను అందంగా ప్రదర్శించండి',
+  'Arrange the Servo oils neatly on the island. Photo shows the whole display.':
+    'Servo ఆయిల్స్ ను ఐలాండ్ మీద అందంగా సర్దండి. ఫోటోలో డిస్‌ప్లే మొత్తం కనిపించాలి.',
+  'Register equipment complaint': 'పరికరం ఫిర్యాదు నమోదు చేయండి',
+  'When a machine, dispenser or pipeline has a problem, send a photo of the complaint you registered.':
+    'మెషిన్, డిస్పెన్సర్ లేదా పైప్‌లైన్ లో సమస్య ఉన్నప్పుడు, మీరు నమోదు చేసిన ఫిర్యాదు ఫోటో పంపండి.',
+  'Store product samples correctly': 'ఉత్పత్తి నమూనాలను సరిగ్గా భద్రపరచండి',
+  'After taking a product sample, send a photo of the sample box stored in its place.':
+    'ఉత్పత్తి నమూనా తీసిన తర్వాత, శాంపిల్ బాక్స్ దాని స్థానంలో భద్రపరిచిన ఫోటో పంపండి.',
+  'Do tanker decantation & paperwork': 'ట్యాంకర్ డీకాంటేషన్ & పత్రాల పని చేయండి',
+  'After each tanker is emptied, send a photo of the decantation papers, signed.':
+    'ప్రతి ట్యాంకర్ ఖాళీ చేసిన తర్వాత, సంతకం చేసిన డీకాంటేషన్ పత్రాల ఫోటో పంపండి.',
+  'Fill mock drill on web portal': 'వెబ్ పోర్టల్ లో మాక్ డ్రిల్ నింపండి',
+  'We read this from the mock drill MDG filed for you. Nothing to send.':
+    'MDG మీ కోసం దాఖలు చేసిన మాక్ డ్రిల్ నుండి మేము దీన్ని చదువుతాము. పంపడానికి ఏమీ లేదు.',
+  'Complete safety declaration in SDMS': 'SDMS లో సేఫ్టీ డిక్లరేషన్ పూర్తి చేయండి',
+  'We read this from the safety declaration MDG files each day. Nothing to send.':
+    'MDG ప్రతి రోజు ఫైల్ చేసే సేఫ్టీ డిక్లరేషన్ నుండి మేము దీన్ని చదువుతాము. మీరు ఏమీ పంపాల్సిన అవసరం లేదు.',
+  'Declare minimum wages in SDMS': 'SDMS లో కనీస వేతనాలను డిక్లేర్ చేయండి',
+  'Fill the minimum wages declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS లో కనీస వేతనాల డిక్లరేషన్ నింపండి. అది సబ్మిట్ అయినట్లు చూపే పేజీని పంపండి.',
+  'Declare cleanliness in SDMS': 'SDMS లో పరిశుభ్రతను డిక్లేర్ చేయండి',
+  'Fill the cleanliness declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS లో శుభ్రత డిక్లరేషన్ నింపండి. అది సబ్మిట్ అయినట్లు చూపే పేజీని పంపండి.',
+  'Fill staff evaluation in SDMS': 'SDMS లో సిబ్బంది మూల్యాంకనం నింపండి',
+  'Fill the staff evaluation in SDMS. Send the page showing it was submitted.':
+    'SDMS లో సిబ్బంది మూల్యాంకనం నింపండి. అది సమర్పించినట్లు చూపించే పేజీని పంపండి.',
+  'Keep RO matching PESO map': 'RO ను PESO మ్యాప్ కు సరిపోయేలా ఉంచండి',
+  'Keep the PESO approved map at the outlet. Send a photo of the map; it must match the layout.':
+    'PESO ఆమోదించిన మ్యాప్ ను పెట్రోల్ బంక్ లో ఉంచండి. మ్యాప్ ఫోటో పంపండి; అది లేఅవుట్ కు సరిపోలాలి.',
+  'Renew NH/SH road NOC': 'NH/SH రోడ్ NOC ను రెన్యూ చేయండి',
+  'Send a photo or PDF of the current road NOC. The validity date must be readable.':
+    'ప్రస్తుత రోడ్ NOC ఫోటో లేదా PDF పంపండి. చెల్లుబాటు తేదీ చదవగలిగేలా ఉండాలి.',
+  'Keep hydrometer/thermometer calibrated': 'హైడ్రోమీటర్/థర్మామీటర్ క్యాలిబ్రేషన్ లో ఉంచండి',
+  'Send a photo or PDF of the calibration certificate for the hydrometer and thermometer.':
+    'హైడ్రోమీటర్, థర్మామీటర్ ల క్యాలిబ్రేషన్ సర్టిఫికెట్ ఫోటో లేదా PDF పంపండి.',
+  'Keep insurance renewed': 'ఇన్సూరెన్స్ రెన్యూ చేసి ఉంచండి',
+  'Send a photo or PDF of the current insurance paper. The end date must be readable.':
+    'ప్రస్తుత ఇన్సూరెన్స్ పత్రం ఫోటో లేదా PDF పంపండి. ముగింపు తేదీ చదవగలిగేలా ఉండాలి.',
+  'Keep MDG copy at the RO': 'RO వద్ద MDG కాపీ ఉంచండి',
+  'Keep the MDG copy at the outlet. Photo shows the copy on the counter or file.':
+    'MDG కాపీని పెట్రోల్ బంక్ లో ఉంచండి. కౌంటర్ మీద లేదా ఫైల్ లో కాపీ ఉన్నట్లు ఫోటో పంపండి.',
+  'Number the earthing pits': 'ఎర్తింగ్ పిట్లకు నంబర్లు వేయండి',
+  'Every earthing pit has a painted number. Send a photo of each pit with its number.':
+    'ప్రతి ఎర్తింగ్ పిట్ కు పెయింట్ తో నంబర్ వేయాలి. ప్రతి పిట్ ను దాని నంబర్ తో ఫోటో తీసి పంపండి.',
+  'Give all staff ID cards': 'సిబ్బంది అందరికీ ID కార్డ్ లు ఇవ్వండి',
+  'Every staff member wears an ID card. Send a group photo with the cards visible.':
+    'ప్రతి సిబ్బంది ID కార్డ్ ధరించాలి. కార్డ్ లు కనిపించేలా గ్రూప్ ఫోటో పంపండి.',
+  'Keep staff photos on file': 'సిబ్బంది ఫోటోలను ఫైల్ లో ఉంచండి',
+  'Keep a recent photo of every staff member on file. Send a photo of the file page.':
+    'ప్రతి సిబ్బంది తాజా ఫోటోను ఫైల్ లో ఉంచండి. ఫైల్ పేజీ ఫోటో పంపండి.',
+  'File DAR in SDMS': 'SDMS లో DAR దాఖలు చేయండి',
+  'File the yearly DAR in SDMS. Send the page showing it was submitted.':
+    'SDMS లో వార్షిక DAR దాఖలు చేయండి. అది సమర్పించినట్లు చూపించే పేజీని పంపండి.',
+  'Display trade licence copy': 'ట్రేడ్ లైసెన్స్ కాపీని ప్రదర్శించండి',
+  'Display a copy of the trade licence. Photo shows the copy on the wall, readable.':
+    'ట్రేడ్ లైసెన్స్ కాపీని ప్రదర్శించండి. గోడపై కాపీ చదవగలిగేలా కనిపించే ఫోటో పంపండి.',
+  'Display GST certificate copy': 'GST సర్టిఫికెట్ కాపీని ప్రదర్శించండి',
+  'Display a copy of the GST certificate. Photo shows the copy on the wall, readable.':
+    'GST సర్టిఫికెట్ కాపీని ప్రదర్శించండి. గోడపై ఉన్న కాపీ స్పష్టంగా చదవగలిగేలా ఫోటోలో కనిపించాలి.',
+  'Display weights & measures copy': 'తూనికలు & కొలతల కాపీని ప్రదర్శించండి',
+  'Display a copy of the weights and measures certificate. Photo shows it on the wall, readable.':
+    'తూనికలు & కొలతల సర్టిఫికెట్ కాపీని ప్రదర్శించండి. గోడపై చదవగలిగేలా కనిపించే ఫోటో పంపండి.',
+  'Make work permit in SDMS': 'SDMS లో వర్క్ పర్మిట్ తీసుకోండి',
+  'Before any repair or digging work, make the work permit in SDMS and send the permit page.':
+    'ఏదైనా రిపేర్ లేదా తవ్వకం పని ముందు, SDMS లో వర్క్ పర్మిట్ తీసుకుని ఆ పర్మిట్ పేజీని పంపండి.',
+  'Keep quality & quantity kit ready': 'క్వాలిటీ & క్వాంటిటీ కిట్ సిద్ధంగా ఉంచండి',
+  'Lay out the 5-litre measure, filter paper and density kit. One photo with all of it.':
+    '5 లీటర్ల కొలత పాత్ర, ఫిల్టర్ పేపర్, సాంద్రత కిట్ పెట్టండి. అన్నీ కనిపించేలా ఒక ఫోటో.',
+  'Display safety signage': 'భద్రతా సూచన బోర్డులు పెట్టండి',
+  'Safety posters (no smoking, switch off engine, no mobile) are up. Photo shows them on the forecourt.':
+    'భద్రతా పోస్టర్లు (పొగ తాగరాదు, ఇంజిన్ ఆఫ్ చేయండి, మొబైల్ వద్దు) పెట్టారు. ఫోటోలో అవి ఫోర్కోర్ట్‌లో కనిపిస్తాయి.',
+  'Keep crocodile clips & bucket ready': 'క్రొకడైల్ క్లిప్పులు, బకెట్ సిద్ధంగా ఉంచండి',
+  'Keep the crocodile clip wires and the aluminium bucket ready. One photo with both.':
+    'క్రొకడైల్ క్లిప్ వైర్లు, అల్యూమినియం బకెట్ సిద్ధంగా ఉంచండి. రెండూ కనిపించేలా ఒక ఫోటో.',
+  'Keep tanker crocodile clips ready': 'ట్యాంకర్ క్రొకడైల్ క్లిప్పులు సిద్ధంగా ఉంచండి',
+  'The tanker earthing clip wires are in place at the unloading point. Photo shows them.':
+    'ట్యాంకర్ ఎర్తింగ్ క్లిప్ వైర్లు అన్‌లోడింగ్ చేసే చోట పెట్టి ఉన్నాయి. ఫోటోలో అవి కనిపిస్తాయి.',
+  'Get the automation link at the pump working again — your vendor fixes this.':
+    'పెట్రోల్ బంక్ లోని ఆటోమేషన్ లింక్ మళ్ళీ పని చేసేలా చేయండి — ఇది మీ వెండర్ సరిచేస్తారు.',
+  'Approve the pending OTP on the portal.': 'పోర్టల్ లో పెండింగ్ ఉన్న OTP ని ఆమోదించండి.',
+  'Take this up with your Sales Officer — the block is set on their side.':
+    'దీని గురించి మీ సేల్స్ ఆఫీసర్ తో మాట్లాడండి — బ్లాక్ వారి వైపు నుండి పెట్టబడింది.',
+  'Check that every dispensing unit and tank is reporting again.':
+    'ప్రతి డిస్పెన్సింగ్ యూనిట్, ట్యాంక్ మళ్ళీ రిపోర్ట్ చేస్తున్నాయో లేదో చూడండి.',
+  'Conduct the quarterly mock drill and file the declaration on the portal.':
+    'త్రైమాసిక మాక్ డ్రిల్ నిర్వహించి, పోర్టల్ లో డిక్లరేషన్ ఫైల్ చేయండి.',
+  'Close the electrical audit points and upload the proof.':
+    'ఎలక్ట్రికల్ ఆడిట్ పాయింట్లను పూర్తి చేసి రుజువు అప్‌లోడ్ చేయండి.',
+  'Put the outlet back on automation.': 'పెట్రోల్ బంక్ ను మళ్ళీ ఆటోమేషన్ పై పెట్టండి.',
+  'Counts only if completed before 10 AM.': 'ఉదయం 10 గంటల లోపు పూర్తి చేస్తేనే లెక్కలోకి వస్తుంది.',
+  'per vehicle': 'ప్రతి వాహనానికి',
+  'per ₹1000': '₹1000 కి',
+  'per guest': 'ప్రతి అతిథికి',
+  'per customer': 'ప్రతి కస్టమర్ కి',
+  'per transaction': 'ప్రతి ట్రాన్సాక్షన్ కి',
+  'per item': 'ప్రతి వస్తువుకి',
+  'per tank': 'ప్రతి ట్యాంక్ కి',
+  'per photo': 'ప్రతి ఫోటోకి',
+  'Clean the sales building and driveway': 'సేల్స్ బిల్డింగ్, డ్రైవ్‌వే శుభ్రం చేయండి',
+  'Clean sales building & driveway': 'సేల్స్ బిల్డింగ్, డ్రైవ్‌వే శుభ్రం',
+  'Clean the DU island': 'DU ఐలాండ్ శుభ్రం చేయండి',
+  'Clean DU island': 'DU ఐలాండ్ శుభ్రం',
+  'Maintain the air machine': 'ఎయిర్ మెషిన్ ను చూసుకోండి',
+  'Maintain air machine': 'ఎయిర్ మెషిన్ నిర్వహణ',
+  'Give air service to a customer': 'కస్టమర్ కి గాలి సర్వీస్ ఇవ్వండి',
+  'Give air to a vehicle': 'వాహనానికి గాలి ఇవ్వండి',
+  'Clean the men’s and women’s toilets': 'పురుషుల, మహిళల టాయిలెట్లు శుభ్రం చేయండి',
+  'Clean the toilets': 'టాయిలెట్లు శుభ్రం చేయండి',
+  'Clean underground tank chamber': 'అండర్‌గ్రౌండ్ ట్యాంక్ చాంబర్ శుభ్రం చేయండి',
+  'Clean the water cooler outside and its surroundings':
+    'బయట ఉన్న వాటర్ కూలర్, దాని చుట్టుపక్కల శుభ్రం చేయండి',
+  'Clean water cooler (outside)': 'వాటర్ కూలర్ శుభ్రం (బయట)',
+  'Clean the water cooler from inside': 'వాటర్ కూలర్ ను లోపల నుండి శుభ్రం చేయండి',
+  'Clean water cooler (inside)': 'వాటర్ కూలర్ శుభ్రం (లోపల)',
+  'Clean solar panels': 'సోలార్ ప్యానెల్స్ శుభ్రం చేయండి',
+  'Stay in proper uniform on the premises during duty hours':
+    'డ్యూటీ సమయంలో ప్రాంగణంలో సరైన యూనిఫామ్ లో ఉండండి',
+  'Proper uniform on duty': 'డ్యూటీలో సరైన యూనిఫామ్',
+  'Clean uniform, shoes, I-card and cap.': 'శుభ్రమైన యూనిఫామ్, షూస్, I-కార్డ్, క్యాప్.',
+  'Clean the CCTV cameras': 'CCTV కెమెరాలు శుభ్రం చేయండి',
+  'Clean CCTV cameras': 'CCTV కెమెరాల శుభ్రం',
+  'Clean the electric panel': 'ఎలక్ట్రిక్ ప్యానెల్ శుభ్రం చేయండి',
+  'Clean electric panel': 'ఎలక్ట్రిక్ ప్యానెల్ శుభ్రం',
+  'Clean and maintain all automation-related equipment':
+    'ఆటోమేషన్ కి సంబంధించిన పరికరాలన్నీ శుభ్రం చేసి చూసుకోండి',
+  'Clean & maintain automation equipment': 'ఆటోమేషన్ పరికరాల శుభ్రం, నిర్వహణ',
+  'Clean the inverter': 'ఇన్వర్టర్ శుభ్రం చేయండి',
+  'Clean inverter': 'ఇన్వర్టర్ శుభ్రం',
+  'Clean and maintain the DU': 'DU ను శుభ్రం చేసి చూసుకోండి',
+  'Clean & maintain DU': 'DU శుభ్రం, నిర్వహణ',
+  'Maintain the green area — watering, weeding, trimming plants':
+    'పచ్చని ప్రాంతాన్ని చూసుకోండి — నీళ్లు పోయడం, కలుపు తీయడం, మొక్కలు కత్తిరించడం',
+  'Maintain green area': 'పచ్చని ప్రాంతం నిర్వహణ',
+  'Fix a technical problem in a tap, motor or flush':
+    'ట్యాప్, మోటార్ లేదా ఫ్లష్ లో సాంకేతిక సమస్యను సరిచేయండి',
+  'Fix tap / motor / flush issue': 'ట్యాప్ / మోటార్ / ఫ్లష్ సమస్య సరిచేయండి',
+  'Any other cleaning-related work beyond the above':
+    'పైవాటికి మించి శుభ్రతకు సంబంధించిన ఇతర పని ఏదైనా',
+  'Other cleaning work': 'ఇతర శుభ్రత పని',
+  'Check the seals of all DUs': 'అన్ని DU ల సీళ్లు పరిశీలించండి',
+  'Check all DU seals': 'అన్ని DU సీళ్ల పరిశీలన',
+  'Handle DU problems/upkeep — rain protection, change nozzle/hose, fix oil leaks, clean filters, etc.':
+    'DU సమస్యలు, నిర్వహణ చూసుకోండి — వర్షం నుండి రక్షణ, నాజిల్/హోస్ మార్చడం, ఆయిల్ లీకులు సరిచేయడం, ఫిల్టర్లు శుభ్రం చేయడం మొదలైనవి.',
+  'DU upkeep (nozzle / hose / leak / filter)': 'DU నిర్వహణ (నాజిల్ / హోస్ / లీక్ / ఫిల్టర్)',
+  'Sell ₹1000 of HSD & XTRA GREEN from the nozzle': 'నాజిల్ నుండి ₹1000 HSD & XTRA GREEN అమ్మండి',
+  'Sell HSD / XTRA GREEN': 'HSD / XTRA GREEN అమ్మండి',
+  'Sell ₹1000 of MS & XP-95 from the nozzle': 'నాజిల్ నుండి ₹1000 MS & XP-95 అమ్మండి',
+  'Sell MS / XP-95': 'MS / XP-95 అమ్మండి',
+  'Clean the generator inside and out and add diesel':
+    'జనరేటర్ ను లోపల, బయట శుభ్రం చేసి డీజిల్ నింపండి',
+  'Clean generator & add diesel': 'జనరేటర్ శుభ్రం, డీజిల్ నింపడం',
+  'With an entry in the generator log book.': 'జనరేటర్ లాగ్ బుక్ లో నమోదుతో.',
+  'Turn electric switches off and on daily': 'ప్రతి రోజు ఎలక్ట్రిక్ స్విచ్‌లు ఆఫ్ చేసి ఆన్ చేయండి',
+  'Daily electric switch on/off': 'రోజూ ఎలక్ట్రిక్ స్విచ్ ఆన్/ఆఫ్',
+  'Promptly, morning and evening.': 'సమయానికి, ఉదయం మరియు సాయంత్రం.',
+  'Check and fill the battery water': 'బ్యాటరీ నీళ్లు చూసి నింపండి',
+  'Check & fill battery water': 'బ్యాటరీ నీళ్ల పరిశీలన, నింపడం',
+  'Do proper marshaling': 'సరిగ్గా వాహనాలను నిలపడంలో సహాయం చేయండి',
+  'Proper marshaling': 'సరైన మార్షలింగ్',
+  'Display Servo mobil on island': 'ఐలాండ్ పై Servo mobil ప్రదర్శన',
+  'Store Servo mobil at night': 'రాత్రి Servo mobil భద్రపరచండి',
+  'Welcome a guest properly': 'అతిథిని సరిగ్గా స్వాగతించండి',
+  'Welcome a guest': 'అతిథికి స్వాగతం',
+  'Inform the dealer and MDG Services in an emergency':
+    'అత్యవసర పరిస్థితిలో డీలర్ కి, MDG Services కి తెలియజేయండి',
+  'Report an emergency': 'అత్యవసర పరిస్థితి తెలియజేయండి',
+  'Draw oil directly from the tanker lorry into the drum':
+    'ట్యాంకర్ లారీ నుండి నేరుగా డ్రమ్ లోకి ఆయిల్ తీయండి',
+  'Tanker → drum oil transfer': 'ట్యాంకర్ → డ్రమ్ ఆయిల్ మార్పిడి',
+  'Accompany the freight oil with the tanker': 'ఫ్రైట్ ఆయిల్ తో పాటు ట్యాంకర్ తో వెళ్ళండి',
+  'Accompany freight oil tanker': 'ఫ్రైట్ ఆయిల్ ట్యాంకర్ తో వెళ్ళడం',
+  'Do a transaction on Extra Power': 'Extra Power లో ట్రాన్సాక్షన్ చేయండి',
+  'Do a transaction on the swiping machine': 'స్వైపింగ్ మెషిన్ లో ట్రాన్సాక్షన్ చేయండి',
+  'Swiping-machine transaction': 'స్వైపింగ్ మెషిన్ ట్రాన్సాక్షన్',
+  'Sell Servo mobil (1 item)': 'Servo మొబిల్ అమ్మండి (1 వస్తువు)',
+  'Sell Servo mobil': 'Servo మొబిల్ అమ్మండి',
+  'Per item — litres do not matter.': 'ఒక్కో వస్తువుకు లెక్క — లీటర్లతో సంబంధం లేదు.',
+  'Any other DU-related work beyond the above': 'పైవాటికి అదనంగా DU కి సంబంధించిన ఇతర పని ఏదైనా',
+  'Other DU work': 'ఇతర DU పని',
+  'Fill the DSR book': 'DSR రిజిస్టర్ నింపండి',
+  'Fill DSR book': 'DSR రిజిస్టర్ నింపండి',
+  'Fill the density book': 'సాంద్రత రిజిస్టర్ నింపండి',
+  'Fill density book': 'సాంద్రత రిజిస్టర్ నింపండి',
+  'Fill the toilet inspection sheet': 'వాష్‌రూమ్ తనిఖీ షీట్ నింపండి',
+  'Write the account book (Credit & Debit, Lubricant, Digital payment, etc.)':
+    'ఖాతా పుస్తకం రాయండి (క్రెడిట్ & డెబిట్, లూబ్రికెంట్, డిజిటల్ పేమెంట్ మొదలైనవి)',
+  'Write account book': 'ఖాతా రిజిస్టర్ రాయండి',
+  'Keep the stock board updated': 'స్టాక్ బోర్డును తాజాగా ఉంచండి',
+  'Update stock board': 'స్టాక్ బోర్డు అప్‌డేట్ చేయండి',
+  'Deposit cash in the bank': 'బ్యాంకులో నగదు డిపాజిట్ చేయండి',
+  'Deposit cash in bank': 'బ్యాంకులో నగదు డిపాజిట్ చేయడం',
+  'For the whole day.': 'రోజంతా.',
+  'Fill the sampling box (complete task)': 'శాంప్లింగ్ బాక్స్ నింపండి (పూర్తి పని)',
+  'Fill sampling box': 'శాంప్లింగ్ బాక్స్ నింపండి',
+  'Empty and refill the tanker lorry in Automation':
+    'Automation లో ట్యాంకర్ లారీని ఖాళీ చేసి మళ్లీ నింపండి',
+  'Automation: empty & refill tanker': 'Automation: ట్యాంకర్ ఖాళీ చేసి నింపండి',
+  'Help with any problem in Automation (after dealer approval)':
+    'Automation లో ఏ సమస్య వచ్చినా సహాయం చేయండి (డీలర్ అనుమతి తర్వాత)',
+  'Help with an Automation issue': 'Automation సమస్యకు సహాయం చేయండి',
+  'Take a manual dip of the underground tank along with the water dip':
+    'భూగర్భ ట్యాంక్ మాన్యువల్ డిప్ ను వాటర్ డిప్ తో పాటు తీసుకోండి',
+  'Manual dip + water dip of tank': 'ట్యాంక్ మాన్యువల్ డిప్ + వాటర్ డిప్',
+  '2 points for each tank.': 'ప్రతి ట్యాంక్ కి 2 పాయింట్లు.',
+  'Report an emergency (major)': 'అత్యవసర పరిస్థితిని (పెద్దది) తెలియజేయండి',
+  'Do all the paperwork for the tanker lorry': 'ట్యాంకర్ లారీ పత్రాల పని అంతా చేయండి',
+  'Tanker paperwork': 'ట్యాంకర్ పత్రాలు',
+  'Take the density of the tanker lorry': 'ట్యాంకర్ లారీ సాంద్రత తీసుకోండి',
+  'Take tanker density': 'ట్యాంకర్ సాంద్రత తీసుకోండి',
+  'Any other office-related work beyond the above':
+    'పైవాటికి అదనంగా ఆఫీస్ కి సంబంధించిన ఇతర పని ఏదైనా',
+  'Other office work': 'ఇతర ఆఫీస్ పని',
+  'Do the customer-attendant accounting (24-hour point)':
+    'కస్టమర్-అటెండెంట్ లెక్కలు చేయండి (24 గంటల పాయింట్)',
+  'Customer-attendant accounting': 'కస్టమర్-అటెండెంట్ లెక్కలు',
+  'Shake out the tanker lorry when empty': 'ఖాళీ అయిన ట్యాంకర్ లారీని దులపండి',
+  'Shake out empty tanker': 'ఖాళీ ట్యాంకర్ దులపండి',
+  'Take the tanker lorry dip (checking water dip too)':
+    'ట్యాంకర్ లారీ డిప్ తీసుకోండి (వాటర్ డిప్ కూడా చూడండి)',
+  'Take tanker dip (water + product)': 'ట్యాంకర్ డిప్ తీసుకోండి (వాటర్ + ప్రొడక్ట్)',
+  'Get water & product dip recorded by the manager and ensure the office record.':
+    'వాటర్, ప్రొడక్ట్ డిప్ ను మేనేజర్ తో నమోదు చేయించి, ఆఫీస్ రికార్డ్ ఉండేలా చూడండి.',
+  'Do the safety check of the tanker lorry': 'ట్యాంకర్ లారీ భద్రత తనిఖీ చేయండి',
+  'Tanker safety check': 'ట్యాంకర్ భద్రత తనిఖీ',
+  'Attach and stow the crocodile clip while emptying the tanker lorry':
+    'ట్యాంకర్ లారీని ఖాళీ చేసేటప్పుడు క్రొకడైల్ క్లిప్ పెట్టి, తర్వాత తీసి భద్రపరచండి',
+  'Crocodile clip on/off (tanker)': 'క్రొకడైల్ క్లిప్ పెట్టడం/తీయడం (ట్యాంకర్)',
+  'Attach and stow the fencing chain while emptying the tanker lorry':
+    'ట్యాంకర్ లారీని ఖాళీ చేసేటప్పుడు ఫెన్సింగ్ చైన్ పెట్టి, తర్వాత తీసి భద్రపరచండి',
+  'Fencing chain on/off (tanker)': 'ఫెన్సింగ్ చైన్ పెట్టడం/తీయడం (ట్యాంకర్)',
+  'Help when there is a problem opening the tanker lorry’s e-lock':
+    'ట్యాంకర్ లారీ ఈ-లాక్ తెరవడంలో సమస్య వచ్చినప్పుడు సహాయం చేయండి',
+  'Help open tanker e-lock': 'ట్యాంకర్ ఈ-లాక్ తెరవడానికి సహాయం చేయండి',
+  'Do any paint-related work inside the petrol pump':
+    'పెట్రోల్ బంక్ లోపల పెయింట్ కి సంబంధించిన ఏ పని అయినా చేయండి',
+  'Paint work in the pump': 'బంక్ లో పెయింట్ పని',
+  'Park vehicles properly inside the petrol pump':
+    'పెట్రోల్ బంక్ లోపల వాహనాలను సరిగ్గా పార్క్ చేయండి',
+  'Park vehicles properly': 'వాహనాలను సరిగ్గా పార్క్ చేయండి',
+  'Do electric work': 'కరెంటు పని చేయండి',
+  'Electric work': 'కరెంటు పని',
+  'Inform all credit customers of their credit status (via SMS, WhatsApp or call)':
+    'క్రెడిట్ కస్టమర్లందరికీ వారి క్రెడిట్ స్థితిని తెలియజేయండి (SMS, WhatsApp లేదా కాల్ ద్వారా)',
+  'Inform credit customer of balance': 'క్రెడిట్ కస్టమర్ కి బ్యాలెన్స్ తెలియజేయండి',
+  'Add a new customer': 'కొత్త కస్టమర్ ను చేర్చండి',
+  'Make the morning breakfast': 'ఉదయం టిఫిన్ తయారు చేయండి',
+  'Make morning breakfast': 'ఉదయం టిఫిన్ చేయండి',
+  'Help make the roti for breakfast': 'టిఫిన్ కోసం రొట్టెలు చేయడంలో సహాయం చేయండి',
+  'Help make breakfast roti': 'టిఫిన్ రొట్టెలు చేయడంలో సహాయం చేయండి',
+  'Make the afternoon meal (lunch)': 'మధ్యాహ్న భోజనం తయారు చేయండి',
+  'Make lunch': 'మధ్యాహ్న భోజనం చేయండి',
+  'Make the night meal (dinner)': 'రాత్రి భోజనం తయారు చేయండి',
+  'Make dinner': 'రాత్రి భోజనం చేయండి',
+  'Help make the roti at night': 'రాత్రి రొట్టెలు చేయడంలో సహాయం చేయండి',
+  'Help make dinner roti': 'రాత్రి భోజనం రొట్టెలు చేయడంలో సహాయం చేయండి',
+  'Wash the kitchen utensils': 'వంటగది పాత్రలు కడగండి',
+  'Wash kitchen utensils': 'వంటగది పాత్రలు కడగండి',
+  'Wash the guest utensils': 'అతిథుల పాత్రలు కడగండి',
+  'Wash guest utensils': 'అతిథుల పాత్రలు కడగండి',
+  'Bring the kitchen supplies from the market': 'వంటగది సామాను మార్కెట్ నుండి తీసుకురండి',
+  'Bring kitchen supplies': 'వంటగది సామాను తీసుకురండి',
+  'Drive the vehicle to the refinery, bring the load and return':
+    'వాహనాన్ని రిఫైనరీకి నడిపి, లోడ్ తీసుకుని తిరిగి రండి',
+  'Drive to refinery for load': 'లోడ్ కోసం రిఫైనరీకి వాహనం నడపండి',
+  'Accompany the tanker to the refinery for the load and return':
+    'లోడ్ కోసం ట్యాంకర్ తో పాటు రిఫైనరీకి వెళ్లి తిరిగి రండి',
+  'Accompany tanker for refinery load': 'రిఫైనరీ లోడ్ కోసం ట్యాంకర్ తో వెళ్లండి',
+  'Help when the vehicle breaks down': 'వాహనం చెడిపోయినప్పుడు సహాయం చేయండి',
+  'Help with a vehicle breakdown': 'వాహనం చెడిపోతే సహాయం చేయండి',
+  'Do some work on the vehicle to keep it from breaking down':
+    'వాహనం చెడిపోకుండా ఉండేందుకు కొంత పని చేయండి',
+  'Preventive work on the vehicle': 'వాహనానికి ముందస్తు నిర్వహణ పని',
+  'Sell oil at the petrol pump from the mobile dispenser':
+    'పెట్రోల్ బంక్ లో మొబైల్ డిస్పెన్సర్ నుండి ఆయిల్ అమ్మండి',
+  'Sell oil from mobile dispenser': 'మొబైల్ డిస్పెన్సర్ నుండి ఆయిల్ అమ్మండి',
+  'Help when the mobile dispenser has any kind of fault':
+    'మొబైల్ డిస్పెన్సర్ లో ఏ రకమైన లోపం వచ్చినా సహాయం చేయండి',
+  'Help with a mobile dispenser fault': 'మొబైల్ డిస్పెన్సర్ లోపానికి సహాయం చేయండి',
+  'Load oil into the mobile dispenser': 'మొబైల్ డిస్పెన్సర్ లో ఆయిల్ నింపండి',
+  'Load oil into mobile dispenser': 'మొబైల్ డిస్పెన్సర్ లో ఆయిల్ నింపండి',
+  'Update the mobile dispenser accounts': 'మొబైల్ డిస్పెన్సర్ లెక్కలు అప్‌డేట్ చేయండి',
+  'Update mobile dispenser accounts': 'మొబైల్ డిస్పెన్సర్ లెక్కలు అప్‌డేట్ చేయండి',
+  "Share the mobile dispenser's totalizer reading on WhatsApp":
+    'మొబైల్ డిస్పెన్సర్ టోటలైజర్ రీడింగ్ ను WhatsApp లో షేర్ చేయండి',
+  'Share totalizer reading on WhatsApp': 'టోటలైజర్ రీడింగ్ ను WhatsApp లో షేర్ చేయండి',
+  "Clean the mobile dispenser's filter": 'మొబైల్ డిస్పెన్సర్ ఫిల్టర్ ను శుభ్రం చేయండి',
+  'Clean mobile dispenser filter': 'మొబైల్ డిస్పెన్సర్ ఫిల్టర్ శుభ్రం చేయండి',
+  'Go to another place and deliver oil from the mobile dispenser':
+    'వేరే చోటికి వెళ్లి మొబైల్ డిస్పెన్సర్ నుండి ఆయిల్ డెలివరీ చేయండి',
+  'Deliver oil off-site by mobile dispenser': 'మొబైల్ డిస్పెన్సర్ ద్వారా బయటి చోట ఆయిల్ డెలివరీ',
+  'A positive variation beyond the limit: samples are drawn for lab testing and sales & supplies of all products are suspended immediately.':
+    'పరిమితి దాటిన పాజిటివ్ తేడా: ల్యాబ్ పరీక్ష కోసం శాంపిల్స్ తీసుకుంటారు, అన్ని ప్రొడక్ట్ల అమ్మకాలు, సరఫరాలు వెంటనే నిలిపివేస్తారు.',
+  'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
+    'పరిమితి దాటిన నెగటివ్ తేడా: పరీక్ష కోసం శాంపిల్స్ తీసుకుంటారు, డీలర్ వివరణ కోరతారు; అది సంతృప్తికరంగా లేకపోతే సరఫరా నిలిపివేస్తారు.',
+  'HIGH SPEED DIESEL': 'హై స్పీడ్ డీజిల్ (HIGH SPEED DIESEL)',
+  'MOTOR SPIRIT': 'మోటార్ స్పిరిట్ (MOTOR SPIRIT)',
+  XTRAPREMIUM: 'ఎక్స్‌ట్రాప్రీమియం (XTRAPREMIUM)',
+  XTRAGREEN: 'ఎక్స్‌ట్రాగ్రీన్ (XTRAGREEN)',
+  SPEED: 'స్పీడ్ (SPEED)',
+  English: 'ఇంగ్లీష్',
+  'What do I need to do now?': 'నేను ఇప్పుడు ఏమి చేయాలి?',
+  'Where has my setup reached?': 'నా సెటప్ ఎక్కడి వరకు వచ్చింది?',
+  'When will my services start?': 'నా సర్వీసులు ఎప్పుడు మొదలవుతాయి?',
+  'When will I get my first report?': 'నాకు మొదటి రిపోర్ట్ ఎప్పుడు వస్తుంది?',
+  'Where do I enter my login?': 'నా లాగిన్ ను ఎక్కడ ఎంటర్ చేయాలి?',
+  'Where do I fill in the bill name and address?': 'బిల్లు పేరు, చిరునామా ఎక్కడ నింపాలి?',
+  'What is the current stock?': 'ప్రస్తుత స్టాక్ ఎంత ఉంది?',
+  'Acknowledge my TT': 'నా TT ని అక్నాలెడ్జ్ చేయండి',
+  'Create indent': 'ఇండెంట్ రూపొందించండి',
+  'Which of my services are running?': 'నా సర్వీసులలో ఏవి నడుస్తున్నాయి?',
+  'How far from a highway junction must a pump be?':
+    'పెట్రోల్ బంక్ హైవే జంక్షన్ నుండి ఎంత దూరంలో ఉండాలి?',
+  'How much land does a pump need?': 'పెట్రోల్ బంక్ కి ఎంత భూమి కావాలి?',
+  'Which licences are needed?': 'ఏ లైసెన్సులు కావాలి?',
+  'How does dealer selection work?': 'డీలర్ ఎంపిక ఎలా జరుగుతుంది?',
+  'What does it cost to build a pump?': 'పెట్రోల్ బంక్ కట్టడానికి ఎంత ఖర్చవుతుంది?',
+  'What does PESO approve?': 'PESO దేనికి ఆమోదం ఇస్తుంది?',
+  'Credit & DOD Monitoring': 'క్రెడిట్ & DOD పర్యవేక్షణ',
+  'Custom request': 'ప్రత్యేక అభ్యర్థన',
+  'Daily Sales Report': 'రోజువారీ అమ్మకాల రిపోర్ట్',
+  'Inspection Reports': 'తనిఖీ రిపోర్టులు',
+  'IRAS shift data': 'IRAS షిఫ్ట్ డేటా',
+  'BPCL day readings': 'BPCL రోజు రీడింగులు',
+  'HPCL day readings': 'HPCL రోజు రీడింగులు',
+  'HPCL account and orders': 'HPCL ఖాతా, ఆర్డర్లు',
+  'HPCL inspection reports': 'HPCL తనిఖీ రిపోర్టులు',
+  'TT Density': 'TT సాంద్రత',
+  'Tanker documents': 'ట్యాంకర్ పత్రాలు',
+  'Water ingress testing': 'నీరు చేరడం పరీక్ష',
+  'Calibration subsidy claim': 'కాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్',
+  'DU OTP acknowledgement': 'DU OTP అంగీకారం',
+  'Mock drill report': 'మాక్ డ్రిల్ రిపోర్ట్',
+  'TT acknowledgement': 'TT అక్నాలెడ్జ్‌మెంట్',
+  'Fuel orders': 'ఫ్యూయల్ ఆర్డర్లు',
+  'Stock check': 'స్టాక్ పరిశీలన',
+  Complaints: 'ఫిర్యాదులు',
+  'Work permits': 'వర్క్ పర్మిట్లు',
+  'Forgot SDMS password': 'SDMS పాస్వర్డ్ మర్చిపోయారా',
+  'Forgot old SDMS password': 'పాత SDMS పాస్వర్డ్ మర్చిపోయారా',
+  'Forgot IRAS password': 'IRAS పాస్వర్డ్ మర్చిపోయారా',
+  "the day's sales and the stock in the tanks, as two sheets every day":
+    'ఆ రోజు అమ్మకాలు, ట్యాంకుల్లో ఉన్న స్టాక్, రెండు షీట్లుగా ప్రతి రోజూ',
+  "how much has to reach IndianOil's account, and by when":
+    'IndianOil ఖాతాకు ఎంత చేరాలి, ఏ తేదీలోగా',
+  'the tank water checks, kept up to date on time':
+    'ట్యాంక్ నీటి పరీక్షలు, సమయానికి తాజాగా నమోదు చేసి ఉంచడం',
+  "the density of each new tanker, as a report that opens from the team's note in your chat":
+    'ప్రతి కొత్త ట్యాంకర్ సాంద్రత, మీ చాట్ లో టీమ్ పంపిన నోట్ నుండి తెరుచుకునే రిపోర్ట్ గా',
+  "your tanker's papers, such as the road permit, insurance and licences, kept in one place, with a warning in your chat before any of them runs out":
+    'మీ ట్యాంకర్ పత్రాలు, అంటే రోడ్ పర్మిట్, ఇన్సూరెన్స్, లైసెన్సులు, అన్నీ ఒకే చోట ఉంచుతాము; వాటిలో ఏదైనా అయిపోవడానికి ముందు మీ చాట్ లో హెచ్చరిక వస్తుంది',
+  'whether supply to the pump is open, and what to do if it stops':
+    'పెట్రోల్ బంక్ కి సరఫరా తెరిచి ఉందా లేదా, ఆగితే ఏమి చేయాలి',
+  "the pump's inspection reports, kept in one place":
+    'పెట్రోల్ బంక్ తనిఖీ రిపోర్టులు, ఒకే చోట ఉంచడం',
+  'when to order the next tanker, planned a few days ahead':
+    'తర్వాతి ట్యాంకర్ ఎప్పుడు ఆర్డర్ చేయాలి, కొన్ని రోజుల ముందే ప్లాన్ చేసి',
+  'Satisfactory Darpan responses for consenting visitors, submitted to the mapped outlet page':
+    'సమ్మతి ఇచ్చిన సందర్శకుల సంతృప్తికరమైన Darpan స్పందనలు, మ్యాప్ చేసిన పెట్రోల్ బంక్ పేజీకి సబ్మిట్ అవుతాయి',
+  'the readings of every shift, which the daily sales report is built from':
+    'ప్రతి షిఫ్ట్ రీడింగులు, వీటితోనే రోజువారీ అమ్మకాల రిపోర్ట్ తయారవుతుంది',
+  "the day's meter and tank readings, which the daily sales report is built from":
+    'ఆ రోజు మీటర్, ట్యాంక్ రీడింగులు, వీటితోనే రోజువారీ అమ్మకాల రిపోర్ట్ తయారవుతుంది',
+  "an HPCL pump's day of meter and tank readings, which the daily sales report is built from":
+    'HPCL పెట్రోల్ బంక్ కి చెందిన ఒక రోజు మీటర్, ట్యాంక్ రీడింగులు, వీటితోనే రోజువారీ అమ్మకాల రిపోర్ట్ తయారవుతుంది',
+  'what the pump owes HPCL, the interest HPCL charged on it, the payments HPCL received, and where each fuel order stands':
+    'పెట్రోల్ బంక్ HPCL కి ఎంత బాకీ ఉంది, దానిపై HPCL వేసిన వడ్డీ, HPCL కి అందిన పేమెంట్లు, ప్రతి ఫ్యూయల్ ఆర్డర్ ఏ స్థితిలో ఉంది',
+  "an HPCL pump's QA inspection reports, kept in one place":
+    'HPCL పెట్రోల్ బంక్ QA తనిఖీ రిపోర్టులు, ఒకే చోట ఉంచడం',
+  'any other piece of work the owner asks MDG for': 'యజమాని MDG ని అడిగే ఇతర ఏ పని అయినా',
+  'the yearly calibration subsidy, claimed from IndianOil for the owner':
+    'ఏటా వచ్చే కాలిబ్రేషన్ సబ్సిడీ, యజమాని తరపున IndianOil నుండి క్లెయిమ్ చేయడం',
+  "the emergency mock drill report filed on IndianOil's portal for the owner, from two photos and the kind of emergency practised":
+    'రెండు ఫోటోలు, ప్రాక్టీస్ చేసిన అత్యవసర పరిస్థితి రకం ఆధారంగా, యజమాని తరపున IndianOil పోర్టల్ లో నమోదు చేసే అత్యవసర మాక్ డ్రిల్ రిపోర్ట్',
+  "IndianOil's dealer declarations kept up to date for the owner: the daily safety declaration, the weekly washroom cleanliness declaration from two photos, and the one-time standard form; MDG's team is told if the one-time Branded Fuels form is still empty":
+    'యజమాని కోసం IndianOil డీలర్ డిక్లరేషన్లను అప్ టు డేట్ గా ఉంచుతాము: రోజువారీ సేఫ్టీ డిక్లరేషన్, రెండు ఫోటోలతో వారానికోసారి వాష్ రూమ్ శుభ్రత డిక్లరేషన్, ఒక్కసారి నింపే స్టాండర్డ్ ఫారం; ఒక్కసారి నింపే Branded Fuels ఫారం ఇంకా ఖాళీగా ఉంటే MDG టీమ్ కి తెలియజేస్తాము',
+  "fuel orders (indents) placed on IndianOil's portal for the owner after the owner says yes to the order read back in the chat, every order tracked, and the owners and manager told in the chat the moment a tanker is assigned, with its number and shipment time":
+    'చాట్ లో చదివి వినిపించిన ఆర్డర్ కి యజమాని అవును అన్న తర్వాత, యజమాని తరపున IndianOil పోర్టల్ లో పెట్టే ఫ్యూయల్ ఆర్డర్లు (ఇండెంట్లు), ప్రతి ఆర్డర్ ను ట్రాక్ చేస్తూ, ట్యాంకర్ కేటాయించిన క్షణమే దాని నంబర్, షిప్‌మెంట్ సమయంతో సహా యజమానులకు, మేనేజర్ కు చాట్ లో చెప్పడం',
+  "the fuel in each tank right now, read from IRAS whenever the owner or manager asks in the chat, and shown as a report with each tank, its litres and the time of the reading, which opens from the team's note in the chat":
+    'యజమాని లేదా మేనేజర్ చాట్ లో అడిగినప్పుడల్లా IRAS నుండి చదివిన ప్రతి ట్యాంక్ లో ఇప్పుడున్న ఇంధనం, ప్రతి ట్యాంక్, దాని లీటర్లు, రీడింగ్ సమయంతో రిపోర్ట్ గా చూపడం, అది చాట్ లో టీమ్ నోట్ నుండి తెరుచుకుంటుంది',
+  "the open points of IndianOil's electrical audit closed on the portal for the owner when the owner or manager asks in the chat: every point marked complied with the action taken as done, saved and submitted, and what was filed told in the chat":
+    'యజమాని లేదా మేనేజర్ చాట్ లో అడిగినప్పుడు, యజమాని తరపున పోర్టల్ లో IndianOil ఎలక్ట్రికల్ ఆడిట్ లోని ఓపెన్ పాయింట్లను మూసివేయడం: ప్రతి పాయింట్ ను పాటించినట్లుగా గుర్తించి, తీసుకున్న చర్యను పూర్తయినట్లు నమోదు చేసి, సేవ్ చేసి, సబ్మిట్ చేసి, ఏమి ఫైల్ చేశామో చాట్ లో చెప్పడం',
+  "something broken at the pump — the card machine, the automation, a dispenser or another facility — reported in the chat in your own words, filed on IndianOil's portal after your yes, followed step by step, and closed when you say it works again":
+    'పెట్రోల్ బంక్ లో ఏదైనా చెడిపోతే, కార్డ్ మెషిన్, ఆటోమేషన్, డిస్పెన్సర్ లేదా మరో సదుపాయం, మీ మాటల్లో చాట్ లో చెప్పడం, మీరు అవును అన్న తర్వాత IndianOil పోర్టల్ లో ఫైల్ చేయడం, అడుగడుగునా అనుసరించడం, అది మళ్ళీ పని చేస్తోందని మీరు చెప్పినప్పుడు మూసివేయడం',
+  "the work permit an engineer needs before starting work at the pump, issued on SDMS from the chat: say who came and for what, MDG fills IndianOil's form, writes the letter of authorization on your letterhead, sends you the permit PDF, and closes it when you say the work is done":
+    'ఇంజినీర్ పంప్ దగ్గర పని మొదలుపెట్టే ముందు కావలసిన వర్క్ పర్మిట్, చాట్ నుండి SDMS లో ఇస్తాము: ఎవరు వచ్చారో, దేనికో చెప్పండి, MDG IndianOil ఫారం నింపుతుంది, మీ లెటర్ హెడ్ పై అధికార లేఖ రాస్తుంది, మీకు పర్మిట్ PDF పంపుతుంది, పని అయిపోయిందని మీరు చెప్పగానే దాన్ని మూసివేస్తుంది',
+  "a new SDMS password when IndianOil expires the old one, set with the OTP from the owner's phone":
+    'IndianOil పాత పాస్వర్డ్ గడువు ముగించినప్పుడు కొత్త SDMS పాస్వర్డ్, యజమాని ఫోన్ కి వచ్చే OTP తో సెట్ చేస్తాము',
+  "a new password for the old SDMS login (IndianOil's Business Login), set with the OTP from the owner's phone":
+    'పాత SDMS లాగిన్ (IndianOil Business Login) కి కొత్త పాస్వర్డ్, యజమాని ఫోన్ కి వచ్చే OTP తో సెట్ చేస్తాము',
+  "a new IRAS password when the owner has forgotten it, set with the OTP from the owner's phone":
+    'యజమాని IRAS పాస్వర్డ్ మర్చిపోయినప్పుడు కొత్త పాస్వర్డ్, యజమాని ఫోన్ కి వచ్చే OTP తో సెట్ చేస్తాము',
+  'We have your message': 'మీ మెసేజ్ మాకు అందింది',
+  'We are looking at it': 'మేము దాన్ని చూస్తున్నాము',
+  'update by {when}': '{when} లోగా అప్‌డేట్',
+  'We will look at this from 9 am': 'మేము దీన్ని ఉదయం 9 గంటల నుండి చూస్తాము',
+  'We are on it · update by {when}': 'మేము దీని మీద ఉన్నాము · {when} లోగా అప్‌డేట్',
+  'Taking a little longer than we said': 'మేము చెప్పిన దానికంటే కొంచెం ఎక్కువ సమయం పడుతోంది',
+  'Done ✓': 'పూర్తయింది ✓',
+  "Send yesterday's DSR again": 'నిన్నటి DSR ను మళ్ళీ పంపండి',
+  'How much diesel did we sell today?': 'ఈ రోజు మనం ఎన్ని లీటర్ల డీజిల్ అమ్మాము?',
+  'How much variation is there in diesel?': 'డీజిల్ లో ఎంత తేడా ఉంది?',
+  'How much due do I have to pay today?': 'ఈ రోజు నేను ఎంత బాకీ చెల్లించాలి?',
+  'How much DOD is left?': 'DOD ఎంత మిగిలి ఉంది?',
+  'How much of my credit limit is left?': 'నా క్రెడిట్ పరిమితిలో ఎంత మిగిలింది?',
+  'Place a load of 12 KL HSD': '12 KL HSD లోడ్ ఆర్డర్ ఇవ్వండి',
+  'Order 8 KL diesel and 4 KL petrol for tomorrow':
+    'రేపటికి 8 KL డీజిల్, 4 KL పెట్రోల్ ఆర్డర్ ఇవ్వండి',
+  'Cancel this order': 'ఈ ఆర్డర్ ను రద్దు చేయండి',
+  'How much stock do I have?': 'నా దగ్గర ఎంత స్టాక్ ఉంది?',
+  'How much diesel is left in the tank?': 'ట్యాంక్ లో ఎంత డీజిల్ మిగిలి ఉంది?',
+  'What does the load plan say?': 'లోడ్ ప్లాన్ ఏమి చెబుతోంది?',
+  'Show me the tanker plan for the next few days': 'రాబోయే కొన్ని రోజుల ట్యాంకర్ ప్లాన్ చూపించండి',
+  'Is my supply open or stopped?': 'నా సరఫరా తెరిచి ఉందా లేదా ఆగిపోయిందా?',
+  'How many of today’s tank water checks are recorded?':
+    'ఈ రోజు ట్యాంక్ నీటి పరీక్షలలో ఎన్ని నమోదయ్యాయి?',
+  'Washroom cleanliness': 'వాష్‌రూమ్ పరిశుభ్రత',
+  'MDG & Customer Service Standard': 'MDG & కస్టమర్ సర్వీస్ స్టాండర్డ్',
+  'Branded fuels': 'బ్రాండెడ్ ఫ్యూయల్స్',
+  'Dealer commission paid': 'డీలర్ కమిషన్ చెల్లించారు',
+  'Licence fee (SSLF) recovered': 'లైసెన్స్ ఫీజు (SSLF) వసూలు చేశారు',
+  'Xtra Power machine monthly rental': 'Xtra Power మెషిన్ నెలవారీ అద్దె',
+  'K0 merchant consent charge': 'K0 మర్చంట్ సమ్మతి ఛార్జీ',
+  'Machinery lease / rental charge': 'యంత్రాల లీజు / అద్దె ఛార్జీ',
+  'Site modernisation EMI recovered': 'సైట్ ఆధునికీకరణ EMI వసూలైంది',
+  'Corpus fund EMI recovered': 'కార్పస్ ఫండ్ EMI వసూలైంది',
+  'Fleet card settlement reversed': 'ఫ్లీట్ కార్డ్ సెటిల్‌మెంట్ రివర్స్ అయింది',
 };
