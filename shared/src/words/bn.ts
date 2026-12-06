@@ -3192,4 +3192,5 @@ export const words: Readonly<Record<string, string>> = {
   'EMERGENCY NUMBERS': 'জরুরি নম্বর',
   'OTHER MOVEMENTS': 'অন্যান্য লেনদেন',
   'ON PORTAL': 'পোর্টালে আছে',
+  FILED: 'জমা হয়েছে',
 };
