@@ -484,4 +484,2811 @@ export const words: Readonly<Record<string, string>> = {
   'Due today': 'இன்று கடைசி தேதி',
   'Due tomorrow': 'நாளை கடைசி தேதி',
   '{0} days left': 'இன்னும் {0} நாட்கள் உள்ளன',
+  point: 'புள்ளி',
+  diesel: 'டீசல்',
+  petrol: 'பெட்ரோல்',
+  "Filed by MDG's team on IndianOil's portal for you.":
+    'IndianOil இன் போர்ட்டலில் MDG டீம் உங்களுக்காகப் பதிவு செய்தது.',
+  'Photo is not shown here': 'போட்டோ இங்கே காட்டப்படவில்லை',
+  'Photo did not open': 'போட்டோ திறக்கவில்லை',
+  'Open full screen': 'முழுத் திரையில் திறங்கள்',
+  'Deposit by {day}': '{day} க்குள் டெபாசிட் செய்யுங்கள்',
+  'Amount to deposit': 'டெபாசிட் செய்ய வேண்டிய தொகை',
+  'Deposit today': 'இன்று டெபாசிட் செய்யுங்கள்',
+  Overdue: 'கெடு தேதி கடந்தது',
+  'Deadline passed': 'கடைசி தேதி கடந்துவிட்டது',
+  'IndianOil holds your advance': 'IndianOil இடம் உங்கள் அட்வான்ஸ் உள்ளது',
+  'Nothing due': 'பாக்கி எதுவும் இல்லை',
+  'No dues': 'பாக்கி இல்லை',
+  'Nothing is due on your IndianOil account.': 'உங்கள் IndianOil கணக்கில் பாக்கி எதுவும் இல்லை.',
+  'Due soon': 'விரைவில் செலுத்த வேண்டியது',
+  'To deposit': 'டெபாசிட் செய்ய வேண்டியது',
+  Advance: 'அட்வான்ஸ்',
+  Settled: 'தீர்க்கப்பட்டது',
+  'Deadline was {day}': 'கடைசி தேதி {day}',
+  'Deadline was about {day}': 'கடைசி தேதி சுமார் {day}',
+  '{d} overdue': '{d} தாமதம்',
+  'At least {d} overdue': 'குறைந்தது {d} தாமதம்',
+  'Covers {n} missed deadlines': 'தவறவிட்ட {n} கடைசி தேதிகளை உள்ளடக்கியது',
+  'Part of this: {n} is the oldest due, the rest is also overdue.':
+    'இதில் ஒரு பகுதி: {n} மிகப் பழைய பாக்கி, மீதமும் தாமதமாகவே உள்ளது.',
+  'by {day}': '{day} க்குள்',
+  'by about {day}': 'சுமார் {day} க்குள்',
+  'last day today': 'இன்று கடைசி நாள்',
+  'last day tomorrow': 'நாளை கடைசி நாள்',
+  '{d} left': '{d} மீதம்',
+  'Position as of {day}, not today.': '{day} நிலவரம், இன்றையது அல்ல.',
+  'Credit is locked': 'கிரெடிட் பூட்டப்பட்டுள்ளது',
+  'Pay for each purchase before loading. Call your sales officer.':
+    'ஒவ்வொரு கொள்முதலுக்கும் லோடு செய்வதற்கு முன் பணம் செலுத்துங்கள். உங்கள் விற்பனை அதிகாரியை அழைக்கவும்.',
+  'The review date, {day}, passed {d} ago.': 'ரிவ்யூ தேதி {day} {d} முன்பு கடந்துவிட்டது.',
+  Locked: 'பூட்டப்பட்டது',
+  'This remaining amount cannot be used': 'மீதமுள்ள இந்தத் தொகையைப் பயன்படுத்த முடியாது',
+  used: 'பயன்படுத்தியது',
+  'Used {p} percent of the limit': 'வரம்பில் {p} சதவீதம் பயன்படுத்தப்பட்டது',
+  'Credit is locked, the limit cannot be used':
+    'கிரெடிட் பூட்டப்பட்டுள்ளது, வரம்பைப் பயன்படுத்த முடியாது',
+  'Used {n}': 'பயன்படுத்தியது {n}',
+  'Left {n}': 'மீதம் {n}',
+  'The limit is nearly full': 'வரம்பு கிட்டத்தட்ட நிரம்பிவிட்டது',
+  Limit: 'வரம்பு',
+  Used: 'பயன்படுத்தியது',
+  Left: 'மீதம்',
+  'Form of limit': 'வரம்பின் வடிவம்',
+  'Open purchases': 'திறந்துள்ள கொள்முதல்கள்',
+  'Bought {day}': '{day} அன்று வாங்கியது',
+  'deposit by {day}': '{day} க்குள் டெபாசிட்',
+  'Credit review on {day} ({d})': '{day} அன்று கிரெடிட் மதிப்பாய்வு ({d})',
+  'Credit review is today': 'கிரெடிட் மதிப்பாய்வு இன்று',
+  'More details: exact amounts': 'மேலும் விவரங்கள்: சரியான தொகைகள்',
+  'Figures are up to {when}.': 'புள்ளிவிவரங்கள் {when} வரை உள்ளவை.',
+  'Later purchases and payments are not in it.':
+    'அதற்குப் பிந்தைய கொள்முதல்களும் பேமெண்ட்களும் இதில் இல்லை.',
+  'Deposit it with IndianOil now.': 'இப்போதே IndianOil இடம் டெபாசிட் செய்யுங்கள்.',
+  ' Credit is also locked.': ' கிரெடிட்டும் பூட்டப்பட்டுள்ளது.',
+  'The deposit deadline passed': 'டெபாசிட் செய்ய வேண்டிய கடைசி நாள் கடந்துவிட்டது',
+  '{n} to deposit by {day}': '{day} க்குள் டெபாசிட் செய்ய வேண்டியது {n}',
+  '{n} to deposit': 'டெபாசிட் செய்ய வேண்டியது {n}',
+  '{n} to deposit today': 'இன்று டெபாசிட் செய்ய வேண்டியது {n}',
+  '{n} overdue': '{n} தாமதம்',
+  '{n}: deadline passed': '{n}: கடைசி தேதி கடந்துவிட்டது',
+  'IndianOil holds {n} for you': 'IndianOil உங்களுக்காக {n} வைத்திருக்கிறது',
+  'IndianOil holds it for you': 'IndianOil அதை உங்களுக்காக வைத்திருக்கிறது',
+  'Limit left {n}': 'மீதமுள்ள வரம்பு {n}',
+  'Credit locked': 'கிரெடிட் பூட்டப்பட்டுள்ளது',
+  'As of {day}': '{day} நிலவரப்படி',
+  'Position as of {when}': '{when} நிலவரம்',
+  'From the IndianOil portal, via MDG.': 'IndianOil போர்ட்டலில் இருந்து, MDG வழியாக.',
+  Sold: 'விற்றது',
+  'Stock this morning': 'இன்று காலை ஸ்டாக்',
+  Received: 'பெறப்பட்டது',
+  'Not worked out yet': 'இன்னும் கணக்கிடப்படவில்லை',
+  'Not enough weeks to compare yet': 'ஒப்பிட இன்னும் போதுமான வாரங்கள் இல்லை',
+  'from the portal record': 'போர்ட்டல் பதிவிலிருந்து',
+  'entered by hand': 'கையால் பதிவு செய்தது',
+  'worked out from the tank dip': 'டேங்க் டிப்பிலிருந்து கணக்கிட்டது',
+  'by hand': 'கையால்',
+  'from dip': 'டிப்பிலிருந்து',
+  'This is a corrected copy. Use this one in place of the earlier copy.':
+    'இது திருத்தப்பட்ட நகல். முந்தைய நகலுக்குப் பதிலாக இதைப் பயன்படுத்துங்கள்.',
+  'Jump to a fuel': 'ஒரு எரிபொருளுக்குச் செல்லுங்கள்',
+  'Scroll sideways to see all columns': 'எல்லா நெடுவரிசைகளையும் பார்க்க பக்கவாட்டில் நகர்த்துங்கள்',
+  Dip: 'டிப்',
+  'Opening stock': 'தொடக்க ஸ்டாக்',
+  'Total stock': 'மொத்த ஸ்டாக்',
+  Testing: 'டெஸ்டிங்',
+  Sales: 'விற்பனை',
+  'This month': 'இந்த மாதம்',
+  Remarks: 'குறிப்புகள்',
+  'Report day': 'ரிப்போர்ட் நாள்',
+  'Open day': 'திறந்த நாள்',
+  'New month': 'புதிய மாதம்',
+  'Sales for the open day are worked out on the next reading.':
+    'திறந்த நாளின் விற்பனை அடுத்த ரீடிங்கில் கணக்கிடப்படும்.',
+  'More details': 'மேலும் விவரங்கள்',
+  'Received: "by hand" means someone typed it in. "from dip" means we worked it out from the tank dip. Anything else is from the portal record.':
+    'பெறப்பட்டது: "கையால்" என்றால் யாரோ தட்டச்சு செய்தது. "டிப்பிலிருந்து" என்றால் டேங்க் டிப்பிலிருந்து நாங்கள் கணக்கிட்டது. மற்றவை போர்ட்டல் பதிவிலிருந்து.',
+  'T4 means tank 4.': 'T4 என்றால் டேங்க் 4.',
+  'Remarks are shown as they were typed.': 'குறிப்புகள் தட்டச்சு செய்தபடியே காட்டப்படுகின்றன.',
+  'Retired nozzles (meter stopped)': 'நிறுத்தப்பட்ட நோசில்கள் (மீட்டர் நின்றுவிட்டது)',
+  'as of': 'நிலவரப்படி',
+  'Water dip': 'தண்ணீர் டிப்',
+  Receipt: 'ரசீது',
+  'Opening meter reading': 'தொடக்க மீட்டர் ரீடிங்',
+  'Cumulative sales': 'மொத்த விற்பனை',
+  Today: 'இன்று',
+  'XP95 petrol': 'XP95 பெட்ரோல்',
+  'XG diesel': 'XG டீசல்',
+  Short: 'குறைவு',
+  Over: 'அதிகம்',
+  'Within limit': 'வரம்புக்குள்',
+  'Not counted yet': 'இன்னும் எண்ணப்படவில்லை',
+  'Counting starts after the inspection': 'ஆய்வுக்குப் பிறகு எண்ணத் தொடங்கும்',
+  'This day is before the first inspection, so there is no stock variation to judge. The figures are for information.':
+    'இந்த நாள் முதல் ஆய்வுக்கு முன்பு வருவதால், மதிப்பிடுவதற்கு ஸ்டாக் மாறுபாடு எதுவும் இல்லை. இந்த எண்கள் தகவலுக்காக மட்டுமே.',
+  'You may be asked to explain': 'நீங்கள் விளக்கம் அளிக்கும்படி கேட்கப்படலாம்',
+  'Sales can be stopped': 'விற்பனை நிறுத்தப்படலாம்',
+  Variation: 'மாறுபாடு',
+  'Permissible variation': 'அனுமதிக்கப்பட்ட மாறுபாடு',
+  'Beyond the limit': 'வரம்பைத் தாண்டியது',
+  'The evaporation allowance counts only when stock is short.':
+    'ஆவியாதல் அனுமதி ஸ்டாக் குறைவாக இருக்கும்போது மட்டுமே கணக்கில் வரும்.',
+  'How we worked this out': 'இதை நாங்கள் எப்படிக் கணக்கிட்டோம்',
+  'Meter sales': 'மீட்டர் விற்பனை',
+  'Sales after testing': 'சோதனைக்குப் பிறகான விற்பனை',
+  'Total stock (book)': 'மொத்த ஸ்டாக் (புத்தகம்)',
+  'Stock by dip': 'டிப் மூலம் ஸ்டாக்',
+  'Sales by dip': 'டிப் மூலம் விற்பனை',
+  'This is a corrected copy.': 'இது திருத்தப்பட்ட நகல்.',
+  'Daily sales sheet': 'தினசரி விற்பனைத் தாள்',
+  'E-calibration': 'இ-அளவுத்திருத்தம்',
+  'Pulsar repair': 'பல்சர் பழுது',
+  'Part replaced': 'மாற்றப்பட்ட பாகம்',
+  'Other reason': 'வேறு காரணம்',
+  'Supply may stop if this waits': 'இது தாமதமானால் சப்ளை நின்றுவிடலாம்',
+  'We are checking the supply': 'சப்ளையை நாங்கள் சரிபார்த்துக் கொண்டிருக்கிறோம்',
+  Submitted: 'சமர்ப்பிக்கப்பட்டது',
+  'A dispenser was opened or re-checked. IndianOil wants a paper from you.':
+    'ஒரு டிஸ்பென்சர் திறக்கப்பட்டது அல்லது மீண்டும் சரிபார்க்கப்பட்டது. IndianOil உங்களிடமிருந்து ஒரு ஆவணம் கேட்கிறது.',
+  'We submitted this to IndianOil{n1}. Nothing to do.':
+    'இதை IndianOil இடம் சமர்ப்பித்துவிட்டோம்{n1}. நீங்கள் எதுவும் செய்ய வேண்டியதில்லை.',
+  '1 dispenser': '1 டிஸ்பென்சர்',
+  '{n} dispensers': '{n} டிஸ்பென்சர்கள்',
+  'Serial {s}': 'வரிசை எண் {s}',
+  Nozzles: 'நோசில்கள்',
+  'Nozzle {n}': 'நோசில் {n}',
+  'Date: {d}': 'தேதி: {d}',
+  'and 1 more dispenser': 'மேலும் 1 டிஸ்பென்சர்',
+  'and {n} more dispensers': 'மேலும் {n} டிஸ்பென்சர்கள்',
+  '1 more entry is in the chat': 'மேலும் 1 பதிவு சாட்டில் உள்ளது',
+  '{n} more entries are in the chat': 'மேலும் {n} பதிவுகள் சாட்டில் உள்ளன',
+  'What we need from you': 'உங்களிடமிருந்து எங்களுக்குத் தேவையானது',
+  'Why it was opened': 'இது ஏன் திறக்கப்பட்டது',
+  'Service report': 'சர்வீஸ் ரிப்போர்ட்',
+  'A PDF or a photo is fine.': 'PDF அல்லது போட்டோ இருந்தால் போதும்.',
+  'Papers sent': 'அனுப்பப்பட்ட ஆவணங்கள்',
+  Sent: 'அனுப்பப்பட்டது',
+  'Not sent': 'அனுப்பப்படவில்லை',
+  'Another paper': 'மற்றொரு ஆவணம்',
+  Reason: 'காரணம்',
+  'Calibration date: {d}': 'அளவுத்திருத்த தேதி: {d}',
+  "IndianOil's own words": 'IndianOil இன் சொந்த வார்த்தைகள்',
+  'Read from the portal {when}': 'போர்ட்டலில் இருந்து {when} படிக்கப்பட்டது',
+  'Submitted {when}': '{when} சமர்ப்பிக்கப்பட்டது',
+  'This message has no list of dispensers.': 'இந்த மெசேஜில் டிஸ்பென்சர்களின் பட்டியல் இல்லை.',
+  'Supply is stopped: {n} {n2} a paper': 'சப்ளை நிறுத்தப்பட்டுள்ளது: {n} {n2} ஆவணம்',
+  '{n} {n2} a paper from you': 'உங்களிடமிருந்து {n} {n2} ஆவணம்',
+  'DU OTP filed: {n} {n2}': 'DU OTP பதிவு செய்யப்பட்டது: {n} {n2}',
+  'A dispenser paper is needed': 'ஒரு டிஸ்பென்சர் ஆவணம் தேவை',
+  'DU OTP filed': 'DU OTP பதிவு செய்யப்பட்டது',
+  'Open the DU OTP work': 'DU OTP வேலையைத் திறங்கள்',
+  'Order now': 'இப்போது ஆர்டர் செய்யுங்கள்',
+  'Order today': 'இன்று ஆர்டர் செய்யுங்கள்',
+  'No order today': 'இன்று ஆர்டர் இல்லை',
+  'Order a tanker now.': 'இப்போது ஒரு டேங்கர் ஆர்டர் செய்யுங்கள்.',
+  'Order a tanker today.': 'இன்று ஒரு டேங்கர் ஆர்டர் செய்யுங்கள்.',
+  'No order needed today.': 'இன்று ஆர்டர் தேவையில்லை.',
+  'What to order': 'என்ன ஆர்டர் செய்ய வேண்டும்',
+  'Stock and days left': 'ஸ்டாக் மற்றும் மீதமுள்ள நாட்கள்',
+  'not enough days of sales yet': 'இன்னும் போதுமான நாட்களின் விற்பனை இல்லை',
+  'At the minimum': 'குறைந்தபட்சத்தில்',
+  'Next 4 days': 'அடுத்த 4 நாட்கள்',
+  'Copy all order lines': 'அனைத்து ஆர்டர் வரிகளையும் நகலெடுங்கள்',
+  'On the way': 'வழியில் உள்ளது',
+  'Not a full tanker': 'முழு டேங்கர் இல்லை',
+  'No tanker is planned yet.': 'இன்னும் டேங்கர் எதுவும் திட்டமிடப்படவில்லை.',
+  'Credit is enough': 'கிரெடிட் போதுமானது',
+  '"About" means the tank size or the invoice litres are an estimate. The plan is made from the morning reading.':
+    '"சுமார்" என்றால் டேங்க் கொள்ளளவு அல்லது இன்வாய்ஸ் லிட்டர் ஒரு மதிப்பீடு என்று பொருள். காலை ரீடிங்கிலிருந்து திட்டம் தயாரிக்கப்படுகிறது.',
+  Chamber: 'சேம்பர்',
+  Litres: 'லிட்டர்',
+  You: 'நீங்கள்',
+  'Your vendor': 'உங்கள் வெண்டர்',
+  'Your sales officer': 'உங்கள் சேல்ஸ் ஆபீசர்',
+  'Automation data has not reached the portal': 'ஆட்டோமேஷன் டேட்டா போர்ட்டலுக்கு வந்து சேரவில்லை',
+  'Automation data is reaching the portal': 'ஆட்டோமேஷன் டேட்டா போர்ட்டலுக்கு வந்து சேர்கிறது',
+  'Get the automation link at the pump working again. Your vendor fixes this.':
+    'பெட்ரோல் பங்க்கில் ஆட்டோமேஷன் இணைப்பை மீண்டும் வேலை செய்ய வையுங்கள். இதைச் சரிசெய்வது உங்கள் வெண்டரின் வேலை.',
+  'An OTP approval is waiting': 'OTP ஒப்புதல் காத்திருக்கிறது',
+  'No OTP pending': 'OTP எதுவும் நிலுவையில் இல்லை',
+  'Do the DU OTP for the dispenser. We can do it for you.':
+    'டிஸ்பென்சருக்கான DU OTP செய்யுங்கள். நாங்கள் உங்களுக்காகச் செய்து தரலாம்.',
+  'A block is set in SDMS-DAR': 'SDMS-DAR இல் தடை போடப்பட்டுள்ளது',
+  'No block in SDMS-DAR': 'SDMS-DAR இல் தடை இல்லை',
+  'Talk to your sales officer. The block is set on their side.':
+    'உங்கள் சேல்ஸ் ஆபீசரிடம் பேசுங்கள். தடை அவர்கள் பக்கத்தில் போடப்பட்டுள்ளது.',
+  'No machine or tank data for 24 hours': '24 மணி நேரமாக மெஷின் அல்லது டேங்க் டேட்டா இல்லை',
+  'Machine and tank data is reaching the portal':
+    'மெஷின் மற்றும் டேங்க் டேட்டா போர்ட்டலுக்கு வந்து சேர்கிறது',
+  'Check that every dispenser and tank is reporting again. Ask your vendor.':
+    'ஒவ்வொரு டிஸ்பென்சரும் டேங்கும் மீண்டும் டேட்டா அனுப்புகிறதா என்று சரிபாருங்கள். உங்கள் வெண்டரிடம் கேளுங்கள்.',
+  'The quarterly mock drill has not been done': 'காலாண்டு மாக் டிரில் செய்யப்படவில்லை',
+  'The quarterly mock drill is done': 'காலாண்டு மாக் டிரில் செய்யப்பட்டுவிட்டது',
+  'Do the mock drill and file the declaration on the portal.':
+    'மாக் டிரில் செய்து, போர்ட்டலில் டிக்ளரேஷனைப் பதிவு செய்யுங்கள்.',
+  'Open the mock drill work': 'மாக் டிரில் வேலையைத் திறங்கள்',
+  'Electrical audit points are still open': 'மின்சார ஆடிட் புள்ளிகள் இன்னும் திறந்திருக்கின்றன',
+  'Electrical audit points are closed': 'மின்சார ஆடிட் புள்ளிகள் மூடப்பட்டுவிட்டன',
+  'Close the audit points and send the proof. We will file it.':
+    'ஆடிட் புள்ளிகளை மூடி, ஆதாரத்தை அனுப்புங்கள். நாங்கள் அதைத் தாக்கல் செய்கிறோம்.',
+  'Ask MDG to file it': 'அதைத் தாக்கல் செய்ய MDG இடம் கேளுங்கள்',
+  'The pump is not on automation': 'பெட்ரோல் பங்க் ஆட்டோமேஷனில் இல்லை',
+  'The pump is on automation': 'பெட்ரோல் பங்க் ஆட்டோமேஷனில் உள்ளது',
+  'Put the pump back on automation. Ask your vendor.':
+    'பெட்ரோல் பங்கை மீண்டும் ஆட்டோமேஷனில் வையுங்கள். உங்கள் வென்டரிடம் கேளுங்கள்.',
+  'Your fuel lifting is stopped.': 'உங்கள் எரிபொருள் எடுப்பது நிறுத்தப்பட்டுள்ளது.',
+  'The stop stays until the work below is done.':
+    'கீழே உள்ள வேலை முடியும் வரை நிறுத்தம் அப்படியே இருக்கும்.',
+  'Nothing is listed below, but IndianOil still shows a stop. Talk to your sales officer.':
+    'கீழே எதுவும் பட்டியலிடப்படவில்லை, ஆனால் IndianOil இன்னும் நிறுத்தத்தைக் காட்டுகிறது. உங்கள் சேல்ஸ் ஆபீசரிடம் பேசுங்கள்.',
+  '{n} {n2} pending. Any one can stop your fuel.':
+    '{n} {n2} நிலுவையில் உள்ளன. இவற்றில் ஏதேனும் ஒன்று உங்கள் எரிபொருளை நிறுத்தலாம்.',
+  'All clear. Your pump can lift fuel.':
+    'எல்லாம் சரியாக உள்ளது. உங்கள் பெட்ரோல் பங்க் எரிபொருள் எடுக்கலாம்.',
+  'We could not read the supply status. Please check the portal.':
+    'சப்ளை நிலையை எங்களால் படிக்க முடியவில்லை. தயவுசெய்து போர்ட்டலைச் சரிபார்க்கவும்.',
+  'Work pending': 'நிலுவையில் உள்ள வேலை',
+  'Could not read': 'படிக்க முடியவில்லை',
+  'Any one of these left undone is enough for IndianOil to stop your fuel.':
+    'இவற்றில் ஏதேனும் ஒன்றைச் செய்யாமல் விட்டாலே, IndianOil உங்கள் எரிபொருளை நிறுத்தப் போதுமானது.',
+  'Every condition': 'ஒவ்வொரு நிபந்தனையும்',
+  'Who fixes it: {who}': 'இதைச் சரிசெய்பவர்: {who}',
+  'On the portal: {term}': 'போர்ட்டலில்: {term}',
+  "The portal's own words": 'போர்ட்டலின் சொந்த வார்த்தைகள்',
+  'We could not read this one. Please check the portal.':
+    'இதை எங்களால் படிக்க முடியவில்லை. தயவுசெய்து போர்ட்டலைச் சரிபார்க்கவும்.',
+  Fine: 'சரி',
+  'Part of the list could not be read.': 'பட்டியலின் ஒரு பகுதியைப் படிக்க முடியவில்லை.',
+  'We could not read {n} {n2}. Please check the portal.':
+    '{n} {n2} எங்களால் படிக்க முடியவில்லை. தயவுசெய்து போர்ட்டலைச் சரிபார்க்கவும்.',
+  'The last check could not finish. This list is from the last good check{n1}.':
+    'கடைசிச் சரிபார்ப்பை முடிக்க முடியவில்லை. இந்தப் பட்டியல் கடைசியாக வெற்றிகரமாக முடிந்த சரிபார்ப்பிலிருந்து எடுக்கப்பட்டது{n1}.',
+  'Checked {when}': 'சரிபார்க்கப்பட்டது: {when}',
+  'Fuel lifting stopped': 'எரிபொருள் எடுப்பது நிறுத்தப்பட்டது',
+  '1 item pending': '1 விஷயம் நிலுவையில் உள்ளது',
+  '{n} items pending': '{n} விஷயங்கள் நிலுவையில் உள்ளன',
+  Unclear: 'தெளிவாக இல்லை',
+  'Supply has stopped': 'சப்ளை நிறுத்தப்பட்டுள்ளது',
+  'IndianOil has stopped fuel lifting. Here is what to do.':
+    'IndianOil எரிபொருள் எடுப்பதை நிறுத்தியுள்ளது. என்ன செய்ய வேண்டும் என்பது இங்கே.',
+  '1 supply item is pending': '1 சப்ளை விஷயம் நிலுவையில் உள்ளது',
+  '{n} supply items are pending': '{n} சப்ளை விஷயங்கள் நிலுவையில் உள்ளன',
+  'Any one can stop your fuel. Take a look.':
+    'ஏதேனும் ஒன்று உங்கள் எரிபொருளை நிறுத்தலாம். பாருங்கள்.',
+  'Supply status is unclear': 'சப்ளை நிலை தெளிவாக இல்லை',
+  'Please check the IndianOil portal yourself.':
+    'தயவுசெய்து IndianOil போர்ட்டலை நீங்களே சரிபார்க்கவும்.',
+  Reading: 'ரீடிங்',
+  'Reading time not known': 'ரீடிங் நேரம் தெரியவில்லை',
+  'This reading is old. Stock now may be different.':
+    'இந்த ரீடிங் பழையது. இப்போதைய ஸ்டாக் வேறுபடலாம்.',
+  'Stock reading is old': 'ஸ்டாக் ரீடிங் பழையது',
+  'Size not known': 'அளவு தெரியவில்லை',
+  'Size is an estimate': 'அளவு ஒரு மதிப்பீடு',
+  Low: 'குறைவு',
+  "Stock means fuel without water. IndianOil's tank gauge reads every 30 minutes. We fetched this reading when you asked.":
+    'ஸ்டாக் என்பது தண்ணீர் இல்லாத எரிபொருள். IndianOil இன் டேங்க் கேஜ் ஒவ்வொரு 30 நிமிடத்துக்கும் ரீடிங் எடுக்கும். நீங்கள் கேட்டபோது இந்த ரீடிங்கை நாங்கள் எடுத்து வந்தோம்.',
+  'Ask again': 'மீண்டும் கேளுங்கள்',
+  'How much stock is there now?': 'இப்போது எவ்வளவு ஸ்டாக் உள்ளது?',
+  'Asked. The new reading will come in your chat.':
+    'கேட்கப்பட்டது. புதிய ரீடிங் உங்கள் சாட்டில் வரும்.',
+  'Newest reading possible at {clock}': '{clock} இல் மிகப் புதிய ரீடிங் கிடைக்கக்கூடும்',
+  'Tanker {v} has come. Write the density below in your register.':
+    'டேங்கர் {v} வந்துவிட்டது. கீழே உள்ள அடர்த்தியை உங்கள் ரெஜிஸ்டரில் எழுதுங்கள்.',
+  'A tanker has come. Write the density below in your register.':
+    'ஒரு டேங்கர் வந்துவிட்டது. கீழே உள்ள அடர்த்தியை உங்கள் ரெஜிஸ்டரில் எழுதுங்கள்.',
+  'We could not read a density on this invoice. Please look at the IndianOil invoice.':
+    'இந்த இன்வாய்ஸில் அடர்த்தியைப் படிக்க முடியவில்லை. தயவுசெய்து IndianOil இன்வாய்ஸைப் பாருங்கள்.',
+  'Tanker number is not on the invoice': 'இன்வாய்ஸில் டேங்கர் எண் இல்லை',
+  'Write this in your register': 'இதை உங்கள் ரெஜிஸ்டரில் எழுதுங்கள்',
+  Density: 'அடர்த்தி',
+  'Copy all': 'எல்லாவற்றையும் நகலெடுங்கள்',
+  'Copy density': 'அடர்த்தியை நகலெடுங்கள்',
+  'Could not copy. Press and hold the number to copy it.':
+    'நகலெடுக்க முடியவில்லை. எண்ணை அழுத்திப் பிடித்து நகலெடுங்கள்.',
+  'From the IndianOil invoice. We check nothing here.':
+    'IndianOil இன்வாய்ஸிலிருந்து எடுக்கப்பட்டது. இங்கே நாங்கள் எதையும் சரிபார்ப்பதில்லை.',
+  '{n} more lines on the invoice': 'இன்வாய்ஸில் மேலும் {n} வரிகள் உள்ளன',
+  '1 more line on the invoice': 'இன்வாய்ஸில் மேலும் 1 வரி உள்ளது',
+  'From the IndianOil invoice.': 'IndianOil இன்வாய்ஸிலிருந்து எடுக்கப்பட்டது.',
+  'Tanker number not recorded': 'டேங்கர் எண் பதிவு செய்யப்படவில்லை',
+  "We marked this tanker as received on IndianOil's portal for you.":
+    'இந்த டேங்கரை IndianOil போர்ட்டலில் உங்களுக்காகப் பெறப்பட்டதாகக் குறித்தோம்.',
+  'The portal shows {n} short.': 'போர்ட்டல் {n} பற்றாக்குறை எனக் காட்டுகிறது.',
+  'The portal shows this tanker came short.':
+    'இந்த டேங்கர் குறைவாக வந்ததாகப் போர்ட்டல் காட்டுகிறது.',
+  "We marked this tanker as received. We could not read the portal's shortage figure, so please check the portal.":
+    'இந்த டேங்கரைப் பெறப்பட்டதாகக் குறித்துள்ளோம். போர்ட்டலின் பற்றாக்குறை எண்ணை எங்களால் படிக்க முடியவில்லை, எனவே தயவுசெய்து போர்ட்டலைச் சரிபாருங்கள்.',
+  Entered: 'பதிவு செய்யப்பட்டது',
+  'Condition entered': 'நிபந்தனை பதிவு செய்யப்பட்டது',
+  'Short {n}': 'குறைவு {n}',
+  'See the portal': 'போர்ட்டலைப் பாருங்கள்',
+  "We could not read the portal's shortage figure. Check the portal.":
+    'போர்ட்டலின் பற்றாக்குறை எண்ணை எங்களால் படிக்க முடியவில்லை. போர்ட்டலைச் சரிபாருங்கள்.',
+  'total short {total}, claim short {claim}': 'மொத்த குறைவு {total}, கிளைம் குறைவு {claim}',
+  'Speak to your IndianOil sales officer': 'உங்கள் IndianOil சேல்ஸ் ஆபீசரிடம் பேசுங்கள்',
+  "Received: the tanker is marked as received on IndianOil's portal":
+    'பெறப்பட்டது: டேங்கர் IndianOil போர்ட்டலில் பெறப்பட்டதாகக் குறிக்கப்பட்டுள்ளது',
+  'Short: the portal shows litres short': 'குறைவு: போர்ட்டல் லிட்டர் குறைவாகக் காட்டுகிறது',
+  "MDG's team entered this for you.": 'இதை MDG டீம் உங்களுக்காகப் பதிவு செய்தது.',
+  'Tanker came short by {n}': 'டேங்கர் {n} குறைவாக வந்தது',
+  'Tanker came short': 'டேங்கர் குறைவாக வந்தது',
+  'Speak to your IndianOil sales officer.': 'உங்கள் IndianOil சேல்ஸ் ஆபீசரிடம் பேசுங்கள்.',
+  'Tanker receipt: check the shortage on the portal':
+    'டேங்கர் ரசீது: போர்ட்டலில் பற்றாக்குறையைச் சரிபாருங்கள்',
+  'We could not read the shortage figure. We are looking too.':
+    'பற்றாக்குறை எண்ணை எங்களால் படிக்க முடியவில்லை. நாங்களும் பார்த்துக் கொண்டிருக்கிறோம்.',
+  'Tanker {v}: received, no shortage': 'டேங்கர் {v}: பெறப்பட்டது, பற்றாக்குறை இல்லை',
+  'Tanker {v}: {n} short': 'டேங்கர் {v}: {n} குறைவு',
+  'Tanker {v}: check the portal for shortage':
+    'டேங்கர் {v}: பற்றாக்குறைக்காகப் போர்ட்டலைச் சரிபாருங்கள்',
+  'Tanker receipt (acknowledged on the IndianOil portal)':
+    'டேங்கர் ரசீது (IndianOil போர்ட்டலில் ஒப்புகை செய்யப்பட்டது)',
+  "MDG's team entered this at the dealer's word. MDG did not inspect the vehicle and filed no claim.":
+    'MDG டீமின் ஊழியர்கள் இதை டீலரின் வார்த்தையின்படி பதிவு செய்தனர். MDG வாகனத்தை ஆய்வு செய்யவில்லை, எந்தக் கோரிக்கையையும் தாக்கல் செய்யவில்லை.',
+  Open: 'திறக்கவும்',
+  'All {n} water checks are done.': 'அனைத்து {n} தண்ணீர் சரிபார்ப்புகளும் முடிந்தன.',
+  'Water was checked in {done} of {total} windows.':
+    '{total} நேர இடைவெளிகளில் {done} இல் தண்ணீர் சரிபார்க்கப்பட்டது.',
+  'So far {done} of {total}. The day is not over.':
+    'இதுவரை {total} இல் {done}. நாள் இன்னும் முடியவில்லை.',
+  'The list of checks for this day is empty.':
+    'இந்த நாளுக்கான சரிபார்ப்புப் பட்டியல் காலியாக உள்ளது.',
+  '1 window closed before it was recorded. A window can only be recorded in its own time, so it cannot be done now. You do not need to do anything. We are looking at why.':
+    '1 நேர இடைவெளி பதிவு செய்யப்படுவதற்கு முன்பே முடிந்துவிட்டது. ஒரு நேர இடைவெளியை அதற்குரிய நேரத்தில் மட்டுமே பதிவு செய்ய முடியும், எனவே இப்போது செய்ய முடியாது. நீங்கள் எதுவும் செய்ய வேண்டியதில்லை. ஏன் என்று நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்.',
+  '{n} windows closed before they were recorded. A window can only be recorded in its own time, so it cannot be done now. You do not need to do anything. We are looking at why.':
+    '{n} நேர இடைவெளிகள் பதிவு செய்யப்படுவதற்கு முன்பே முடிந்துவிட்டன. ஒரு நேர இடைவெளியை அதற்குரிய நேரத்தில் மட்டுமே பதிவு செய்ய முடியும், எனவே இப்போது செய்ய முடியாது. நீங்கள் எதுவும் செய்ய வேண்டியதில்லை. ஏன் என்று நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்.',
+  'This is not final. It can change until the day ends.':
+    'இது இறுதியானது அல்ல. நாள் முடியும் வரை மாறலாம்.',
+  '{n} {n2} recorded by your own staff, the rest by our service.':
+    '{n} {n2} உங்கள் சொந்த ஊழியர்களால் பதிவு செய்யப்பட்டன, மீதியை எங்கள் சேவை பதிவு செய்தது.',
+  'Last checked {when}': 'கடைசியாகச் சரிபார்த்தது {when}',
+  'Pump hours {from} to {to}': 'பங்க் நேரம் {from} முதல் {to} வரை',
+  'Pump hours are not on the portal': 'பங்க் நேரம் போர்ட்டலில் இல்லை',
+  'Time windows of the day': 'நாளின் நேர இடைவெளிகள்',
+  "IndianOil's names for these windows": 'இந்த இடைவெளிகளுக்கு IndianOil வைத்துள்ள பெயர்கள்',
+  'These are the names on the portal.': 'இவை போர்ட்டலில் உள்ள பெயர்கள்.',
+  'so far': 'இதுவரை',
+  'done, {n} missed': 'முடிந்தது, {n} தவறவிடப்பட்டன',
+  '1 water check was missed': '1 தண்ணீர் சரிபார்ப்பு தவறவிடப்பட்டது',
+  '{n} water checks were missed': '{n} தண்ணீர் சரிபார்ப்புகள் தவறவிடப்பட்டன',
+  'It cannot be recorded now. You do not need to do anything.':
+    'இப்போது பதிவு செய்ய முடியாது. நீங்கள் எதுவும் செய்ய வேண்டியதில்லை.',
+  'Check windows': 'சரிபார்ப்பு இடைவெளிகள்',
+  '1 missed': '1 தவறவிடப்பட்டது',
+  '{n} missed': '{n} தவறவிடப்பட்டன',
+  'Daily sales (DSR)': 'தினசரி விற்பனை (DSR)',
+  'See sales report': 'விற்பனை ரிப்போர்ட்டைப் பாருங்கள்',
+  'Stock variation': 'ஸ்டாக் வேறுபாடு',
+  'See stock variation': 'ஸ்டாக் வேறுபாட்டைப் பாருங்கள்',
+  'Tank stock': 'டேங்க் ஸ்டாக்',
+  'See tank stock': 'டேங்க் ஸ்டாக்கைப் பாருங்கள்',
+  'Next tanker plan': 'அடுத்த டேங்கர் திட்டம்',
+  'See next tanker plan': 'அடுத்த டேங்கர் திட்டத்தைப் பாருங்கள்',
+  'Tanker density': 'டேங்கர் அடர்த்தி',
+  'See tanker density': 'டேங்கர் அடர்த்தியைப் பாருங்கள்',
+  'Tanker receipt': 'டேங்கர் ரசீது',
+  'See tanker receipt': 'டேங்கர் ரசீதைப் பாருங்கள்',
+  'Fuel order': 'எரிபொருள் ஆர்டர்',
+  'See fuel order': 'எரிபொருள் ஆர்டரைப் பாருங்கள்',
+  'Credit & DOD': 'கிரெடிட் & DOD',
+  'See Credit & DOD': 'கிரெடிட் & DOD பாருங்கள்',
+  'Other ledger entries': 'மற்ற பேரேட்டு பதிவுகள்',
+  'See other ledger entries': 'மற்ற பேரேட்டு பதிவுகளைப் பாருங்கள்',
+  'Calibration subsidy': 'கேலிப்ரேஷன் மானியம்',
+  'See calibration subsidy': 'கேலிப்ரேஷன் மானியத்தைப் பாருங்கள்',
+  'Water checks': 'தண்ணீர் சரிபார்ப்புகள்',
+  'See water checks': 'தண்ணீர் சரிபார்ப்புகளைப் பாருங்கள்',
+  'Supply status': 'சப்ளை நிலை',
+  'See supply status': 'சப்ளை நிலையைப் பாருங்கள்',
+  'See DU OTP': 'DU OTP பாருங்கள்',
+  'Declaration filed': 'டிக்ளரேஷன் தாக்கல் செய்யப்பட்டது',
+  'See declaration filed': 'தாக்கல் செய்யப்பட்ட டிக்ளரேஷனைப் பாருங்கள்',
+  'Mock drill': 'மாக் டிரில்',
+  'See mock drill': 'மாக் டிரில்லைப் பாருங்கள்',
+  'Electrical audit': 'மின்சார ஆடிட்',
+  'See electrical audit': 'மின்சார ஆடிட்டைப் பாருங்கள்',
+  'Papers running out': 'தீரப்போகும் ஆவணங்கள்',
+  'See papers running out': 'தீரப்போகும் ஆவணங்களைப் பாருங்கள்',
+  'News from MDG': 'MDG இலிருந்து செய்திகள்',
+  'Open news from MDG': 'MDG இடமிருந்து நியூஸைத் திறங்கள்',
+  'Sales & stock': 'விற்பனை & ஸ்டாக்',
+  Tanker: 'டேங்கர்',
+  Money: 'பணம்',
+  'Water & supply': 'தண்ணீர் & சப்ளை',
+  'Papers & filings': 'ஆவணங்கள் & தாக்கல்கள்',
+  All: 'அனைத்தும்',
+  Problem: 'பிரச்சனை',
+  'We are on it': 'நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்',
+  'All fine': 'எல்லாம் சரி',
+  Info: 'தகவல்',
+  Order: 'ஆர்டர்',
+  'DU OTP acknowledgement pending': 'DU OTP ஒப்புகை நிலுவையில் உள்ளது',
+  'IndianOil has stopped your supply because a DU OTP acknowledgement is pending. The block stays until it is submitted.':
+    'DU OTP ஒப்புகை நிலுவையில் இருப்பதால் IndianOil உங்கள் சப்ளையை நிறுத்திவிட்டது. அது சமர்ப்பிக்கப்படும் வரை இந்தத் தடை நீடிக்கும்.',
+  'A DU OTP acknowledgement is pending on the IndianOil portal. Left too long, IndianOil can stop your supply.':
+    'IndianOil போர்ட்டலில் DU OTP ஒப்புகை நிலுவையில் உள்ளது. நீண்ட நாள் விட்டுவிட்டால், IndianOil உங்கள் சப்ளையை நிறுத்தக்கூடும்.',
+  PENDING: 'நிலுவையில்',
+  '1 acknowledgement': '1 ஒப்புகை',
+  '{n} acknowledgements': '{n} ஒப்புகைகள்',
+  Nozzle: 'நோசில்',
+  'OTP date': 'OTP தேதி',
+  'and {n} more — see the app': 'மற்றும் மேலும் {n} — ஆப்பில் பாருங்கள்',
+  'What is pending': 'நிலுவையில் உள்ளது என்ன',
+  'What MDG needs from you': 'உங்களிடமிருந்து MDG க்குத் தேவையானது',
+  'Why the DU was opened': 'DU ஏன் திறக்கப்பட்டது',
+  'DU service report': 'DU சர்வீஸ் ரிப்போர்ட்',
+  'Any other paper (if any)': 'வேறு ஏதேனும் ஆவணம் (இருந்தால்)',
+  'A PDF or a photo is fine. MDG fills in the calibration date.':
+    'PDF அல்லது போட்டோ போதும். கேலிப்ரேஷன் தேதியை MDG நிரப்பும்.',
+  'Tap “Do it for me” below — MDG’s team will submit it on IndianOil’s portal for you.':
+    'கீழே உள்ள “எனக்காகச் செய்யுங்கள்” என்பதை அழுத்துங்கள் — MDG டீம் உங்களுக்காக IndianOil போர்ட்டலில் சமர்ப்பிக்கும்.',
+  'Read from the IndianOil portal': 'IndianOil போர்ட்டலில் இருந்து எடுக்கப்பட்டது',
+  'Diesel (HSD)': 'டீசல் (HSD)',
+  'Petrol (MS)': 'பெட்ரோல் (MS)',
+  'Next tanker': 'அடுத்த டேங்கர்',
+  'Stock at 6 AM, {d}': 'காலை 6 மணிக்கு ஸ்டாக், {d}',
+  'Tanker {n}': 'டேங்கர் {n}',
+  'At the low-stock line': 'குறைந்த ஸ்டாக் எல்லையில்',
+  'Runs out': 'தீர்ந்துவிடும்',
+  days: 'நாட்கள்',
+  'Loads at depot': 'டிப்போவில் ஏற்றுதல்',
+  Unloads: 'இறக்குதல்',
+  about: 'சுமார்',
+  'Order on {d}': '{d} அன்று ஆர்டர்',
+  'Unload on {d}': '{d} அன்று இறக்குதல்',
+  'Orders for the next {n} days': 'அடுத்த {n} நாட்களுக்கான ஆர்டர்கள்',
+  '{n} tanker{n2}': '{n} டேங்கர்{n2}',
+  'On the way: about {l} {n2}, billed {d}':
+    'வழியில் உள்ளது: சுமார் {l} {n2}, {d} பில் செய்யப்பட்டது',
+  'On the way: {l} {n2}, invoiced {d}': 'வழியில் உள்ளது: {l} {n2}, இன்வாய்ஸ் செய்யப்பட்ட தேதி {d}',
+  'Deposit {r} before ordering': 'ஆர்டர் செய்வதற்கு முன் {r} டெபாசிட் செய்யுங்கள்',
+  'Credit covers this tanker ({r} available)': 'கிரெடிட் இந்த டேங்கரை ஈடுசெய்கிறது ({r} உள்ளது)',
+  'Daily sale = average of recent normal days.':
+    'தினசரி விற்பனை = சமீபத்திய சாதாரண நாட்களின் சராசரி.',
+  'Can your outlet lift fuel': 'உங்கள் பெட்ரோல் பங்க் எரிபொருள் எடுக்க முடியுமா',
+  '1 item': '1 உருப்படி',
+  '{n} items': '{n} உருப்படிகள்',
+  'Fuel lifting is stopped': 'எரிபொருள் எடுப்பது நிறுத்தப்பட்டுள்ளது',
+  'Your outlet cannot lift fuel from Indian Oil right now. The block stays until the work below is done.':
+    'உங்கள் பெட்ரோல் பங்க்கால் இப்போது Indian Oil இடமிருந்து எரிபொருள் எடுக்க முடியாது. கீழே உள்ள வேலை முடியும் வரை இந்தத் தடை நீடிக்கும்.',
+  '{n1} pending': '{n1} நிலுவையில்',
+  'Any one of these can stop your outlet buying fuel. Supply is running today — clear them while it is.':
+    'இவற்றில் ஏதேனும் ஒன்று உங்கள் பெட்ரோல் பங்க் எரிபொருள் வாங்குவதை நிறுத்தக்கூடும். இன்று சப்ளை நடந்துகொண்டிருக்கிறது, அது நடக்கும்போதே இவற்றைச் சரிசெய்யுங்கள்.',
+  'Nothing pending': 'எதுவும் நிலுவையில் இல்லை',
+  'Nothing is holding up your supply at the moment, and your outlet can lift fuel.':
+    'தற்போது உங்கள் சப்ளையைத் தடுக்கும் எதுவும் இல்லை, உங்கள் பெட்ரோல் பங்க் எரிபொருள் எடுக்க முடியும்.',
+  'Status unclear': 'நிலை தெளிவாக இல்லை',
+  Unknown: 'தெரியாது',
+  'Any ONE of these conditions left unmet is enough for Indian Oil to stop your outlet buying fuel.':
+    'இந்த நிபந்தனைகளில் ஏதேனும் ஒன்று நிறைவேறாமல் இருந்தாலே, உங்கள் பெட்ரோல் பங்க் எரிபொருள் வாங்குவதை Indian Oil நிறுத்த போதுமானது.',
+  '{n} condition(s) could not be read from the portal — please check those directly.':
+    '{n} நிபந்தனை(கள்) போர்ட்டலில் இருந்து படிக்க முடியவில்லை, தயவுசெய்து அவற்றை நேரடியாகச் சரிபாருங்கள்.',
+  'Already clear': 'ஏற்கனவே தெளிவு',
+  'Read from the Indian Oil portal': 'Indian Oil போர்ட்டலில் இருந்து படிக்கப்பட்டது',
+  'Supply status not stated on the portal': 'சப்ளை நிலை போர்ட்டலில் குறிப்பிடப்படவில்லை',
+  'IRAS reading': 'IRAS அளவீடு',
+  Outlet: 'பெட்ரோல் பங்க்',
+  'Tank {n}': 'டேங்க் {n}',
+  '{f} total ({n} tanks)': 'மொத்தம் {f} ({n} டேங்குகள்)',
+  '{n} tank{n2} gave no reading and {n3} not counted':
+    '{n} டேங்க்{n2} அளவீடு தரவில்லை, {n3} கணக்கில் எடுக்கப்படவில்லை',
+  'Read at {t}': '{t} மணிக்குப் படிக்கப்பட்டது',
+  "Please note: IRAS's last reading is from {w}. No newer reading has come from the pump's automation since, so the stock now may differ.":
+    'தயவுசெய்து கவனியுங்கள்: IRAS இன் கடைசி ரீடிங் {w} இல் எடுக்கப்பட்டது. அதன் பிறகு பெட்ரோல் பங்கின் ஆட்டோமேஷனில் இருந்து அதைவிடப் புதிய ரீடிங் வரவில்லை, எனவே இப்போதைய ஸ்டாக் வேறுபடலாம்.',
+  'Stock = fuel in the tank, without the water under it. IRAS reads the tanks every 30 minutes.':
+    'ஸ்டாக் = டேங்கில் உள்ள எரிபொருள், அடியில் உள்ள தண்ணீர் இல்லாமல். IRAS ஒவ்வொரு 30 நிமிடத்துக்கும் டேங்குகளைப் படிக்கிறது.',
+  'From the IndianOil IRAS portal · fetched by MDG at your request':
+    'IndianOil IRAS போர்ட்டலில் இருந்து · உங்கள் கோரிக்கையின் பேரில் MDG எடுத்தது',
+  'Tanker receipt acknowledged': 'டேங்கர் ரசீது ஒப்புக்கொள்ளப்பட்டது',
+  'On the IndianOil portal, on your behalf': 'IndianOil போர்ட்டலில், உங்கள் சார்பாக',
+  'Vehicle condition entered': 'வாகன நிலை பதிவு செய்யப்பட்டது',
+  Acknowledged: 'ஒப்புக்கொள்ளப்பட்டது',
+  'Please note: the portal shows a shortage. Speak to your IndianOil sales officer about it.':
+    'கவனிக்கவும்: போர்ட்டலில் பற்றாக்குறை காட்டுகிறது. அதைப் பற்றி உங்கள் IndianOil விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  'MDG’s team entered this acknowledgement on your behalf.':
+    'MDG இன் டீம் இந்த ஒப்புதலை உங்கள் சார்பாக பதிவு செய்தது.',
+  'As confirmed by the IndianOil portal': 'IndianOil போர்ட்டல் உறுதிப்படுத்தியபடி',
+  'See the shortage details on the portal': 'போர்ட்டலில் உள்ள பற்றாக்குறை விவரங்களைப் பாருங்கள்',
+  'Short: {l} L': 'குறைவு: {l} L',
+  '{p}: total short {t} L · claim short {c} L': '{p}: மொத்த குறைவு {t} L · கோரிக்கை குறைவு {c} L',
+  'Write this density in your register.': 'இந்த அடர்த்தியை உங்கள் ரெஜிஸ்டரில் எழுதுங்கள்.',
+  'From the IndianOil invoice': 'IndianOil இன்வாய்ஸிலிருந்து',
+  'Daily check for water in the tanks': 'டேங்குகளில் தண்ணீர் உள்ளதா என தினசரி சோதனை',
+  '{r} of {t} windows recorded': '{t} நேர இடைவெளிகளில் {r} பதிவு செய்யப்பட்டன',
+  'FOR THE DAY': 'இன்றைய நாளுக்கு',
+  'Nothing missed so far': 'இதுவரை எதுவும் தவறவில்லை',
+  'Nothing missed': 'எதுவும் தவறவில்லை',
+  'Not stated': 'குறிப்பிடப்படவில்லை',
+  'Round the clock': 'இரவும் பகலும்',
+  '{enWindows} closed without being recorded: {labels}. A window can only be filled in while the clock is inside it, so these cannot be recovered.':
+    '{enWindows} பதிவு செய்யப்படாமலேயே முடிந்துவிட்டன: {labels}. நேரம் அந்த நேர வரம்புக்குள் இருக்கும்போது மட்டுமே நிரப்ப முடியும், அதனால் இவற்றை மீட்க முடியாது.',
+  'Every window that has closed was recorded.':
+    'முடிந்த ஒவ்வொரு நேர இடைவெளியும் பதிவு செய்யப்பட்டது.',
+  'This day is still running — {enWindows} have yet to close, so the figure above is not final.':
+    'இந்த நாள் இன்னும் நடந்துகொண்டிருக்கிறது — {enWindows} இன்னும் முடியவில்லை, எனவே மேலே உள்ள எண்ணிக்கை இறுதியானது அல்ல.',
+  'The last attempt did not complete ({reason}), so the grid below is as of the last successful read.':
+    'கடைசி முயற்சி முடிவடையவில்லை ({reason}), எனவே கீழே உள்ள அட்டவணை கடைசியாக வெற்றிகரமாகப் படித்த நிலையில் உள்ளது.',
+  STATUS: 'நிலை',
+  Recorded: 'பதிவு செய்யப்பட்டது',
+  'Still open': 'இன்னும் திறந்திருக்கிறது',
+  'None found': 'எதுவும் கிடைக்கவில்லை',
+  Water: 'தண்ணீர்',
+  Stock: 'ஸ்டாக்',
+  'What to do': 'என்ன செய்ய வேண்டும்',
+  'Supply is stopped': 'சப்ளை நிறுத்தப்பட்டுள்ளது',
+  'On the portal': 'போர்ட்டலில்',
+  'Calibration certificate': 'அளவுதிருத்த சான்றிதழ்',
+  'A short remark': 'ஒரு சிறிய குறிப்பு',
+  'Tanker number': 'டேங்கர் எண்',
+  Fuel: 'எரிபொருள்',
+  'Days left': 'மீதமுள்ள நாட்கள்',
+  'No order': 'ஆர்டர் இல்லை',
+  'Depot closed': 'டிப்போ மூடப்பட்டுள்ளது',
+  Empty: 'காலி',
+  'All clear': 'எல்லாம் சரியாக உள்ளது',
+  'No reading': 'ரீடிங் இல்லை',
+  Quantity: 'அளவு',
+  'Invoice number': 'இன்வாய்ஸ் எண்',
+  'No shortage': 'பற்றாக்குறை இல்லை',
+  'MDG did not inspect the vehicle and filed no claim.':
+    'MDG வாகனத்தை ஆய்வு செய்யவில்லை, எந்த கிளெய்மும் தாக்கல் செய்யவில்லை.',
+  'For any change, speak to your IndianOil sales officer.':
+    'எந்த மாற்றத்துக்கும் உங்கள் IndianOil சேல்ஸ் அதிகாரியிடம் பேசுங்கள்.',
+  Missed: 'தவறவிடப்பட்டது',
+  'For {date}, {recorded} of {expected} checks are recorded.':
+    '{date} அன்று, {expected} சரிபார்ப்புகளில் {recorded} பதிவு செய்யப்பட்டுள்ளன.',
+  '{name} has {points} points for {month}.':
+    '{month} மாதத்துக்கு {name} இடம் {points} புள்ளிகள் உள்ளன.',
+  'We need this from you: {w}.': 'இது எங்களுக்கு உங்களிடமிருந்து தேவை: {w}.',
+  'Reminder — we are still waiting for: {w}.':
+    'நினைவூட்டல் — நாங்கள் இன்னும் காத்திருக்கிறோம்: {w}.',
+  'Please send this again: {w}.': 'தயவுசெய்து இதை மீண்டும் அனுப்புங்கள்: {w}.',
+  '{en}: {left}. Please send the new one.': '{en}: {left}. தயவுசெய்து புதியதை அனுப்புங்கள்.',
+  'We have received {what}, thank you.': '{what} எங்களுக்குக் கிடைத்தது, நன்றி.',
+  'Please send {what} again. {reason}': 'தயவுசெய்து {what} மீண்டும் அனுப்புங்கள். {reason}',
+  'We already have {en}’s page.': '{en} இன் பக்கம் எங்களிடம் ஏற்கெனவே உள்ளது.',
+  'Credit and DOD{n1}, position as of {asOfDate}.':
+    'கிரெடிட் மற்றும் DOD{n1}, {asOfDate} நிலவரப்படி நிலை.',
+  'Credit and DOD{n1}, as on the IndianOil portal on {asOfDate}.':
+    'கிரெடிட் மற்றும் DOD{n1}, {asOfDate} அன்று IndianOil போர்ட்டலில் உள்ளபடி.',
+  'Credit and DOD update{n1}.': 'கிரெடிட் மற்றும் DOD புதுப்பிப்பு{n1}.',
+  ', locked': ', பூட்டப்பட்டுள்ளது',
+  locked: 'பூட்டப்பட்டுள்ளது',
+  'Out of your {cur} limit, {av} is used and {free} is available{form}.':
+    'உங்கள் {cur} வரம்பில், {av} பயன்படுத்தப்பட்டுள்ளது, {free} கிடைக்கிறது{form}.',
+  'This is the position on that past date, not today.':
+    'இது அந்தக் கடந்த தேதியின் நிலவரம், இன்றைய நிலவரம் அல்ல.',
+  'The deposit date has passed: {amt} was due on {since}.':
+    'டெபாசிட் தேதி கடந்துவிட்டது: {amt} {since} அன்று செலுத்த வேண்டியிருந்தது.',
+  'If you have already deposited, the portal can take a day or two to show it.':
+    'நீங்கள் ஏற்கனவே டெபாசிட் செய்திருந்தால், போர்ட்டலில் அது தெரிய ஒரு நாள் அல்லது இரண்டு நாட்கள் ஆகலாம்.',
+  '{amt} is overdue. The deadline was {since} ({days} ago).':
+    '{amt} தாமதமாகிவிட்டது. கடைசி தேதி {since} ({days} முன்பு).',
+  'Please deposit immediately.': 'தயவுசெய்து உடனடியாக டெபாசிட் செய்யுங்கள்.',
+  'This covers {n} missed deadlines.': 'இது தவறவிட்ட {n} காலக்கெடுக்களை உள்ளடக்கியது.',
+  'by approx. {d}': 'தோராயமாக {d} க்குள்',
+  'by {d}': '{d} க்குள்',
+  '{amt} is due, {by}.': '{amt} செலுத்த வேண்டியுள்ளது, {by}.',
+  'No dues.': 'பாக்கி இல்லை.',
+  'Your credit is locked, the review date {on} has passed.':
+    'உங்கள் கிரெடிட் பூட்டப்பட்டுள்ளது, மறுஆய்வு தேதி {on} கடந்துவிட்டது.',
+  'Purchases must now be paid for upfront (cash & carry).':
+    'இனி வாங்குவதற்கு முன்கூட்டியே பணம் செலுத்த வேண்டும் (கேஷ் & கேரி).',
+  'Contact your sales officer to get the account reopened.':
+    'கணக்கை மீண்டும் திறக்க உங்கள் சேல்ஸ் அதிகாரியைத் தொடர்பு கொள்ளுங்கள்.',
+  ' (position on {en})': ' ({en} அன்றைய நிலை)',
+  '{amt} was due by {en}. Already paid? The portal can take 1–2 days.':
+    '{amt} {en} தேதிக்குள் செலுத்த வேண்டியிருந்தது. ஏற்கனவே செலுத்திவிட்டீர்களா? போர்ட்டலில் தெரிய 1–2 நாட்கள் ஆகலாம்.',
+  'The IndianOil portal shows {amt} overdue, the deadline was {en}. Please deposit it now.':
+    'IndianOil போர்ட்டலில் {amt} தாமதமாக உள்ளது என்று காட்டுகிறது, கடைசி தேதி {en}. தயவுசெய்து இப்போதே டெபாசிட் செய்யுங்கள்.',
+  'Your credit is locked, the review date {en} has passed. Please talk to your sales officer.':
+    'உங்கள் கிரெடிட் பூட்டப்பட்டுள்ளது, மறுஆய்வு தேதி {en} கடந்துவிட்டது. தயவுசெய்து உங்கள் விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  'The IndianOil portal shows {amt} due by about {en}. Please deposit it by then.':
+    'IndianOil போர்ட்டலில் {amt} சுமார் {en} க்குள் செலுத்த வேண்டியுள்ளது என்று காட்டுகிறது. தயவுசெய்து அதற்குள் டெபாசிட் செய்யுங்கள்.',
+  'The IndianOil portal shows {amt} due by {en}. Please deposit it by then.':
+    'IndianOil போர்ட்டலில் {amt} {en} க்குள் செலுத்த வேண்டியுள்ளது என்று காட்டுகிறது. தயவுசெய்து அதற்குள் டெபாசிட் செய்யுங்கள்.',
+  'We need a document. Please send: {en}.':
+    'எங்களுக்கு ஒரு ஆவணம் தேவை. தயவுசெய்து அனுப்புங்கள்: {en}.',
+  'Still waiting for: {en}.': 'இன்னும் காத்திருக்கிறோம்: {en}.',
+  '{en} has been checked by our team. Thank you.': '{en} ஐ எங்கள் டீம் சரிபார்த்துவிட்டது. நன்றி.',
+  'We have received: {en}.': 'எங்களுக்குக் கிடைத்தது: {en}.',
+  'Please send {en} again.': 'தயவுசெய்து {en} ஐ மீண்டும் அனுப்புங்கள்.',
+  '{en}: {en2}. Please send the new one.': '{en}: {en2}. தயவுசெய்து புதியதை அனுப்புங்கள்.',
+  'Stock and sales variation is within the permissible limit. For an even better result, aim to keep the variation on the negative side.':
+    'ஸ்டாக் மற்றும் விற்பனை வேறுபாடு அனுமதிக்கப்பட்ட வரம்புக்குள் உள்ளது. இன்னும் சிறந்த முடிவுக்கு, வேறுபாட்டை எதிர்மறைப் பக்கத்தில் வைத்திருக்க முயலுங்கள்.',
+  'The stock-vs-sales variation is below the permissible limit. Draw fuel from the dispensing unit back into the underground tank to correct the stock.':
+    'ஸ்டாக்-விற்பனை வேறுபாடு அனுமதிக்கப்பட்ட வரம்புக்குக் கீழே உள்ளது. ஸ்டாக்கைச் சரிசெய்ய, டிஸ்பென்சிங் யூனிட்டிலிருந்து எரிபொருளை மீண்டும் நிலத்தடி டேங்கிற்குள் எடுத்து விடுங்கள்.',
+  'The stock-vs-sales variation is above the permissible limit. Record testing in the D.S.R. book to correct the stock, or draw the excess into a separate drum before the next tanker decantation.':
+    'ஸ்டாக்-விற்பனை வேறுபாடு அனுமதிக்கப்பட்ட வரம்புக்கு மேலே உள்ளது. ஸ்டாக்கைச் சரிசெய்ய, D.S.R. புத்தகத்தில் டெஸ்டிங்கைப் பதிவு செய்யுங்கள், அல்லது அடுத்த டேங்கர் டிகான்டேஷனுக்கு முன் கூடுதல் எரிபொருளைத் தனி டிரம்மில் எடுங்கள்.',
+  "Our DSR starts on {en}, so sales from the 1st to {en2} are not in the month's total. Fill in this month's total sales up to {en3} (in litres) from your register, and the report will show the full month.":
+    'எங்கள் DSR {en} அன்று தொடங்குகிறது, அதனால் 1ஆம் தேதி முதல் {en2} வரையிலான விற்பனை மாதத்தின் மொத்தத்தில் இல்லை. உங்கள் ரெஜிஸ்டரில் இருந்து {en3} வரையிலான இந்த மாத மொத்த விற்பனையை (லிட்டரில்) நிரப்புங்கள், அப்போது ரிப்போர்ட் முழு மாதத்தையும் காட்டும்.',
+  '{labelEn}: {litres} L looks far too high for your daily sales up to {en}. Please check your register once.':
+    '{labelEn}: {litres} L என்பது {en} வரையிலான உங்கள் தினசரி விற்பனைக்கு மிக அதிகமாகத் தெரிகிறது. தயவுசெய்து உங்கள் ரெஜிஸ்டரை ஒருமுறை சரிபார்த்துக் கொள்ளுங்கள்.',
+  '{labelEn}: {litres} L looks far too low for your daily sales up to {en}. Please check your register once.':
+    '{labelEn}: {litres} L என்பது {en} வரையிலான உங்கள் தினசரி விற்பனைக்கு மிகக் குறைவாகத் தெரிகிறது. தயவுசெய்து உங்கள் ரெஜிஸ்டரை ஒருமுறை சரிபார்த்துக் கொள்ளுங்கள்.',
+  'We corrected the DSR for {en}. Please use this one, not the earlier copy.':
+    '{en} க்கான DSR ஐ நாங்கள் திருத்தினோம். தயவுசெய்து முந்தைய நகலை அல்ல, இதையே பயன்படுத்துங்கள்.',
+  'The DSR for {en} is ready. Stock variation is within the limit.':
+    '{en} க்கான DSR தயாராக உள்ளது. ஸ்டாக் வேறுபாடு வரம்புக்குள் உள்ளது.',
+  'The DSR for {en} is ready. Stock variation is over the limit, please take a look.':
+    '{en} க்கான DSR தயாராக உள்ளது. ஸ்டாக் வேறுபாடு வரம்பைத் தாண்டியுள்ளது, தயவுசெய்து கவனித்துப் பாருங்கள்.',
+  'Here are the daily sales for {en}.': '{en} க்கான தினசரி விற்பனை இதோ.',
+  'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
+    'DU OTP ஒப்புகை நிலுவையில் உள்ளது, IndianOil உங்கள் சப்ளையை நிறுத்திவிட்டது. கீழே உள்ள “எனக்காகச் செய்யுங்கள்” என்பதை அழுத்துங்கள், மீதியை நாங்கள் பார்த்துக் கொள்கிறோம்.',
+  'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
+    'DU OTP ஒப்புகை நிலுவையில் உள்ளது. கீழே உள்ள “எனக்காகச் செய்யுங்கள்” என்பதை அழுத்துங்கள், மீதியை நாங்கள் பார்த்துக் கொள்கிறோம்.',
+  'A DU OTP acknowledgement is pending': 'DU OTP ஒப்புகை நிலுவையில் உள்ளது',
+  'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
+    'DU OTP ஒப்புகை நிலுவையில் உள்ளது, சப்ளை நிறுத்தப்பட்டுள்ளது. அதை உங்களுக்காக நாங்கள் சமர்ப்பிக்க முடியும்.',
+  "A DU OTP acknowledgement is pending on IndianOil's portal. We can submit it for you.":
+    'IndianOil போர்ட்டலில் DU OTP ஒப்புகை நிலுவையில் உள்ளது. அதை உங்களுக்காக நாங்கள் சமர்ப்பிக்க முடியும்.',
+  'We submitted the DU OTP acknowledgement': 'DU OTP ஒப்புகையை நாங்கள் சமர்ப்பித்தோம்',
+  'We submitted your DU OTP acknowledgement to IndianOil':
+    'உங்கள் DU OTP ஒப்புகையை IndianOil க்கு நாங்கள் சமர்ப்பித்தோம்',
+  'The photo is not clear': 'போட்டோ தெளிவாக இல்லை',
+  'It is the wrong page': 'இது தவறான பக்கம்',
+  "The numbers don't match": 'புள்ளிவிவரங்கள் பொருந்தவில்லை',
+  'It is not updated for today': 'இது இன்றைக்கு புதுப்பிக்கப்படவில்லை',
+  'Kavach: please send again': 'Kavach: தயவுசெய்து மீண்டும் அனுப்புங்கள்',
+  '{n} {n2} left today{lateEn}': 'இன்று {n} {n2} மீதமுள்ளது{lateEn}',
+  'Kavach: a note from MDG': 'Kavach: MDG இடமிருந்து ஒரு குறிப்பு',
+  '{orderEn} — {en} {n3} running out': '{orderEn} — {en} {n3} தீர்ந்து வருகிறது',
+  '{orderEn} — the depot is closed on {listOf}':
+    '{orderEn} — {listOf} அன்று டிப்போ மூடப்பட்டுள்ளது',
+  'No order needed today — next order on {shortDate}':
+    'இன்று ஆர்டர் தேவையில்லை — அடுத்த ஆர்டர் {shortDate} அன்று',
+  'No order needed in the next {horizonDays} days':
+    'அடுத்த {horizonDays} நாட்களில் ஆர்டர் தேவையில்லை',
+  'Your tanker plan is ready. {headlineSentences}':
+    'உங்கள் டேங்கர் திட்டம் தயாராக உள்ளது. {headlineSentences}',
+  'We have sent your bill again. Please check {places}.':
+    'உங்கள் பில்லை மீண்டும் அனுப்பியுள்ளோம். தயவுசெய்து {places} ஐச் சரிபாருங்கள்.',
+  "Your Dealer's Kavach bill was due on {en}.{en2}":
+    'உங்கள் Dealer Kavach பில் {en} அன்று செலுத்த வேண்டியிருந்தது.{en2}',
+  'Your outlet cannot lift fuel right now. The supply report shows the work still pending. Please get it done so fuel can be lifted again.':
+    'உங்கள் பெட்ரோல் பங்க்கால் இப்போது எரிபொருள் எடுக்க முடியாது. சப்ளை ரிப்போர்ட்டில் வேலை இன்னும் நிலுவையில் உள்ளது என்று காட்டுகிறது. எரிபொருள் மீண்டும் எடுக்க முடியும்படி அதை முடித்துவிடுங்கள்.',
+  '{n1} in your supply {n2} still not clear, and any one of them can stop your fuel. Please look at the supply report.':
+    'உங்கள் சப்ளை {n2} இல் உள்ள {n1} இன்னும் தெளிவாகவில்லை, அவற்றில் ஏதேனும் ஒன்று உங்கள் எரிபொருளை நிறுத்தக்கூடும். தயவுசெய்து சப்ளை ரிப்போர்ட்டைப் பாருங்கள்.',
+  'Your supply report is ready. Nothing is holding up your supply at the moment.':
+    'உங்கள் சப்ளை ரிப்போர்ட் தயாராக உள்ளது. இப்போது உங்கள் சப்ளையைத் தடுக்கும் எதுவும் இல்லை.',
+  'We could not get a clear answer from the portal. Please look at the supply report and check the portal yourself too.':
+    'போர்ட்டலில் இருந்து எங்களுக்குத் தெளிவான பதில் கிடைக்கவில்லை. தயவுசெய்து சப்ளை ரிப்போர்ட்டைப் பாருங்கள், நீங்களும் போர்ட்டலைச் சரிபார்த்துக் கொள்ளுங்கள்.',
+  'Tanker paper expired': 'டேங்கர் ஆவணம் காலாவதியாகிவிட்டது',
+  'Tanker papers running out': 'டேங்கர் ஆவணங்கள் தீர்ந்துகொண்டிருக்கின்றன',
+  '…and {hidden} more.': '…இன்னும் {hidden} உள்ளன.',
+  'Please get it renewed soon. Once the new date is on IndianOil Partners, we see it the next day.':
+    'தயவுசெய்து விரைவில் புதுப்பித்துக் கொள்ளுங்கள். புதிய தேதி IndianOil Partners இல் வந்ததும், மறுநாள் எங்களுக்குத் தெரியும்.',
+  'Please renew in time. Once the new date is on IndianOil Partners, we see it the next day.':
+    'தயவுசெய்து சரியான நேரத்தில் புதுப்பித்துக் கொள்ளுங்கள். புதிய தேதி IndianOil Partners இல் வந்ததும், மறுநாள் எங்களுக்குத் தெரியும்.',
+  'Your {names} login is not working': 'உங்கள் {names} லாகின் வேலை செய்யவில்லை',
+  'Enter your {names} login': 'உங்கள் {names} லாகினை உள்ளிடுங்கள்',
+  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
+    'டேங்கர்{truck}{n2} க்கான ஒப்புகையை உங்கள் சார்பாக நாங்கள் உள்ளிட்டுள்ளோம். வாகனத்தின் நிலை {VEHICLE_CONDITION} என்று உள்ளிடப்பட்டுள்ளது; நாங்கள் வாகனத்தை ஆய்வு செய்யவில்லை.',
+  '• Invoice {named}: acknowledged': '• இன்வாய்ஸ் {named}: ஒப்புகை அளிக்கப்பட்டது',
+  'We have the density for tanker {truck}.': 'டேங்கர் {truck} க்கான அடர்த்தி எங்களிடம் உள்ளது.',
+  'We have the density for the new tanker.': 'புதிய டேங்கருக்கான அடர்த்தி எங்களிடம் உள்ளது.',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded and the rest were missed. Please open the report to see which.':
+    '{en} க்கான தண்ணீர் சரிபார்ப்பு ரிப்போர்ட் தயாராக உள்ளது. {totalSlots} இல் {recordedSlots} நேரங்கள் பதிவு செய்யப்பட்டன, மீதம் தவறவிடப்பட்டன. எவை என்று பார்க்க தயவுசெய்து ரிப்போர்ட்டைத் திறங்கள்.',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows recorded so far.':
+    '{en} க்கான தண்ணீர் சரிபார்ப்பு ரிப்போர்ட் தயாராக உள்ளது. இதுவரை {totalSlots} இல் {recordedSlots} நேரங்கள் பதிவு செய்யப்பட்டுள்ளன.',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded.':
+    '{en} க்கான தண்ணீர் சரிபார்ப்பு ரிப்போர்ட் தயாராக உள்ளது. {totalSlots} இல் {recordedSlots} நேரங்கள் பதிவு செய்யப்பட்டன.',
+  'simple English': 'எளிய ஆங்கிலம்',
+  'We have our own tanker': 'எங்களிடம் சொந்த டேங்கர் உள்ளது',
+  'Hired tanker': 'வாடகை டேங்கர்',
+  'Our own tanker': 'எங்கள் சொந்த டேங்கர்',
+  Yes: 'ஆம்',
+  No: 'இல்லை',
+  'Yes, one more': 'ஆம், இன்னொன்று',
+  'No, that is enough': 'இல்லை, அது போதும்',
+  'One more': 'இன்னொன்று',
+  'Cancel one, place new': 'ஒன்றை ரத்து செய்து, புதியது போடுங்கள்',
+  'That is enough': 'அது போதும்',
+  'Sorry, I did not quite get that. Please pick one below:':
+    'மன்னிக்கவும், எனக்குச் சரியாகப் புரியவில்லை. கீழே உள்ளவற்றில் ஒன்றைத் தேர்ந்தெடுங்கள்:',
+  'To order this, reply "yes". The whole order is shown once more after that.':
+    'இதை ஆர்டர் செய்ய, "ஆம்" என்று பதில் அனுப்புங்கள். அதன் பிறகு முழு ஆர்டரும் இன்னொரு முறை காட்டப்படும்.',
+  'To order this, reply "yes" — and say the day. The whole order is shown once more after that.':
+    'இதை ஆர்டர் செய்ய, "ஆம்" என்று பதில் அனுப்புங்கள் — எந்த நாள் என்பதையும் சொல்லுங்கள். அதன் பிறகு முழு ஆர்டரும் இன்னொரு முறை காட்டப்படும்.',
+  'Order no.': 'ஆர்டர் எண்.',
+  'Delivery date': 'டெலிவரி தேதி',
+  'Cancel this order — please check:': 'இந்த ஆர்டரை ரத்து செய்யுங்கள் — தயவுசெய்து சரிபார்க்கவும்:',
+  'Last time the portal did not cancel it: "{earlier}"':
+    'கடந்த முறை போர்ட்டல் அதை ரத்து செய்யவில்லை: "{earlier}"',
+  'Once cancelled it cannot be undone.': 'ரத்து செய்த பிறகு அதைத் திரும்பப் பெற முடியாது.',
+  'Reply "yes" to cancel it': 'ரத்து செய்ய "ஆம்" என்று பதில் அனுப்புங்கள்',
+  '{length} orders went on the portal{n2}': '{length} ஆர்டர்கள் போர்ட்டலில் போடப்பட்டன{n2}',
+  'Suggestion from the load plan ({planDay}){n2}: {linesText}':
+    'லோடு திட்டத்திலிருந்து பரிந்துரை ({planDay}){n2}: {linesText}',
+  'Orders already there are taken off: {n1}': 'ஏற்கனவே உள்ள ஆர்டர்கள் நீக்கப்பட்டுள்ளன: {n1}',
+  'The portal said: "{how}"': 'போர்ட்டல் சொன்னது: "{how}"',
+  '⚠ Last time the funds were short — it goes through only if the money is in':
+    '⚠ கடந்த முறை பணம் போதவில்லை — பணம் இருந்தால் மட்டுமே இது நடக்கும்',
+  '{n1}: {linesText} (from your usual tanker of {klText} KL)':
+    '{n1}: {linesText} (உங்கள் வழக்கமான {klText} KL டேங்கரிலிருந்து)',
+  'You asked for {was} a while ago. Should that stay in this order too? Reply "yes", or say what to drop.':
+    'சிறிது நேரத்துக்கு முன் நீங்கள் {was} கேட்டீர்கள். அதுவும் இந்த ஆர்டரில் இருக்க வேண்டுமா? "ஆம்" என்று பதில் அனுப்புங்கள், அல்லது எதை விட வேண்டும் என்று சொல்லுங்கள்.',
+  "Okay — we're placing your order on IndianOil's portal now. We'll tell you here what the portal says. To stop it, write \"stop\" now.":
+    'சரி — இப்போது உங்கள் ஆர்டரை IndianOil போர்ட்டலில் போடுகிறோம். போர்ட்டல் என்ன சொல்கிறது என்பதை இங்கே சொல்வோம். நிறுத்த, இப்போதே "நிறுத்து" என்று எழுதுங்கள்.',
+  'Done — the order is stopped. It will not be placed on the portal. Please say the changed order once more in full.':
+    'முடிந்தது — ஆர்டர் நிறுத்தப்பட்டது. அது போர்ட்டலில் வைக்கப்படாது. மாற்றிய ஆர்டரை தயவுசெய்து இன்னொரு முறை முழுமையாகச் சொல்லுங்கள்.',
+  'Done — the order is stopped. It will not be placed on the portal.':
+    'முடிந்தது — ஆர்டர் நிறுத்தப்பட்டது. அது போர்ட்டலில் வைக்கப்படாது.',
+  'Done — the cancel is stopped. The order stays as it was.':
+    'சரி — ரத்து செய்வது நிறுத்தப்பட்டது. ஆர்டர் முன்பு இருந்தபடியே இருக்கும்.',
+  "The cancel has already gone to the portal and cannot be stopped now. The portal's answer will come here.":
+    'ரத்து கோரிக்கை ஏற்கெனவே போர்ட்டலுக்குச் சென்றுவிட்டது, இப்போது அதை நிறுத்த முடியாது. போர்ட்டலின் பதில் இங்கே வரும்.',
+  'Order {sapOrderNo} has already gone to the portal and cannot be stopped. To cancel it, write "cancel".':
+    'ஆர்டர் {sapOrderNo} ஏற்கெனவே போர்ட்டலுக்குச் சென்றுவிட்டது, அதை நிறுத்த முடியாது. ரத்து செய்ய, "cancel" என்று எழுதுங்கள்.',
+  'The order is being placed on the portal right now and cannot be stopped. When its answer comes, the option to cancel appears here.':
+    'ஆர்டர் இப்போது போர்ட்டலில் வைக்கப்பட்டுக் கொண்டிருக்கிறது, அதை நிறுத்த முடியாது. அதன் பதில் வந்ததும், ரத்து செய்வதற்கான வசதி இங்கே தோன்றும்.',
+  'Fine — the order was not placed.': 'சரி — ஆர்டர் போடப்படவில்லை.',
+  'No order is being placed right now, so there is nothing to stop.':
+    'இப்போது எந்த ஆர்டரும் போடப்படவில்லை, அதனால் நிறுத்த எதுவும் இல்லை.',
+  "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
+    'சரி — இப்போது IndianOil போர்ட்டலில் ஆர்டரை ரத்து செய்கிறோம். போர்ட்டல் என்ன சொல்கிறது என்பதை இங்கே சொல்வோம்.',
+  'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
+    'அதற்குப் பதிலாகப் புதிய ஆர்டருக்கு, எரிபொருள், KL மற்றும் எந்த நாள் என்பதை எழுதுங்கள் — ஆர்டர் {sapOrderNo} ரத்து செய்யப்பட்ட பிறகுதான் அது போடப்படும்.',
+  '{klText} KL for which fuel — {n2}?': '{klText} KL எந்த எரிபொருளுக்கு — {n2}?',
+  'Which fuel and how many KL — {n1}?': 'எந்த எரிபொருள், எத்தனை KL — {n1}?',
+  'Which fuel — {n1}?': 'எந்த எரிபொருள் — {n1}?',
+  'How many KL of {en}?': '{en} எத்தனை KL?',
+  'How many KL?': 'எத்தனை KL?',
+  'Which day should it be delivered? Please pick one of: {days}.':
+    'எந்த நாளில் டெலிவரி செய்ய வேண்டும்? தயவுசெய்து இவற்றில் ஒன்றைத் தேர்ந்தெடுங்கள்: {days}.',
+  '{dateWords} cannot be ordered on the portal right now. ':
+    '{dateWords} க்கு இப்போது போர்ட்டலில் ஆர்டர் செய்ய முடியாது. ',
+  'Do you have your own tanker, or does the load come on a hired one?':
+    'உங்களிடம் சொந்த டேங்கர் உள்ளதா, அல்லது லோடு வாடகை டேங்கரில் வருமா?',
+  'Should this load come on your own tanker or a hired one?':
+    'இந்த லோடு உங்கள் சொந்த டேங்கரில் வர வேண்டுமா, அல்லது வாடகை டேங்கரிலா?',
+  'Your earlier order was sent to the portal and its answer is still being checked. Until that is clear, a new order cannot be taken — the same load could go in twice. We will tell you here the moment it is settled.':
+    'உங்கள் முந்தைய ஆர்டர் போர்ட்டலுக்கு அனுப்பப்பட்டது, அதன் பதில் இன்னும் சரிபார்க்கப்பட்டு வருகிறது. அது தெளிவாகும் வரை புதிய ஆர்டரை எடுக்க முடியாது — அதே லோடு இரண்டு முறை போய்விடக்கூடும். அது முடிவானவுடன் இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'To cancel the order, reply "yes". If not, reply "no".':
+    'ஆர்டரை ரத்து செய்ய, "ஆம்" என்று பதில் அனுப்புங்கள். இல்லையென்றால், "இல்லை" என்று பதில் அனுப்புங்கள்.',
+  'To place the order, reply "yes". If anything should change, say what.':
+    'ஆர்டரைப் போட, "ஆம்" என்று பதில் அனுப்புங்கள். ஏதேனும் மாற்ற வேண்டுமானால், எதை என்று சொல்லுங்கள்.',
+  'To place this as one more load, reply "yes, one more". If not, reply "no".':
+    'இதை இன்னொரு லோடாகப் போட, "ஆம், இன்னொன்று" என்று பதில் அனுப்புங்கள். இல்லையென்றால், "இல்லை" என்று பதில் அனுப்புங்கள்.',
+  '{n1}This would be ONE MORE load on top of it — to place it, reply "yes, one more".':
+    '{n1}இது அதற்கு மேல் இன்னொரு லோடாக இருக்கும் — அதைப் போட, "ஆம், இன்னொன்று" என்று பதில் அனுப்புங்கள்.',
+  '{desc} is still open.': '{desc} இன்னும் திறந்தே உள்ளது.',
+  'These orders are still open:': 'இந்த ஆர்டர்கள் இன்னும் திறந்தே உள்ளன:',
+  'Do you still want one more load?': 'உங்களுக்கு இப்போதும் இன்னும் ஒரு லோடு வேண்டுமா?',
+  'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
+    'புதிய லோடும் வேண்டுமா (இன்னொன்று), ஒன்றுக்குப் பதிலாக (பழையதை ரத்து செய்து புதியது போடுவது), அல்லது அது போதுமா?',
+  'Which order should be cancelled? Reply with its number:':
+    'எந்த ஆர்டரை ரத்து செய்ய வேண்டும்? அதன் எண்ணுடன் பதில் அனுப்புங்கள்:',
+  'Number {n1}': 'எண் {n1}',
+  'to do': 'செய்ய வேண்டியது',
+  'outstanding and late': 'பாக்கி மற்றும் தாமதம்',
+  'MDG asked for it again': 'MDG மீண்டும் கேட்டது',
+  'MDG is checking it': 'MDG சரிபார்க்கிறது',
+  "Orders can be placed only from the owners' chat. Please ask an owner to write it there.":
+    'ஆர்டர்களை உரிமையாளர்களின் சாட்டிலிருந்து மட்டுமே போட முடியும். தயவுசெய்து ஒரு உரிமையாளரிடம் அங்கே எழுதச் சொல்லுங்கள்.',
+  'The manager asked for an order: "{quote}"': 'மேனேஜர் ஒரு ஆர்டர் கேட்டார்: "{quote}"',
+  and: 'மற்றும்',
+  'Your Kavach Shuruaat plan is not active yet. It starts as soon as the payment is done, and until then there are no answers here. The payment details were sent to your WhatsApp and SMS.':
+    'உங்கள் Kavach Shuruaat திட்டம் இன்னும் செயலில் இல்லை. பேமெண்ட் முடிந்தவுடன் அது தொடங்கும், அதுவரை இங்கே பதில்கள் இருக்காது. பேமெண்ட் விவரங்கள் உங்கள் WhatsApp மற்றும் SMS க்கு அனுப்பப்பட்டன.',
+  ' If you cannot find them, tap "Send the payment details again" in the app.':
+    ' அவற்றைக் கண்டுபிடிக்க முடியவில்லை என்றால், ஆப்பில் "பேமெண்ட் விவரங்களை மீண்டும் அனுப்புங்கள்" என்பதை அழுத்துங்கள்.',
+  'Your Kavach Shuruaat plan is not active right now. We have sent the payment details to your {where}. Please complete the payment: as soon as it is done, answers to your questions start here.':
+    'உங்கள் Kavach Shuruaat திட்டம் இப்போது செயலில் இல்லை. பேமெண்ட் விவரங்களை உங்கள் {where} க்கு அனுப்பியுள்ளோம். தயவுசெய்து பேமெண்ட்டை முடித்திடுங்கள்: அது முடிந்தவுடன், உங்கள் கேள்விகளுக்கான பதில்கள் இங்கே தொடங்கும்.',
+  'Your Kavach Shuruaat plan is not active right now. Sorry, we could not send the payment details just now.':
+    'உங்கள் Kavach Shuruaat திட்டம் இப்போது செயலில் இல்லை. மன்னிக்கவும், பேமெண்ட் விவரங்களை இப்போது எங்களால் அனுப்ப முடியவில்லை.',
+  ' In a little while, tap the button in the app that sends the payment details again.':
+    ' சிறிது நேரம் கழித்து, பேமெண்ட் விவரங்களை மீண்டும் அனுப்பும் பட்டனை ஆப்பில் அழுத்துங்கள்.',
+  ' Whenever you want to start again, write anything here or tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS again.':
+    ' நீங்கள் மீண்டும் தொடங்க விரும்பும்போது, இங்கே ஏதேனும் எழுதுங்கள் அல்லது ஆப்பில் "பேமெண்ட் விவரங்களை மீண்டும் பெறுங்கள்" என்பதை அழுத்துங்கள், பேமெண்ட் விவரங்கள் உங்கள் WhatsApp மற்றும் SMS க்கு மீண்டும் வரும்.',
+  ' To start again, tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' மீண்டும் தொடங்க, ஆப்பில் "பேமெண்ட் விவரங்களை மீண்டும் பெறுங்கள்" என்பதை அழுத்துங்கள், பேமெண்ட் விவரங்கள் உங்கள் WhatsApp மற்றும் SMS க்கு வரும்.',
+  'Your Kavach Shuruaat plan has ended, so there are no answers here for now.':
+    'உங்கள் Kavach Shuruaat திட்டம் முடிவடைந்துவிட்டது, அதனால் இப்போதைக்கு இங்கே பதில்கள் இல்லை.',
+  ' To start it again, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' அதை மீண்டும் தொடங்க, ஆப்பில் "மீண்டும் தொடங்குங்கள்" என்பதை அழுத்துங்கள், பேமெண்ட் விவரங்கள் உங்கள் WhatsApp மற்றும் SMS க்கு வரும்.',
+  'Your Kavach Shuruaat plan is not running, so there are no answers here for now.':
+    'உங்கள் Kavach Shuruaat திட்டம் இயங்கவில்லை, அதனால் இப்போதைக்கு இங்கே பதில்கள் இல்லை.',
+  ' To start it, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' அதைத் தொடங்க, ஆப்பில் "மீண்டும் தொடங்குங்கள்" என்பதை அழுத்துங்கள், பேமெண்ட் விவரங்கள் உங்கள் WhatsApp மற்றும் SMS க்கு வரும்.',
+  "You have asked all {limit} of today's questions. You can ask again from tomorrow.":
+    'இன்றைய {limit} கேள்விகளையும் நீங்கள் கேட்டுவிட்டீர்கள். நாளை முதல் மீண்டும் கேட்கலாம்.',
+  "I can't read photos or files. Please type your question.":
+    'என்னால் போட்டோக்களையோ கோப்புகளையோ படிக்க முடியாது. தயவுசெய்து உங்கள் கேள்வியை டைப் செய்யுங்கள்.',
+  "I couldn't make out the voice note. Please type the question or record it again.":
+    'வாய்ஸ் மெசேஜ் எனக்குப் புரியவில்லை. தயவுசெய்து கேள்வியை டைப் செய்யுங்கள் அல்லது மீண்டும் பதிவு செய்யுங்கள்.',
+  'I answer questions about opening and running a petrol pump. Please ask yours.':
+    'பெட்ரோல் பங்க் தொடங்குவது மற்றும் நடத்துவது பற்றிய கேள்விகளுக்கு நான் பதில் சொல்கிறேன். தயவுசெய்து உங்கள் கேள்வியைக் கேளுங்கள்.',
+  "Sorry, I couldn't put the answer together just now. Please ask again in a little while.":
+    'மன்னிக்கவும், இப்போது என்னால் பதிலைத் தயாரிக்க முடியவில்லை. தயவுசெய்து சிறிது நேரம் கழித்து மீண்டும் கேளுங்கள்.',
+  '1 day ago': '1 நாள் முன்பு',
+  '{d} days ago': '{d} நாட்கள் முன்பு',
+  '{p}% used': '{p}% பயன்படுத்தப்பட்டது',
+  '{p}% left': '{p}% மீதம்',
+  '{amount} will be taken by autopay on {when}. Nothing to do.':
+    '{amount} {when} அன்று autopay மூலம் எடுக்கப்படும். நீங்கள் எதுவும் செய்ய வேண்டாம்.',
+  '{now} taken for the first month. {amount} from {from}, then every month. Nothing to do.':
+    'முதல் மாதத்திற்கு {now} எடுக்கப்பட்டது. {from} முதல் {amount}, பிறகு ஒவ்வொரு மாதமும். நீங்கள் எதுவும் செய்ய வேண்டாம்.',
+  '{amount} will be taken each month by itself. Nothing to do.':
+    '{amount} ஒவ்வொரு மாதமும் தானாக எடுக்கப்படும். நீங்கள் எதுவும் செய்ய வேண்டாம்.',
+  'Nothing more will be taken automatically. Dealer Kavach works till {till}.':
+    'இனிமேல் எதுவும் தானாக எடுக்கப்படாது. Dealer Kavach {till} வரை செயல்படும்.',
+  'Nothing more will be taken automatically.': 'இனிமேல் எதுவும் தானாக எடுக்கப்படாது.',
+  'Autopay did not go through': 'Autopay நடக்கவில்லை',
+  'The {amount} autopay did not go through. Please check your bank balance. It will be tried again in the next few days.':
+    '{amount} autopay நடக்கவில்லை. தயவுசெய்து உங்கள் வங்கி பேலன்ஸைச் சரிபாருங்கள். அடுத்த சில நாட்களில் மீண்டும் முயற்சிக்கப்படும்.',
+  "Autopay has ended. We have sent you a message about this month's payment.":
+    'Autopay முடிவடைந்துவிட்டது. இந்த மாத பேமெண்ட் பற்றி உங்களுக்கு ஒரு மெசேஜ் அனுப்பியுள்ளோம்.',
+  'Autopay has ended.': 'Autopay முடிவடைந்துவிட்டது.',
+  'Your first month of {amount} has been refunded.':
+    'உங்கள் முதல் மாதத்தின் {amount} திருப்பித் தரப்பட்டது.',
+  'Your payment date for {title} is now {shortDay}.':
+    '{title} க்கான உங்கள் பேமெண்ட் தேதி இப்போது {shortDay}.',
+  'This is done: {named}.': 'இது முடிந்தது: {named}.',
+  '📷 {n} photos': '📷 {n} போட்டோக்கள்',
+  '🎤 {n} voice messages': '🎤 {n} வாய்ஸ் மெசேஜ்கள்',
+  '📎 {n} attachments': '📎 {n} இணைப்புகள்',
+  'The reset could not start: {reason}': 'ரீசெட்டைத் தொடங்க முடியவில்லை: {reason}',
+  "MDG read today's register page.": 'MDG இன்றைய ரெஜிஸ்டர் பக்கத்தைப் படித்தது.',
+  "Not done yet: today's DSR has not come in.": 'இன்னும் முடியவில்லை: இன்றைய DSR வரவில்லை.',
+  'We could not start this just now and will look into it. Please try again later, or tell us here.':
+    'இதை இப்போது தொடங்க முடியவில்லை, நாங்கள் பார்க்கிறோம். தயவுசெய்து பிறகு மீண்டும் முயலுங்கள், அல்லது இங்கே எங்களுக்குச் சொல்லுங்கள்.',
+  'The code ran out of time. Tap Send OTP to get a new one.':
+    'கோடு காலாவதியாகிவிட்டது. புதியது பெற OTP அனுப்புங்கள் என்பதை அழுத்துங்கள்.',
+  'This mobile number is not registered on the weights and measures website. Check the number and try again.':
+    'இந்த மொபைல் எண் எடைகள் மற்றும் அளவீடுகள் இணையதளத்தில் பதிவு செய்யப்படவில்லை. எண்ணைச் சரிபார்த்து மீண்டும் முயலுங்கள்.',
+  'The website did not accept that code. Please try again.':
+    'அந்த இணையதளம் அந்த கோடை ஏற்கவில்லை. தயவுசெய்து மீண்டும் முயலுங்கள்.',
+  'The website did not send a code. Please try again in a few minutes.':
+    'அந்த இணையதளம் கோடு அனுப்பவில்லை. சில நிமிடங்களுக்குப் பிறகு மீண்டும் முயலுங்கள்.',
+  'The website has locked this login. We will help you open it.':
+    'இணையதளம் இந்த லாகினைப் பூட்டிவிட்டது. அதைத் திறக்க நாங்கள் உதவுவோம்.',
+  'The password could not be reset this time. Please try again, or tell us here.':
+    'இந்த முறை பாஸ்வேர்டை மாற்ற முடியவில்லை. தயவுசெய்து மீண்டும் முயற்சி செய்யுங்கள், அல்லது இங்கே எங்களிடம் சொல்லுங்கள்.',
+  '1. Download the letter and print it.\n2. Sign it and put your stamp on it.\n3. Send a photo or a scan of the signed letter here, with the button below.\nNo printer? Reply here and our team will help.':
+    '1. கடிதத்தை டவுன்லோடு செய்து பிரிண்ட் எடுங்கள்.\n2. அதில் கையொப்பமிட்டு உங்கள் முத்திரையை இடுங்கள்.\n3. கையொப்பமிட்ட கடிதத்தின் போட்டோவை அல்லது ஸ்கேனை, கீழே உள்ள பட்டன் மூலம் இங்கே அனுப்புங்கள்.\nபிரிண்டர் இல்லையா? இங்கே பதில் அனுப்புங்கள், எங்கள் டீம் உதவும்.',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.\n{en2}':
+    '{en} க்கான உங்கள் அளவுத்திருத்த மானியக் கோரிக்கைக்கு, நீங்கள் கையொப்பமிட்ட கடிதம் தேவை. கடிதத்தை நாங்கள் உங்களுக்காகத் தயாரித்துள்ளோம் — அது இந்த மெசேஜுடன் இணைக்கப்பட்டுள்ளது.\n{en2}',
+  'Please sign the calibration claim letter ({en}) and send it back':
+    'தயவுசெய்து அளவுத்திருத்தக் கோரிக்கைக் கடிதத்தில் ({en}) கையொப்பமிட்டு திருப்பி அனுப்புங்கள்',
+  'Print the calibration claim letter ({en}), sign it and send it back.':
+    'அளவுத்திருத்தக் கோரிக்கைக் கடிதத்தை ({en}) பிரிண்ட் எடுத்து, கையொப்பமிட்டு திருப்பி அனுப்புங்கள்.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).\n{en2}':
+    'நினைவூட்டல் — அளவுத்திருத்தக் கோரிக்கைக்கான ({en}) நீங்கள் கையொப்பமிட்ட கடிதத்துக்காக நாங்கள் இன்னும் காத்திருக்கிறோம்.\n{en2}',
+  'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
+    'தயவுசெய்து கையொப்பமிட்ட கேலிப்ரேஷன் கோரிக்கை கடிதத்தை ({en}) மீண்டும் அனுப்புங்கள். {reason}\n{en2}',
+  'Still waiting for the signed calibration claim letter ({en}).':
+    'கையொப்பமிட்ட கேலிப்ரேஷன் கோரிக்கை கடிதத்துக்காக ({en}) இன்னும் காத்திருக்கிறோம்.',
+  'Signed letter: {reason}': 'கையொப்பமிட்ட கடிதம்: {reason}',
+  'Calibration certificate ({en})': 'கேலிப்ரேஷன் சான்றிதழ் ({en})',
+  'Calibration fee receipt ({en})': 'கேலிப்ரேஷன் கட்டண ரசீது ({en})',
+  'the calibration certificate from the weights and measures office (the Certificate of Verification)':
+    'எடைகள் மற்றும் அளவீடுகள் அலுவலகத்தின் அளவீட்டு சரிபார்ப்பு சான்றிதழ் (சரிபார்ப்புச் சான்றிதழ்)',
+  'the receipt for the calibration fee you paid (the treasury receipt)':
+    'நீங்கள் செலுத்திய கேலிப்ரேஷன் கட்டணத்துக்கான ரசீது (கருவூல ரசீது)',
+  'Reminder — for your calibration subsidy claim ({en}) we are still waiting for {en2}.':
+    'நினைவூட்டல் — உங்கள் கேலிப்ரேஷன் மானிய கோரிக்கைக்காக ({en}) {en2} க்காக நாங்கள் இன்னும் காத்திருக்கிறோம்.',
+  'For your calibration subsidy claim ({en}), we need {en2}.':
+    'உங்கள் கேலிப்ரேஷன் மானிய கோரிக்கைக்காக ({en}) எங்களுக்கு {en2} தேவை.',
+  '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
+    '{en}\neMaaptaul இலிருந்து PDF ஐப் பதிவிறக்குங்கள், பிறகு கீழே உள்ள “Choose file” ஐ அழுத்தி அந்த PDF ஐத் தேர்ந்தெடுங்கள். தாளின் போட்டோவைப் பயன்படுத்த முடியாது.',
+  'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
+    'உங்கள் ஆண்டு கேலிப்ரேஷன் மானிய கோரிக்கைக்கு, உங்கள் கேலிப்ரேஷன் சான்றிதழையும் கட்டண ரசீதையும் பதிவிறக்க, உங்கள் eMaaptaul (பிகார் எடை மற்றும் அளவுகள்) லாகின் எங்களுக்குத் தேவை. கீழே நிரப்புங்கள்.\nபாஸ்வேர்டு நினைவில் இல்லையா? “Forgot password” ஐ அழுத்துங்கள், உங்கள் பதிவு செய்த மொபைலுக்கு அனுப்பப்படும் OTP மூலம் நாங்கள் அதை மாற்றி அமைப்போம்.',
+  'We need your eMaaptaul login': 'உங்கள் eMaaptaul லாகின் எங்களுக்குத் தேவை',
+  'We need your eMaaptaul login for the calibration claim':
+    'கேலிப்ரேஷன் கோரிக்கைக்கு உங்கள் eMaaptaul லாகின் எங்களுக்குத் தேவை',
+  "We have submitted your calibration subsidy claim for {en} on IndianOil's portal: {nozzleCount} nozzles, {total}.{n4}":
+    '{en} க்கான உங்கள் கேலிப்ரேஷன் மானிய கோரிக்கையை IndianOil இன் போர்ட்டலில் சமர்ப்பித்துள்ளோம்: {nozzleCount} நோசில்கள், {total}.{n4}',
+  'We submitted your calibration claim, {total}':
+    'உங்கள் கேலிப்ரேஷன் கோரிக்கையைச் சமர்ப்பித்தோம், {total}',
+  'Opening the weights and measures site…': 'எடைகள் மற்றும் அளவீடுகள் தளத்தைத் திறக்கிறோம்…',
+  'Checking the OTP…': 'OTP ஐ சரிபார்க்கிறோம்…',
+  'That OTP did not match. Type the latest OTP again.':
+    'அந்த OTP பொருந்தவில்லை. சமீபத்திய OTP ஐ மீண்டும் எழுதுங்கள்.',
+  'Type the OTP and the letters you see in the picture.':
+    'OTP யையும் படத்தில் தெரியும் எழுத்துகளையும் எழுதுங்கள்.',
+  'Several logins use this mobile. Pick the one for your pump.':
+    'இந்த மொபைலில் பல லாகின்கள் உள்ளன. உங்கள் பெட்ரோல் பங்குக்கான லாகினைத் தேர்ந்தெடுங்கள்.',
+  'Setting the new password…': 'புதிய பாஸ்வேர்டை அமைக்கிறோம்…',
+  'Done. Your login is saved and we will take it from here.':
+    'முடிந்தது. உங்கள் லாகின் சேமிக்கப்பட்டது, இனி நாங்கள் பார்த்துக் கொள்கிறோம்.',
+  'The reset did not work. Please try again in a few minutes.':
+    'ரீசெட் வேலை செய்யவில்லை. சில நிமிடங்களுக்குப் பிறகு மீண்டும் முயலுங்கள்.',
+  'The OTP timed out. Send a new one.': 'OTP இன் நேரம் முடிந்துவிட்டது. புதிய OTP ஐ அனுப்புங்கள்.',
+  'An OTP was sent to {mobileMasked}. Type it here within 2 minutes.':
+    '{mobileMasked} க்கு OTP அனுப்பப்பட்டது. 2 நிமிடங்களுக்குள் இங்கே எழுதுங்கள்.',
+  'An OTP was sent to your registered mobile. Type it here within 2 minutes.':
+    'உங்கள் பதிவு செய்த மொபைலுக்கு OTP அனுப்பப்பட்டது. 2 நிமிடங்களுக்குள் இங்கே எழுதுங்கள்.',
+  'The safety declaration is filed': 'பாதுகாப்பு டிக்ளரேஷன் தாக்கல் செய்யப்பட்டது',
+  "Today's safety declaration is filed": 'இன்றைய பாதுகாப்பு டிக்ளரேஷன் தாக்கல் செய்யப்பட்டது',
+  "This week's washroom declaration is filed":
+    'இந்த வாரத்தின் வாஷ்ரூம் டிக்ளரேஷன் தாக்கல் செய்யப்பட்டது',
+  'The washroom declaration is filed': 'வாஷ்ரூம் டிக்ளரேஷன் தாக்கல் செய்யப்பட்டது',
+  'Filed every day': 'தினமும் தாக்கல் செய்யப்படுகிறது',
+  'Filed every {everyDays} days': '{everyDays} நாட்களுக்கு ஒருமுறை தாக்கல் செய்யப்படுகிறது',
+  'Next: tomorrow': 'அடுத்தது: நாளை',
+  Outside: 'வெளியே',
+  Inside: 'உள்ளே',
+  "Filed by MDG's team on IndianOil's portal for you":
+    'உங்களுக்காக MDG டீம் IndianOil இன் போர்ட்டலில் தாக்கல் செய்தது',
+  'Photo not available': 'போட்டோ கிடைக்கவில்லை',
+  'We filed the safety declaration.': 'நாங்கள் பாதுகாப்பு டிக்ளரேஷனைத் தாக்கல் செய்தோம்.',
+  "We filed today's safety declaration.":
+    'நாங்கள் இன்றைய பாதுகாப்பு டிக்ளரேஷனைத் தாக்கல் செய்தோம்.',
+  "We filed this week's washroom declaration.":
+    'நாங்கள் இந்த வாரத்தின் வாஷ்ரூம் டிக்ளரேஷனைத் தாக்கல் செய்தோம்.',
+  'We filed the washroom declaration.': 'நாங்கள் வாஷ்ரூம் டிக்ளரேஷனைத் தாக்கல் செய்தோம்.',
+  "The washroom declaration is already on IndianOil's portal.":
+    'வாஷ்ரூம் டிக்ளரேஷன் ஏற்கனவே IndianOil போர்ட்டலில் உள்ளது.',
+  'We filed your washroom declaration': 'உங்கள் வாஷ்ரூம் டிக்ளரேஷனை நாங்கள் தாக்கல் செய்தோம்',
+  'We are still waiting for the 2 washroom photos, one from outside and one from inside. Send them below and we will file the rest.':
+    'வெளியிலிருந்து ஒன்று, உள்ளிருந்து ஒன்று என 2 கழிவறை போட்டோக்களுக்காக நாங்கள் இன்னும் காத்திருக்கிறோம். அவற்றைக் கீழே அனுப்புங்கள், மீதியை நாங்கள் தாக்கல் செய்கிறோம்.',
+  'Please send the 2 washroom photos': 'தயவுசெய்து 2 கழிவறை போட்டோக்களை அனுப்புங்கள்',
+  'We need 2 washroom photos': 'எங்களுக்கு 2 கழிவறை போட்டோக்கள் தேவை',
+  'We are still waiting for the 2 washroom photos':
+    '2 கழிவறை போட்டோக்களுக்காக நாங்கள் இன்னும் காத்திருக்கிறோம்',
+  'Send 2 washroom photos and we will file the rest':
+    '2 கழிவறை போட்டோக்களை அனுப்புங்கள், மீதியை நாங்கள் தாக்கல் செய்கிறோம்',
+  'That photo was not uploaded for this outlet. Send it again.':
+    'அந்த போட்டோ இந்த பெட்ரோல் பங்க்குக்காக பதிவேற்றப்படவில்லை. மீண்டும் அனுப்புங்கள்.',
+  'The photo did not arrive. Send it again.': 'போட்டோ வந்து சேரவில்லை. மீண்டும் அனுப்புங்கள்.',
+  'That photo is larger than 500 KB, which IndianOil’s page does not take. Send a smaller one, or take it again with the camera.':
+    'அந்த போட்டோ 500 KB ஐ விடப் பெரியது, அதை IndianOil இன் பக்கம் ஏற்காது. சிறியதை அனுப்புங்கள், அல்லது கேமராவில் மீண்டும் எடுங்கள்.',
+  'That file is not a picture. Send a photo of the washroom.':
+    'அந்த ஃபைல் படம் அல்ல. கழிவறையின் போட்டோவை அனுப்புங்கள்.',
+  'That file is not a JPEG picture, and IndianOil’s page only takes JPEG. Take a photo of the washroom with the camera and send it.':
+    'அந்த ஃபைல் JPEG படம் அல்ல, IndianOil இன் பக்கம் JPEG ஐ மட்டுமே ஏற்கும். கேமராவில் கழிவறையை போட்டோ எடுத்து அனுப்புங்கள்.',
+  'We are not waiting for washroom photos from this outlet right now.':
+    'இந்த பெட்ரோல் பங்க்கிலிருந்து கழிவறை போட்டோக்களுக்காக நாங்கள் இப்போது காத்திருக்கவில்லை.',
+  'Send both photos first, one from outside and one from inside the washroom.':
+    'முதலில் இரண்டு போட்டோக்களையும் அனுப்புங்கள், ஒன்று கழிவறைக்கு வெளியிலிருந்தும் ஒன்று உள்ளிருந்தும்.',
+  'Please confirm that the photos were taken today of your own washroom, then send them.':
+    'போட்டோக்கள் இன்று உங்கள் சொந்த கழிவறையில் எடுக்கப்பட்டவை என்பதை உறுதிப்படுத்தி, பிறகு அனுப்புங்கள்.',
+  'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
+    'போட்டோக்களில் ஒன்று முந்தைய நாளுடையது. தயவுசெய்து இன்று இரண்டு போட்டோக்களையும் மீண்டும் எடுங்கள், அல்லது “அதே போட்டோக்களைப் பயன்படுத்து” ஐ அழுத்துங்கள்.',
+  'There are no photos from last time to use. Please send new photos.':
+    'பயன்படுத்த கடந்த முறையின் போட்டோக்கள் இல்லை. தயவுசெய்து புதிய போட்டோக்களை அனுப்புங்கள்.',
+  'The photos from last time are gone. Please send new photos.':
+    'கடந்த முறையின் போட்டோக்கள் இல்லாமல் போய்விட்டன. தயவுசெய்து புதிய போட்டோக்களை அனுப்புங்கள்.',
+  'That just changed. Try again.': 'அது இப்போதுதான் மாறியது. மீண்டும் முயலுங்கள்.',
+  "We could not file it on IndianOil's portal. We are looking into it.":
+    'IndianOil இன் போர்ட்டலில் அதைத் தாக்கல் செய்ய முடியவில்லை. நாங்கள் பார்க்கிறோம்.',
+  'We have sent the document you asked for in your chat.':
+    'நீங்கள் கேட்ட ஆவணத்தை உங்கள் சாட்டில் அனுப்பியுள்ளோம்.',
+  'PRODUCT : {en}': 'தயாரிப்பு : {en}',
+  '{rate} of tank stock ({l} L)': 'டேங்க் ஸ்டாக்கில் {rate} ({l} L)',
+  '{rate}evaporation & handling on sales ({l} L)':
+    '{rate}விற்பனையில் ஆவியாதல் மற்றும் கையாளுதல் ({l} L)',
+  'Guideline {ref} — {rate} of tank stock plus the evaporation/handling allowance on sales':
+    'வழிகாட்டுதல் {ref} — டேங்க் ஸ்டாக்கில் {rate}, அதனுடன் கூடுதலாக விற்பனையில் ஆவியாதல்/கையாளுதல் அனுமதி',
+  'MDG GUIDELINE {ref}': 'MDG வழிகாட்டுதல் {ref}',
+  'Top up ≈ {off} L from the DU into the underground tank':
+    'DU இலிருந்து நிலத்தடி டேங்கிற்கு ≈ {off} L நிரப்புங்கள்',
+  'Account for ≈ {off} L (show testing / draw off) before the next decant':
+    'அடுத்த டிகாண்டிற்கு முன் ≈ {off} L க்குக் கணக்குக் காட்டுங்கள் (ஷோ டெஸ்டிங் / வெளியே எடுத்தல்)',
+  'Total receipt from {d}': '{d} முதல் மொத்த வரவு',
+  'Total test from {d}': '{d} முதல் மொத்த டெஸ்ட்',
+  '+ sales before {d}': '+ {d} க்கு முந்தைய விற்பனை',
+  "This month's total counts from {d}; sales before that are not in it. Send your own figure in the chat and the full total will show.":
+    'இந்த மாதத்தின் மொத்தம் {d} முதல் கணக்கிடப்படுகிறது. அதற்கு முந்தைய விற்பனை அதில் இல்லை. உங்கள் சொந்த எண்ணை சாட்டில் அனுப்புங்கள், முழு மொத்தமும் தெரியும்.',
+  "IndianOil's portal shows no open electrical audit point right now, so there was nothing to submit.":
+    'IndianOil இன் போர்ட்டலில் இப்போது திறந்த மின்சார ஆடிட் புள்ளி எதுவும் இல்லை, அதனால் சமர்ப்பிக்க எதுவும் இல்லை.',
+  'The SDMS portal did not accept your login, so the electrical audit compliance could not be done. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'SDMS போர்ட்டல் உங்கள் லாகினை ஏற்கவில்லை, அதனால் மின் ஆடிட் இணக்கப் பணியைச் செய்ய முடியவில்லை. போர்ட்டலில் எதுவும் சமர்ப்பிக்கப்படவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம், இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'The electrical audit compliance could not be done just now. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'மின்சார ஆடிட் இணக்கத்தை இப்போது செய்ய முடியவில்லை. போர்ட்டலில் எதுவும் சமர்ப்பிக்கப்படவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம், இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'The electrical audit compliance stopped part-way: some points were saved, but the submit is not confirmed. We will check the portal and tell you here.':
+    'மின்சார ஆடிட் இணக்கம் பாதியில் நின்றுவிட்டது: சில புள்ளிகள் சேமிக்கப்பட்டன, ஆனால் சமர்ப்பிப்பு உறுதியாகவில்லை. நாங்கள் போர்ட்டலைச் சரிபார்த்து இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'The electrical audit compliance is being worked on right now. Please ask again in a little while.':
+    'மின்சார ஆடிட் இணக்கம் இப்போது நடந்து கொண்டிருக்கிறது. தயவுசெய்து சிறிது நேரம் கழித்து மீண்டும் கேளுங்கள்.',
+  'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
+    'மின்சார ஆடிட் இணக்கம் இன்று ஏற்கனவே பலமுறை செய்யப்பட்டுவிட்டது. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம், இங்கே பதில் அனுப்புவோம்.',
+  'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
+    'மின்சார ஆடிட் இணக்கம் சமர்ப்பிக்கப்பட்டது. IndianOil இன் போர்ட்டலில், {what} இன் {n} புள்ளி(கள்) “ஆம்” (இணங்கியது) என்றும், எடுத்த நடவடிக்கையாக “முடிந்தது” என்றும் குறிக்கப்பட்டு, சேமிக்கப்பட்டு சமர்ப்பிக்கப்பட்டன.',
+  'audit no.': 'ஆடிட் எண்.',
+  'The portal still shows some points as open. We will check and tell you here.':
+    'போர்ட்டலில் சில புள்ளிகள் இன்னும் திறந்திருப்பதாகக் காட்டுகிறது. நாங்கள் சரிபார்த்து இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'Page from {portal}': '{portal} இலிருந்து பக்கம்',
+  Page: 'பக்கம்',
+  'New fuel order': 'புதிய எரிபொருள் ஆர்டர்',
+  'How much?': 'எவ்வளவு?',
+  'For which day?': 'எந்த நாளுக்கு?',
+  'Does the pump own a tanker?': 'பெட்ரோல் பங்கிற்குச் சொந்த டேங்கர் உள்ளதா?',
+  'Which tanker?': 'எந்த டேங்கர்?',
+  'An order for this day is already there': 'இந்த நாளுக்கான ஆர்டர் ஏற்கனவே உள்ளது',
+  'Place order': 'ஆர்டர் செய்யுங்கள்',
+  'Not now': 'இப்போது வேண்டாம்',
+  'Start a new order': 'புதிய ஆர்டரைத் தொடங்குங்கள்',
+  'Talk to MDG': 'MDG டீமிடம் பேசுங்கள்',
+  'I want to talk to the MDG team about the fuel order.':
+    'எரிபொருள் ஆர்டர் பற்றி MDG டீமிடம் பேச விரும்புகிறேன்.',
+  'Stop it': 'நிறுத்துங்கள்',
+  'Placing the order on the portal…': 'போர்ட்டலில் ஆர்டர் செய்யப்படுகிறது…',
+  'It takes two or three minutes. The answer comes in this card.':
+    'இதற்கு இரண்டு அல்லது மூன்று நிமிடங்கள் ஆகும். பதில் இந்த கார்டில் வரும்.',
+  'We will tell you here as soon as a tanker is assigned.':
+    'டேங்கர் ஒதுக்கப்பட்டவுடன் இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'This order was not placed.': 'இந்த ஆர்டர் செய்யப்படவில்லை.',
+  'This order did not go through. The new one is below.':
+    'இந்த ஆர்டர் நடக்கவில்லை. புதியது கீழே உள்ளது.',
+  'This order was left unfinished.': 'இந்த ஆர்டர் முடிக்கப்படாமல் விடப்பட்டது.',
+  'An order for this fuel is being placed right now. Place a new one after its answer comes.':
+    'இந்த எரிபொருளுக்கான ஆர்டர் இப்போது செய்யப்பட்டுக் கொண்டிருக்கிறது. அதன் பதில் வந்த பிறகு புதியதை ஆர்டர் செய்யுங்கள்.',
+  'Order number {no}': 'ஆர்டர் எண் {no}',
+  '{kl} KL in all': 'மொத்தம் {kl} KL',
+  'Your tanker: {ch} KL': 'உங்கள் டேங்கர்: {ch} KL',
+  '₹{v} lakh': '₹{v} லட்சம்',
+  'This order was not found.': 'இந்த ஆர்டரைக் கண்டுபிடிக்க முடியவில்லை.',
+  'The portal did not take the order — the account is {en} short.':
+    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — கணக்கில் {en} குறைவாக உள்ளது.',
+  'Deposit the money, then try again.':
+    'பணத்தை டெபாசிட் செய்யுங்கள், பிறகு மீண்டும் முயற்சி செய்யுங்கள்.',
+  'The portal did not take the order — the account is short of money.':
+    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — கணக்கில் பணம் போதவில்லை.',
+  "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
+    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — டிப்போவின் டேங்கர் {kl} KL ஐ விடப் பெரியது.',
+  'Increase the total and try again.': 'மொத்தத்தை அதிகரித்து மீண்டும் முயற்சி செய்யுங்கள்.',
+  'The portal did not take the order. Nothing was ordered.':
+    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை. எதுவும் ஆர்டர் செய்யப்படவில்லை.',
+  'Our team is looking into it.': 'எங்கள் டீம் இதைப் பார்த்துக் கொண்டிருக்கிறது.',
+  'The portal said: "{said}"': 'போர்ட்டல் சொன்னது: "{said}"',
+  'We could not tell whether the order went through — our team is checking the portal.':
+    'ஆர்டர் சென்றதா இல்லையா என்று எங்களால் சொல்ல முடியவில்லை — எங்கள் டீம் போர்ட்டலைச் சரிபார்த்துக் கொண்டிருக்கிறது.',
+  'The portal did not open in time, so the order was not placed.':
+    'போர்ட்டல் சரியான நேரத்தில் திறக்கவில்லை, அதனால் ஆர்டர் செய்யப்படவில்லை.',
+  'Only an owner can place an order.': 'உரிமையாளர் மட்டுமே ஆர்டர் செய்ய முடியும்.',
+  'This order can no longer be changed.': 'இந்த ஆர்டரை இனி மாற்ற முடியாது.',
+  'That day can no longer be ordered. Pick another day.':
+    'அந்த நாளுக்கு இனி ஆர்டர் செய்ய முடியாது. வேறு நாள் ஒன்றைத் தேர்ந்தெடுங்கள்.',
+  'One order cannot carry more than 100 KL.': 'ஒரு ஆர்டரில் 100 KL க்கு மேல் இருக்கக் கூடாது.',
+  'The depot does not take a load this small. Increase it.':
+    'டிப்போ இவ்வளவு சிறிய லோடை ஏற்காது. அளவை அதிகரியுங்கள்.',
+  'That amount cannot be ordered: 1 to 100 KL.':
+    'அந்தத் தொகையை ஆர்டர் செய்ய முடியாது: 1 முதல் 100 KL வரை.',
+  'That answer was not understood.': 'அந்தப் பதில் புரியவில்லை.',
+  'It can no longer be stopped.': 'இதை இனி நிறுத்த முடியாது.',
+  'The order has gone to the portal; it can no longer be stopped.':
+    'ஆர்டர் போர்ட்டலுக்குச் சென்றுவிட்டது; இனி நிறுத்த முடியாது.',
+  'That button was not understood.': 'அந்த பட்டன் புரியவில்லை.',
+  'This order has already moved on.': 'இந்த ஆர்டர் ஏற்கனவே அடுத்த கட்டத்துக்குச் சென்றுவிட்டது.',
+  'The order has changed. Please check the card again.':
+    'ஆர்டர் மாறிவிட்டது. தயவுசெய்து கார்டை மீண்டும் சரிபாருங்கள்.',
+  'First tell us: is this one more load?': 'முதலில் சொல்லுங்கள்: இது இன்னொரு லோடா?',
+  'The order is not complete or has changed. Please check the card.':
+    'ஆர்டர் முழுமையாக இல்லை அல்லது மாறிவிட்டது. தயவுசெய்து கார்டை சரிபாருங்கள்.',
+  'An order for this fuel is being placed now. Place this one after its answer.':
+    'இந்த எரிபொருளுக்கான ஆர்டர் இப்போது செய்யப்படுகிறது. இதன் பதில் வந்த பிறகு இதைச் செய்யுங்கள்.',
+  'The last order’s answer is still coming. We will tell you here.':
+    'கடைசி ஆர்டரின் பதில் இன்னும் வந்துகொண்டிருக்கிறது. அதை இங்கே சொல்கிறோம்.',
+  'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
+    'SDMS லாகின் வேலை செய்யவில்லை, அதனால் ஆர்டரை வைக்க முடியாது. "SDMS லாகின்" என்று எழுதுங்கள்.',
+  'A new order for this day has appeared. Please check the card again.':
+    'இந்த நாளுக்கு புதிய ஆர்டர் ஒன்று வந்துள்ளது. தயவுசெய்து கார்டை மீண்டும் சரிபாருங்கள்.',
+  'Placing orders through us is off right now. Please talk to our team.':
+    'எங்கள் மூலம் ஆர்டர் செய்வது இப்போது நிறுத்தப்பட்டுள்ளது. தயவுசெய்து எங்கள் டீமிடம் பேசுங்கள்.',
+  'This order is too old. Start a new one.': 'இந்த ஆர்டர் மிகவும் பழையது. புதிதாகத் தொடங்குங்கள்.',
+  'The order could not be placed just now. Please talk to our team.':
+    'ஆர்டரை இப்போது செய்ய முடியவில்லை. தயவுசெய்து எங்கள் டீமிடம் பேசுங்கள்.',
+  'This order is still open.': 'இந்த ஆர்டர் இன்னும் திறந்தே உள்ளது.',
+  'This order’s chat was not found.': 'இந்த ஆர்டரின் சாட்டைக் கண்டுபிடிக்க முடியவில்லை.',
+  'New fuel order — choose in the card below and tap "Place order".':
+    'புதிய எரிபொருள் ஆர்டர் — கீழே உள்ள கார்டில் தேர்ந்தெடுத்து "ஆர்டர் செய்யுங்கள்" அழுத்துங்கள்.',
+  'The same order is ready again — check it once and tap "Place order".':
+    'அதே ஆர்டர் மீண்டும் தயாராக உள்ளது — ஒரு முறை சரிபார்த்து "ஆர்டர் செய்யுங்கள்" அழுத்துங்கள்.',
+  'The card could not be made just now. Please try again shortly.':
+    'கார்டை இப்போது உருவாக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயற்சி செய்யுங்கள்.',
+  'Fuel order — please check:': 'எரிபொருள் ஆர்டர் — தயவுசெய்து சரிபாருங்கள்:',
+  'Fuel order — pump {code} — please check:':
+    'எரிபொருள் ஆர்டர் — பங்க் {code} — தயவுசெய்து சரிபாருங்கள்:',
+  'your own tanker': 'உங்கள் சொந்த டேங்கர்',
+  'a hired tanker (IndianOil assigns one)': 'வாடகை டேங்கர் (IndianOil ஒன்றை ஒதுக்கும்)',
+  'Split load: yes': 'பிரிக்கப்பட்ட லோடு: ஆம்',
+  Total: 'மொத்தம்',
+  'Reply "yes" to place it': 'ஆர்டர் செய்ய "ஆம்" என்று பதில் அனுப்புங்கள்',
+  'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
+    'இந்த ஆர்டர் மேலே உள்ளதற்கு மேல் இன்னும் ஒரு லோடு. இதை ஆர்டர் செய்ய "ஆம், இன்னும் ஒன்று" என்று பதில் அனுப்புங்கள்',
+  today: 'இன்று',
+  tomorrow: 'நாளை',
+  'day after tomorrow': 'நாளை மறுநாள்',
+  'It is placed only after the old order {no} is cancelled':
+    'பழைய ஆர்டர் {no} ரத்து செய்யப்பட்ட பிறகுதான் இது செய்யப்படும்',
+  'Another order for that day': 'அந்த நாளுக்கான மற்றொரு ஆர்டர்',
+  'An order for a day nearby': 'அருகிலுள்ள நாளுக்கான ஆர்டர்',
+  'Being cancelled': 'ரத்து செய்யப்படுகிறது',
+  'being placed now': 'இப்போது செய்யப்படுகிறது',
+  'order {no}': 'ஆர்டர் {no}',
+  'your order': 'உங்கள் ஆர்டர்',
+  "The portal's order list was last read at {at}; it is read again before placing":
+    'போர்ட்டலின் ஆர்டர் பட்டியல் கடைசியாக {at} மணிக்குப் படிக்கப்பட்டது; ஆர்டர் செய்வதற்கு முன் மீண்டும் படிக்கப்படும்',
+  "The portal's order list has not been read yet; it is read before placing":
+    'போர்ட்டலின் ஆர்டர் பட்டியல் இன்னும் படிக்கப்படவில்லை; ஆர்டர் செய்வதற்கு முன் படிக்கப்படும்',
+  'Understood from a voice note — please check the figures':
+    'வாய்ஸ் நோட்டிலிருந்து புரிந்துகொண்டது — தயவுசெய்து அளவுகளைச் சரிபாருங்கள்',
+  'IndianOil checks the funds; if they are short, the order is not taken':
+    'IndianOil பணத்தைச் சரிபார்க்கும்; பணம் குறைவாக இருந்தால் ஆர்டர் ஏற்கப்படாது',
+  'Please check the {en} once more': 'தயவுசெய்து {en} ஐ ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  date: 'தேதி',
+  fuel: 'எரிபொருள்',
+  quantity: 'அளவு',
+  tanker: 'டேங்கர்',
+  'split load': 'பிரிக்கப்பட்ட லோடு',
+  pump: 'பங்க்',
+  order: 'ஆர்டர்',
+  '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
+    '{fuel}: {k} KL என்பது அனைத்து டேங்குகளும் தாங்கும் அளவை ({k2} KL) விட அதிகம்',
+  '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
+    '{fuel}: அந்த நாளில் சுமார் {k} KL க்கு இடம் இருக்கும் ({asOf} லோடு திட்டத்தின்படி); ஆர்டர் {k2} KL',
+  '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
+    '{fuel}: {k} KL என்பது கடந்த 2 மாதங்களின் மிகப்பெரிய ஆர்டரை ({k2} KL) விட மிக அதிகம்',
+  '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
+    'மொத்தம் {k} KL என்பது உங்கள் வழக்கமான டேங்கரை ({k2} KL) விடக் குறைவு — ஆலை இதை மறுக்கலாம்',
+  "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
+    'உங்கள் டேங்கரின் அறைகள் ({ch} KL) முழுமையாக நிரம்பாது — தயவுசெய்து அளவுகளைச் சரிபார்த்துக் கொள்ளுங்கள்',
+  'The depot is closed on {day} — the load may leave on the next open day':
+    '{day} அன்று டிப்போ மூடப்பட்டுள்ளது — லோடு அடுத்த திறந்த நாளில் புறப்படலாம்',
+  'The portal has been failing since {at} — placing it may take longer':
+    '{at} முதல் போர்ட்டல் தோல்வியடைந்து வருகிறது — ஆர்டர் செய்ய அதிக நேரம் ஆகலாம்',
+  'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
+    '{at} மணிக்கு IndianOil சப்ளை தடுக்கப்பட்டுள்ளதாகக் காட்டியது{said} — இன்னும் அப்படியே இருந்தால் ஆர்டர் மறுக்கப்படும்',
+  'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
+    'கடைசி ஆர்டர் பணம் போதாததால் மறுக்கப்பட்டது, அதற்குப் பிறகு கிரெடிட் ரிப்போர்ட் எதுவும் வரவில்லை — பணம் இருந்தால் மட்டுமே அது செல்லும்',
+  'The portal said: "{text}"': 'போர்ட்டல் சொன்னது: "{text}"',
+  'A tanker had been assigned — {no} (seen on the portal just now).':
+    'ஒரு டேங்கர் ஒதுக்கப்பட்டிருந்தது — {no} (இப்போது போர்ட்டலில் பார்த்தது).',
+  'Tanker assigned — {no}.': 'டேங்கர் ஒதுக்கப்பட்டது — {no}.',
+  'Tanker number: *{tt}*': 'டேங்கர் எண்: *{tt}*',
+  'Delivery asked for: {dateWords}': 'கேட்கப்பட்ட டெலிவரி: {dateWords}',
+  'Tanker assigned: {tt}': 'டேங்கர் ஒதுக்கப்பட்டது: {tt}',
+  'Tanker was assigned': 'டேங்கர் ஒதுக்கப்பட்டது',
+  Delivery: 'டெலிவரி',
+  'It was tanker {oldTt} before.': 'முன்பு இது டேங்கர் {oldTt} ஆக இருந்தது.',
+  "This order is already on IndianOil's portal ({no}), so it was not placed again.":
+    'இந்த ஆர்டர் ஏற்கனவே IndianOil போர்ட்டலில் உள்ளது ({no}), அதனால் மீண்டும் செய்யப்படவில்லை.',
+  "Your fuel order went through on IndianOil's portal — it is on the order list ({no}).":
+    'உங்கள் எரிபொருள் ஆர்டர் IndianOil போர்ட்டலில் சென்றுவிட்டது — அது ஆர்டர் பட்டியலில் உள்ளது ({no}).',
+  "Your fuel order is placed on IndianOil's portal{n1}.":
+    'உங்கள் எரிபொருள் ஆர்டர் IndianOil இன் போர்ட்டலில் வைக்கப்பட்டது{n1}.',
+  'You asked to stop it, but it was already placed. To cancel it, write "cancel" — it is cancelled only after your "yes".':
+    'இதை நிறுத்தச் சொன்னீர்கள், ஆனால் அது ஏற்கனவே வைக்கப்பட்டுவிட்டது. ரத்து செய்ய "cancel" என்று எழுதுங்கள் — உங்கள் "ஆம்" என்பதற்குப் பிறகுதான் அது ரத்தாகும்.',
+  "IndianOil's portal did not accept your fuel order. Nothing was ordered.":
+    'உங்கள் எரிபொருள் ஆர்டரை IndianOil இன் போர்ட்டல் ஏற்கவில்லை. எதுவும் ஆர்டர் செய்யப்படவில்லை.',
+  'available limit {v}': 'கிடைக்கும் வரம்பு {v}',
+  'due {v}{n2}': 'செலுத்த வேண்டியது {v}{n2}',
+  'overdue {v}': 'காலக்கெடு தாண்டியது {v}',
+  'paid in advance {v}': 'முன்கூட்டியே செலுத்தியது {v}',
+  'Your last credit report ({asOf}): {list}.': 'உங்கள் கடைசி கிரெடிட் ரிப்போர்ட் ({asOf}): {list}.',
+  'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
+    'உங்கள் கணக்கு Cash & Carry இல் உள்ளது — கிரெடிட் இல்லை; ஆர்டருக்கு முன்பே பணம் இருக்க வேண்டும்.',
+  "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
+    'உங்கள் கிரெடிட் வரம்பின் ஆய்வு தேதி கடந்துவிட்டது — IndianOil வரம்பை நிறுத்தி வைக்கக்கூடும்; தயவுசெய்து விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  'Deposit that amount, then ask for the order again — it will be read back to you and placed after your "yes".':
+    'அந்தத் தொகையை டெபாசிட் செய்யுங்கள், பிறகு மீண்டும் ஆர்டர் கேளுங்கள் — அது உங்களுக்குப் படித்துக் காட்டப்பட்டு, உங்கள் "ஆம்" க்குப் பிறகு வைக்கப்படும்.',
+  "The plant's smallest tanker is bigger than this order — {total} KL in all is too little.{n2} and order again.":
+    'ஆலையின் மிகச் சிறிய டேங்கர் இந்த ஆர்டரை விடப் பெரியது — மொத்தம் {total} KL மிகவும் குறைவு.{n2} மீண்டும் ஆர்டர் செய்யுங்கள்.',
+  'Our team is looking into it; if needed, speak to the sales officer.':
+    'எங்கள் டீம் இதைப் பார்த்துக் கொண்டிருக்கிறது; தேவைப்பட்டால் விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  "Your fuel order was sent to the portal, but the portal's answer could not be read. We are checking the portal's order list and will tell you here.":
+    'உங்கள் எரிபொருள் ஆர்டர் போர்ட்டலுக்கு அனுப்பப்பட்டது, ஆனால் போர்ட்டலின் பதிலைப் படிக்க முடியவில்லை. போர்ட்டலின் ஆர்டர் பட்டியலைச் சரிபார்த்துக் கொண்டிருக்கிறோம், இங்கே உங்களுக்குச் சொல்வோம்.',
+  'Until then, please do not place the same order on the portal yourself.':
+    'அதுவரை, தயவுசெய்து அதே ஆர்டரை நீங்களே போர்ட்டலில் வைக்க வேண்டாம்.',
+  'it could not be placed on the portal within 30 minutes of your "yes"':
+    'உங்கள் "ஆம்" என்பதற்குப் பிறகு 30 நிமிடங்களுக்குள் போர்ட்டலில் அதை வைக்க முடியவில்லை',
+  'placing orders is switched off just now': 'ஆர்டர் வைப்பது இப்போது நிறுத்தப்பட்டுள்ளது',
+  "the portal's form did not match your order, so Submit was not pressed":
+    'போர்ட்டலின் படிவம் உங்கள் ஆர்டருடன் பொருந்தவில்லை, அதனால் Submit அழுத்தப்படவில்லை',
+  'the portal does not offer that fuel for your outlet':
+    'உங்கள் பெட்ரோல் பங்க்கிற்கு அந்த எரிபொருளை போர்ட்டல் வழங்கவில்லை',
+  'the portal did not accept the delivery date': 'டெலிவரி தேதியை போர்ட்டல் ஏற்கவில்லை',
+  'the portal did not accept the quantity': 'அளவை போர்ட்டல் ஏற்கவில்லை',
+  "the portal's order screen did not look the way it should":
+    'போர்ட்டலின் ஆர்டர் திரை இருக்க வேண்டிய விதத்தில் இல்லை',
+  'the portal was too slow': 'போர்ட்டல் மிகவும் மெதுவாக இருந்தது',
+  'the last check before pressing Submit did not allow it':
+    'Submit அழுத்துவதற்கு முந்தைய கடைசி சரிபார்ப்பு அதை அனுமதிக்கவில்லை',
+  "IndianOil refused the pump's SDMS password":
+    'பெட்ரோல் பங்க்கின் SDMS பாஸ்வேர்டை IndianOil ஏற்கவில்லை',
+  "we do not have the pump's SDMS login": 'பெட்ரோல் பங்க்கின் SDMS லாகின் எங்களிடம் இல்லை',
+  'fuel ordering is paused for this pump on our side':
+    'இந்த பெட்ரோல் பங்க்கிற்கு எரிபொருள் ஆர்டர் செய்வது எங்கள் பக்கத்தில் நிறுத்தி வைக்கப்பட்டுள்ளது',
+  'placing orders through us is not switched on for this pump yet':
+    'எங்கள் மூலம் ஆர்டர் வைப்பது இந்த பெட்ரோல் பங்க்கிற்கு இன்னும் இயக்கப்படவில்லை',
+  'ordering through us is not set up for this pump':
+    'எங்கள் மூலம் ஆர்டர் செய்வது இந்த பெட்ரோல் பங்க்கிற்கு அமைக்கப்படவில்லை',
+  'we have paused placing orders for now': 'ஆர்டர் வைப்பதை இப்போதைக்கு நிறுத்தி வைத்துள்ளோம்',
+  'the portal did not open in the 30 minutes after your "yes"':
+    'உங்கள் "ஆம்" என்பதற்குப் பிறகு 30 நிமிடங்களில் போர்ட்டல் திறக்கவில்லை',
+  'the portal\'s captcha could not be passed in the 30 minutes after your "yes"':
+    'உங்கள் "ஆம்" என்பதற்குப் பிறகு 30 நிமிடங்களில் போர்ட்டலின் கேப்ட்சாவைக் கடக்க முடியவில்லை',
+  'the portal had this login on hold for a while':
+    'போர்ட்டல் இந்த லாகினைக் கொஞ்ச நேரம் நிறுத்தி வைத்திருந்தது',
+  'someone was working on the portal with the same login':
+    'அதே லாகினுடன் வேறு ஒருவர் போர்ட்டலில் வேலை செய்து கொண்டிருந்தார்',
+  'the delivery date passed before it could be placed':
+    'அதை வைப்பதற்கு முன்பே டெலிவரி தேதி கடந்துவிட்டது',
+  "the portal's order list did not reach that date, so a duplicate could not be ruled out":
+    'போர்ட்டலின் ஆர்டர் பட்டியல் அந்தத் தேதி வரை செல்லவில்லை, அதனால் இரட்டை ஆர்டர் இல்லை என்பதை உறுதிப்படுத்த முடியவில்லை',
+  'after your "yes", another order of the same kind appeared on the portal':
+    'உங்கள் "ஆம்" என்பதற்குப் பிறகு, அதே வகையான மற்றொரு ஆர்டர் போர்ட்டலில் தோன்றியது',
+  'the old order was not cancelled, so the new one was not placed':
+    'பழைய ஆர்டர் ரத்து செய்யப்படவில்லை, அதனால் புதியது வைக்கப்படவில்லை',
+  'we could not confirm the old order was cancelled, so the new one was not placed':
+    'பழைய ஆர்டர் ரத்து செய்யப்பட்டதை எங்களால் உறுதிப்படுத்த முடியவில்லை, அதனால் புதியது வைக்கப்படவில்லை',
+  'you asked to stop it': 'நீங்கள் அதை நிறுத்தச் சொன்னீர்கள்',
+  'our team checked the portal: this order was not placed':
+    'எங்கள் டீம் போர்ட்டலைச் சரிபார்த்தது: இந்த ஆர்டர் வைக்கப்படவில்லை',
+  'your earlier order was sent to the portal and its answer is still being checked; so that the same order is not placed twice, this one was not sent. Our team will check and tell you here':
+    'உங்கள் முந்தைய ஆர்டர் போர்ட்டலுக்கு அனுப்பப்பட்டது, அதன் பதில் இன்னும் சரிபார்க்கப்பட்டு வருகிறது; ஒரே ஆர்டர் இரண்டு முறை வைக்கப்படாமல் இருக்க, இது அனுப்பப்படவில்லை. எங்கள் டீம் சரிபார்த்து இங்கே உங்களுக்குச் சொல்லும்',
+  'Put the new password in the SDMS password box in the chat (write "SDMS password"), then ask for the order again. Meanwhile you can place it on the portal yourself.':
+    'புதிய பாஸ்வேர்டை சாட்டில் உள்ள SDMS பாஸ்வேர்டு பெட்டியில் போடுங்கள் ("SDMS பாஸ்வேர்டு" என்று எழுதுங்கள்), பிறகு மீண்டும் ஆர்டர் கேளுங்கள். இதற்கிடையில் நீங்களே போர்ட்டலில் வைக்கலாம்.',
+  'You can place it on the portal yourself, or tell us here.':
+    'நீங்களே போர்ட்டலில் வைக்கலாம், அல்லது இங்கே எங்களிடம் சொல்லுங்கள்.',
+  'If it is urgent, place it on the portal yourself; otherwise ask again in a while.':
+    'அவசரமாக இருந்தால், நீங்களே போர்ட்டலில் வையுங்கள்; இல்லையென்றால் சிறிது நேரம் கழித்து மீண்டும் கேளுங்கள்.',
+  'If you want one more load, ask again — the order already there will be shown first.':
+    'இன்னும் ஒரு லோடு வேண்டுமானால், மீண்டும் கேளுங்கள் — ஏற்கனவே உள்ள ஆர்டர் முதலில் காட்டப்படும்.',
+  'Ask again if you still need it.': 'இன்னும் தேவைப்பட்டால் மீண்டும் கேளுங்கள்.',
+  'Your fuel order was NOT placed{n1}. Nothing was ordered.':
+    'உங்கள் எரிபொருள் ஆர்டர் வைக்கப்படவில்லை{n1}. எதுவும் ஆர்டர் செய்யப்படவில்லை.',
+  'Already on the portal: {n1}': 'ஏற்கனவே போர்ட்டலில் உள்ளது: {n1}',
+  '{No} is cancelled on the portal.': '{No} போர்ட்டலில் ரத்து செய்யப்பட்டுள்ளது.',
+  'The portal did not cancel {no}.': '{no} ஐ போர்ட்டல் ரத்து செய்யவில்லை.',
+  "Cancel was pressed for {no}, but the portal's answer could not be read. We will check the order list and tell you.":
+    '{no} க்கு Cancel அழுத்தப்பட்டது, ஆனால் போர்ட்டலின் பதிலைப் படிக்க முடியவில்லை. ஆர்டர் பட்டியலைச் சரிபார்த்து உங்களுக்குச் சொல்வோம்.',
+  '{No} was not cancelled — the portal could not be reached within 30 minutes.':
+    '{No} ரத்து செய்யப்படவில்லை — 30 நிமிடங்களுக்குள் போர்ட்டலை அணுக முடியவில்லை.',
+  "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    '{No} இப்போது IndianOil இன் ஆர்டர் பட்டியலில் இல்லை, அதனால் ரத்து செய்ய எதுவும் இல்லை. நாங்கள் எதையும் மாற்றவில்லை.',
+  'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
+    'செயல்படுத்தப்படாத ஆர்டர் ரத்து செய்யப்பட்டாலோ திரும்பப் பெறப்பட்டாலோ போர்ட்டல் அதைப் பட்டியலிலிருந்து நீக்கிவிடும் — அதை "Cancelled" என்று காட்டாது. அந்த நாளுக்கு இன்னும் எரிபொருள் தேவைப்பட்டால், புதிய ஆர்டர் கேளுங்கள்.',
+  '{No} was not cancelled — {en}. Nothing changed.':
+    '{No} ரத்து செய்யப்படவில்லை — {en}. எதுவும் மாறவில்லை.',
+  '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    '{No} ரத்து செய்யப்படவில்லை — அதை ரத்து செய்யும் வசதியை போர்ட்டல் வழங்கவில்லை, அல்லது நாங்கள் தேர்ந்தெடுக்கக்கூடிய காரணம் எதுவும் வழங்கவில்லை. எதுவும் மாறவில்லை.',
+  'If needed, you can cancel it on the portal yourself.':
+    'தேவைப்பட்டால், நீங்களே போர்ட்டலில் ரத்து செய்யலாம்.',
+  'Please speak to the depot or the sales officer at once; our team is looking too.':
+    'தயவுசெய்து உடனே டிப்போவிடம் அல்லது விற்பனை அதிகாரியிடம் பேசுங்கள்; எங்கள் டீமும் பார்த்துக் கொண்டிருக்கிறது.',
+  "the portal's list of cancel reasons had none that we could pick on your behalf":
+    'உங்கள் சார்பில் நாங்கள் தேர்ந்தெடுக்கக்கூடிய காரணம் எதுவும் போர்ட்டலின் ரத்து காரணங்கள் பட்டியலில் இல்லை',
+  "We'll look into it and tell you here. If you need to, you can also cancel it on the portal yourself.":
+    'நாங்கள் இதைப் பார்த்து இங்கே உங்களுக்குச் சொல்வோம். தேவைப்பட்டால், நீங்களும் போர்ட்டலில் ரத்து செய்யலாம்.',
+  "this order is no longer on the portal's list — it may already be gone":
+    'இந்த ஆர்டர் இப்போது போர்ட்டலின் பட்டியலில் இல்லை — அது ஏற்கனவே நீக்கப்பட்டிருக்கலாம்',
+  "We'll check the portal and tell you here.":
+    'போர்ட்டலைச் சரிபார்த்து இங்கே உங்களுக்குச் சொல்வோம்.',
+  'Write "SDMS password" in the chat and put in the new one. Meanwhile you can cancel it on the portal yourself.':
+    'சாட்டில் "SDMS பாஸ்வேர்டு" என்று எழுதி புதிய பாஸ்வேர்டைப் போடுங்கள். இதற்கிடையில் நீங்களே போர்ட்டலில் அதை ரத்து செய்யலாம்.',
+  'This order': 'இந்த ஆர்டர்',
+  ' — as checked at {seen}': ' — {seen} நிலவரப்படி சரிபார்க்கப்பட்டது',
+  '{no} was NOT placed on the portal{n2} ({what})': '{no} போர்ட்டலில் வைக்கப்படவில்லை{n2} ({what})',
+  '{no} was sent to the portal but its answer could not be read ({what}) — the order list is being checked; please do not place it again meanwhile':
+    '{no} போர்ட்டலுக்கு அனுப்பப்பட்டது, ஆனால் அதன் பதிலைப் படிக்க முடியவில்லை ({what}) — ஆர்டர் பட்டியல் சரிபார்க்கப்படுகிறது; இதற்கிடையில் தயவுசெய்து அதை மீண்டும் வைக்க வேண்டாம்',
+  '{no} is being placed on the portal now ({what}) — the answer comes here in a few minutes':
+    '{no} இப்போது போர்ட்டலில் வைக்கப்படுகிறது ({what}) — பதில் சில நிமிடங்களில் இங்கே வரும்',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} போர்ட்டலில் உள்ளது ({what}){status}; இன்னும் டேங்கர் இல்லை{checked}',
+  'shipment {ship}': 'ஷிப்மென்ட் {ship}',
+  '{no} is invoiced (invoice {n2}{n3}{n4}) ({what}){checked}':
+    '{no} க்கு இன்வாய்ஸ் போடப்பட்டுவிட்டது (இன்வாய்ஸ் {n2}{n3}{n4}) ({what}){checked}',
+  '{no} is closed on the portal{status} — we did not cancel it ({what}){checked}':
+    '{no} போர்ட்டலில் மூடப்பட்டுள்ளது{status} — நாங்கள் அதை ரத்து செய்யவில்லை ({what}){checked}',
+  'The portal did not accept this order ({what}){n2}':
+    'இந்த ஆர்டரை போர்ட்டல் ஏற்கவில்லை ({what}){n2}',
+  '{no} is cancelled ({what})': '{no} ரத்து செய்யப்பட்டது ({what})',
+  'If needed, speak to the sales officer.': 'தேவைப்பட்டால், விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  '{orderLabel} — delivery is today, but no tanker was assigned by the 3 pm check.':
+    '{orderLabel} — டெலிவரி இன்று, ஆனால் மாலை 3 மணி சரிபார்ப்பு வரை டேங்கர் ஒதுக்கப்படவில்லை.',
+  'If needed, speak to the depot or the sales officer. We will tell you here as soon as a tanker is assigned.':
+    'தேவைப்பட்டால், டிப்போவிடம் அல்லது விற்பனை அதிகாரியிடம் பேசுங்கள். டேங்கர் ஒதுக்கப்பட்டவுடன் இங்கே உங்களுக்குச் சொல்வோம்.',
+  'Status on the portal: "{status}"': 'போர்ட்டலில் நிலை: "{status}"',
+  'If you no longer need it, write "cancel" — it is cancelled only after your "yes". If you do, speak to the sales officer.':
+    'இனி தேவையில்லை என்றால், "cancel" என்று எழுதுங்கள் — உங்கள் "ஆம்" என்பதற்குப் பிறகுதான் அது ரத்தாகும். தேவை என்றால், விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  '{orderLabel} was closed on the portal — we did not cancel it.':
+    '{orderLabel} போர்ட்டலில் மூடப்பட்டது — நாங்கள் அதை ரத்து செய்யவில்லை.',
+  'The tanker told earlier will not come on this order.':
+    'முன்பு சொல்லப்பட்ட டேங்கர் இந்த ஆர்டரில் வராது.',
+  'If you still need the fuel, ask for a new order, or speak to the sales officer.':
+    'இன்னும் எரிபொருள் தேவைப்பட்டால், புதிய ஆர்டர் கேளுங்கள், அல்லது விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  'The tanker on {orderLabel} has changed.': '{orderLabel} இல் உள்ள டேங்கர் மாறிவிட்டது.',
+  'Tanker number now: {tt}{n2}': 'இப்போதைய டேங்கர் எண்: {tt}{n2}',
+  'Shipment: {ship}': 'ஷிப்மென்ட்: {ship}',
+  'More details are in for the tanker on {orderLabel}.':
+    '{orderLabel} இல் உள்ள டேங்கரின் கூடுதல் விவரங்கள் வந்துள்ளன.',
+  'Note: the portal has two open orders for the same day and fuel — {orderLabel} and order {other}.':
+    'குறிப்பு: ஒரே நாளுக்கும் ஒரே எரிபொருளுக்கும் போர்ட்டலில் இரண்டு திறந்த ஆர்டர்கள் உள்ளன — {orderLabel} மற்றும் ஆர்டர் {other}.',
+  "the portal's captcha is not getting through": 'போர்ட்டலின் கேப்ட்சா கடக்கவில்லை',
+  'the portal has put the login on hold for a while':
+    'போர்ட்டல் இந்த லாகினைக் கொஞ்ச நேரம் நிறுத்தி வைத்துள்ளது',
+  'someone is working on the portal with the same login':
+    'அதே லாகினுடன் வேறு ஒருவர் போர்ட்டலில் வேலை செய்து கொண்டிருக்கிறார்',
+  'the portal is not opening just now': 'போர்ட்டல் இப்போது திறக்கவில்லை',
+  'Your fuel order is not placed yet — {en}.':
+    'உங்கள் எரிபொருள் ஆர்டர் இன்னும் வைக்கப்படவில்லை — {en}.',
+  'We will keep trying until {n1} and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    '{n1} வரை தொடர்ந்து முயற்சிப்போம், இங்கே உங்களுக்குச் சொல்வோம். அவசரமாக இருந்தால், நீங்களே போர்ட்டலில் ஆர்டர் செய்யலாம் — அதையும் இங்கே எங்களிடம் சொல்லுங்கள், இதனால் இரண்டு முறை ஆர்டர் செய்யப்படாது.',
+  "The pump's SDMS password is not working, so we cannot look at your open orders on the portal — you will not hear about tankers for now.":
+    'பெட்ரோல் பங்க்கின் SDMS பாஸ்வேர்டு வேலை செய்யாததால், போர்ட்டலில் உங்கள் திறந்த ஆர்டர்களை எங்களால் பார்க்க முடியாது — இப்போதைக்கு டேங்கர்கள் பற்றிய தகவல் உங்களுக்குக் கிடைக்காது.',
+  'Checking the fuel orders is paused for this pump on our side, so you will not hear about tankers for now.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு எரிபொருள் ஆர்டர்களைச் சரிபார்ப்பது எங்கள் பக்கத்தில் இடைநிறுத்தப்பட்டுள்ளது, அதனால் இப்போதைக்கு டேங்கர்கள் பற்றிய தகவல் உங்களுக்குக் கிடைக்காது.',
+  'Write "SDMS password" in the chat and put in the new one; the checks start again by themselves.':
+    'சாட்டில் "SDMS பாஸ்வேர்டு" என்று எழுதி புதிய பாஸ்வேர்டைப் போடுங்கள்; சரிபார்ப்புகள் தானாகவே மீண்டும் தொடங்கும்.',
+  'Meanwhile you can check the portal yourself, or tell us here.':
+    'இதற்கிடையில் நீங்களே போர்ட்டலைப் பார்க்கலாம், அல்லது இங்கே எங்களிடம் சொல்லுங்கள்.',
+  'The portal did not open just now{n1}.': 'போர்ட்டல் இப்போது திறக்கவில்லை{n1}.',
+  'Checked the portal just now ({istClock}):':
+    'இப்போது தான் போர்ட்டலைச் சரிபார்த்தோம் ({istClock}):',
+  'There is no open order.': 'திறந்த ஆர்டர் எதுவும் இல்லை.',
+  'Next check: {nextWords}': 'அடுத்த சரிபார்ப்பு: {nextWords}',
+  'XtraPremium (XP)': 'எக்ஸ்ட்ராபிரீமியம் (XP)',
+  'XtraGreen (XG)': 'எக்ஸ்ட்ராகிரீன் (XG)',
+  Opening: 'தொடக்கம்',
+  'DSR book — figures of {label}': 'DSR புத்தகம் — {label} இன் எண்கள்',
+  Time: 'நேரம்',
+  'Floor clean': 'தரை சுத்தம்',
+  'Soap / tissue': 'சோப்பு / டிஷ்யூ',
+  'Cleaned by': 'சுத்தம் செய்தவர்',
+  Signature: 'கையொப்பம்',
+  'Toilet inspection sheet — {shortDate}': 'கழிவறை ஆய்வுத் தாள் — {shortDate}',
+  Cleaned: 'சுத்தம் செய்யப்பட்டது',
+  Sign: 'கையொப்பமிடுங்கள்',
+  'Bathroom cleaning sheet — display on the door':
+    'குளியலறை சுத்தம் செய்யும் தாள் — கதவில் காட்சிக்கு வையுங்கள்',
+  'Outlet phone': 'பெட்ரோல் பங்க் தொலைபேசி',
+  'Waiting for the DSR of {label}.': '{label} இன் DSR க்காகக் காத்திருக்கிறோம்.',
+  'The DSR of {label} is being made again.': '{label} இன் DSR மீண்டும் உருவாக்கப்படுகிறது.',
+  'The DSR of {label} is being checked.': '{label} இன் DSR சரிபார்க்கப்படுகிறது.',
+  'The DSR of {label} has no figures yet.': '{label} இன் DSR இல் இன்னும் எண்கள் இல்லை.',
+  'Variation is outside the limit for {names} on {label}.':
+    '{label} அன்று {names} க்கு மாறுபாடு வரம்புக்கு வெளியே உள்ளது.',
+  'All products within the limit on {label}.':
+    '{label} அன்று அனைத்து ப்ராடக்ட்களும் வரம்புக்குள் உள்ளன.',
+  'Register page of {label} received.': '{label} இன் ரெஜிஸ்டர் பக்கம் கிடைத்தது.',
+  'Waiting for the register page photo of {label}.':
+    '{label} இன் ரெஜிஸ்டர் பக்க போட்டோவுக்காகக் காத்திருக்கிறோம்.',
+  'DTO trade licence': 'DTO வர்த்தக உரிமம்',
+  'Weights & measures certificate': 'எடை மற்றும் அளவீட்டுச் சான்றிதழ்',
+  'PESO licence': 'PESO உரிமம்',
+  'Your {en} expiry date is not filled in yet.':
+    'உங்கள் {en} காலாவதி தேதி இன்னும் நிரப்பப்படவில்லை.',
+  'Your {en} expiry date could not be read.': 'உங்கள் {en} காலாவதி தேதியைப் படிக்க முடியவில்லை.',
+  'Your {en} ran out on {expiresOn}. Renew it.':
+    'உங்கள் {en} {expiresOn} அன்று முடிந்துவிட்டது. புதுப்பியுங்கள்.',
+  'No mock drill has been filed yet.': 'மாக் டிரில் இன்னும் தாக்கல் செய்யப்படவில்லை.',
+  'The last mock drill is too old. A new one is due.':
+    'கடைசி மாக் டிரில் மிகவும் பழையதாகிவிட்டது. புதிய ஒன்றைச் செய்ய வேண்டிய நேரம் வந்துவிட்டது.',
+  'Mock drill filed on {istDateKey}.': 'மாக் டிரில் {istDateKey} அன்று பதிவு செய்யப்பட்டது.',
+  'The safety declaration of {label} is not filed yet.':
+    '{label} இன் பாதுகாப்பு பிரகடனம் இன்னும் தாக்கல் செய்யப்படவில்லை.',
+  'Safety declaration of {label} filed.': '{label} இன் பாதுகாப்பு பிரகடனம் தாக்கல் செய்யப்பட்டது.',
+  'The safety declaration of {label} did not go through. MDG is looking at it.':
+    '{label} இன் பாதுகாப்பு பிரகடனம் செல்லவில்லை. MDG பார்த்துக் கொண்டிருக்கிறது.',
+  'MDG is checking this.': 'MDG இதைச் சரிபார்க்கிறது.',
+  'Entries other than fuel and payments': 'எரிபொருள் மற்றும் பேமெண்ட்கள் தவிர மற்ற பதிவுகள்',
+  'Nothing unusual': 'வழக்கத்துக்கு மாறானது எதுவும் இல்லை',
+  'Nothing came up outside fuel, your deposits and your card sales {p}.':
+    'எரிபொருள், உங்கள் டெபாசிட்கள் மற்றும் உங்கள் கார்டு விற்பனையைத் தவிர வேறு எதுவும் வரவில்லை {p}.',
+  'Nothing outside the usual — only fuel, your deposits and your card sales.':
+    'வழக்கத்துக்கு மாறாக எதுவும் இல்லை — எரிபொருள், உங்கள் டெபாசிட்கள் மற்றும் உங்கள் கார்டு விற்பனை மட்டுமே.',
+  'Entries other than fuel and your deposits':
+    'எரிபொருள் மற்றும் உங்கள் டெபாசிட்கள் தவிர மற்ற பதிவுகள்',
+  '{n} of {m} · full list in the app': '{m} இல் {n} · முழு பட்டியல் ஆப்பில் உள்ளது',
+  'Showing the {shown} most recent of {all} — the totals below cover all {all2}':
+    'மொத்தம் {all} இல் சமீபத்திய {shown} காட்டப்படுகின்றன — கீழுள்ள மொத்தங்கள் அனைத்து {all2} க்கும் உரியவை',
+  charged: 'கட்டணம் விதிக்கப்பட்டது',
+  'paid to you': 'உங்களுக்குச் செலுத்தப்பட்டது',
+  'Charged, of these {n}': 'கட்டணம் விதிக்கப்பட்டது, இவற்றில் {n}',
+  'Paid to you, of these {n}': 'இவற்றில் உங்களுக்குச் செலுத்தப்பட்டது, {n}',
+  'This is not your DOD deposit amount': 'இது உங்கள் DOD டெபாசிட் தொகை அல்ல',
+  'There {n1} on your account {n2}besides fuel, deposits and card sales. Please have a look at the report.':
+    'உங்கள் கணக்கில் {n2}எரிபொருள், டெபாசிட்கள் மற்றும் கார்டு விற்பனையைத் தவிர {n1}. தயவுசெய்து ரிப்போர்ட்டைப் பாருங்கள்.',
+  'This code works for {MINUTES} minutes.': 'இந்தக் கோடு {MINUTES} நிமிடங்கள் வேலை செய்யும்.',
+  'Do not share this code with anyone.': 'இந்த கோடை யாரிடமும் பகிர வேண்டாம்.',
+  'If you did not ask for a code, ignore this email. Your password stays as it is.':
+    'நீங்கள் கோடு கேட்கவில்லை என்றால், இந்த இ-மெயிலைப் புறக்கணியுங்கள். உங்கள் பாஸ்வேர்டு அப்படியே இருக்கும்.',
+  'Alright, I did not file a new one. {n1} now: {en}.':
+    'சரி, புதியதைப் பதிவு செய்யவில்லை. இப்போது {n1}: {en}.',
+  'That complaint is already being filed again. Check the summary above and say yes there.':
+    'அந்தப் புகார் ஏற்கெனவே மீண்டும் பதிவு செய்யப்படுகிறது. மேலே உள்ள சுருக்கத்தைப் பாருங்கள், அங்கே ஆம் என்று சொல்லுங்கள்.',
+  'That question is closed now. Please look at the box above.':
+    'அந்தக் கேள்வி இப்போது மூடப்பட்டுவிட்டது. தயவுசெய்து மேலே உள்ள பெட்டியைப் பாருங்கள்.',
+  'Your yes came too late, so nothing was filed. Tell me again if you still want it.':
+    'உங்கள் ஆம் தாமதமாக வந்தது, அதனால் எதுவும் பதிவு செய்யப்படவில்லை. இன்னும் வேண்டுமானால் மீண்டும் சொல்லுங்கள்.',
+  'There was no answer in 30 minutes, so nothing was filed. Tell me again if you still want it.':
+    '30 நிமிடங்களில் பதில் வரவில்லை, அதனால் எதுவும் பதிவு செய்யப்படவில்லை. இதை இன்னும் விரும்பினால் மீண்டும் சொல்லுங்கள்.',
+  XtraPremium: 'எக்ஸ்ட்ராபிரீமியம்',
+  'XP petrol': 'XP பெட்ரோல்',
+  'Dispenser {label}': 'டிஸ்பென்சர் {label}',
+  'Tank {no}': 'டேங்க் {no}',
+  'Card machine {s}': 'கார்டு மெஷின் {s}',
+  'Dispenser {en}': 'டிஸ்பென்சர் {en}',
+  Dispenser: 'டிஸ்பென்சர்',
+  Complaint: 'புகார்',
+  'Goes to': 'இவருக்குச் செல்கிறது',
+  'Which machine': 'எந்த மெஷின்',
+  'E-mail to the card machine company': 'கார்டு மெஷின் நிறுவனத்துக்கு இ-மெயில்',
+  'We sent it on {en}': '{en} அன்று அனுப்பினோம்',
+  'Sent by you on {en}': '{en} அன்று நீங்கள் அனுப்பினீர்கள்',
+  'Nozzles not working': 'நோசில்கள் வேலை செய்யவில்லை',
+  'Product dip': 'எரிபொருள் டிப்',
+  'Sales stopped': 'விற்பனை நிறுத்தப்பட்டது',
+  Fuels: 'எரிபொருட்கள்',
+  'Dispensers closed': 'டிஸ்பென்சர்கள் மூடப்பட்டுள்ளன',
+  'Nozzles closed': 'நோசில்கள் மூடப்பட்டுள்ளன',
+  'You said': 'நீங்கள் சொன்னது',
+  'If there is a leak or fire risk right now, stop sales first.':
+    'இப்போது கசிவு அல்லது தீ ஆபத்து இருந்தால், முதலில் விற்பனையை நிறுத்துங்கள்.',
+  'Is this right? Shall I file it? Write "yes" or tap the button.':
+    'இது சரியா? நான் பதிவு செய்யலாமா? "ஆம்" என்று எழுதுங்கள் அல்லது பட்டனை அழுத்துங்கள்.',
+  'Complaint ready: {en}': 'புகார் தயார்: {en}',
+  'Complaint filed again{n1}.': 'புகார் மீண்டும் பதிவு செய்யப்பட்டது{n1}.',
+  'Complaint filed{n1}.': 'புகார் பதிவு செய்யப்பட்டது{n1}.',
+  'I will tell you as soon as an engineer is on it.':
+    'என்ஜினியர் வேலையைத் தொடங்கியவுடன் உங்களுக்குச் சொல்கிறேன்.',
+  'Complaint filed{n1}': 'புகார் பதிவு செய்யப்பட்டது{n1}',
+  'This complaint is already filed{n1}{n2}.':
+    'இந்தப் புகார் ஏற்கெனவே பதிவு செய்யப்பட்டுள்ளது{n1}{n2}.',
+  'Now: {en}. I am following that one.': 'இப்போது: {en}. அதைத் தொடர்ந்து கவனிக்கிறேன்.',
+  'This complaint is already filed': 'இந்தப் புகார் ஏற்கெனவே பதிவு செய்யப்பட்டுள்ளது',
+  'The complaint could not be filed{n1}': 'புகாரைப் பதிவு செய்ய முடியவில்லை{n1}',
+  'The complaint could not be filed': 'புகாரைப் பதிவு செய்ய முடியவில்லை',
+  'Engineer {name}{n2} is on it.': 'என்ஜினியர் {name}{n2} இதைப் பார்த்துக் கொண்டிருக்கிறார்.',
+  'An engineer is on it.': 'ஒரு என்ஜினியர் இதைப் பார்த்துக் கொண்டிருக்கிறார்.',
+  'He is expected within {etaHours} hours.':
+    'அவர் {etaHours} மணி நேரத்துக்குள் வருவார் என எதிர்பார்க்கப்படுகிறது.',
+  'An engineer is on it': 'ஒரு என்ஜினியர் இதைப் பார்த்துக் கொண்டிருக்கிறார்',
+  'The engineer says "{en}" is fixed.': '"{en}" சரிசெய்யப்பட்டுவிட்டதாக என்ஜினியர் சொல்கிறார்.',
+  'Is it working now? If it is still not working, tap "No, still not working" and I will reopen it.':
+    'இப்போது வேலை செய்கிறதா? இன்னும் வேலை செய்யவில்லை என்றால், "இல்லை, இன்னும் வேலை செய்யவில்லை" என்பதை அழுத்துங்கள், நான் மீண்டும் திறக்கிறேன்.',
+  'Is it working now?': 'இப்போது வேலை செய்கிறதா?',
+  'A reminder: is "{en}" working now?': 'நினைவூட்டல்: "{en}" இப்போது வேலை செய்கிறதா?',
+  'If there is no answer IndianOil may close it by itself.':
+    'பதில் வராவிட்டால் IndianOil தானாகவே இதை மூடக்கூடும்.',
+  'Complaint{n1} has not moved': 'புகார்{n1} நகரவில்லை',
+  'Complaint closed ({en})': 'புகார் மூடப்பட்டது ({en})',
+  'Complaint closed': 'புகார் மூடப்பட்டது',
+  'The complaint has been re-opened.': 'புகார் மீண்டும் திறக்கப்பட்டது.',
+  'The engineer will come again.': 'என்ஜினியர் மீண்டும் வருவார்.',
+  'Complaint re-opened': 'புகார் மீண்டும் திறக்கப்பட்டது',
+  'The vendor sent the complaint back{n1}': 'வெண்டர் புகாரைத் திருப்பி அனுப்பினார்{n1}',
+  'Complaint sent back': 'புகார் திருப்பி அனுப்பப்பட்டது',
+  'IndianOil will do this work itself.': 'இந்த வேலையை IndianOil தானே செய்யும்.',
+  'I will keep you posted.': 'தகவல் தெரிவித்துக் கொண்டே இருப்பேன்.',
+  "IndianOil's system closed this complaint.": 'IndianOil இன் சிஸ்டம் இந்தப் புகாரை மூடியது.',
+  'Tell me if the problem is still there.': 'பிரச்சனை இன்னும் இருந்தால் எனக்குச் சொல்லுங்கள்.',
+  'Complaint closed by the system': 'சிஸ்டம் புகாரை மூடியது',
+  'Done, we are taking it up now.': 'சரி, இப்போது இதை எடுத்துக் கொள்கிறோம்.',
+  'We already know about this one.': 'இதைப் பற்றி எங்களுக்கு ஏற்கெனவே தெரியும்.',
+  'That did not go through just now. Please try again in a little while.':
+    'அது இப்போது நடக்கவில்லை. தயவுசெய்து சிறிது நேரம் கழித்து மீண்டும் முயலுங்கள்.',
+  'I have e-mailed the card machine company a reminder. You are in copy.':
+    'கார்டு மெஷின் நிறுவனத்துக்கு நினைவூட்டல் இ-மெயில் அனுப்பியுள்ளேன். நீங்கள் நகலில் இருக்கிறீர்கள்.',
+  "I do not have the card machine company's address right now.":
+    'கார்டு மெஷின் நிறுவனத்தின் முகவரி இப்போது என்னிடம் இல்லை.',
+  'I cannot send this e-mail right now. You can send it yourself.':
+    'இந்த இ-மெயிலை இப்போது என்னால் அனுப்ப முடியவில்லை. நீங்களே அனுப்பலாம்.',
+  'Noted that you reminded the card machine company. I will keep following it.':
+    'கார்டு மெஷின் நிறுவனத்துக்கு நீங்கள் நினைவூட்டியதைப் பதிவு செய்தேன். தொடர்ந்து கவனிக்கிறேன்.',
+  'Card machine': 'கார்டு மெஷின்',
+  Automation: 'ஆட்டோமேஷன்',
+  'Other facility': 'மற்ற வசதி',
+  'Card (swipe) machine, paper roll, card money':
+    'கார்டு (ஸ்வைப்) மெஷின், பேப்பர் ரோல், கார்டு பணம்',
+  'Automation, BOS computer, tank probe (ATG), UPS, router':
+    'ஆட்டோமேஷன், BOS கம்ப்யூட்டர், டேங்க் புரோப் (ATG), UPS, ரூட்டர்',
+  'Dispenser meter, nozzle, motor, display, hose':
+    'டிஸ்பென்சர் மீட்டர், நோசில், மோட்டார், டிஸ்ப்ளே, ஹோஸ்',
+  'Tank, pipeline, high mast, hoarding, lights':
+    'டேங்க், பைப்லைன், ஹை மாஸ்ட், ஹோர்டிங், விளக்குகள்',
+  'Card machine vendor': 'கார்டு மெஷின் வெண்டர்',
+  'Automation vendor': 'ஆட்டோமேஷன் வெண்டர்',
+  'Dispenser company engineer': 'டிஸ்பென்சர் நிறுவன என்ஜினியர்',
+  'Card machine fault': 'கார்டு மெஷின் கோளாறு',
+  'Paper roll': 'பேப்பர் ரோல்',
+  'Money, changes or help': 'பணம், மாற்றங்கள் அல்லது உதவி',
+  'Fleet card (XTRAPOWER)': 'ஃப்ளீட் கார்டு (XTRAPOWER)',
+  'Card machine not working': 'கார்டு மெஷின் வேலை செய்யவில்லை',
+  'Card machine charger problem': 'கார்டு மெஷின் சார்ஜர் பிரச்சனை',
+  'Card machine screen problem': 'கார்டு மெஷின் ஸ்கிரீன் பிரச்சனை',
+  'Card machine buttons not working': 'கார்டு மெஷின் பட்டன்கள் வேலை செய்யவில்லை',
+  'Card machine broken': 'கார்டு மெஷின் உடைந்துவிட்டது',
+  'Card machine not getting network': 'கார்டு மெஷினுக்கு நெட்வொர்க் கிடைக்கவில்லை',
+  'Cards not being accepted': 'கார்டுகள் ஏற்கப்படவில்லை',
+  'Card machine slip not printing': 'கார்டு மெஷின் ஸ்லிப் பிரின்ட் ஆகவில்லை',
+  'Card machine software problem': 'கார்டு மெஷின் சாஃப்ட்வேர் பிரச்சனை',
+  'Card machine locked': 'கார்டு மெஷின் லாக் ஆகிவிட்டது',
+  'Paper roll stuck or print faint': 'பேப்பர் ரோல் சிக்கிக்கொண்டது அல்லது பிரின்ட் மங்கலாக உள்ளது',
+  'Card machine charger or accessories lost':
+    'கார்டு மெஷின் சார்ஜர் அல்லது உபகரணங்கள் தொலைந்துவிட்டன',
+  'Card machine broken or stolen': 'கார்டு மெஷின் உடைந்தது அல்லது திருடப்பட்டது',
+  'Paper rolls needed': 'பேப்பர் ரோல்கள் தேவை',
+  'Card settlement problem': 'கார்டு செட்டில்மென்ட் பிரச்சனை',
+  'Card money received does not match': 'கிடைத்த கார்டு பணம் பொருந்தவில்லை',
+  'A card sale is missing from the settlement':
+    'செட்டில்மென்ட்டில் ஒரு கார்டு விற்பனை விடுபட்டுள்ளது',
+  'Card money not received by the next day': 'கார்டு பணம் அடுத்த நாள் வரை கிடைக்கவில்லை',
+  'Change the bank account for card settlement':
+    'கார்டு செட்டில்மென்ட்டுக்கான வங்கிக் கணக்கை மாற்றுங்கள்',
+  'Change the registered mobile number': 'பதிவு செய்த மொபைல் எண்ணை மாற்றுங்கள்',
+  'Change the registered email': 'பதிவு செய்த இமெயிலை மாற்றுங்கள்',
+  'Change of ownership': 'உரிமையாளர் மாற்றம்',
+  'Training on the card machine': 'கார்டு மெஷின் பயிற்சி',
+  'Help with the card machine': 'கார்டு மெஷினுக்கு உதவி',
+  'XTRAPOWER card activation problem': 'XTRAPOWER கார்டு ஆக்டிவேஷன் பிரச்சனை',
+  'XTRAPOWER batch settlement problem': 'XTRAPOWER பேட்ச் செட்டில்மென்ட் பிரச்சனை',
+  'XTRAPOWER transaction problem': 'XTRAPOWER டிரான்சாக்ஷன் பிரச்சனை',
+  'Other XTRAPOWER problem': 'மற்ற XTRAPOWER பிரச்சனை',
+  'Dispenser stuck in auto mode': 'டிஸ்பென்சர் ஆட்டோ மோடில் சிக்கிக்கொண்டது',
+  'FCC (automation main unit) not working': 'FCC (ஆட்டோமேஷன் முதன்மை யூனிட்) வேலை செய்யவில்லை',
+  'UPS battery backup problem': 'UPS பேட்டரி பேக்கப் பிரச்சனை',
+  'Both UPS down': 'இரண்டு UPS-உம் செயலிழந்தன',
+  'UPS keeps restarting': 'UPS தொடர்ந்து மறுதொடக்கம் ஆகிறது',
+  'Price not updating on any dispenser': 'எந்த டிஸ்பென்சரிலும் விலை புதுப்பிக்கப்படவில்லை',
+  'Price on all dispensers differs from automation':
+    'அனைத்து டிஸ்பென்சர்களிலும் விலை ஆட்டோமேஷனில் உள்ளதிலிருந்து வேறுபடுகிறது',
+  'Dispenser not giving fuel in auto mode': 'ஆட்டோ மோடில் டிஸ்பென்சர் எரிபொருள் தரவில்லை',
+  'Totaliser reading differs from automation': 'டோட்டலைசர் ரீடிங் ஆட்டோமேஷனிலிருந்து வேறுபடுகிறது',
+  'Price not updating on a dispenser': 'ஒரு டிஸ்பென்சரில் விலை புதுப்பிக்கப்படவில்லை',
+  'Dispenser price differs from automation':
+    'டிஸ்பென்சர் விலை ஆட்டோமேஷனில் உள்ளதிலிருந்து வேறுபடுகிறது',
+  'Probe not working on any tank': 'எந்த டேங்கிலும் புரோப் வேலை செய்யவில்லை',
+  'Wrong readings on all tanks': 'எல்லா டேங்குகளிலும் தவறான ரீடிங்',
+  'Wrong tank reading': 'தவறான டேங்க் ரீடிங்',
+  'Tank probe not working': 'டேங்க் புரோப் வேலை செய்யவில்லை',
+  'ATG works but readings do not reach the BOS computer':
+    'ATG வேலை செய்கிறது ஆனால் அளவீடுகள் BOS கம்ப்யூட்டருக்குச் செல்லவில்லை',
+  'ATG console screen is blank': 'ATG கன்சோல் ஸ்கிரீன் காலியாக உள்ளது',
+  'ATG console not working': 'ATG கன்சோல் வேலை செய்யவில்லை',
+  'Automation software not opening': 'ஆட்டோமேஷன் சாப்ட்வேர் திறக்கவில்லை',
+  'BOS computer not working': 'BOS கம்ப்யூட்டர் வேலை செய்யவில்லை',
+  'FCC communication failure alarm in BOS': 'BOS-இல் FCC தொடர்பு தோல்வி அலாரம்',
+  'FCC keeps rebooting': 'FCC தொடர்ந்து ரீபூட் ஆகிறது',
+  'Monitor not working': 'மானிட்டர் வேலை செய்யவில்லை',
+  'Cannot mark testing in automation': 'ஆட்டோமேஷனில் டெஸ்டிங்கைக் குறிக்க முடியவில்லை',
+  'Internet dongle not working': 'இன்டர்நெட் டாங்கிள் வேலை செய்யவில்லை',
+  'Router not working': 'ரூட்டர் வேலை செய்யவில்லை',
+  'Totaliser readings on all dispensers differ from automation':
+    'எல்லா டிஸ்பென்சர்களிலும் டோட்டலைசர் ரீடிங் ஆட்டோமேஷனிலிருந்து வேறுபடுகிறது',
+  'Dispenser RFID tag reader with display not connecting':
+    'டிஸ்ப்ளே உள்ள டிஸ்பென்சர் RFID டேக் ரீடர் இணையவில்லை',
+  'Tanker delivery recorded wrongly': 'டேங்கர் டெலிவரி தவறாகப் பதிவானது',
+  'Invoice not available for the TT receipt entry': 'TT ரசீது பதிவுக்கு இன்வாய்ஸ் கிடைக்கவில்லை',
+  'Hand-held tag reader not working': 'கையடக்க டேக் ரீடர் வேலை செய்யவில்லை',
+  'Nozzle tag reader not working': 'நோசில் டேக் ரீடர் வேலை செய்யவில்லை',
+  'Wrong date or time in BOS/FCC': 'BOS/FCC-யில் தவறான தேதி அல்லது நேரம்',
+  'Wrong master data in automation': 'ஆட்டோமேஷனில் தவறான மாஸ்டர் டேட்டா',
+  'Dispenser totaliser mismatch': 'டிஸ்பென்சர் டோட்டலைசர் பொருந்தவில்லை',
+  'New tank not connected to automation': 'புதிய டேங்க் ஆட்டோமேஷனுடன் இணைக்கப்படவில்லை',
+  'Payment or loyalty not working from automation data':
+    'ஆட்டோமேஷன் தரவிலிருந்து பேமெண்ட் அல்லது லாயல்டி வேலை செய்யவில்லை',
+  'Keyboard not working': 'கீபோர்டு வேலை செய்யவில்லை',
+  'Mouse not working': 'மவுஸ் வேலை செய்யவில்லை',
+  "Data not reaching IndianOil's server": 'டேட்டா IndianOil சர்வருக்குச் சென்றடையவில்லை',
+  'Thermal printer print not visible': 'தெர்மல் பிரிண்டர் பிரிண்ட் தெரியவில்லை',
+  'Printer display not working': 'பிரிண்டர் டிஸ்ப்ளே வேலை செய்யவில்லை',
+  'Printer keypad not working': 'பிரிண்டர் கீபேட் வேலை செய்யவில்லை',
+  'Printer paper jammed': 'பிரிண்டரில் பேப்பர் சிக்கிக்கொண்டது',
+  'Printer keeps restarting': 'பிரிண்டர் தொடர்ந்து மறுதொடக்கம் ஆகிறது',
+  'Thermal printer not working': 'தெர்மல் பிரிண்டர் வேலை செய்யவில்லை',
+  'One UPS down': 'ஒரு UPS செயலிழந்தது',
+  'All dispensers stuck in auto mode': 'எல்லா டிஸ்பென்சர்களும் ஆட்டோ மோடில் சிக்கிக்கொண்டன',
+  Meter: 'மீட்டர்',
+  'Pump and motor': 'பம்ப் மற்றும் மோட்டார்',
+  'Reading and display': 'ரீடிங் மற்றும் டிஸ்ப்ளே',
+  'Nozzle, hose, printer': 'நோசில், ஹோஸ், பிரிண்டர்',
+  Vigilance: 'விஜிலன்ஸ்',
+  'Excess delivery': 'அதிகப்படியான டெலிவரி',
+  'Short delivery': 'குறைவான டெலிவரி',
+  'Slow delivery': 'மெதுவான டெலிவரி',
+  'Meter variation': 'மீட்டர் வேறுபாடு',
+  'Leak from the meter dome seal': 'மீட்டர் டோம் சீலிலிருந்து கசிவு',
+  'Leak at the meter inlet': 'மீட்டர் இன்லெட்டில் கசிவு',
+  'Re-calibration needed': 'மறு கேலிபிரேஷன் தேவை',
+  'Meter O-ring swollen': 'மீட்டர் ஓ-ரிங் வீங்கிவிட்டது',
+  'Other meter problem': 'மற்ற மீட்டர் பிரச்சனை',
+  'Pump not drawing fuel': 'பம்ப் எரிபொருளை இழுக்கவில்லை',
+  'Inlet filter clogged': 'இன்லெட் ஃபில்டர் அடைத்துக்கொண்டது',
+  'Pump rotor jammed': 'பம்ப் ரோட்டர் சிக்கிக்கொண்டது',
+  'Pump bush worn out': 'பம்ப் புஷ் தேய்ந்துவிட்டது',
+  'Carbon blades worn out': 'கார்பன் பிளேடுகள் தேய்ந்துவிட்டன',
+  'Strange noise from the pump': 'பம்பிலிருந்து வித்தியாசமான சத்தம்',
+  'Leak from the filter cover': 'ஃபில்டர் கவரிலிருந்து கசிவு',
+  'Micro switch problem': 'மைக்ரோ ஸ்விட்ச் பிரச்சனை',
+  'Toggle switch problem': 'டாகிள் ஸ்விட்ச் பிரச்சனை',
+  '2T dosing pump problem': '2T டோசிங் பம்ப் பிரச்சனை',
+  'Fuel overflowing through the vent': 'வென்ட் வழியாக எரிபொருள் வழிகிறது',
+  'Water entered the motor': 'மோட்டாரில் தண்ணீர் புகுந்தது',
+  'Motor burnt': 'மோட்டார் எரிந்துவிட்டது',
+  'Motor overheating': 'மோட்டார் அதிகமாகச் சூடாகிறது',
+  'Relay failure': 'ரிலே செயலிழப்பு',
+  'MCB problem or tripping': 'MCB பிரச்சனை அல்லது ட்ரிப் ஆகிறது',
+  'Other pump unit problem': 'மற்ற பம்ப் யூனிட் பிரச்சனை',
+  'Decimal point jumping on the display': 'டிஸ்ப்ளேயில் தசம புள்ளி தாவுகிறது',
+  'Register display not working': 'ரெஜிஸ்டர் டிஸ்ப்ளே வேலை செய்யவில்லை',
+  'Register card failure': 'ரெஜிஸ்டர் கார்டு பழுது',
+  'Totaliser not working': 'டோட்டலைசர் வேலை செய்யவில்லை',
+  'Short circuit': 'ஷார்ட் சர்க்யூட்',
+  'Motherboard failure': 'மதர்போர்டு பழுது',
+  'Other register problem': 'மற்ற ரெஜிஸ்டர் பிரச்சனை',
+  'Nozzle trigger hard to press': 'நோசில் டிரிக்கரை அழுத்துவது கடினமாக உள்ளது',
+  'Auto nozzle problem': 'ஆட்டோ நோசில் பிரச்சனை',
+  'Nozzle or spout leaking': 'நோசில் அல்லது ஸ்பவுட்டில் கசிவு',
+  'Spout damaged': 'ஸ்பவுட் சேதமடைந்துள்ளது',
+  'Auto cut-off not working': 'ஆட்டோ கட்-ஆஃப் வேலை செய்யவில்லை',
+  'Breakaway coupling problem': 'பிரேக்அவே கப்ளிங் பிரச்சனை',
+  'Hose pipe damaged': 'ஹோஸ் பைப் சேதமடைந்துள்ளது',
+  'Other nozzle or hose problem': 'மற்ற நோசில் அல்லது ஹோஸ் பிரச்சனை',
+  'Dispenser printer not working': 'டிஸ்பென்சர் பிரிண்டர் வேலை செய்யவில்லை',
+  'Print button not working': 'பிரிண்ட் பட்டன் வேலை செய்யவில்லை',
+  'Dispenser printer paper jammed': 'டிஸ்பென்சர் பிரிண்டரில் பேப்பர் சிக்கியுள்ளது',
+  'Print not visible on paper': 'பேப்பரில் பிரிண்ட் தெரியவில்லை',
+  'Printout incomplete or wrong': 'பிரிண்ட்அவுட் முழுமையாக இல்லை அல்லது தவறாக உள்ளது',
+  'Pump inspection by vigilance or QRC': 'விஜிலன்ஸ் அல்லது QRC மூலம் பெட்ரோல் பங்க் ஆய்வு',
+  'Civil or electrical work for automation': 'ஆட்டோமேஷனுக்கான சிவில் அல்லது எலக்ட்ரிக்கல் வேலை',
+  'Dispenser electrical or pipeline': 'டிஸ்பென்சர் எலக்ட்ரிக்கல் அல்லது பைப்லைன்',
+  'High mast': 'ஹை மாஸ்ட்',
+  Hoarding: 'ஹோர்டிங்',
+  'Monolith or unipole': 'மோனோலித் அல்லது யூனிபோல்',
+  Pipeline: 'பைப்லைன்',
+  'Storage tank': 'ஸ்டோரேஜ் டேங்க்',
+  'CNG maintenance work': 'CNG பராமரிப்பு வேலை',
+  'Dispenser electrical fault': 'டிஸ்பென்சர் மின் கோளாறு',
+  'Dispenser pipeline fault': 'டிஸ்பென்சர் பைப்லைன் கோளாறு',
+  'Other dispenser problem': 'மற்ற டிஸ்பென்சர் பிரச்சனை',
+  'Electrical audit compliance': 'எலக்ட்ரிக்கல் ஆடிட் இணக்கம்',
+  'High mast panel damaged': 'ஹை மாஸ்ட் பேனல் சேதமடைந்துள்ளது',
+  'Other high mast problem': 'மற்ற ஹை மாஸ்ட் பிரச்சனை',
+  'Hoarding structure damaged': 'ஹோர்டிங் அமைப்பு சேதமடைந்துள்ளது',
+  'Hoarding lights faulty': 'ஹோர்டிங் விளக்குகளில் கோளாறு',
+  'Other hoarding problem': 'மற்ற ஹோர்டிங் பிரச்சனை',
+  'Monolith lights not working': 'மோனோலித் விளக்குகள் எரியவில்லை',
+  'Monolith vinyl faded': 'மோனோலித் வினைல் நிறம் மங்கியுள்ளது',
+  'Monolith panels damaged': 'மோனோலித் பேனல்கள் சேதமடைந்துள்ளன',
+  'Monolith granite pedestal damaged': 'மோனோலித் கிரானைட் பீடம் சேதமடைந்துள்ளது',
+  'Other monolith problem': 'மற்ற மோனோலித் பிரச்சனை',
+  'Product pipeline leaking': 'பிராடக்ட் பைப்லைனில் கசிவு',
+  'Pipeline not drawing fuel': 'பைப்லைன் எரிபொருளை இழுக்கவில்லை',
+  'Check valve faulty': 'செக் வால்வில் கோளாறு',
+  'Other pipeline problem': 'மற்ற பைப்லைன் பிரச்சனை',
+  'Water entering the tank': 'டேங்க்கில் தண்ணீர் நுழைகிறது',
+  'Camlock coupling missing': 'கேம்லாக் கப்ளிங் இல்லை',
+  'Camlock coupling leaking': 'கேம்லாக் கப்ளிங்கில் கசிவு',
+  'Earthing or bonding faulty': 'எர்த்திங் அல்லது பாண்டிங்கில் கோளாறு',
+  'Vent pipe choked': 'வென்ட் பைப் அடைபட்டுள்ளது',
+  'Manhole chambers damaged': 'மேன்ஹோல் சேம்பர்கள் சேதமடைந்துள்ளன',
+  'Other tank problem': 'மற்ற டேங்க் பிரச்சனை',
+  'Another fuel': 'வேறு எரிபொருள்',
+  'Complaint filed': 'புகார் பதிவு செய்யப்பட்டது',
+  'Engineer assigned': 'இன்ஜினியர் நியமிக்கப்பட்டார்',
+  'Engineer says fixed': 'சரிசெய்யப்பட்டது என்று இன்ஜினியர் கூறுகிறார்',
+  'I am asking a few things': 'நான் சில விஷயங்களைக் கேட்கிறேன்',
+  'Waiting for your yes': 'உங்கள் ஆம் என்ற பதிலுக்காகக் காத்திருக்கிறோம்',
+  'Filing the complaint': 'புகாரைப் பதிவு செய்கிறோம்',
+  'Filed, waiting for an engineer': 'பதிவு செய்யப்பட்டது, இன்ஜினியருக்காகக் காத்திருக்கிறோம்',
+  'IndianOil approved it, waiting for an engineer':
+    'IndianOil ஒப்புதல் அளித்தது, இன்ஜினியருக்காகக் காத்திருக்கிறோம்',
+  'Engineer says it is fixed': 'சரிசெய்யப்பட்டது என்று இன்ஜினியர் கூறுகிறார்',
+  'Sending your answer': 'உங்கள் பதிலை அனுப்புகிறோம்',
+  'Re-opened, the engineer will come again': 'மீண்டும் திறக்கப்பட்டது, இன்ஜினியர் மீண்டும் வருவார்',
+  'Sent back by the vendor, our team is looking':
+    'வெண்டர் திருப்பி அனுப்பிவிட்டார், எங்கள் டீம் பார்த்துக் கொண்டிருக்கிறது',
+  'Closed by the system': 'சிஸ்டத்தால் மூடப்பட்டது',
+  'You left it': 'நீங்கள் இதை விட்டுவிட்டீர்கள்',
+  'Your yes ran out, not filed': 'உங்கள் ஆம் என்ற பதில் காலாவதியாகிவிட்டது, பதிவு செய்யப்படவில்லை',
+  'Could not be filed, our team is looking':
+    'பதிவு செய்ய முடியவில்லை, எங்கள் டீம் பார்த்துக் கொண்டிருக்கிறது',
+  'Checking whether it was filed': 'பதிவு செய்யப்பட்டதா என்று சரிபார்க்கிறோம்',
+  'Already filed': 'ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது',
+  'Checking where it stands': 'தற்போதைய நிலையைச் சரிபார்க்கிறோம்',
+  'Dispensers and automation': 'டிஸ்பென்சர்கள் மற்றும் ஆட்டோமேஷன்',
+  'Tanks, probes and ATG': 'டேங்க்குகள், புரோப்கள் மற்றும் ATG',
+  'Computer, UPS, internet, printer': 'கம்ப்யூட்டர், UPS, இன்டர்நெட், பிரிண்டர்',
+  'Wrong data or readings': 'தவறான தரவு அல்லது ரீடிங்குகள்',
+  'Test run: the form was filled and checked, all correct, but not sent to IndianOil yet':
+    'டெஸ்ட் ரன்: படிவம் நிரப்பப்பட்டு சரிபார்க்கப்பட்டது, அனைத்தும் சரியாக உள்ளது, ஆனால் இன்னும் IndianOil க்கு அனுப்பப்படவில்லை',
+  'What is the problem with?': 'பிரச்சனை எதில் உள்ளது?',
+  'Which card machine?': 'எந்த கார்டு மெஷின்?',
+  'Which dispenser?': 'எந்த டிஸ்பென்சர்?',
+  'Which tank?': 'எந்த டேங்க்?',
+  'What is the product dip in the tank? Measure with the dip rod and tell me (in mm).':
+    'டேங்கில் பொருளின் டிப் எவ்வளவு? டிப் ராடால் அளந்து எனக்குச் சொல்லுங்கள் (mm இல்).',
+  'And the water dip? (in mm, 0 if there is no water)':
+    'தண்ணீர் டிப் எவ்வளவு? (mm இல், தண்ணீர் இல்லை என்றால் 0)',
+  'How many nozzles does that dispenser have in all? (write the number)':
+    'அந்த டிஸ்பென்சரில் மொத்தம் எத்தனை நோசில்கள் உள்ளன? (எண்ணை எழுதுங்கள்)',
+  'How many nozzles are not working?': 'எத்தனை நோசில்கள் வேலை செய்யவில்லை?',
+  'Has this stopped sales?': 'இதனால் விற்பனை நின்றுவிட்டதா?',
+  'Which fuel is not being sold? (pick one or more)':
+    'எந்த எரிபொருள் விற்கப்படவில்லை? (ஒன்று அல்லது பலவற்றைத் தேர்ந்தெடுங்கள்)',
+  'How many dispensers are closed?': 'எத்தனை டிஸ்பென்சர்கள் மூடப்பட்டுள்ளன?',
+  'Send it for me': 'எனக்காக அனுப்புங்கள்',
+  'Your e-mail is copied in': 'உங்களுக்கும் இ-மெயிலின் நகல் அனுப்பப்படும்',
+  "I'll send it myself": 'நானே அனுப்புகிறேன்',
+  'I write the mail, you just send it': 'மெயிலை நான் எழுதுகிறேன், நீங்கள் அனுப்புங்கள்',
+  'Our e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'எங்கள் இ-மெயில் ஏற்கெனவே சென்றிருக்கலாம்: மெயில் சர்வர் பதிலளிக்கவில்லை. நீங்கள் நகலில் இருக்கிறீர்கள், முதலில் உங்கள் இன்பாக்ஸைப் பாருங்கள். அங்கு இல்லை என்றால், நீங்களே அனுப்புங்கள்; அதை நாங்கள் உங்களுக்காக எழுதித் தருகிறோம்.',
+  'We could not send the e-mail just now. You can send it yourself; I will write it for you.':
+    'இப்போது எங்களால் இ-மெயிலை அனுப்ப முடியவில்லை. நீங்களே அனுப்பலாம்; அதை நாங்கள் உங்களுக்காக எழுதித் தருகிறோம்.',
+  'IndianOil asks that the card machine company gets an e-mail about this first. How should it be sent?':
+    'இதைப் பற்றி கார்டு மெஷின் நிறுவனத்துக்கு முதலில் இ-மெயில் அனுப்ப வேண்டும் என்று IndianOil கேட்கிறது. அதை எப்படி அனுப்பலாம்?',
+  'The full e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'முழு இ-மெயில் கீழே உள்ளது. நீங்கள் அனுப்பியதும் எங்களுக்குச் சொல்லுங்கள்: அனுப்பிவிட்டீர்களா?',
+  'Yes, sent today': 'ஆம், இன்று அனுப்பினேன்',
+  'Yes, on another day': 'ஆம், வேறொரு நாளில் அனுப்பினேன்',
+  'Which day did you send it?': 'எந்த நாளில் அனுப்பினீர்கள்?',
+  Yesterday: 'நேற்று',
+  'How many nozzles are closed in all?': 'மொத்தம் எத்தனை நோசில்கள் மூடப்பட்டுள்ளன?',
+  'What should change?': 'என்ன மாற்ற வேண்டும்?',
+  'Add something': 'ஏதாவது சேர்க்கவும்',
+  'What should I add? Write it here.': 'நான் என்ன சேர்க்க வேண்டும்? இங்கே எழுதுங்கள்.',
+  'What is still wrong?': 'இன்னும் என்ன தவறாக உள்ளது?',
+  'Same problem again': 'அதே பிரச்சனை மீண்டும்',
+  'Better, but not fully fixed': 'முன்பை விட நன்றாக உள்ளது, ஆனால் முழுமையாகச் சரியாகவில்லை',
+  'No engineer came': 'எந்த இன்ஜினியரும் வரவில்லை',
+  'File a new one anyway': 'ஆனாலும் புதிதாகப் பதிவு செய்யுங்கள்',
+  'Leave it': 'விட்டுவிடுங்கள்',
+  'Yes, reopen it': 'ஆம், மீண்டும் திறங்கள்',
+  'I will file the same complaint again, with the same details':
+    'அதே விவரங்களுடன் அதே புகாரை நான் மீண்டும் பதிவு செய்கிறேன்',
+  'IndianOil will be told it is not fixed':
+    'இது சரியாகவில்லை என்று IndianOil க்குத் தெரிவிக்கப்படும்',
+  'No, leave it': 'இல்லை, விட்டுவிடுங்கள்',
+  'Remind the card-machine company': 'கார்டு மெஷின் நிறுவனத்துக்கு நினைவூட்டுங்கள்',
+  'Tell us': 'எங்களுக்குச் சொல்லுங்கள்',
+  "I'll wait": 'நான் காத்திருக்கிறேன்',
+  'Our reminder e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'எங்கள் நினைவூட்டல் இ-மெயில் ஏற்கெனவே சென்றிருக்கலாம்: மெயில் சர்வர் பதிலளிக்கவில்லை. நீங்கள் நகலில் இருக்கிறீர்கள், முதலில் உங்கள் இன்பாக்ஸைப் பாருங்கள். அங்கு இல்லை என்றால், நீங்களே அனுப்புங்கள்; அதை நாங்கள் உங்களுக்காக எழுதித் தருகிறோம்.',
+  'We could not send the reminder e-mail just now. You can send it yourself; I will write it for you.':
+    'இப்போது எங்களால் நினைவூட்டல் இ-மெயிலை அனுப்ப முடியவில்லை. நீங்களே அனுப்பலாம்; அதை நாங்கள் உங்களுக்காக எழுதித் தருகிறோம்.',
+  'How should the reminder e-mail to the card machine company be sent?':
+    'கார்டு மெஷின் நிறுவனத்துக்கான நினைவூட்டல் இ-மெயிலை எப்படி அனுப்பலாம்?',
+  'The reminder e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'நினைவூட்டல் இ-மெயில் கீழே உள்ளது. நீங்கள் அனுப்பியதும் எங்களுக்குச் சொல்லுங்கள்: அனுப்பிவிட்டீர்களா?',
+  'Yes, I sent it': 'ஆம், அனுப்பிவிட்டேன்',
+  'Checking your machines…': 'உங்கள் மெஷின்களைச் சரிபார்க்கிறோம்…',
+  'What is wrong?': 'என்ன பிரச்சனை?',
+  'Something else': 'வேறு ஏதோ',
+  'The engineer says {n1} ({en}){n3} is fixed, and you have not confirmed it yet. Is it still not working?':
+    '{n1} ({en}){n3} சரிசெய்யப்பட்டுவிட்டது என்று இன்ஜினியர் சொல்கிறார், நீங்கள் இன்னும் உறுதிப்படுத்தவில்லை. அது இன்னும் வேலை செய்யவில்லையா?',
+  'Complaint{num} ({en}) has not moved for {days} days. IndianOil still shows it as: {en2}.':
+    'புகார்{num} ({en}) {days} நாட்களாக எந்த மாற்றமும் இல்லை. IndianOil இதை இன்னும் இவ்வாறு காட்டுகிறது: {en2}.',
+  'Attach a photo of a cancelled cheque': 'ரத்து செய்யப்பட்ட செக்கின் போட்டோவை இணையுங்கள்',
+  'Attach a screenshot or photo of the missing transaction':
+    'வராத பரிவர்த்தனையின் ஸ்கிரீன்ஷாட் அல்லது போட்டோவை இணையுங்கள்',
+  ' {eta} hours promised.': ' {eta} மணி நேரம் என்று உறுதி அளிக்கப்பட்டுள்ளது.',
+  'Engineer {name} is on it.{en}': 'இன்ஜினியர் {name} இதைப் பார்த்துக் கொண்டிருக்கிறார்.{en}',
+  'Already filed, number {number}': 'ஏற்கெனவே பதிவு செய்யப்பட்டுள்ளது, எண் {number}',
+  'Not fixed, so it was filed again': 'சரியாகவில்லை, அதனால் மீண்டும் பதிவு செய்யப்பட்டது',
+  'For the mock drill report, choose below which emergency you practised and send 2 photos. We will fill in the rest.':
+    'மாக் டிரில் ரிப்போர்ட்டுக்கு, நீங்கள் பயிற்சி செய்த அவசரநிலையைக் கீழே தேர்ந்தெடுத்து 2 போட்டோக்களை அனுப்புங்கள். மீதியை நாங்கள் நிரப்புவோம்.',
+  'Please send the mock drill report': 'தயவுசெய்து மாக் டிரில் ரிப்போர்ட்டை அனுப்புங்கள்',
+  'Send 2 photos for the mock drill report and we will fill in the rest':
+    'மாக் டிரில் ரிப்போர்ட்டுக்கு 2 போட்டோக்களை அனுப்புங்கள், மீதியை நாங்கள் நிரப்புவோம்',
+  'Please send the mock drill photos again. {reason}':
+    'தயவுசெய்து மாக் டிரில் போட்டோக்களை மீண்டும் அனுப்புங்கள். {reason}',
+  'Please send the mock drill photos again':
+    'தயவுசெய்து மாக் டிரில் போட்டோக்களை மீண்டும் அனுப்புங்கள்',
+  'The mock drill photos need to be sent again, please open the chat':
+    'மாக் டிரில் போட்டோக்களை மீண்டும் அனுப்ப வேண்டும், தயவுசெய்து சாட்டைத் திறங்கள்',
+  'We have your mock drill report. We are checking the photos, and after that we will file it on the IndianOil portal.':
+    'உங்கள் மாக் டிரில் ரிப்போர்ட் எங்களுக்குக் கிடைத்தது. போட்டோக்களைச் சரிபார்த்துக் கொண்டிருக்கிறோம், அதன் பிறகு IndianOil போர்ட்டலில் பதிவு செய்வோம்.',
+  'We have your mock drill report': 'உங்கள் மாக் டிரில் ரிப்போர்ட் எங்களுக்குக் கிடைத்தது',
+  'We have filed the mock drill report on the IndianOil portal. Now we are waiting for the Field Officer’s approval.':
+    'மாக் டிரில் ரிப்போர்ட்டை IndianOil போர்ட்டலில் பதிவு செய்துவிட்டோம். இப்போது Field Officer இன் ஒப்புதலுக்காகக் காத்திருக்கிறோம்.',
+  'We filed the mock drill report': 'மாக் டிரில் ரிப்போர்ட்டைப் பதிவு செய்தோம்',
+  'We filed your mock drill report on the IndianOil portal':
+    'உங்கள் மாக் டிரில் ரிப்போர்ட்டை IndianOil போர்ட்டலில் பதிவு செய்தோம்',
+  'Good news: the fee for Kavach Shuruaat has been removed, and you can use our services. It is a special sale for a limited time, so ask your questions here as you like. There is nothing to pay.':
+    'நல்ல செய்தி: Kavach Shuruaat க்கான கட்டணம் நீக்கப்பட்டுள்ளது, எங்கள் சேவைகளை நீங்கள் பயன்படுத்தலாம். இது குறைந்த காலத்துக்கான சிறப்பு விற்பனை, எனவே உங்கள் கேள்விகளை இங்கே விருப்பம்போல் கேளுங்கள். செலுத்த வேண்டியது எதுவும் இல்லை.',
+  'The fee for Kavach Shuruaat has been removed': 'Kavach Shuruaat க்கான கட்டணம் நீக்கப்பட்டுள்ளது',
+  'Payment received, thank you. Your Kavach Shuruaat plan is active until {day}. Ask your first question now.':
+    'பேமெண்ட் பெறப்பட்டது, நன்றி. உங்கள் Kavach Shuruaat திட்டம் {day} வரை செயலில் உள்ளது. இப்போதே உங்கள் முதல் கேள்வியைக் கேளுங்கள்.',
+  ' If it has not reached you, you can ask for it again from the app.':
+    ' அது உங்களுக்கு வந்து சேரவில்லை என்றால், ஆப்பிலிருந்து மீண்டும் கேட்கலாம்.',
+  'Enter the new {en} password in the box below — it is never shown in the chat.':
+    'புதிய {en} பாஸ்வேர்டை கீழே உள்ள பெட்டியில் உள்ளிடுங்கள் — அது சாட்டில் ஒருபோதும் காட்டப்படாது.',
+  "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
+    '{en} உடன் உங்கள் {en2} லாகினையும் நிரப்புங்கள் (IndianOil இன் Business Login) — ஒரு வேலைக்கு அது எங்களுக்குத் தேவை.',
+  'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
+    'உங்கள் பெட்ரோல் பங்கில் ஒரு வேலைக்கு உங்கள் {en} லாகின் (IndianOil இன் Business Login) எங்களுக்குத் தேவை. அதைக் கீழே உள்ள பெட்டியில் நிரப்புங்கள் — அது சாட்டில் ஒருபோதும் காட்டப்படாது. பாஸ்வேர்டு நினைவில் இல்லையா? "Forgot password?" ஐ அழுத்துங்கள் — பதிவு செய்யப்பட்ட மொபைலுக்கு OTP வரும்.',
+  'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
+    'உங்கள் பழைய {en} பாஸ்வேர்டு இனி வேலை செய்யாது — அது மாற்றப்பட்டிருக்கலாம். புதியதைக் கீழே உள்ள பெட்டியில் உள்ளிடுங்கள்.',
+  'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
+    'உங்கள் சேவைகளை இயக்க எங்களுக்கு உங்கள் {en} லாகின் தேவை. அதைக் கீழே உள்ள பெட்டியில் நிரப்புங்கள் — அது சாட்டில் ஒருபோதும் காட்டப்படாது.',
+  'Please add your {slash} login': 'தயவுசெய்து உங்கள் {slash} லாகினைச் சேர்க்கவும்',
+  'We need your {slash} login': 'எங்களுக்கு உங்கள் {slash} லாகின் தேவை',
+  'Got your {name} login, thank you. We will use it for the work we asked for.':
+    'உங்கள் {name} லாகின் கிடைத்தது, நன்றி. நாங்கள் கேட்ட வேலைக்கு அதைப் பயன்படுத்துவோம்.',
+  "Got your {name} login, thank you. We will use it to do your services' work.":
+    'உங்கள் {name} லாகின் கிடைத்தது, நன்றி. உங்கள் சேவைகளின் வேலையைச் செய்ய அதைப் பயன்படுத்துவோம்.',
+  'We got your {name} login': 'உங்கள் {name} லாகின் எங்களுக்குக் கிடைத்தது',
+  'We entered your {name} login for you.': 'உங்கள் {name} லாகினை நாங்கள் உங்களுக்காக உள்ளிட்டோம்.',
+  'We entered your {name} login': 'உங்கள் {name} லாகினை நாங்கள் உள்ளிட்டோம்',
+  'We tried your {name} login and it works.':
+    'உங்கள் {name} லாகினை முயற்சி செய்தோம், அது வேலை செய்கிறது.',
+  'Your {name} login did not work. Please check the ID and password and enter them again.':
+    'உங்கள் {name} லாகின் வேலை செய்யவில்லை. தயவுசெய்து ID மற்றும் பாஸ்வேர்டைச் சரிபார்த்து மீண்டும் உள்ளிடுங்கள்.',
+  'Your {name} login works': 'உங்கள் {name} லாகின் வேலை செய்கிறது',
+  'Your {name} login did not work': 'உங்கள் {name} லாகின் வேலை செய்யவில்லை',
+  'IndianOil has sent a new {name} password to your registered mobile or email. Enter it in the login box when it arrives.':
+    'IndianOil உங்கள் பதிவு செய்யப்பட்ட மொபைலுக்கு அல்லது இ-மெயிலுக்குப் புதிய {name} பாஸ்வேர்டை அனுப்பியுள்ளது. அது வந்ததும் லாகின் பெட்டியில் உள்ளிடுங்கள்.',
+  'We have asked IndianOil for a new {name} password. If it reaches your registered mobile or email, enter it in the login box.':
+    'புதிய {name} பாஸ்வேர்டுக்காக IndianOil இடம் கேட்டுள்ளோம். அது உங்கள் பதிவு செய்யப்பட்ட மொபைலுக்கு அல்லது இ-மெயிலுக்கு வந்தால், லாகின் பெட்டியில் உள்ளிடுங்கள்.',
+  'IndianOil did not recognise that {name} user ID. Check the ID (your vendor SAP code) in the login box and try again.':
+    'அந்த {name} யூசர் ID ஐ IndianOil அடையாளம் காணவில்லை. லாகின் பெட்டியில் ID ஐ (உங்கள் வெண்டர் SAP கோடு) சரிபார்த்து மீண்டும் முயலுங்கள்.',
+  'We could not reset your {name} password just now. Please try again from the login box in a while.':
+    'உங்கள் {name} பாஸ்வேர்டை இப்போது எங்களால் மீட்டமைக்க முடியவில்லை. தயவுசெய்து சிறிது நேரம் கழித்து லாகின் பெட்டியிலிருந்து மீண்டும் முயலுங்கள்.',
+  'A new {name} password was sent': 'புதிய {name} பாஸ்வேர்டு அனுப்பப்பட்டது',
+  'We asked IndianOil for a new {name} password':
+    'புதிய {name} பாஸ்வேர்டுக்காக IndianOil இடம் கேட்டோம்',
+  '{name} password was not reset': '{name} பாஸ்வேர்டு மீட்டமைக்கப்படவில்லை',
+  'Stopped: {byName} saved the new password in the box instead.':
+    'நிறுத்தப்பட்டது: {byName} புதிய பாஸ்வேர்டை அதற்குப் பதிலாகப் பெட்டியில் சேமித்தார்.',
+  "This tank's gauge is not sending readings to IRAS":
+    'இந்த டேங்க்கின் கேஜ் IRAS க்கு ரீடிங் அனுப்பவில்லை',
+  '{enWindows} missed': '{enWindows} தவறவிடப்பட்டன',
+  '{n1} hours from now (starts in {START_IN_MINUTES} minutes)':
+    'இன்னும் {n1} மணி நேரத்தில் ({START_IN_MINUTES} நிமிடங்களில் தொடங்கும்)',
+  'An Aadhaar number has 12 digits. Please type the whole number again.':
+    'ஆதார் எண்ணுக்கு 12 இலக்கங்கள் உண்டு. தயவுசெய்து முழு எண்ணையும் மீண்டும் எழுதுங்கள்.',
+  'Type a 10-digit mobile number, e.g. 9876543210.':
+    '10 இலக்க மொபைல் எண்ணை எழுதுங்கள், எ.கா. 9876543210.',
+  'Type the date of birth like 15/08/1990, or pick it above.':
+    'பிறந்த தேதியை 15/08/1990 போல எழுதுங்கள், அல்லது மேலே தேர்ந்தெடுங்கள்.',
+  'Type the full e-mail, e.g. name@gmail.com.': 'முழு இ-மெயிலை எழுதுங்கள், எ.கா. name@gmail.com.',
+  'The person present during the work must be 18 or older. Please type the right date of birth.':
+    'வேலை நடக்கும்போது இருக்கும் நபருக்கு 18 வயது அல்லது அதற்கு மேல் இருக்க வேண்டும். தயவுசெய்து சரியான பிறந்த தேதியை எழுதுங்கள்.',
+  'That photo did not work ({n1}). Please send it again.':
+    'அந்த போட்டோ வேலை செய்யவில்லை ({n1}). தயவுசெய்து மீண்டும் அனுப்புங்கள்.',
+  'Work permit': 'பணி அனுமதி',
+  'Check the permit details': 'பர்மிட் விவரங்களைச் சரிபாருங்கள்',
+  'Permit {number} issued': 'பர்மிட் {number} வழங்கப்பட்டது',
+  "Send the engineer's company vendor code (a 10-digit number — the engineer has it).":
+    'இன்ஜினியரின் நிறுவன வெண்டர் கோடை அனுப்புங்கள் (10 இலக்க எண் — அது இன்ஜினியரிடம் இருக்கிறது).',
+  'SDMS has no company with that code. Ask the engineer again and send it.':
+    'அந்த கோடு கொண்ட நிறுவனம் SDMS இல் இல்லை. இன்ஜினியரிடம் மீண்டும் கேட்டு அனுப்புங்கள்.',
+  'What will the engineer do? In your own words — e.g. "repair dispenser 2".':
+    'இன்ஜினியர் என்ன வேலை செய்வார்? உங்கள் சொந்த வார்த்தைகளில் எழுதுங்கள் — எ.கா. "டிஸ்பென்சர் 2 ஐ பழுது பார்ப்பது".',
+  'Which of these is the work?': 'இவற்றில் எது அந்த வேலை?',
+  'Which complaint is this work for?': 'இந்த வேலை எந்த புகாருக்கானது?',
+  'Which engineer has come?': 'எந்த இன்ஜினியர் வந்திருக்கிறார்?',
+  'Who from the pump will be present during the work?':
+    'வேலை நடக்கும்போது பெட்ரோல் பங்க் சார்பில் யார் இருப்பார்கள்?',
+  'Is there a work order number? Type it, or tap "None".':
+    'வேலை ஆர்டர் எண் இருக்கிறதா? அதை எழுதுங்கள், அல்லது "இல்லை" என்பதை அழுத்துங்கள்.',
+  'Send a straight, clear photo of one blank sheet of your letterhead (the whole page).':
+    'உங்கள் லெட்டர்ஹெட்டின் ஒரு காலித் தாளின் (முழுப் பக்கம்) நேரான, தெளிவான போட்டோவை அனுப்புங்கள்.',
+  'Type the full name of the person who will be present.':
+    'அங்கு இருக்கப்போகும் நபரின் முழுப் பெயரை எழுதுங்கள்.',
+  'Their mobile number?': 'அவரது மொபைல் எண்?',
+  'Their date of birth?': 'அவரது பிறந்த தேதி?',
+  'Male or female?': 'ஆணா பெண்ணா?',
+  'Their e-mail?': 'அவரது இ-மெயில்?',
+  'Their Aadhaar number (12 digits). It is only used to add them on SDMS.':
+    'அவரது ஆதார் எண் (12 இலக்கங்கள்). இது அவரை SDMS இல் சேர்ப்பதற்கு மட்டுமே பயன்படுத்தப்படும்.',
+  "Is the engineer's work finished?": 'இன்ஜினியரின் வேலை முடிந்துவிட்டதா?',
+  'Send a photo of your letterhead once and every letter is made on it.':
+    'உங்கள் லெட்டர்ஹெட்டின் போட்டோவை ஒருமுறை அனுப்புங்கள், எல்லா கடிதங்களும் அதிலேயே தயாரிக்கப்படும்.',
+  "{name}'s SDMS validity ended on {till}.": '{name} இன் SDMS செல்லுபடி {till} அன்று முடிந்தது.',
+  'Show more names': 'மேலும் பெயர்களைக் காட்டு',
+  "Something else — I'll type it": 'வேறு ஏதாவது — நான் எழுதுகிறேன்',
+  'Not for a complaint': 'புகாருக்காக அல்ல',
+  '{name} — extend by 1 year': '{name} — 1 வருடம் நீட்டிக்கவும்',
+  'Someone else will be there': 'வேறொருவர் இருப்பார்',
+  Male: 'ஆண்',
+  Female: 'பெண்',
+  "MDG's letterhead (with the pump's name and code)":
+    'MDG இன் லெட்டர்ஹெட் (பெட்ரோல் பங்கின் பெயர் மற்றும் கோடுடன்)',
+  "I'll send a photo of a blank letterhead sheet": 'காலி லெட்டர்ஹெட் தாளின் போட்டோவை அனுப்புகிறேன்',
+  'Yes, work is done': 'ஆம், வேலை முடிந்தது',
+  'Needs more time': 'இன்னும் நேரம் வேண்டும்',
+  Company: 'நிறுவனம்',
+  Engineer: 'இன்ஜினியர்',
+  Work: 'வேலை',
+  'From the pump': 'பெட்ரோல் பங்க் தரப்பிலிருந்து',
+  'Work order': 'வேலை ஆர்டர்',
+  'A few things are needed for the permit.': 'பர்மிட்டுக்குச் சில விஷயங்கள் தேவை.',
+  'Looking up the company and its engineers on SDMS — a minute or two.':
+    'SDMS இல் நிறுவனத்தையும் அதன் இன்ஜினியர்களையும் தேடுகிறோம் — ஒன்று அல்லது இரண்டு நிமிடம் ஆகும்.',
+  'If all is right, tap "Issue permit".':
+    'எல்லாம் சரியாக இருந்தால், "பர்மிட் வழங்குங்கள்" ஐ அழுத்துங்கள்.',
+  'Issuing the permit on SDMS…': 'SDMS இல் பர்மிட்டை வழங்குகிறோம்…',
+  'Permit {n} is issued — valid till {till}. The PDF is below; show it to the engineer.':
+    'பர்மிட் {n} வழங்கப்பட்டது — {till} வரை செல்லுபடியாகும். PDF கீழே உள்ளது; அதை இன்ஜினியரிடம் காட்டுங்கள்.',
+  'This was a test: the form was filled and checked, but not submitted on SDMS.':
+    'இது ஒரு சோதனை: படிவம் நிரப்பப்பட்டு சரிபார்க்கப்பட்டது, ஆனால் SDMS இல் சமர்ப்பிக்கப்படவில்லை.',
+  'The permit could not be issued. We are looking into it and will tell you.':
+    'பர்மிட்டை வழங்க முடியவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம், உங்களுக்குத் தெரிவிப்போம்.',
+  "The permit was sent but SDMS's answer was lost. The team will check — it will not be sent twice.":
+    'பர்மிட் அனுப்பப்பட்டது, ஆனால் SDMS இன் பதில் தொலைந்துவிட்டது. டீம் சரிபார்க்கும் — அது இரண்டு முறை அனுப்பப்படாது.',
+  'Closing the permit on SDMS…': 'SDMS இல் பர்மிட்டை மூடுகிறோம்…',
+  'Permit {n} is closed.': 'பர்மிட் {n} மூடப்பட்டது.',
+  'Okay, no permit was issued.': 'சரி, பர்மிட் எதுவும் வழங்கப்படவில்லை.',
+  'The permit could not be issued within 30 minutes of your yes. Ask again if you still need it.':
+    'நீங்கள் ஆம் என்று சொன்ன 30 நிமிடங்களுக்குள் பர்மிட்டை வழங்க முடியவில்லை. இன்னும் தேவைப்பட்டால் மீண்டும் கேளுங்கள்.',
+  "Permit {n}'s time is over. Tell us when the work is done and we'll close it.":
+    'பர்மிட் {n} இன் நேரம் முடிந்துவிட்டது. வேலை முடிந்ததும் எங்களுக்குச் சொல்லுங்கள், நாங்கள் அதை மூடுவோம்.',
+  'The permit could not be closed on SDMS. We are looking into it — you can tap "Yes, work is done" again.':
+    'SDMS இல் பர்மிட்டை மூட முடியவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம் — நீங்கள் மீண்டும் "ஆம், வேலை முடிந்தது" ஐ அழுத்தலாம்.',
+  "SDMS did not give the company's details. We are looking into it — if it is urgent, issue the permit on SDMS yourself.":
+    'SDMS கம்பெனியின் விவரங்களைத் தரவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம் — அவசரமாக இருந்தால், நீங்களே SDMS இல் பர்மிட்டை வழங்குங்கள்.',
+  'No engineer of this company is valid on SDMS right now. The company must add its engineer on SDMS — we have been told too.':
+    'இந்த நிறுவனத்தின் எந்த இன்ஜினியரும் இப்போது SDMS இல் செல்லுபடியாக இல்லை. நிறுவனம் தனது இன்ஜினியரை SDMS இல் சேர்க்க வேண்டும் — எங்களுக்கும் இதைத் தெரிவித்துள்ளனர்.',
+  'Here is a short video for each of your services, and sentences you can use to ask in this chat. Watch one to get a ✓.':
+    'இதோ உங்கள் ஒவ்வொரு சேவைக்கும் ஒரு சிறிய வீடியோ, மேலும் இந்த சாட்டில் கேட்பதற்குப் பயன்படுத்தக்கூடிய வாக்கியங்கள். ஒன்றைப் பார்த்தால் ✓ கிடைக்கும்.',
+  'Your videos': 'உங்கள் வீடியோக்கள்',
+  Copy: 'நகலெடு',
+  Copied: 'நகலெடுக்கப்பட்டது',
+  'Press and hold to copy': 'நகலெடுக்க அழுத்திப் பிடியுங்கள்',
+  New: 'புதிது',
+  Notice: 'அறிவிப்பு',
+  Important: 'முக்கியம்',
+  'From MDG': 'MDG இடமிருந்து',
+  'This one is important. Please read it all.':
+    'இது முக்கியமானது. தயவுசெய்து முழுவதும் படியுங்கள்.',
+  'opens in the browser': 'பிரவுசரில் திறக்கும்',
+  'Watch the video': 'வீடியோவைப் பாருங்கள்',
+  'Play the video: {title}': 'வீடியோவை இயக்குங்கள்: {title}',
+  'For outlets with {name}': '{name} உள்ள பெட்ரோல் பங்க்குகளுக்கு',
+  'Sent {when}': '{when} அனுப்பப்பட்டது',
+  'MDG has something important. Please read it.':
+    'MDG இடம் முக்கியமான தகவல் உள்ளது. தயவுசெய்து படியுங்கள்.',
+  'A letter from MDG': 'MDG இடமிருந்து ஒரு கடிதம்',
+  'Not in this claim': 'இந்த க்ளெய்மில் இல்லை',
+  Dispensers: 'டிஸ்பென்சர்கள்',
+  'No reference shown by the portal.': 'போர்ட்டல் எந்த குறிப்பு எண்ணையும் காட்டவில்லை.',
+  Year: 'ஆண்டு',
+  'We filed your calibration subsidy claim for {fy}.':
+    '{fy} க்கான உங்கள் கேலிபரேஷன் மானிய க்ளெய்மை தாக்கல் செய்துள்ளோம்.',
+  'In this claim': 'இந்த க்ளெய்மில்',
+  'Subsidy claim filed {fmtRs}, {fmtNozzles}':
+    'மானிய க்ளெய்ம் தாக்கல் செய்யப்பட்டது {fmtRs}, {fmtNozzles}',
+  'Filed {fmtDay}': '{fmtDay} அன்று தாக்கல் செய்யப்பட்டது',
+  'Already there': 'ஏற்கனவே உள்ளது',
+  'Safety declaration': 'பாதுகாப்பு டிக்ளரேஷன்',
+  'Washroom declaration': 'வாஷ்ரூம் டிக்ளரேஷன்',
+  'Last 14 days': 'கடந்த 14 நாட்கள்',
+  Filed: 'சமர்ப்பிக்கப்பட்டது',
+  'No filing': 'சமர்ப்பிப்பு இல்லை',
+  'This report': 'இந்த ரிப்போர்ட்',
+  'Outside photo': 'வெளிப்புற போட்டோ',
+  'Inside photo': 'உட்புற போட்டோ',
+  'Same photos as last time': 'கடந்த முறை இருந்த அதே போட்டோக்கள்',
+  'The photos for this one are not kept here.': 'இதற்கான போட்டோக்கள் இங்கே சேமிக்கப்படவில்லை.',
+  "This was already on IndianOil's portal. MDG did not file it.":
+    'இது ஏற்கனவே IndianOil போர்ட்டலில் இருந்தது. இதை MDG தாக்கல் செய்யவில்லை.',
+  "The safety declaration for {d} is filed on IndianOil's portal.":
+    '{d} க்கான பாதுகாப்பு டிக்ளரேஷன் IndianOil இன் போர்ட்டலில் தாக்கல் செய்யப்பட்டுள்ளது.',
+  "The washroom declaration for {d} is filed on IndianOil's portal.":
+    '{d} க்கான வாஷ்ரூம் டிக்ளரேஷன் IndianOil இன் போர்ட்டலில் தாக்கல் செய்யப்பட்டுள்ளது.',
+  'It was for {forDay}. It went in on {filed}.':
+    'இது {forDay} க்கானது. {filed} அன்று சமர்ப்பிக்கப்பட்டது.',
+  'Filed every day.': 'ஒவ்வொரு நாளும் தாக்கல் செய்யப்பட்டது.',
+  'Filed every {days} days.': 'ஒவ்வொரு {days} நாட்களுக்கும் சமர்ப்பிக்கப்பட்டது.',
+  'Filed {filed}. Next {next}.': '{filed} அன்று சமர்ப்பிக்கப்பட்டது. அடுத்தது {next}.',
+  'Filed {filed}.': '{filed} அன்று சமர்ப்பிக்கப்பட்டது.',
+  'Already on the portal, {fmtDay}': 'ஏற்கனவே போர்ட்டலில் உள்ளது, {fmtDay}',
+  'Filed, {fmtDay}': 'சமர்ப்பிக்கப்பட்டது, {fmtDay}',
+  '{streak} days in a row': 'தொடர்ந்து {streak} நாட்கள்',
+  'Before this: {fmtDay}': 'இதற்கு முன்: {fmtDay}',
+  '{n} was already on the portal, {d}': '{n} ஏற்கனவே போர்ட்டலில் இருந்தது, {d}',
+  '{n} filed, {d}': '{n} சமர்ப்பிக்கப்பட்டன, {d}',
+  "Filed by MDG's team on IndianOil's portal.": 'MDG டீம் IndianOil போர்ட்டலில் தாக்கல் செய்தது.',
+  Date: 'தேதி',
+  'Saved, not confirmed': 'சேமிக்கப்பட்டது, உறுதியாகவில்லை',
+  'Not done': 'செய்யப்படவில்லை',
+  'Audit {no}': 'ஆடிட் {no}',
+  'No audit is open right now.': 'இப்போது எந்த ஆடிட்டும் திறந்திருக்கவில்லை.',
+  'Audit checklist': 'ஆடிட் சரிபார்ப்புப் பட்டியல்',
+  "We marked {fmtPoints} as done on IndianOil's portal and submitted them.":
+    '{fmtPoints} ஐ IndianOil இன் போர்ட்டலில் முடிந்தவை என்று குறித்து, அவற்றைச் சமர்ப்பித்துவிட்டோம்.',
+  'Nothing was open to do.': 'செய்வதற்கு திறந்த நிலையில் எதுவும் இருக்கவில்லை.',
+  'We stopped part-way. Points are saved but the submit is not confirmed. We are looking into it.':
+    'நாங்கள் பாதியில் நின்றுவிட்டோம். புள்ளிகள் சேமிக்கப்பட்டுள்ளன, ஆனால் சமர்ப்பித்தது உறுதியாகவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்.',
+  "IndianOil's portal did not accept the login, so nothing was filed. We are looking into it.":
+    'IndianOil இன் போர்ட்டல் லாகினை ஏற்கவில்லை, அதனால் எதுவும் சமர்ப்பிக்கப்படவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்.',
+  'The audit did not go through. We are looking into it.':
+    'ஆடிட் நிறைவேறவில்லை. நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்.',
+  'Still open on the portal: {fmtPoints}': 'போர்ட்டலில் இன்னும் திறந்திருப்பது: {fmtPoints}',
+  'Electrical audit filed: {fmtPoints}': 'மின்சார ஆடிட் சமர்ப்பிக்கப்பட்டது: {fmtPoints}',
+  'Electrical audit: nothing was open': 'மின்சார ஆடிட்: திறந்த நிலையில் எதுவும் இருக்கவில்லை',
+  'Electrical audit stopped part-way{n1}': 'மின்சார ஆடிட் பாதியில் நின்றது{n1}',
+  'Electrical audit did not go through': 'மின்சார ஆடிட் நிறைவேறவில்லை',
+  'The audit stopped part-way': 'ஆடிட் பாதியில் நின்றது',
+  'The audit did not go through': 'ஆடிட் நிறைவேறவில்லை',
+  'Order placed': 'ஆர்டர் வைக்கப்பட்டது',
+  'Tanker assigned': 'டேங்கர் ஒதுக்கப்பட்டது',
+  Loaded: 'ஏற்றப்பட்டது',
+  Delivered: 'டெலிவரி செய்யப்பட்டது',
+  Closed: 'மூடப்பட்டது',
+  'Order journey': 'ஆர்டர் பயணம்',
+  'Step {i} of 4': 'படி {i} / 4',
+  current: 'தற்போதைய',
+  done: 'முடிந்தது',
+  'not yet': 'இன்னும் இல்லை',
+  'This order did not go further': 'இந்த ஆர்டர் அடுத்த கட்டத்திற்குச் செல்லவில்லை',
+  'Placing the order': 'ஆர்டர் வைக்கப்படுகிறது',
+  'Tanker on the way': 'டேங்கர் வந்துகொண்டிருக்கிறது',
+  'Order closed': 'ஆர்டர் முடிக்கப்பட்டது',
+  'Order not taken': 'ஆர்டர் எடுக்கப்படவில்லை',
+  'Order cancelled': 'ஆர்டர் ரத்து செய்யப்பட்டது',
+  'Order not placed': 'ஆர்டர் வைக்கப்படவில்லை',
+  '{n} orders': '{n} ஆர்டர்கள்',
+  '1 order': '1 ஆர்டர்',
+  'Tanker not assigned yet': 'டேங்கர் இன்னும் ஒதுக்கப்படவில்லை',
+  'Earlier tanker': 'முந்தைய டேங்கர்',
+  'Delivery day': 'டெலிவரி நாள்',
+  Shipment: 'சரக்கு',
+  'Order number': 'ஆர்டர் எண்',
+  'MDG placed this for you': 'இதை MDG உங்களுக்காக ஆர்டர் செய்தது',
+  'Placed by you': 'நீங்கள் வைத்தது',
+  'Order source': 'ஆர்டர் எங்கிருந்து வந்தது',
+  'Seen on the portal just now.': 'போர்ட்டலில் இப்போதுதான் பார்க்கப்பட்டது.',
+  'Total {kl}': 'மொத்தம் {kl}',
+  'KL not shown': 'KL காட்டப்படவில்லை',
+  'As of {when}': '{when} நிலவரப்படி',
+  Status: 'நிலை',
+  'Not taken': 'எடுக்கப்படவில்லை',
+  'Not sure': 'உறுதியாகத் தெரியவில்லை',
+  'Not placed': 'ஆர்டர் செய்யப்படவில்லை',
+  Cancelled: 'ரத்து செய்யப்பட்டது',
+  Cancelling: 'ரத்து செய்யப்படுகிறது',
+  'Not run': 'இயங்கவில்லை',
+  'No tanker yet': 'இன்னும் டேங்கர் இல்லை',
+  Lapsed: 'நேரம் முடிந்தது',
+  'Tanker changed': 'டேங்கர் மாற்றப்பட்டது',
+  'Tanker details': 'டேங்கர் விவரங்கள்',
+  'Maybe a repeat': 'மீண்டும் வந்ததாக இருக்கலாம்',
+  'Taking longer': 'அதிக நேரம் எடுக்கிறது',
+  'Open orders': 'திறந்த ஆர்டர்கள்',
+  'Not following': 'பின்தொடரப்படவில்லை',
+  "Your fuel order is placed on IndianOil's portal. We will tell you here as soon as a tanker is assigned.":
+    'உங்கள் எரிபொருள் ஆர்டர் IndianOil போர்ட்டலில் வைக்கப்பட்டுள்ளது. டேங்கர் ஒதுக்கப்பட்டவுடன் இங்கே உங்களுக்குத் தெரிவிப்போம்.',
+  'IndianOil did not take your fuel order.': 'IndianOil உங்கள் எரிபொருள் ஆர்டரை ஏற்கவில்லை.',
+  'We could not confirm that the order went through. Please check the portal.':
+    'ஆர்டர் சென்றதா என்பதை எங்களால் உறுதிப்படுத்த முடியவில்லை. தயவுசெய்து போர்ட்டலைப் பாருங்கள்.',
+  'Your fuel order was not placed.': 'உங்கள் எரிபொருள் ஆர்டர் வைக்கப்படவில்லை.',
+  'Your tanker is assigned: {tt}. Delivery {day}.':
+    'உங்கள் டேங்கர் ஒதுக்கப்பட்டது: {tt}. டெலிவரி {day}.',
+  'Your tanker is assigned: {tt}.': 'உங்கள் டேங்கர் ஒதுக்கப்பட்டது: {tt}.',
+  'Your tanker {tt} was assigned earlier.': 'உங்கள் டேங்கர் {tt} முன்பே ஒதுக்கப்பட்டது.',
+  'Your tanker is assigned.': 'உங்கள் டேங்கர் ஒதுக்கப்பட்டது.',
+  'Your fuel order is cancelled.': 'உங்கள் எரிபொருள் ஆர்டர் ரத்து செய்யப்பட்டது.',
+  'Your fuel order is being cancelled.': 'உங்கள் எரிபொருள் ஆர்டர் ரத்து செய்யப்படுகிறது.',
+  'The portal did not let us cancel. The order is still on.':
+    'போர்ட்டல் எங்களை ரத்து செய்ய அனுமதிக்கவில்லை. ஆர்டர் இன்னும் நடப்பில் உள்ளது.',
+  'We could not confirm that the order was cancelled. Please check the portal.':
+    'ஆர்டர் ரத்தானதா என்பதை எங்களால் உறுதிப்படுத்த முடியவில்லை. தயவுசெய்து போர்ட்டலைப் பாருங்கள்.',
+  'The order was not cancelled.': 'ஆர்டர் ரத்து செய்யப்படவில்லை.',
+  'The order had already run out of time.': 'ஆர்டருக்கான நேரம் ஏற்கெனவே முடிந்துவிட்டது.',
+  'IndianOil has not run this order.': 'IndianOil இந்த ஆர்டரை இயக்கவில்லை.',
+  'No tanker has been assigned to this order by the afternoon.':
+    'மதியத்திற்குள் இந்த ஆர்டருக்கு டேங்கர் ஒதுக்கப்படவில்லை.',
+  'The order ran out of time without IndianOil running it.':
+    'IndianOil இந்த ஆர்டரை இயக்காமலேயே ஆர்டருக்கான நேரம் முடிந்துவிட்டது.',
+  'This order is closed on the portal.': 'இந்த ஆர்டர் போர்ட்டலில் மூடப்பட்டுள்ளது.',
+  'Your tanker has changed. The new tanker is {tt}.':
+    'உங்கள் டேங்கர் மாற்றப்பட்டுள்ளது. புதிய டேங்கர் {tt}.',
+  'Your tanker has changed.': 'உங்கள் டேங்கர் மாற்றப்பட்டுள்ளது.',
+  'Tanker details added: {tt}.': 'டேங்கர் விவரங்கள் சேர்க்கப்பட்டன: {tt}.',
+  'Tanker details added.': 'டேங்கர் விவரங்கள் சேர்க்கப்பட்டன.',
+  'This looks like the same order as {other}.': 'இது {other} போன்ற அதே ஆர்டராகத் தெரிகிறது.',
+  'This looks like the same order as another one.':
+    'இது மற்றொரு ஆர்டர் போன்ற அதே ஆர்டராகத் தெரிகிறது.',
+  'Placing your order is taking longer than usual.':
+    'உங்கள் ஆர்டரை வைப்பது வழக்கத்தை விட அதிக நேரம் எடுக்கிறது.',
+  'We are not able to follow this order.': 'இந்த ஆர்டரை எங்களால் கண்காணிக்க முடியவில்லை.',
+  'Your open fuel orders as of {when}.': '{when} நிலவரப்படி உங்கள் திறந்த எரிபொருள் ஆர்டர்கள்.',
+  'You have no open fuel orders right now.':
+    'இப்போது உங்களுக்குத் திறந்த எரிபொருள் ஆர்டர்கள் எதுவும் இல்லை.',
+  'Next check {when}': 'அடுத்த சரிபார்ப்பு {when}',
+  'Short by {n}': '{n} குறைவு',
+  'Your credit limit was not enough for this order.':
+    'இந்த ஆர்டருக்கு உங்கள் கிரெடிட் லிமிட் போதுமானதாக இருக்கவில்லை.',
+  'Your credit position ({when})': 'உங்கள் கிரெடிட் நிலை ({when})',
+  'To deposit {n}': 'டெபாசிட் செய்ய வேண்டியது {n}',
+  'To deposit {n} by {day}': '{day} க்குள் டெபாசிட் செய்ய வேண்டியது {n}',
+  'Overdue {n}': 'கெடு தாண்டியது {n}',
+  'IndianOil holds your advance {n}': 'IndianOil உங்கள் அட்வான்ஸ் {n} ஐ வைத்திருக்கிறது',
+  'Your usual tanker size is {kl}.': 'உங்கள் வழக்கமான டேங்கர் அளவு {kl}.',
+  'We could not sign in to IndianOil, so the order was not placed.':
+    'IndianOil இல் எங்களால் லாகின் செய்ய முடியவில்லை, அதனால் ஆர்டர் செய்யப்படவில்லை.',
+  'The order ran out of time.': 'ஆர்டருக்கான நேரம் முடிந்துவிட்டது.',
+  "IndianOil's site asked for a check. We will try again.":
+    'IndianOil தளம் ஒரு சரிபார்ப்பைக் கேட்டது. மீண்டும் முயல்வோம்.',
+  'We are waiting a little before trying again.':
+    'மீண்டும் முயல்வதற்கு முன் சிறிது நேரம் காத்திருக்கிறோம்.',
+  "IndianOil's site is busy. We will try again.":
+    'IndianOil தளம் பரபரப்பாக உள்ளது. மீண்டும் முயல்வோம்.',
+  "We cannot reach IndianOil's site right now. We will try again.":
+    'IndianOil இன் தளத்தை இப்போது எங்களால் அணுக முடியாது. நாங்கள் மீண்டும் முயற்சிப்போம்.',
+  'We will keep trying until {when}.': '{when} வரை தொடர்ந்து முயல்வோம்.',
+  'The fuel order service is paused, so we are not following this order.':
+    'எரிபொருள் ஆர்டர் சேவை தற்காலிகமாக நிறுத்தப்பட்டுள்ளது, அதனால் இந்த ஆர்டரை நாங்கள் கண்காணிக்கவில்லை.',
+  'IndianOil login is not working, so we cannot follow this order.':
+    'IndianOil லாகின் வேலை செய்யவில்லை, அதனால் எங்களால் இந்த ஆர்டரைக் கண்காணிக்க முடியாது.',
+  'Fuel order not placed: short of funds': 'எரிபொருள் ஆர்டர் வைக்கப்படவில்லை: நிதி போதவில்லை',
+  'IndianOil did not take your fuel order': 'IndianOil உங்கள் எரிபொருள் ஆர்டரை ஏற்கவில்லை',
+  'See the reason in the report.': 'காரணத்தை ரிப்போர்ட்டில் பாருங்கள்.',
+  'Fuel order was not placed': 'எரிபொருள் ஆர்டர் வைக்கப்படவில்லை',
+  'Not sure the order went through': 'ஆர்டர் சென்றதா என்பது உறுதியாகத் தெரியவில்லை',
+  'Please check the portal.': 'தயவுசெய்து போர்ட்டலைப் பாருங்கள்.',
+  'New tanker {tt}.': 'புதிய டேங்கர் {tt}.',
+  'We are watching the portal.': 'நாங்கள் போர்ட்டலைக் கவனித்து வருகிறோம்.',
+  'IndianOil has not run the order': 'IndianOil ஆர்டரை இயக்கவில்லை',
+  'The order ran out of time': 'ஆர்டருக்கான நேரம் முடிந்துவிட்டது',
+  'This order may be a repeat': 'இந்த ஆர்டர் மீண்டும் செய்த ஆர்டராக இருக்கலாம்',
+  'We cannot follow this order': 'எங்களால் இந்த ஆர்டரைக் கண்காணிக்க முடியாது',
+  'Order {no}': 'ஆர்டர் {no}',
+  Period: 'காலம்',
+  '{a} to {b}': '{a} முதல் {b} வரை',
+  'on {a}': '{a} அன்று',
+  'Showing the {shown} newest of {total}. Totals cover all {total}.':
+    '{total} இல் புதிய {shown} காட்டப்படுகிறது. மொத்தங்கள் அனைத்து {total} க்கும் உரியவை.',
+  'Showing the {shown} newest of {total}. The totals below are of these {shown}.':
+    '{total} இல் புதிய {shown} காட்டப்படுகிறது. கீழே உள்ள மொத்தங்கள் இந்த {shown} க்கு மட்டும்.',
+  'What it was': 'அது என்ன',
+  Amount: 'தொகை',
+  Charged: 'கட்டணம் விதிக்கப்பட்டது',
+  'Paid to you': 'உங்களுக்குச் செலுத்தப்பட்டது',
+  'We are looking into it': 'நாங்கள் இதை விசாரித்து வருகிறோம்',
+  'Charged (of these {n})': 'கட்டணம் விதிக்கப்பட்டது (இவற்றில் {n})',
+  'Paid to you (of these {n})': 'உங்களுக்குச் செலுத்தப்பட்டது (இவற்றில் {n})',
+  'Charged (all {n})': 'கட்டணம் விதிக்கப்பட்டது (மொத்தம் {n})',
+  'Paid to you (all {n})': 'உங்களுக்குச் செலுத்தப்பட்டது (மொத்தம் {n})',
+  'This is not your DOD deposit amount.': 'இது உங்கள் DOD டெபாசிட் தொகை அல்ல.',
+  'Read from the IndianOil portal: {when}': 'IndianOil போர்ட்டலில் இருந்து படிக்கப்பட்டது: {when}',
+  '{n} other entries on your account': 'உங்கள் கணக்கில் மேலும் {n} பதிவுகள்',
+  '1 other entry on your account': 'உங்கள் கணக்கில் மேலும் 1 பதிவு',
+  '{c} charged, {r} paid to you': '{c} கட்டணம் விதிக்கப்பட்டது, {r} உங்களுக்குச் செலுத்தப்பட்டது',
+  '{n} other entries: {money}': '{n} மற்ற பதிவுகள்: {money}',
+  '1 other entry: {money}': '1 மற்ற பதிவு: {money}',
+  'Outlet {code}': 'பெட்ரோல் பங்க் {code}',
+  Fire: 'தீ',
+  'Fuel spill': 'எரிபொருள் கசிவு',
+  Leak: 'கசிவு',
+  Electrical: 'மின்சாரம்',
+  Vehicle: 'வாகனம்',
+  Injury: 'காயம்',
+  'Security threat': 'பாதுகாப்பு அச்சுறுத்தல்',
+  'Natural disaster': 'இயற்கைப் பேரிடர்',
+  Explosion: 'வெடிப்பு',
+  Siren: 'சைரன்',
+  'Chief controller': 'தலைமைக் கட்டுப்பாட்டாளர்',
+  'Site controller': 'தளக் கட்டுப்பாட்டாளர்',
+  'Fire team': 'தீயணைப்புக் குழு',
+  'Medical team': 'மருத்துவக் குழு',
+  Security: 'செக்யூரிட்டி',
+  'Mutual aid': 'பரஸ்பர உதவி',
+  'Emergency team': 'அவசரகாலக் குழு',
+  Others: 'மற்றவை',
+  'How fast each step started': 'ஒவ்வொரு படியும் எவ்வளவு வேகமாகத் தொடங்கியது',
+  Expected: 'எதிர்பார்த்தது',
+  Actual: 'உண்மையில்',
+  'Photo 1': 'போட்டோ 1',
+  'Photo 2': 'போட்டோ 2',
+  'Where it stands': 'தற்போதைய நிலை',
+  Now: 'இப்போது',
+  Next: 'அடுத்தது',
+  'Step {n1}': 'படி {n1}',
+  'We are checking your photos. Then we file it.':
+    'உங்கள் போட்டோக்களை நாங்கள் சரிபார்க்கிறோம். பிறகு அதைத் தாக்கல் செய்வோம்.',
+  "We filed your mock drill report on IndianOil's portal.":
+    'உங்கள் மாக் டிரில் ரிப்போர்ட்டை IndianOil இன் போர்ட்டலில் தாக்கல் செய்துவிட்டோம்.',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} இல் (எதிர்பார்த்தது {fmtSeconds2})',
+  "IndianOil's officer approves": 'IndianOil அதிகாரி ஒப்புதல் அளிக்கிறார்',
+  "Waiting for IndianOil's officer (as of {day})":
+    'IndianOil அதிகாரிக்காகக் காத்திருக்கிறோம் ({day} நிலவரப்படி)',
+  'IndianOil sent it back. Please send the photos again in the chat.':
+    'IndianOil இதைத் திருப்பி அனுப்பிவிட்டது. தயவுசெய்து போட்டோக்களை சாட்டில் மீண்டும் அனுப்புங்கள்.',
+  "Filed {day}. The approval is IndianOil's.":
+    '{day} அன்று தாக்கல் செய்யப்பட்டது. ஒப்புதல் IndianOil இடம் உள்ளது.',
+  'Your report arrived': 'உங்கள் ரிப்போர்ட் வந்துவிட்டது',
+  'We checked the photos': 'போட்டோக்களைச் சரிபார்த்தோம்',
+  'Filed on the portal': 'போர்ட்டலில் தாக்கல் செய்யப்பட்டது',
+  'Started {start}': 'தொடக்கம் {start}',
+  'People present {present}.{n2}': 'இருந்தவர்கள் {present}.{n2}',
+  'Level {level} drill': 'நிலை {level} ஒத்திகை',
+  'Mock drill received, checking the photos':
+    'மாக் டிரில் கிடைத்தது, போட்டோக்களைச் சரிபார்க்கிறோம்',
+  'Mock drill filed, {d}{len}': 'மாக் டிரில் தாக்கல் செய்யப்பட்டது, {d}{len}',
+  'Send photos again': 'போட்டோக்களை மீண்டும் அனுப்புங்கள்',
+  'Road permit': 'சாலை அனுமதி',
+  'Explosive licence': 'வெடிபொருள் உரிமம்',
+  Insurance: 'காப்பீடு',
+  'Fitness certificate': 'தகுதிச் சான்றிதழ்',
+  'Pollution (PUC)': 'மாசு கட்டுப்பாடு (PUC)',
+  'Date of manufacture': 'தயாரிப்புத் தேதி',
+  'days left': 'நாட்கள் உள்ளன',
+  'day left': 'நாள் உள்ளது',
+  'days ago': 'நாட்களுக்கு முன்',
+  'day ago': 'நாள் முன்பு',
+  'Ran out': 'காலம் முடிந்தது',
+  'Last day': 'கடைசி நாள்',
+  Papers: 'ஆவணங்கள்',
+  'ran out {fmtDays} ago': '{fmtDays} முன்பு முடிந்துவிட்டது',
+  'ends today': 'இன்றுடன் முடிகிறது',
+  'ends in {fmtDays}': '{fmtDays} இல் முடிகிறது',
+  'No paper is running out.': 'எந்த ஆவணத்தின் காலமும் முடியப் போகவில்லை.',
+  'Renew with the authority. We will see the new date in our daily read. Nothing to upload.':
+    'சம்பந்தப்பட்ட அதிகார அமைப்பிடம் புதுப்பியுங்கள். எங்கள் தினசரி ரீடிங்கில் புதிய தேதியைப் பார்ப்போம். பதிவேற்ற எதுவும் இல்லை.',
+  'Please send us the new paper. We will file it.':
+    'தயவுசெய்து புதிய ஆவணத்தை எங்களுக்கு அனுப்புங்கள். நாங்கள் அதைத் தாக்கல் செய்வோம்.',
+  'Renew it with the authority, then send us the new paper.':
+    'சம்பந்தப்பட்ட அதிகார அமைப்பிடம் புதுப்பித்து, பிறகு புதிய ஆவணத்தை எங்களுக்கு அனுப்புங்கள்.',
+  'Every paper on this list has run out.':
+    'இந்தப் பட்டியலில் உள்ள அனைத்து ஆவணங்களும் காலாவதியாகிவிட்டன.',
+  'Days counted from {fmtDay}': '{fmtDay} முதல் நாட்கள் கணக்கிடப்பட்டன',
+  'Renew it with the authority. Nothing to upload.':
+    'சம்பந்தப்பட்ட அதிகார அமைப்பிடம் புதுப்பியுங்கள். பதிவேற்ற எதுவும் இல்லை.',
+  'Papers running out (as of {fmtDay})': 'முடியப்போகும் ஆவணங்கள் ({fmtDay} நிலவரப்படி)',
+  Pending: 'நிலுவையில்',
+  'Pending — needs attention': 'நிலுவையில் — கவனம் தேவை',
+  'Carried forward': 'அடுத்ததற்கு எடுத்துச் செல்லப்பட்டது',
+  confirmed: 'உறுதிசெய்யப்பட்டது',
+  'Daily target': 'தினசரி இலக்கு',
+  'No confirmed submissions for this day yet.':
+    'இந்த நாளுக்கு இன்னும் உறுதிசெய்யப்பட்ட சமர்ப்பிப்புகள் இல்லை.',
+  'Confirmation screenshots': 'உறுதிப்படுத்தல் ஸ்கிரீன்ஷாட்கள்',
+  Confirmation: 'உறுதிப்படுத்தல்',
+  'No confirmation screenshots saved yet.':
+    'உறுதிப்படுத்தல் ஸ்கிரீன்ஷாட்கள் இன்னும் சேமிக்கப்படவில்லை.',
+  'Nightly summary sent to your chat.': 'இரவு சுருக்கம் உங்கள் சாட்டிற்கு அனுப்பப்பட்டது.',
+  'Summary scheduled for 10 pm IST the following day.':
+    'சுருக்கம் மறுநாள் இரவு 10 மணிக்கு (IST) அனுப்ப திட்டமிடப்பட்டுள்ளது.',
+  'Darpan reports': 'Darpan ரிப்போர்ட்டுகள்',
+  Day: 'நாள்',
+  'Could not load Darpan reports.': 'Darpan ரிப்போர்ட்டுகளை ஏற்ற முடியவில்லை.',
+  'No Darpan entries for this period.': 'இந்தக் காலத்திற்கு Darpan பதிவுகள் இல்லை.',
+  'Density register page': 'அடர்த்தி ரெஜிஸ்டர் பக்கம்',
+  'One flat photo of that day’s density register page, with the date and every line readable.':
+    'அந்த நாளின் அடர்த்தி ரெஜிஸ்டர் பக்கத்தின் ஒரே தட்டையான போட்டோ, தேதியும் ஒவ்வொரு வரியும் தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',
+  'Send this register page?': 'இந்த ரெஜிஸ்டர் பக்கத்தை அனுப்பலாமா?',
+  'Fire NOC': 'தீ NOC',
+  'Every page of the fire NOC, with the date it is valid until clearly readable.':
+    'தீ NOC இன் ஒவ்வொரு பக்கமும், அது செல்லுபடியாகும் தேதி தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',
+  'Send your fire NOC?': 'உங்கள் தீ NOC ஐ அனுப்பலாமா?',
+  'A document MDG asked for': 'MDG கேட்ட ஒரு ஆவணம்',
+  'Photograph the whole paper MDG named, flat and in good light.':
+    'MDG குறிப்பிட்ட முழு பேப்பரையும் தட்டையாக, நல்ல வெளிச்சத்தில் போட்டோ எடுங்கள்.',
+  'Send this document?': 'இந்த ஆவணத்தை அனுப்புகிறீர்களா?',
+  'Explosive (PESO) licence': 'வெடிபொருள் (PESO) உரிமம்',
+  'Every page of the PESO licence, with the date it runs to clearly readable.':
+    'PESO உரிமத்தின் ஒவ்வொரு பக்கமும், அது செல்லுபடியாகும் தேதி தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',
+  'Send your explosive licence?': 'உங்கள் வெடிபொருள் உரிமத்தை அனுப்புகிறீர்களா?',
+  'The whole trade licence, with the date it runs to clearly readable.':
+    'முழு வர்த்தக உரிமமும், அது செல்லுபடியாகும் தேதி தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',
+  'Send your trade licence?': 'உங்கள் வர்த்தக உரிமத்தை அனுப்புகிறீர்களா?',
+  'Weights & Measures licence': 'எடைகள் மற்றும் அளவுகள் உரிமம்',
+  'The whole W&M licence, with the date it is valid till clearly readable.':
+    'முழு W&M உரிமமும், அது செல்லுபடியாகும் தேதி தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',
+  'Send your Weights & Measures licence?':
+    'உங்கள் எடைகள் மற்றும் அளவுகள் உரிமத்தை அனுப்புகிறீர்களா?',
+  'Signed calibration claim letter': 'கையொப்பமிட்ட அளவீட்டுச் சரிபார்ப்பு க்ளெய்ம் கடிதம்',
+  'The letter MDG sent, printed, signed and stamped by the owner — the whole page, clearly readable.':
+    'MDG அனுப்பிய கடிதம், உரிமையாளர் பிரிண்ட் எடுத்து, கையொப்பமிட்டு, முத்திரையிட்டது. முழுப் பக்கமும் தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',
+  'Send the signed letter?': 'கையொப்பமிட்ட கடிதத்தை அனுப்புகிறீர்களா?',
+  'Happy Independence Day': 'சுதந்திர தின வாழ்த்துகள்',
+  'Happy Republic Day': 'குடியரசு தின வாழ்த்துகள்',
+  'Happy Diwali': 'தீபாவளி வாழ்த்துகள்',
+  'Happy Holi': 'ஹோலி வாழ்த்துகள்',
+  'Happy New Year': 'புத்தாண்டு வாழ்த்துகள்',
+  "Update today's DSR (before 10 am)": 'இன்றைய DSR ஐப் புதுப்பியுங்கள் (காலை 10 மணிக்கு முன்)',
+  "Copy yesterday's figures into the DSR book before 10 am. Send a photo of the full page.":
+    'காலை 10 மணிக்கு முன் நேற்றைய எண்களை DSR புத்தகத்தில் எழுதுங்கள். முழுப் பக்கத்தின் போட்டோவை அனுப்புங்கள்.',
+  'Update density book (before 10 am)':
+    'அடர்த்தி புத்தகத்தைப் புதுப்பியுங்கள் (காலை 10 மணிக்கு முன்)',
+  'We read this from the density register page you send each morning. Nothing more to send.':
+    'நீங்கள் தினமும் காலை அனுப்பும் அடர்த்தி ரெஜிஸ்டர் பக்கத்திலிருந்து இதை நாங்கள் படிக்கிறோம். வேறு எதுவும் அனுப்ப வேண்டாம்.',
+  'Update stock board (by 10 am)': 'ஸ்டாக் போர்டைப் புதுப்பியுங்கள் (காலை 10 மணிக்குள்)',
+  "Write the morning stock on the board. The photo must show the whole board and today's date.":
+    'காலை ஸ்டாக்கை போர்டில் எழுதுங்கள். போட்டோவில் முழு போர்டும் இன்றைய தேதியும் தெரிய வேண்டும்.',
+  'Fill toilet inspection sheet': 'கழிப்பறை ஆய்வுத் தாளை நிரப்புங்கள்',
+  'Print the sheet, fill every time slot, sign it. Send a photo showing all rows and the signature.':
+    'தாளைப் பிரிண்ட் எடுத்து, ஒவ்வொரு நேர இடத்தையும் நிரப்பி, கையொப்பமிடுங்கள். எல்லா வரிசைகளும் கையொப்பமும் தெரியும்படி போட்டோ அனுப்புங்கள்.',
+  'Fill bathroom display sheet outside': 'வெளியே குளியலறை காட்சித் தாளை நிரப்புங்கள்',
+  'Print the sheet, put it on the bathroom door and fill it. Send a photo with the door in view.':
+    'தாளைப் பிரிண்ட் எடுத்து, குளியலறைக் கதவில் ஒட்டி, நிரப்புங்கள். கதவு தெரியும்படி போட்டோ அனுப்புங்கள்.',
+  'Display PESO licence number': 'PESO உரிம எண்ணைக் காட்சிப்படுத்துங்கள்',
+  'The PESO licence number must be displayed where customers can see it. Photo must show the number clearly.':
+    'PESO உரிம எண் வாடிக்கையாளர்களுக்குத் தெரியும் இடத்தில் காட்சிப்படுத்தப்பட வேண்டும். போட்டோவில் எண் தெளிவாகத் தெரிய வேண்டும்.',
+  'Display emergency number outside': 'வெளியே அவசர எண்ணைக் காட்சிப்படுத்துங்கள்',
+  'Print the emergency numbers poster and put it up outside. Send a photo of it on the wall.':
+    'அவசர எண்கள் போஸ்டரைப் பிரிண்ட் எடுத்து வெளியே ஒட்டுங்கள். சுவரில் ஒட்டியிருக்கும் போட்டோவை அனுப்புங்கள்.',
+  'Keep first-aid box stocked': 'முதலுதவிப் பெட்டியில் பொருட்களை நிரப்பி வையுங்கள்',
+  'Open the box and photograph everything inside. Medicines must be in date.':
+    'பெட்டியைத் திறந்து உள்ளே இருக்கும் அனைத்தையும் போட்டோ எடுங்கள். மருந்துகள் காலாவதியாகாமல் இருக்க வேண்டும்.',
+  'Keep complaint book ready': 'புகார் புத்தகத்தைத் தயாராக வையுங்கள்',
+  'The complaint book must be at the counter. Photo shows the book open at the first page with the outlet name.':
+    'புகார் புத்தகம் கவுன்டரில் இருக்க வேண்டும். போட்டோவில் புத்தகம் முதல் பக்கத்தில் திறந்து, பெட்ரோல் பங்க் பெயருடன் தெரிய வேண்டும்.',
+  'Keep stock variation within limit': 'ஸ்டாக் வேறுபாட்டை வரம்புக்குள் வைத்திருங்கள்',
+  "We read this from the day's DSR. Every product must be within the permitted variation.":
+    'இதை அன்றைய DSR இல் இருந்து நாங்கள் படிக்கிறோம். ஒவ்வொரு பொருளும் அனுமதிக்கப்பட்ட வேறுபாட்டுக்குள் இருக்க வேண்டும்.',
+  'Keep DTO trade licence valid': 'DTO வர்த்தக உரிமத்தைச் செல்லுபடியாக வையுங்கள்',
+  'We read the expiry date from your pump papers. Keep it renewed and the date filled in.':
+    'உங்கள் பங்க் ஆவணங்களிலிருந்து காலாவதி தேதியை நாங்கள் படிக்கிறோம். அதைப் புதுப்பித்து, தேதியை நிரப்பி வையுங்கள்.',
+  'Keep weights & measures certificate valid':
+    'எடைகள் மற்றும் அளவுகள் சான்றிதழைச் செல்லுபடியாக வையுங்கள்',
+  'We read the valid-till date from your pump papers. Keep it renewed and the date filled in.':
+    'உங்கள் பங்க் ஆவணங்களிலிருந்து செல்லுபடியாகும் கடைசித் தேதியை நாங்கள் படிக்கிறோம். அதைப் புதுப்பித்து, தேதியை நிரப்பி வையுங்கள்.',
+  'Upload TDS certificate to IOCL portal': 'TDS சான்றிதழை IOCL போர்ட்டலில் பதிவேற்றுங்கள்',
+  'Upload the TDS certificate on the IOCL portal. Send the portal page that shows it was uploaded.':
+    'TDS சான்றிதழை IOCL போர்ட்டலில் பதிவேற்றுங்கள். அது பதிவேற்றப்பட்டதைக் காட்டும் போர்ட்டல் பக்கத்தை அனுப்புங்கள்.',
+  'File subsidy & claim in SDMS': 'SDMS இல் மானியம் மற்றும் க்ளெய்மைப் பதிவு செய்யுங்கள்',
+  'When you file a subsidy or claim in SDMS, send the page showing it was filed.':
+    'SDMS இல் மானியம் அல்லது க்ளெய்ம் பதிவு செய்யும்போது, அது பதிவு செய்யப்பட்டதைக் காட்டும் பக்கத்தை அனுப்புங்கள்.',
+  'Service the air compressor': 'ஏர் கம்ப்ரசரை சர்வீஸ் செய்யுங்கள்',
+  'Send a photo of the service slip or the compressor with the service sticker. The date must be readable.':
+    'சர்வீஸ் சீட்டின் போட்டோவை அல்லது சர்வீஸ் ஸ்டிக்கருடன் இருக்கும் கம்ப்ரசரின் போட்டோவை அனுப்புங்கள். தேதி படிக்கும்படி இருக்க வேண்டும்.',
+  'Clean the underground tank chamber': 'நிலத்தடி டேங்க் அறையைச் சுத்தம் செய்யுங்கள்',
+  'Open the tank chamber lid and photograph the inside. It must be clean and dry.':
+    'டேங்க் அறையின் மூடியைத் திறந்து உள்ளே போட்டோ எடுங்கள். அது சுத்தமாகவும் உலர்ந்தும் இருக்க வேண்டும்.',
+  'Clean the water cooler area': 'தண்ணீர் கூலர் இடத்தைச் சுத்தம் செய்யுங்கள்',
+  'Photograph the water cooler and the floor around it after cleaning.':
+    'சுத்தம் செய்த பிறகு தண்ணீர் கூலரையும் அதைச் சுற்றியுள்ள தரையையும் போட்டோ எடுங்கள்.',
+  'Clean the solar panels': 'சோலார் பேனல்களைச் சுத்தம் செய்யுங்கள்',
+  'Photograph the solar panels after cleaning. No dust or bird droppings on them.':
+    'சுத்தம் செய்த பிறகு சோலார் பேனல்களைப் போட்டோ எடுங்கள். அவற்றில் தூசியோ பறவைக் கழிவோ இருக்கக் கூடாது.',
+  'Display Servo neatly on island': 'ஐலண்டில் Servo ஐ நேர்த்தியாகக் காட்சிப்படுத்துங்கள்',
+  'Arrange the Servo oils neatly on the island. Photo shows the whole display.':
+    'ஐலண்டில் Servo ஆயில்களை நேர்த்தியாக அடுக்குங்கள். போட்டோவில் முழுக் காட்சியும் தெரிய வேண்டும்.',
+  'Register equipment complaint': 'உபகரணப் புகாரைப் பதிவு செய்யுங்கள்',
+  'When a machine, dispenser or pipeline has a problem, send a photo of the complaint you registered.':
+    'இயந்திரம், டிஸ்பென்சர் அல்லது பைப்லைனில் பிரச்சனை இருந்தால், நீங்கள் பதிவு செய்த புகாரின் போட்டோவை அனுப்புங்கள்.',
+  'Store product samples correctly': 'தயாரிப்பு மாதிரிகளைச் சரியாகச் சேமித்து வையுங்கள்',
+  'After taking a product sample, send a photo of the sample box stored in its place.':
+    'தயாரிப்பு மாதிரி எடுத்த பிறகு, மாதிரிப் பெட்டி அதன் இடத்தில் வைக்கப்பட்டிருக்கும் போட்டோவை அனுப்புங்கள்.',
+  'Do tanker decantation & paperwork': 'டேங்கர் டிகாண்டேஷன் மற்றும் ஆவணப் பணிகளைச் செய்யுங்கள்',
+  'After each tanker is emptied, send a photo of the decantation papers, signed.':
+    'ஒவ்வொரு டேங்கரும் காலியான பிறகு, கையொப்பமிட்ட டிகாண்டேஷன் ஆவணங்களின் போட்டோவை அனுப்புங்கள்.',
+  'Fill mock drill on web portal': 'வெப் போர்ட்டலில் மாக் டிரில் நிரப்புங்கள்',
+  'We read this from the mock drill MDG filed for you. Nothing to send.':
+    'உங்களுக்காக MDG பதிவு செய்த மாக் டிரில்லிலிருந்து இதை நாங்கள் படிக்கிறோம். எதுவும் அனுப்ப வேண்டாம்.',
+  'Complete safety declaration in SDMS': 'SDMS இல் பாதுகாப்பு டிக்ளரேஷனை முடியுங்கள்',
+  'We read this from the safety declaration MDG files each day. Nothing to send.':
+    'MDG ஒவ்வொரு நாளும் தாக்கல் செய்யும் பாதுகாப்பு டிக்ளரேஷனில் இருந்து இதை நாங்கள் படிக்கிறோம். நீங்கள் எதுவும் அனுப்ப வேண்டியதில்லை.',
+  'Declare minimum wages in SDMS': 'SDMS இல் குறைந்தபட்ச ஊதியத்தை அறிவியுங்கள்',
+  'Fill the minimum wages declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS இல் குறைந்தபட்ச ஊதிய டிக்ளரேஷனை நிரப்புங்கள். சமர்ப்பிக்கப்பட்டதைக் காட்டும் பக்கத்தை அனுப்புங்கள்.',
+  'Declare cleanliness in SDMS': 'SDMS இல் தூய்மையை அறிவியுங்கள்',
+  'Fill the cleanliness declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS இல் தூய்மை டிக்ளரேஷனை நிரப்புங்கள். சமர்ப்பிக்கப்பட்டதைக் காட்டும் பக்கத்தை அனுப்புங்கள்.',
+  'Fill staff evaluation in SDMS': 'SDMS இல் ஊழியர் மதிப்பீட்டை நிரப்புங்கள்',
+  'Fill the staff evaluation in SDMS. Send the page showing it was submitted.':
+    'SDMS இல் ஊழியர் மதிப்பீட்டை நிரப்புங்கள். அது சமர்ப்பிக்கப்பட்டதைக் காட்டும் பக்கத்தை அனுப்புங்கள்.',
+  'Keep RO matching PESO map': 'பெட்ரோல் பங்க் அமைப்பை PESO வரைபடத்துடன் பொருந்த வையுங்கள்',
+  'Keep the PESO approved map at the outlet. Send a photo of the map; it must match the layout.':
+    'PESO அங்கீகரித்த வரைபடத்தைப் பெட்ரோல் பங்கில் வைத்திருங்கள். வரைபடத்தின் போட்டோவை அனுப்புங்கள்; அது அமைப்புடன் பொருந்த வேண்டும்.',
+  'Renew NH/SH road NOC': 'NH/SH சாலை NOC ஐப் புதுப்பியுங்கள்',
+  'Send a photo or PDF of the current road NOC. The validity date must be readable.':
+    'தற்போதைய சாலை NOC இன் போட்டோ அல்லது PDF ஐ அனுப்புங்கள். செல்லுபடியாகும் தேதி படிக்கும்படி இருக்க வேண்டும்.',
+  'Keep hydrometer/thermometer calibrated':
+    'ஹைட்ரோமீட்டர்/தெர்மாமீட்டரை அளவுத்திருத்தம் செய்து வையுங்கள்',
+  'Send a photo or PDF of the calibration certificate for the hydrometer and thermometer.':
+    'ஹைட்ரோமீட்டர் மற்றும் தெர்மாமீட்டருக்கான அளவுத்திருத்தச் சான்றிதழின் போட்டோ அல்லது PDF ஐ அனுப்புங்கள்.',
+  'Keep insurance renewed': 'காப்பீட்டைப் புதுப்பித்து வையுங்கள்',
+  'Send a photo or PDF of the current insurance paper. The end date must be readable.':
+    'தற்போதைய காப்பீட்டு ஆவணத்தின் போட்டோ அல்லது PDF ஐ அனுப்புங்கள். முடிவுத் தேதி படிக்கும்படி இருக்க வேண்டும்.',
+  'Keep MDG copy at the RO': 'பெட்ரோல் பங்கில் MDG நகலை வைத்திருங்கள்',
+  'Keep the MDG copy at the outlet. Photo shows the copy on the counter or file.':
+    'MDG நகலைப் பெட்ரோல் பங்கில் வைத்திருங்கள். போட்டோவில் கவுன்டரில் அல்லது ஃபைலில் அந்த நகல் தெரிய வேண்டும்.',
+  'Number the earthing pits': 'எர்த்திங் குழிகளுக்கு எண் இடுங்கள்',
+  'Every earthing pit has a painted number. Send a photo of each pit with its number.':
+    'ஒவ்வொரு எர்த்திங் குழிக்கும் பெயிண்ட் செய்த எண் இருக்க வேண்டும். ஒவ்வொரு குழியின் போட்டோவையும் அதன் எண்ணுடன் அனுப்புங்கள்.',
+  'Give all staff ID cards': 'அனைத்து ஊழியர்களுக்கும் ஐடி கார்டு கொடுங்கள்',
+  'Every staff member wears an ID card. Send a group photo with the cards visible.':
+    'ஒவ்வொரு ஊழியரும் ஐடி கார்டு அணிந்திருக்க வேண்டும். கார்டுகள் தெரியும்படி குழு போட்டோ அனுப்புங்கள்.',
+  'Keep staff photos on file': 'ஊழியர்களின் போட்டோக்களை ஃபைலில் வைத்திருங்கள்',
+  'Keep a recent photo of every staff member on file. Send a photo of the file page.':
+    'ஒவ்வொரு ஊழியரின் சமீபத்திய போட்டோவையும் ஃபைலில் வைத்திருங்கள். ஃபைல் பக்கத்தின் போட்டோவை அனுப்புங்கள்.',
+  'File DAR in SDMS': 'SDMS இல் DAR ஐப் பதிவு செய்யுங்கள்',
+  'File the yearly DAR in SDMS. Send the page showing it was submitted.':
+    'SDMS இல் ஆண்டு DAR ஐப் பதிவு செய்யுங்கள். அது சமர்ப்பிக்கப்பட்டதைக் காட்டும் பக்கத்தை அனுப்புங்கள்.',
+  'Display trade licence copy': 'வர்த்தக உரிமத்தின் நகலைக் காட்சிப்படுத்துங்கள்',
+  'Display a copy of the trade licence. Photo shows the copy on the wall, readable.':
+    'வர்த்தக உரிமத்தின் நகலைக் காட்சிப்படுத்துங்கள். போட்டோவில் சுவரில் உள்ள நகல் படிக்கும்படி தெரிய வேண்டும்.',
+  'Display GST certificate copy': 'GST சான்றிதழ் நகலைக் காட்சிப்படுத்துங்கள்',
+  'Display a copy of the GST certificate. Photo shows the copy on the wall, readable.':
+    'GST சான்றிதழின் நகலைக் காட்சிப்படுத்துங்கள். சுவரில் உள்ள நகல் தெளிவாகப் படிக்கும்படி போட்டோவில் தெரிய வேண்டும்.',
+  'Display weights & measures copy': 'எடைகள் மற்றும் அளவுகள் நகலைக் காட்சிப்படுத்துங்கள்',
+  'Display a copy of the weights and measures certificate. Photo shows it on the wall, readable.':
+    'எடைகள் மற்றும் அளவுகள் சான்றிதழின் நகலைக் காட்சிப்படுத்துங்கள். போட்டோவில் சுவரில் உள்ள அது படிக்கும்படி தெரிய வேண்டும்.',
+  'Make work permit in SDMS': 'SDMS இல் வேலை அனுமதி உருவாக்குங்கள்',
+  'Before any repair or digging work, make the work permit in SDMS and send the permit page.':
+    'எந்தப் பழுதுபார்ப்பு அல்லது தோண்டும் வேலைக்கு முன்பும், SDMS இல் வேலை அனுமதியை உருவாக்கி, அனுமதிப் பக்கத்தை அனுப்புங்கள்.',
+  'Keep quality & quantity kit ready': 'தரம் மற்றும் அளவு சோதனைக் கிட்டைத் தயாராக வையுங்கள்',
+  'Lay out the 5-litre measure, filter paper and density kit. One photo with all of it.':
+    '5 லிட்டர் அளவுகலம், வடிகட்டும் காகிதம் மற்றும் அடர்த்தி கிட்டை வரிசையாக வையுங்கள். எல்லாவற்றுடனும் ஒரு போட்டோ.',
+  'Display safety signage': 'பாதுகாப்பு அறிவிப்புப் பலகைகளை வையுங்கள்',
+  'Safety posters (no smoking, switch off engine, no mobile) are up. Photo shows them on the forecourt.':
+    'பாதுகாப்பு போஸ்டர்கள் (புகைபிடிக்கக் கூடாது, இன்ஜினை அணையுங்கள், மொபைல் கூடாது) ஒட்டப்பட்டுள்ளன. போட்டோவில் அவை முன்புற வளாகத்தில் தெரிகின்றன.',
+  'Keep crocodile clips & bucket ready': 'முதலைக் கிளிப்புகளையும் வாளியையும் தயாராக வையுங்கள்',
+  'Keep the crocodile clip wires and the aluminium bucket ready. One photo with both.':
+    'முதலைக் கிளிப் வயர்களையும் அலுமினிய வாளியையும் தயாராக வையுங்கள். இரண்டுடனும் ஒரு போட்டோ.',
+  'Keep tanker crocodile clips ready': 'டேங்கர் முதலைக் கிளிப்புகளைத் தயாராக வையுங்கள்',
+  'The tanker earthing clip wires are in place at the unloading point. Photo shows them.':
+    'டேங்கர் எர்த்திங் கிளிப் வயர்கள் இறக்கும் இடத்தில் பொருத்தப்பட்டுள்ளன. போட்டோவில் அவை தெரிகின்றன.',
+  'Get the automation link at the pump working again — your vendor fixes this.':
+    'பெட்ரோல் பங்க்கில் ஆட்டோமேஷன் இணைப்பை மீண்டும் வேலை செய்ய வையுங்கள் — இதை உங்கள் வெண்டர் சரி செய்வார்.',
+  'Approve the pending OTP on the portal.': 'போர்ட்டலில் நிலுவையில் உள்ள OTP ஐ அங்கீகரியுங்கள்.',
+  'Take this up with your Sales Officer — the block is set on their side.':
+    'இதை உங்கள் சேல்ஸ் ஆபீசரிடம் எடுத்துச் செல்லுங்கள் — தடை அவர்கள் பக்கம் போடப்பட்டுள்ளது.',
+  'Check that every dispensing unit and tank is reporting again.':
+    'ஒவ்வொரு டிஸ்பென்சிங் யூனிட்டும் டேங்கும் மீண்டும் தகவல் அனுப்புகிறதா என்று சரிபார்ப்பு செய்யுங்கள்.',
+  'Conduct the quarterly mock drill and file the declaration on the portal.':
+    'காலாண்டு மாக் டிரில் நடத்தி, போர்ட்டலில் டிக்ளரேஷனைத் தாக்கல் செய்யுங்கள்.',
+  'Close the electrical audit points and upload the proof.':
+    'மின்சார ஆடிட் குறைபாடுகளை முடித்து, ஆதாரத்தை பதிவேற்றுங்கள்.',
+  'Put the outlet back on automation.': 'பெட்ரோல் பங்க்கை மீண்டும் ஆட்டோமேஷனில் வையுங்கள்.',
+  'Counts only if completed before 10 AM.': 'காலை 10 மணிக்கு முன் முடித்தால் மட்டுமே எண்ணப்படும்.',
+  'per vehicle': 'ஒரு வாகனத்துக்கு',
+  'per ₹1000': 'ஒவ்வொரு ₹1000 க்கும்',
+  'per guest': 'ஒரு விருந்தினருக்கு',
+  'per customer': 'ஒரு வாடிக்கையாளருக்கு',
+  'per transaction': 'ஒரு பரிவர்த்தனைக்கு',
+  'per item': 'ஒரு பொருளுக்கு',
+  'per tank': 'ஒரு டேங்குக்கு',
+  'per photo': 'ஒரு போட்டோவுக்கு',
+  'Clean the sales building and driveway':
+    'விற்பனை கட்டிடத்தையும் வழித்தடத்தையும் சுத்தம் செய்யுங்கள்',
+  'Clean sales building & driveway': 'விற்பனை கட்டிடம் & வழித்தடம் சுத்தம்',
+  'Clean the DU island': 'DU தீவை சுத்தம் செய்யுங்கள்',
+  'Clean DU island': 'DU தீவு சுத்தம்',
+  'Maintain the air machine': 'ஏர் மெஷினைப் பராமரியுங்கள்',
+  'Maintain air machine': 'ஏர் மெஷின் பராமரிப்பு',
+  'Give air service to a customer': 'வாடிக்கையாளருக்கு காற்று நிரப்பும் சேவை வழங்குங்கள்',
+  'Give air to a vehicle': 'வாகனத்துக்கு காற்று நிரப்புங்கள்',
+  'Clean the men’s and women’s toilets': 'ஆண்கள் மற்றும் பெண்கள் கழிப்பறைகளை சுத்தம் செய்யுங்கள்',
+  'Clean the toilets': 'கழிப்பறைகளை சுத்தம் செய்யுங்கள்',
+  'Clean underground tank chamber': 'நிலத்தடி டேங்க் அறையை சுத்தம் செய்யுங்கள்',
+  'Clean the water cooler outside and its surroundings':
+    'வெளியே உள்ள குடிநீர் குளிர்விப்பானையும் அதன் சுற்றுப்புறத்தையும் சுத்தம் செய்யுங்கள்',
+  'Clean water cooler (outside)': 'குடிநீர் குளிர்விப்பான் சுத்தம் (வெளியே)',
+  'Clean the water cooler from inside': 'குடிநீர் குளிர்விப்பானை உள்ளே இருந்து சுத்தம் செய்யுங்கள்',
+  'Clean water cooler (inside)': 'குடிநீர் குளிர்விப்பான் சுத்தம் (உள்ளே)',
+  'Clean solar panels': 'சோலார் பேனல்களை சுத்தம் செய்யுங்கள்',
+  'Stay in proper uniform on the premises during duty hours':
+    'பணி நேரத்தில் வளாகத்தில் சரியான சீருடையில் இருங்கள்',
+  'Proper uniform on duty': 'பணியில் சரியான சீருடை',
+  'Clean uniform, shoes, I-card and cap.': 'சுத்தமான சீருடை, ஷூ, அடையாள அட்டை மற்றும் தொப்பி.',
+  'Clean the CCTV cameras': 'CCTV கேமராக்களை சுத்தம் செய்யுங்கள்',
+  'Clean CCTV cameras': 'CCTV கேமரா சுத்தம்',
+  'Clean the electric panel': 'மின் பேனலை சுத்தம் செய்யுங்கள்',
+  'Clean electric panel': 'மின் பேனல் சுத்தம்',
+  'Clean and maintain all automation-related equipment':
+    'ஆட்டோமேஷன் தொடர்பான எல்லா உபகரணங்களையும் சுத்தம் செய்து பராமரியுங்கள்',
+  'Clean & maintain automation equipment': 'ஆட்டோமேஷன் உபகரணங்கள் சுத்தம் & பராமரிப்பு',
+  'Clean the inverter': 'இன்வர்டரை சுத்தம் செய்யுங்கள்',
+  'Clean inverter': 'இன்வர்டர் சுத்தம்',
+  'Clean and maintain the DU': 'DU ஐ சுத்தம் செய்து பராமரியுங்கள்',
+  'Clean & maintain DU': 'DU சுத்தம் & பராமரிப்பு',
+  'Maintain the green area — watering, weeding, trimming plants':
+    'பசுமைப் பகுதியைப் பராமரியுங்கள் — தண்ணீர் ஊற்றுதல், களை எடுத்தல், செடிகளை வெட்டுதல்',
+  'Maintain green area': 'பசுமைப் பகுதி பராமரிப்பு',
+  'Fix a technical problem in a tap, motor or flush':
+    'குழாய், மோட்டார் அல்லது ஃப்ளஷ் தொழில்நுட்பப் பிரச்சனையை சரி செய்யுங்கள்',
+  'Fix tap / motor / flush issue': 'குழாய் / மோட்டார் / ஃப்ளஷ் பிரச்சனை சரிசெய்தல்',
+  'Any other cleaning-related work beyond the above':
+    'மேலே உள்ளவை தவிர சுத்தம் தொடர்பான வேறு எந்த வேலையும்',
+  'Other cleaning work': 'மற்ற சுத்தம் வேலை',
+  'Check the seals of all DUs': 'எல்லா DU களின் சீல்களையும் சரிபாருங்கள்',
+  'Check all DU seals': 'எல்லா DU சீல்களையும் சரிபாருங்கள்',
+  'Handle DU problems/upkeep — rain protection, change nozzle/hose, fix oil leaks, clean filters, etc.':
+    'DU பிரச்சனைகள் மற்றும் பராமரிப்பைக் கவனியுங்கள் — மழையிலிருந்து பாதுகாப்பு, நோசில்/ஹோஸ் மாற்றுதல், ஆயில் கசிவை சரி செய்தல், ஃபில்டர் சுத்தம் செய்தல் போன்றவை.',
+  'DU upkeep (nozzle / hose / leak / filter)': 'DU பராமரிப்பு (நோசில் / ஹோஸ் / கசிவு / ஃபில்டர்)',
+  'Sell ₹1000 of HSD & XTRA GREEN from the nozzle':
+    'நோசிலில் இருந்து ₹1000 க்கு HSD & XTRA GREEN விற்கவும்',
+  'Sell HSD / XTRA GREEN': 'HSD / XTRA GREEN விற்பனை செய்யுங்கள்',
+  'Sell ₹1000 of MS & XP-95 from the nozzle': 'நோசிலில் இருந்து ₹1000 க்கு MS & XP-95 விற்கவும்',
+  'Sell MS / XP-95': 'MS / XP-95 விற்பனை செய்யுங்கள்',
+  'Clean the generator inside and out and add diesel':
+    'ஜெனரேட்டரை உள்ளும் புறமும் சுத்தம் செய்து டீசல் நிரப்புங்கள்',
+  'Clean generator & add diesel': 'ஜெனரேட்டர் சுத்தம் & டீசல் நிரப்புதல்',
+  'With an entry in the generator log book.': 'ஜெனரேட்டர் லாக் புக்கில் பதிவுடன்.',
+  'Turn electric switches off and on daily': 'தினமும் மின் சுவிட்சுகளை அணைத்து இயக்குங்கள்',
+  'Daily electric switch on/off': 'தினசரி மின் சுவிட்ச் ஆன்/ஆஃப்',
+  'Promptly, morning and evening.': 'தவறாமல், காலையிலும் மாலையிலும்.',
+  'Check and fill the battery water': 'பேட்டரி தண்ணீரைச் சரிபார்த்து நிரப்புங்கள்',
+  'Check & fill battery water': 'பேட்டரி தண்ணீர் சரிபார்ப்பு & நிரப்புதல்',
+  'Do proper marshaling': 'வாகனங்களை சரியாக நிறுத்த வழிகாட்டுங்கள்',
+  'Proper marshaling': 'சரியான வழிகாட்டுதல்',
+  'Place Servo mobil on the island': 'ஐலண்டில் Servo mobil வையுங்கள்',
+  'Display Servo mobil on island': 'ஐலண்டில் Servo mobil காட்சிப்படுத்துங்கள்',
+  'Remove Servo mobil from the island': 'ஐலண்டிலிருந்து Servo mobil ஐ எடுத்துவிடுங்கள்',
+  'Store Servo mobil at night': 'இரவில் Servo mobil ஐ பத்திரமாக வையுங்கள்',
+  'Welcome a guest properly': 'விருந்தினரை முறையாக வரவேற்றுங்கள்',
+  'Welcome a guest': 'விருந்தினரை வரவேற்றல்',
+  'Inform the dealer and MDG Services in an emergency':
+    'அவசர நிலையில் டீலருக்கும் MDG Services க்கும் தெரிவியுங்கள்',
+  'Report an emergency': 'அவசரநிலையைத் தெரிவியுங்கள்',
+  'Draw oil directly from the tanker lorry into the drum':
+    'டேங்கர் லாரியிலிருந்து நேரடியாக ஆயிலை டிரம்மில் எடுங்கள்',
+  'Tanker → drum oil transfer': 'டேங்கர் → டிரம் ஆயில் மாற்றம்',
+  'Accompany the freight oil with the tanker': 'சரக்கு ஆயிலுடன் டேங்கருடன் செல்லுங்கள்',
+  'Accompany freight oil tanker': 'சரக்கு ஆயில் டேங்கருடன் செல்லுதல்',
+  'Add a customer to Extra Rewards': 'வாடிக்கையாளரை Extra Rewards இல் சேர்க்கவும்',
+  'Add customer to Extra Rewards': 'வாடிக்கையாளரை Extra Rewards இல் சேர்த்தல்',
+  'Do a transaction on Extra Power': 'Extra Power இல் பரிவர்த்தனை செய்யுங்கள்',
+  'Do a transaction on the swiping machine': 'ஸ்வைப்பிங் மெஷினில் பரிவர்த்தனை செய்யுங்கள்',
+  'Swiping-machine transaction': 'ஸ்வைப்பிங் மெஷின் பரிவர்த்தனை',
+  'Sell Servo mobil (1 item)': 'Servo mobil விற்பனை செய்யுங்கள் (1 பொருள்)',
+  'Sell Servo mobil': 'Servo மொபில் விற்பனை செய்யுங்கள்',
+  'Any other DU-related work beyond the above': 'மேலே உள்ளவை தவிர DU தொடர்பான வேறு ஏதேனும் வேலை',
+  'Other DU work': 'மற்ற DU வேலை',
+  'Fill the DSR book': 'DSR ரெஜிஸ்டரை நிரப்புங்கள்',
+  'Fill DSR book': 'DSR ரெஜிஸ்டர் நிரப்புங்கள்',
+  'Fill the density book': 'அடர்த்தி ரெஜிஸ்டரை நிரப்புங்கள்',
+  'Fill density book': 'அடர்த்தி ரெஜிஸ்டர் நிரப்புங்கள்',
+  'Fill the toilet inspection sheet': 'கழிப்பறை ஆய்வுத் தாளை நிரப்புங்கள்',
+  'Write the account book (Credit & Debit, Lubricant, Digital payment, etc.)':
+    'கணக்கு புத்தகத்தை எழுதுங்கள் (Credit & Debit, லூப்ரிகன்ட், டிஜிட்டல் பேமெண்ட் போன்றவை)',
+  'Write account book': 'கணக்கு ரெஜிஸ்டரை எழுதுங்கள்',
+  'Keep the stock board updated': 'ஸ்டாக் போர்டை புதுப்பித்து வையுங்கள்',
+  'Update stock board': 'ஸ்டாக் போர்டை புதுப்பியுங்கள்',
+  'Send WhatsApp photos as required by MDG Services':
+    'MDG Services கேட்கும்போது WhatsApp இல் போட்டோக்களை அனுப்புங்கள்',
+  'Send WhatsApp photo to MDG': 'MDG க்கு WhatsApp இல் போட்டோ அனுப்புங்கள்',
+  'Deposit cash in the bank': 'பணத்தை வங்கியில் டெபாசிட் செய்யுங்கள்',
+  'Deposit cash in bank': 'பணத்தை வங்கியில் டெபாசிட் செய்தல்',
+  'For the whole day.': 'நாள் முழுவதும்.',
+  'Fill the sampling box (complete task)': 'சாம்பிளிங் பாக்ஸை நிரப்புங்கள் (முழுமையான வேலை)',
+  'Fill sampling box': 'சாம்பிளிங் பாக்ஸ் நிரப்புங்கள்',
+  'Empty and refill the tanker lorry in Automation':
+    'Automation இல் டேங்கர் லாரியைக் காலி செய்து மீண்டும் நிரப்புங்கள்',
+  'Automation: empty & refill tanker': 'Automation: டேங்கரைக் காலி செய்து நிரப்புங்கள்',
+  'Do testing in Automation': 'Automation இல் டெஸ்டிங் செய்யுங்கள்',
+  'Help with Automation price change': 'Automation விலை மாற்றத்தில் உதவி',
+  'Help with any problem in Automation (after dealer approval)':
+    'Automation இல் ஏதேனும் பிரச்சனை இருந்தால் உதவுங்கள் (டீலர் ஒப்புதலுக்குப் பிறகு)',
+  'Help with an Automation issue': 'Automation பிரச்சனைக்கு உதவுங்கள்',
+  'Take a manual dip of the underground tank along with the water dip':
+    'தண்ணீர் டிப்புடன் சேர்த்து நிலத்தடி டேங்கின் மேனுவல் டிப் எடுங்கள்',
+  'Manual dip + water dip of tank': 'டேங்கின் மேனுவல் டிப் + தண்ணீர் டிப்',
+  '2 points for each tank.': 'ஒவ்வொரு டேங்குக்கும் 2 இடங்கள்.',
+  'Report an emergency (major)': 'அவசர நிலையைத் தெரிவியுங்கள் (பெரியது)',
+  'Do all the paperwork for the tanker lorry': 'டேங்கர் லாரிக்கான அனைத்து ஆவணங்களையும் முடியுங்கள்',
+  'Tanker paperwork': 'டேங்கர் ஆவணங்கள்',
+  'Take the density of the tanker lorry': 'டேங்கர் லாரியின் அடர்த்தியை எடுங்கள்',
+  'Take tanker density': 'டேங்கர் அடர்த்தி எடுங்கள்',
+  'Any other office-related work beyond the above':
+    'மேலே உள்ளவை தவிர அலுவலகம் தொடர்பான வேறு ஏதேனும் வேலை',
+  'Other office work': 'மற்ற அலுவலக வேலை',
+  'Do the customer-attendant accounting (24-hour point)':
+    'வாடிக்கையாளர்-ஊழியர் கணக்கை முடியுங்கள் (24 மணி நேர பாயிண்ட்)',
+  'Customer-attendant accounting': 'வாடிக்கையாளர்-ஊழியர் கணக்கு',
+  'Shake out the tanker lorry when empty': 'டேங்கர் லாரி காலியானதும் அதை உலுக்கி எடுங்கள்',
+  'Shake out empty tanker': 'காலி டேங்கரை உலுக்குங்கள்',
+  'Take the tanker lorry dip (checking water dip too)':
+    'டேங்கர் லாரியின் டிப் எடுங்கள் (தண்ணீர் டிப்பையும் சரிபார்த்து)',
+  'Take tanker dip (water + product)': 'டேங்கர் டிப் எடுங்கள் (தண்ணீர் + பொருள்)',
+  'Get water & product dip recorded by the manager and ensure the office record.':
+    'தண்ணீர் மற்றும் பொருள் டிப்பை மேனேஜரிடம் பதிவு செய்யச் சொல்லி, அலுவலகப் பதிவு இருப்பதை உறுதி செய்யுங்கள்.',
+  'Do the safety check of the tanker lorry': 'டேங்கர் லாரியின் பாதுகாப்புச் சோதனையைச் செய்யுங்கள்',
+  'Tanker safety check': 'டேங்கர் பாதுகாப்புச் சோதனை',
+  'Attach and stow the crocodile clip while emptying the tanker lorry':
+    'டேங்கர் லாரியைக் காலி செய்யும்போது முதலை கிளிப்பை இணைத்து, பிறகு எடுத்து வையுங்கள்',
+  'Crocodile clip on/off (tanker)': 'முதலை கிளிப் போடுதல்/எடுத்தல் (டேங்கர்)',
+  'Attach and stow the fencing chain while emptying the tanker lorry':
+    'டேங்கர் லாரியைக் காலி செய்யும்போது ஃபென்சிங் செயினை இணைத்து, பிறகு எடுத்து வையுங்கள்',
+  'Fencing chain on/off (tanker)': 'ஃபென்சிங் செயின் போடுதல்/எடுத்தல் (டேங்கர்)',
+  'Help when there is a problem opening the tanker lorry’s e-lock':
+    'டேங்கர் லாரியின் e-lock ஐத் திறப்பதில் பிரச்சனை இருந்தால் உதவுங்கள்',
+  'Help open tanker e-lock': 'டேங்கர் e-lock திறக்க உதவுங்கள்',
+  'Do any paint-related work inside the petrol pump':
+    'பெட்ரோல் பங்குக்குள் பெயிண்ட் தொடர்பான ஏதேனும் வேலை செய்யுங்கள்',
+  'Paint work in the pump': 'பங்கில் பெயிண்ட் வேலை',
+  'Park vehicles properly inside the petrol pump':
+    'பெட்ரோல் பங்குக்குள் வாகனங்களை ஒழுங்காக நிறுத்துங்கள்',
+  'Park vehicles properly': 'வாகனங்களை ஒழுங்காக நிறுத்துங்கள்',
+  'Do electric work': 'மின்சார வேலை செய்யுங்கள்',
+  'Electric work': 'மின்சார வேலை',
+  'Inform all credit customers of their credit status (via SMS, WhatsApp or call)':
+    'அனைத்து கிரெடிட் வாடிக்கையாளர்களுக்கும் அவர்களின் கிரெடிட் நிலையைத் தெரிவியுங்கள் (SMS, WhatsApp அல்லது போன் மூலம்)',
+  'Inform credit customer of balance': 'கிரெடிட் வாடிக்கையாளருக்கு பேலன்ஸ் தொகையைத் தெரிவியுங்கள்',
+  'Add a new customer': 'புதிய வாடிக்கையாளரைச் சேர்க்கவும்',
+  'Make the morning breakfast': 'காலை உணவைத் தயாரியுங்கள்',
+  'Make morning breakfast': 'காலை உணவு தயாரியுங்கள்',
+  'Help make the roti for breakfast': 'காலை உணவுக்கு ரொட்டி செய்ய உதவுங்கள்',
+  'Help make breakfast roti': 'காலை ரொட்டி செய்ய உதவுங்கள்',
+  'Make the afternoon meal (lunch)': 'மதிய உணவைத் தயாரியுங்கள் (லஞ்ச்)',
+  'Make lunch': 'லஞ்ச் தயாரியுங்கள்',
+  'Make the night meal (dinner)': 'இரவு உணவைத் தயாரியுங்கள் (டின்னர்)',
+  'Make dinner': 'டின்னர் தயாரியுங்கள்',
+  'Help make the roti at night': 'இரவில் ரொட்டி செய்ய உதவுங்கள்',
+  'Help make dinner roti': 'டின்னர் ரொட்டி செய்ய உதவுங்கள்',
+  'Wash the kitchen utensils': 'சமையலறைப் பாத்திரங்களைக் கழுவுங்கள்',
+  'Wash kitchen utensils': 'சமையலறைப் பாத்திரங்கள் கழுவுங்கள்',
+  'Wash the guest utensils': 'விருந்தினர் பாத்திரங்களைக் கழுவுங்கள்',
+  'Wash guest utensils': 'விருந்தினர் பாத்திரங்கள் கழுவுங்கள்',
+  'Bring the kitchen supplies from the market':
+    'சமையலறைப் பொருட்களைச் சந்தையிலிருந்து வாங்கி வாருங்கள்',
+  'Bring kitchen supplies': 'சமையலறைப் பொருட்களைக் கொண்டு வாருங்கள்',
+  'Drive the vehicle to the refinery, bring the load and return':
+    'வாகனத்தை ரிஃபைனரிக்கு ஓட்டிச் சென்று, லோடு எடுத்துக்கொண்டு திரும்பி வாருங்கள்',
+  'Drive to refinery for load': 'லோடுக்காக ரிஃபைனரிக்கு ஓட்டிச் செல்லுங்கள்',
+  'Accompany the tanker to the refinery for the load and return':
+    'டேங்கருடன் ரிஃபைனரிக்குச் சென்று, லோடு எடுத்துக்கொண்டு திரும்பி வாருங்கள்',
+  'Accompany tanker for refinery load': 'ரிஃபைனரி லோடுக்கு டேங்கருடன் செல்லுங்கள்',
+  'Help when the vehicle breaks down': 'வாகனம் பழுதாகும்போது உதவுங்கள்',
+  'Help with a vehicle breakdown': 'வாகனம் பழுதானால் உதவுங்கள்',
+  'Do some work on the vehicle to keep it from breaking down':
+    'வாகனம் பழுதாகாமல் இருக்க அதில் சில வேலைகளைச் செய்யுங்கள்',
+  'Preventive work on the vehicle': 'வாகனத்தில் முன்கூட்டிய பராமரிப்பு வேலை',
+  'Sell oil at the petrol pump from the mobile dispenser':
+    'நடமாடும் டிஸ்பென்சரிலிருந்து பெட்ரோல் பங்கில் ஆயில் விற்பனை செய்யுங்கள்',
+  'Sell oil from mobile dispenser': 'நடமாடும் டிஸ்பென்சரிலிருந்து ஆயில் விற்பனை செய்யுங்கள்',
+  'Help when the mobile dispenser has any kind of fault':
+    'நடமாடும் டிஸ்பென்சரில் ஏதேனும் கோளாறு இருந்தால் உதவுங்கள்',
+  'Help with a mobile dispenser fault': 'நடமாடும் டிஸ்பென்சர் கோளாறுக்கு உதவுங்கள்',
+  'Load oil into the mobile dispenser': 'நடமாடும் டிஸ்பென்சரில் ஆயிலை நிரப்புங்கள்',
+  'Load oil into mobile dispenser': 'நடமாடும் டிஸ்பென்சரில் ஆயில் நிரப்புங்கள்',
+  'Update the mobile dispenser accounts': 'நடமாடும் டிஸ்பென்சரின் கணக்குகளைப் புதுப்பியுங்கள்',
+  'Update mobile dispenser accounts': 'நடமாடும் டிஸ்பென்சர் கணக்குகளைப் புதுப்பியுங்கள்',
+  "Share the mobile dispenser's totalizer reading on WhatsApp":
+    'நடமாடும் டிஸ்பென்சரின் டோட்டலைசர் ரீடிங்கை WhatsApp இல் பகிருங்கள்',
+  'Share totalizer reading on WhatsApp': 'டோட்டலைசர் ரீடிங்கை WhatsApp இல் பகிருங்கள்',
+  "Clean the mobile dispenser's filter": 'நடமாடும் டிஸ்பென்சரின் ஃபில்டரைச் சுத்தம் செய்யுங்கள்',
+  'Clean mobile dispenser filter': 'நடமாடும் டிஸ்பென்சர் ஃபில்டரைச் சுத்தம் செய்யுங்கள்',
+  'Go to another place and deliver oil from the mobile dispenser':
+    'வேறு இடத்திற்குச் சென்று மொபைல் டிஸ்பென்சரிலிருந்து எண்ணெய் டெலிவரி செய்யுங்கள்',
+  'Deliver oil off-site by mobile dispenser':
+    'மொபைல் டிஸ்பென்சர் மூலம் வெளி இடத்தில் எண்ணெய் டெலிவரி',
+  'A positive variation beyond the limit: samples are drawn for lab testing and sales & supplies of all products are suspended immediately.':
+    'வரம்பைத் தாண்டிய நேர்மறை வேறுபாடு: ஆய்வகச் சோதனைக்காக மாதிரிகள் எடுக்கப்படும், அனைத்துப் பொருட்களின் விற்பனையும் விநியோகமும் உடனடியாக நிறுத்தப்படும்.',
+  English: 'ஆங்கிலம்',
+  'What do I need to do now?': 'நான் இப்போது என்ன செய்ய வேண்டும்?',
+  'Where has my setup reached?': 'என் செட்அப் எது வரை வந்துள்ளது?',
+  'When will my services start?': 'என் சேவைகள் எப்போது தொடங்கும்?',
+  'When will I get my first report?': 'என் முதல் ரிப்போர்ட் எப்போது கிடைக்கும்?',
+  'Where do I enter my login?': 'என் லாகினை எங்கே உள்ளிடுவது?',
+  'Where do I fill in the bill name and address?': 'பில் பெயர் மற்றும் முகவரியை எங்கே நிரப்புவது?',
+  'What is the current stock?': 'தற்போதைய ஸ்டாக் எவ்வளவு?',
+  'Acknowledge my TT': 'என் TT ஐ ஒப்புதல் செய்யுங்கள்',
+  'Create indent': 'இன்டென்ட் உருவாக்குங்கள்',
+  'Which of my services are running?': 'என் சேவைகளில் எவை இயங்குகின்றன?',
+  'How far from a highway junction must a pump be?':
+    'நெடுஞ்சாலை சந்திப்பிலிருந்து பெட்ரோல் பங்க் எவ்வளவு தூரத்தில் இருக்க வேண்டும்?',
+  'How much land does a pump need?': 'ஒரு பெட்ரோல் பங்கிற்கு எவ்வளவு நிலம் தேவை?',
+  'Which licences are needed?': 'எந்த உரிமங்கள் தேவை?',
+  'How does dealer selection work?': 'டீலர் தேர்வு எப்படி நடக்கிறது?',
+  'What does it cost to build a pump?': 'ஒரு பெட்ரோல் பங்க் கட்ட எவ்வளவு செலவாகும்?',
+  'What does PESO approve?': 'PESO எதற்கு ஒப்புதல் அளிக்கிறது?',
+  'Credit & DOD Monitoring': 'Credit & DOD கண்காணிப்பு',
+  'Custom request': 'தனிப்பட்ட கோரிக்கை',
+  'Daily Sales Report': 'தினசரி விற்பனை ரிப்போர்ட்',
+  'Inspection Reports': 'ஆய்வு ரிப்போர்ட்கள்',
+  'IRAS shift data': 'IRAS ஷிஃப்ட் தரவு',
+  'BPCL day readings': 'BPCL நாள் ரீடிங்குகள்',
+  'HPCL day readings': 'HPCL நாள் ரீடிங்குகள்',
+  'HPCL account and orders': 'HPCL கணக்கு மற்றும் ஆர்டர்கள்',
+  'HPCL inspection reports': 'HPCL ஆய்வு ரிப்போர்ட்கள்',
+  'TT Density': 'TT அடர்த்தி',
+  'Tanker documents': 'டேங்கர் ஆவணங்கள்',
+  'Water ingress testing': 'தண்ணீர் உள்ளே புகுதல் சோதனை',
+  'Calibration subsidy claim': 'அளவீட்டு மானியம் கோரிக்கை',
+  'DU OTP acknowledgement': 'DU OTP ஒப்புகை',
+  'Mock drill report': 'மாக் டிரில் ரிப்போர்ட்',
+  'TT acknowledgement': 'TT ஒப்புதல்',
+  'Fuel orders': 'எரிபொருள் ஆர்டர்கள்',
+  'Stock check': 'ஸ்டாக் சரிபார்ப்பு',
+  Complaints: 'புகார்கள்',
+  'Work permits': 'வேலை அனுமதிகள்',
+  'Forgot SDMS password': 'SDMS பாஸ்வேர்டு மறந்துவிட்டது',
+  'Forgot old SDMS password': 'பழைய SDMS பாஸ்வேர்டு மறந்துவிட்டது',
+  'Forgot IRAS password': 'IRAS பாஸ்வேர்டு மறந்துவிட்டது',
+  "the day's sales and the stock in the tanks, as two sheets every day":
+    'அன்றைய விற்பனையும் டேங்குகளில் உள்ள ஸ்டாக்கும், தினமும் இரண்டு ஷீட்டுகளாக',
+  "how much has to reach IndianOil's account, and by when":
+    'IndianOil கணக்கிற்கு எவ்வளவு சென்று சேர வேண்டும், எப்போதுக்குள்',
+  'the tank water checks, kept up to date on time':
+    'டேங்க் தண்ணீர் சோதனைகள், சரியான நேரத்தில் புதுப்பிக்கப்பட்டு',
+  "the density of each new tanker, as a report that opens from the team's note in your chat":
+    'ஒவ்வொரு புதிய டேங்கரின் அடர்த்தி, உங்கள் சாட்டில் டீமின் குறிப்பிலிருந்து திறக்கும் ரிப்போர்ட்டாக',
+  "your tanker's papers, such as the road permit, insurance and licences, kept in one place, with a warning in your chat before any of them runs out":
+    'உங்கள் டேங்கரின் ஆவணங்களான சாலை அனுமதி, இன்சூரன்ஸ், உரிமங்கள் ஆகியவை ஓரிடத்தில் வைக்கப்படும்; அவற்றில் ஏதாவது ஒன்று முடியும் தருவாயில் இருந்தால், அதற்கு முன் உங்கள் சாட்டில் எச்சரிக்கை வரும்',
+  'whether supply to the pump is open, and what to do if it stops':
+    'பெட்ரோல் பங்கிற்கான சப்ளை திறந்திருக்கிறதா, அது நின்றால் என்ன செய்ய வேண்டும்',
+  "the pump's inspection reports, kept in one place":
+    'பெட்ரோல் பங்கின் ஆய்வு ரிப்போர்ட்கள், ஒரே இடத்தில் வைக்கப்பட்டு',
+  'when to order the next tanker, planned a few days ahead':
+    'அடுத்த டேங்கரை எப்போது ஆர்டர் செய்ய வேண்டும், சில நாட்களுக்கு முன்பே திட்டமிடப்பட்டு',
+  'Satisfactory Darpan responses for consenting visitors, submitted to the mapped outlet page':
+    'சம்மதம் தெரிவிக்கும் பார்வையாளர்களின் திருப்திகரமான Darpan பதில்கள், இணைக்கப்பட்ட பெட்ரோல் பங்க் பக்கத்தில் சமர்ப்பிக்கப்படும்',
+  'the readings of every shift, which the daily sales report is built from':
+    'ஒவ்வொரு ஷிஃப்ட்டின் ரீடிங்குகள், இவற்றிலிருந்து தினசரி விற்பனை ரிப்போர்ட் உருவாக்கப்படுகிறது',
+  "the day's meter and tank readings, which the daily sales report is built from":
+    'அன்றைய மீட்டர் மற்றும் டேங்க் ரீடிங்குகள், இவற்றிலிருந்து தினசரி விற்பனை ரிப்போர்ட் உருவாக்கப்படுகிறது',
+  "an HPCL pump's day of meter and tank readings, which the daily sales report is built from":
+    'ஒரு HPCL பெட்ரோல் பங்கின் நாள் மீட்டர் மற்றும் டேங்க் ரீடிங்குகள், இவற்றிலிருந்து தினசரி விற்பனை ரிப்போர்ட் உருவாக்கப்படுகிறது',
+  'what the pump owes HPCL, the interest HPCL charged on it, the payments HPCL received, and where each fuel order stands':
+    'பெட்ரோல் பங்க் HPCL க்குச் செலுத்த வேண்டிய தொகை, அதற்கு HPCL விதித்த வட்டி, HPCL பெற்ற பேமெண்ட்கள், ஒவ்வொரு எரிபொருள் ஆர்டரும் எந்த நிலையில் உள்ளது என்பது',
+  "an HPCL pump's QA inspection reports, kept in one place":
+    'ஒரு HPCL பெட்ரோல் பங்கின் QA ஆய்வு ரிப்போர்ட்கள், ஒரே இடத்தில் வைக்கப்பட்டு',
+  'any other piece of work the owner asks MDG for':
+    'உரிமையாளர் MDG இடம் கேட்கும் வேறு எந்த வேலையும்',
+  'the yearly calibration subsidy, claimed from IndianOil for the owner':
+    'ஆண்டு அளவீட்டு மானியம், உரிமையாளருக்காக IndianOil இடமிருந்து கோரப்படுகிறது',
+  "the emergency mock drill report filed on IndianOil's portal for the owner, from two photos and the kind of emergency practised":
+    'இரண்டு போட்டோக்கள் மற்றும் பயிற்சி செய்த அவசரநிலை வகையிலிருந்து, உரிமையாளருக்காக IndianOil போர்ட்டலில் தாக்கல் செய்யப்படும் அவசரகால மாக் டிரில் ரிப்போர்ட்',
+  "IndianOil's dealer declarations kept up to date for the owner: the daily safety declaration, the weekly washroom cleanliness declaration from two photos, and the one-time standard form; MDG's team is told if the one-time Branded Fuels form is still empty":
+    'IndianOil இன் டீலர் டிக்ளரேஷன்கள் உரிமையாளருக்காகப் புதுப்பித்த நிலையில் வைக்கப்படும்: தினசரி பாதுகாப்பு டிக்ளரேஷன், இரண்டு போட்டோக்களில் இருந்து வாராந்திர வாஷ்ரூம் தூய்மை டிக்ளரேஷன், ஒருமுறை நிரப்பும் நிலையான படிவம்; ஒருமுறை நிரப்பும் Branded Fuels படிவம் இன்னும் காலியாக இருந்தால் MDG டீம் க்குத் தெரிவிக்கப்படும்',
+  "fuel orders (indents) placed on IndianOil's portal for the owner after the owner says yes to the order read back in the chat, every order tracked, and the owners and manager told in the chat the moment a tanker is assigned, with its number and shipment time":
+    'உரிமையாளர் சாட்டில் படித்துக் காட்டப்பட்ட ஆர்டருக்கு ஆம் என்று சொன்ன பிறகு, உரிமையாளருக்காக IndianOil போர்ட்டலில் எரிபொருள் ஆர்டர்கள் (இன்டென்ட்கள்) போடப்படுகின்றன, ஒவ்வொரு ஆர்டரும் கண்காணிக்கப்படுகிறது, டேங்கர் ஒதுக்கப்பட்ட உடனே அதன் எண்ணுடனும் ஷிப்மெண்ட் நேரத்துடனும் உரிமையாளர்களுக்கும் மேனேஜருக்கும் சாட்டில் சொல்லப்படுகிறது',
+  "the fuel in each tank right now, read from IRAS whenever the owner or manager asks in the chat, and shown as a report with each tank, its litres and the time of the reading, which opens from the team's note in the chat":
+    'ஒவ்வொரு டேங்கிலும் இப்போது உள்ள எரிபொருள், உரிமையாளர் அல்லது மேனேஜர் சாட்டில் கேட்கும்போதெல்லாம் IRAS இலிருந்து படிக்கப்பட்டு, ஒவ்வொரு டேங்க், அதன் லிட்டர்கள் மற்றும் ரீடிங் நேரத்துடன் ரிப்போர்ட்டாகக் காட்டப்படுகிறது, இது சாட்டில் டீமின் குறிப்பிலிருந்து திறக்கும்',
+  "the open points of IndianOil's electrical audit closed on the portal for the owner when the owner or manager asks in the chat: every point marked complied with the action taken as done, saved and submitted, and what was filed told in the chat":
+    'உரிமையாளர் அல்லது மேனேஜர் சாட்டில் கேட்கும்போது, IndianOil மின்சார ஆடிட்டின் திறந்த புள்ளிகள் உரிமையாளருக்காக போர்ட்டலில் முடிக்கப்படுகின்றன: ஒவ்வொரு புள்ளியும் இணங்கியது என்று குறிக்கப்பட்டு, எடுத்த நடவடிக்கை முடிந்தது என்று உள்ளிடப்பட்டு, சேமித்து சமர்ப்பிக்கப்படுகிறது, தாக்கல் செய்தது சாட்டில் சொல்லப்படுகிறது',
+  "something broken at the pump — the card machine, the automation, a dispenser or another facility — reported in the chat in your own words, filed on IndianOil's portal after your yes, followed step by step, and closed when you say it works again":
+    'பெட்ரோல் பங்கில் ஏதாவது உடைந்துவிட்டால் — கார்டு மெஷின், ஆட்டோமேஷன், டிஸ்பென்சர் அல்லது வேறு வசதி — உங்கள் சொந்த வார்த்தைகளில் சாட்டில் தெரிவிக்கலாம், உங்கள் ஆம் என்ற பிறகு IndianOil போர்ட்டலில் பதிவு செய்யப்பட்டு, படிப்படியாகப் பின்தொடரப்பட்டு, அது மீண்டும் வேலை செய்கிறது என்று நீங்கள் சொன்னதும் முடிக்கப்படுகிறது',
+  "the work permit an engineer needs before starting work at the pump, issued on SDMS from the chat: say who came and for what, MDG fills IndianOil's form, writes the letter of authorization on your letterhead, sends you the permit PDF, and closes it when you say the work is done":
+    'வேலை தொடங்கும் முன் பெட்ரோல் பங்கில் இன்ஜினியருக்குத் தேவையான வேலை அனுமதி, சாட்டிலிருந்தே SDMS இல் வழங்கப்படும்: யார் வந்தார், எதற்காக என்று சொல்லுங்கள்; MDG IndianOil இன் படிவத்தை நிரப்பி, உங்கள் லெட்டர்ஹெட்டில் அங்கீகாரக் கடிதத்தை எழுதி, அனுமதி PDF ஐ உங்களுக்கு அனுப்பி, வேலை முடிந்தது என்று நீங்கள் சொன்னதும் அதை முடித்து வைக்கும்',
+  "a new SDMS password when IndianOil expires the old one, set with the OTP from the owner's phone":
+    'IndianOil பழைய பாஸ்வேர்டை காலாவதியாக்கும்போது புதிய SDMS பாஸ்வேர்டு, உரிமையாளரின் போனுக்கு வரும் OTP மூலம் அமைக்கப்படும்',
+  "a new password for the old SDMS login (IndianOil's Business Login), set with the OTP from the owner's phone":
+    'பழைய SDMS லாகினுக்கான (IndianOil இன் Business Login) புதிய பாஸ்வேர்டு, உரிமையாளரின் போனுக்கு வரும் OTP மூலம் அமைக்கப்படும்',
+  "a new IRAS password when the owner has forgotten it, set with the OTP from the owner's phone":
+    'உரிமையாளர் IRAS பாஸ்வேர்டை மறந்துவிட்டால் புதிய IRAS பாஸ்வேர்டு, உரிமையாளரின் போனுக்கு வரும் OTP மூலம் அமைக்கப்படும்',
+  'We have your message': 'உங்கள் மெசேஜ் எங்களுக்குக் கிடைத்தது',
+  'We are looking at it': 'நாங்கள் பார்த்துக் கொண்டிருக்கிறோம்',
+  'update by {when}': '{when} க்குள் அப்டேட்',
+  'We will look at this from 9 am': 'காலை 9 மணியிலிருந்து இதைப் பார்ப்போம்',
+  'We are on it · update by {when}': 'நாங்கள் பார்த்துக் கொண்டிருக்கிறோம் · {when} க்குள் அப்டேட்',
+  'Taking a little longer than we said': 'நாங்கள் சொன்னதை விட சற்று அதிக நேரம் ஆகிறது',
+  'Done ✓': 'முடிந்தது ✓',
+  "Send yesterday's DSR again": 'நேற்றைய DSR ஐ மீண்டும் அனுப்புங்கள்',
+  'How much diesel did we sell today?': 'இன்று நாம் எவ்வளவு டீசல் விற்றோம்?',
+  'How much variation is there in diesel?': 'டீசலில் எவ்வளவு வேறுபாடு உள்ளது?',
+  'How much due do I have to pay today?': 'இன்று நான் எவ்வளவு பாக்கி செலுத்த வேண்டும்?',
+  'How much DOD is left?': 'DOD இல் எவ்வளவு மீதம் உள்ளது?',
+  'How much of my credit limit is left?': 'என் கிரெடிட் வரம்பில் எவ்வளவு மீதம் உள்ளது?',
+  'Place a load of 12 KL HSD': '12 KL HSD லோடு ஆர்டர் செய்யுங்கள்',
+  'Order 8 KL diesel and 4 KL petrol for tomorrow':
+    'நாளைக்கு 8 KL டீசலும் 4 KL பெட்ரோலும் ஆர்டர் செய்யுங்கள்',
+  'Cancel this order': 'இந்த ஆர்டரை ரத்து செய்யுங்கள்',
+  'How much stock do I have?': 'என்னிடம் எவ்வளவு ஸ்டாக் உள்ளது?',
+  'How much diesel is left in the tank?': 'டேங்கில் எவ்வளவு டீசல் மீதம் உள்ளது?',
+  'What does the load plan say?': 'லோடு பிளான் என்ன சொல்கிறது?',
+  'Show me the tanker plan for the next few days':
+    'அடுத்த சில நாட்களுக்கான டேங்கர் பிளானைக் காட்டுங்கள்',
+  'Is my supply open or stopped?': 'என் சப்ளை திறந்திருக்கிறதா அல்லது நின்றுவிட்டதா?',
+  'How many of today’s tank water checks are recorded?':
+    'இன்றைய டேங்க் தண்ணீர் சோதனைகளில் எத்தனை பதிவாகியுள்ளன?',
+  'Washroom cleanliness': 'வாஷ்ரூம் சுத்தம்',
+  'MDG & Customer Service Standard': 'MDG மற்றும் வாடிக்கையாளர் சேவை தரநிலை',
+  'Branded fuels': 'பிராண்டட் எரிபொருட்கள்',
+  'Dealer commission paid': 'டீலர் கமிஷன் செலுத்தப்பட்டது',
+  'Licence fee (SSLF) recovered': 'உரிமக் கட்டணம் (SSLF) வசூலிக்கப்பட்டது',
+  'K0 merchant consent charge': 'K0 வணிகர் சம்மதக் கட்டணம்',
+  'Machinery lease / rental charge': 'இயந்திர குத்தகை / வாடகைக் கட்டணம்',
+  'Site modernisation EMI recovered': 'தள நவீனமயமாக்கல் EMI வசூலிக்கப்பட்டது',
+  'Corpus fund EMI recovered': 'கார்பஸ் நிதி EMI வசூலிக்கப்பட்டது',
+  'Fleet card settlement reversed': 'ஃப்ளீட் கார்டு செட்டில்மெண்ட் மாற்றியமைக்கப்பட்டது',
+  'SHORT {n}': 'குறைவு {n}',
+  SHORT: 'குறைவு',
+  'DU OTP ACKNOWLEDGEMENT': 'DU OTP ஒப்புகை',
+  'SUPPLY IS STOPPED': 'சப்ளை நிறுத்தப்பட்டுள்ளது',
+  'ACKNOWLEDGEMENT PENDING': 'ஒப்புகை நிலுவையில் உள்ளது',
+  'RO SUPPLY STATUS': 'RO சப்ளை நிலை',
+  'PENDING WORK': 'நிலுவையில் உள்ள வேலை',
+  '{n1} NOT CLEAR': '{n1} தெளிவாக இல்லை',
+  'ALL CLEAR': 'எல்லாம் தெளிவு',
+  'STATUS UNCLEAR': 'நிலை தெளிவாக இல்லை',
+  'TANKER DENSITY': 'டேங்கர் அடர்த்தி',
+  'TANKER NUMBER': 'டேங்கர் எண்',
+  INVOICE: 'இன்வாய்ஸ்',
+  DENSITY: 'அடர்த்தி',
+  'WATER INGRESS TESTING': 'தண்ணீர் உள்புகுதல் சோதனை',
+  COMPLIANCE: 'இணக்கம்',
+  'WINDOWS RECORDED': 'பதிவு செய்யப்பட்ட இடைவெளிகள்',
+  MISSED: 'தவறியவை',
+  'OPERATING HOURS': 'செயல்படும் நேரம்',
+  'LAST CHECKED': 'கடைசியாகச் சரிபார்த்தது',
+  'TIME SLOT': 'நேர இடைவெளி',
+  'WATER INGRESS': 'தண்ணீர் உள்புகுதல்',
+  'UPDATED ON': 'புதுப்பிக்கப்பட்ட தேதி',
+  'SAFETY DECLARATION': 'பாதுகாப்பு டிக்ளரேஷன்',
+  'WASHROOM CLEANLINESS': 'கழிவறை சுத்தம்',
+  'EMERGENCY NUMBERS': 'அவசர எண்கள்',
+  'OTHER MOVEMENTS': 'மற்ற பதிவுகள்',
+  'ON PORTAL': 'போர்ட்டலில் உள்ளது',
+  FILED: 'சமர்ப்பிக்கப்பட்டது',
 };
