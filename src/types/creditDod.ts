@@ -275,16 +275,12 @@ export interface CreditDodSnapshotRecord {
 }
 
 /**
- * Manual-generation budget for a dealer, from
- * `GET /credit-dod/dealers/:dealerId/quota`. Every generation is a live SDMS
- * login, so it is capped per dealer; super-admins come back `exempt`.
+ * The outlet's daily Credit & DOD run quota from the admin API.
  */
 export interface CreditDodQuota {
   limit: number;
   used: number;
   remaining: number;
-  windowMs: number;
-  /** ISO time a slot frees up, or null when nothing is counted. */
-  resetAt: string | null;
-  exempt: boolean;
+  /** Next midnight in India, as an ISO timestamp. */
+  resetAt: string;
 }
