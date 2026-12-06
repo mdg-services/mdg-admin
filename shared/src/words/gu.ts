@@ -2686,4 +2686,5 @@ export const words: Readonly<Record<string, string>> = {
   'ON PORTAL': 'પોર્ટલ પર',
   'SHORT {n}': 'ઓછું {n}',
   SHORT: 'ઓછું',
+  FILED: 'ફાઇલ કર્યું',
 };
