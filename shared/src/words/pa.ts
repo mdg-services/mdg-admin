@@ -462,4 +462,2262 @@ export const words: Readonly<Record<string, string>> = {
   'Due today': 'ਅੱਜ ਅੰਤਿਮ ਤਾਰੀਖ਼ ਹੈ',
   'Due tomorrow': 'ਭਲਕੇ ਅੰਤਿਮ ਤਾਰੀਖ਼ ਹੈ',
   '{0} days left': '{0} ਦਿਨ ਬਾਕੀ',
+  'simple English': 'ਸਰਲ ਅੰਗਰੇਜ਼ੀ',
+  'We have our own tanker': 'ਸਾਡਾ ਆਪਣਾ ਟੈਂਕਰ ਹੈ',
+  'Hired tanker': 'ਕਿਰਾਏ ਦਾ ਟੈਂਕਰ',
+  'Our own tanker': 'ਸਾਡਾ ਆਪਣਾ ਟੈਂਕਰ',
+  Yes: 'ਹਾਂ',
+  No: 'ਨਹੀਂ',
+  'Yes, one more': 'ਹਾਂ, ਇੱਕ ਹੋਰ',
+  'No, that is enough': 'ਨਹੀਂ, ਬਸ ਇੰਨਾ ਹੀ',
+  'One more': 'ਇੱਕ ਹੋਰ',
+  'Cancel one, place new': 'ਇੱਕ ਰੱਦ ਕਰੋ, ਨਵਾਂ ਦਿਓ',
+  'That is enough': 'ਬਸ ਇੰਨਾ ਹੀ',
+  'Sorry, I did not quite get that. Please pick one below:':
+    'ਅਫ਼ਸੋਸ ਹੈ, ਮੈਂ ਠੀਕ ਤਰ੍ਹਾਂ ਸਮਝ ਨਹੀਂ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਹੇਠਾਂ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ:',
+  'To order this, reply "yes". The whole order is shown once more after that.':
+    'ਇਹ ਆਰਡਰ ਦੇਣ ਲਈ "ਹਾਂ" ਲਿਖੋ। ਉਸ ਤੋਂ ਬਾਅਦ ਪੂਰਾ ਆਰਡਰ ਇੱਕ ਵਾਰ ਫਿਰ ਦਿਖਾਇਆ ਜਾਵੇਗਾ।',
+  'To order this, reply "yes" — and say the day. The whole order is shown once more after that.':
+    'ਇਹ ਆਰਡਰ ਦੇਣ ਲਈ "ਹਾਂ" ਲਿਖੋ — ਅਤੇ ਦਿਨ ਦੱਸੋ। ਉਸ ਤੋਂ ਬਾਅਦ ਪੂਰਾ ਆਰਡਰ ਇੱਕ ਵਾਰ ਫਿਰ ਦਿਖਾਇਆ ਜਾਵੇਗਾ।',
+  'Order no.': 'ਆਰਡਰ ਨੰ.',
+  'Delivery date': 'ਡਿਲੀਵਰੀ ਦੀ ਤਾਰੀਖ਼',
+  'Cancel this order — please check:': 'ਇਹ ਆਰਡਰ ਰੱਦ ਕਰੋ — ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ:',
+  'Last time the portal did not cancel it: "{earlier}"':
+    'ਪਿਛਲੀ ਵਾਰ ਪੋਰਟਲ ਨੇ ਇਸ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕੀਤਾ: "{earlier}"',
+  'Once cancelled it cannot be undone.': 'ਇੱਕ ਵਾਰ ਰੱਦ ਹੋ ਗਿਆ ਤਾਂ ਇਹ ਪਹਿਲਾਂ ਵਾਂਗ ਨਹੀਂ ਹੋ ਸਕਦਾ।',
+  'Reply "yes" to cancel it': 'ਰੱਦ ਕਰਨ ਲਈ "ਹਾਂ" ਲਿਖੋ',
+  '{length} orders went on the portal{n2}': "{length} ਆਰਡਰ ਪੋਰਟਲ 'ਤੇ ਗਏ{n2}",
+  'Orders already there are taken off: {n1}': 'ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਆਰਡਰ ਹਟਾ ਦਿੱਤੇ ਗਏ ਹਨ: {n1}',
+  'The earlier order{n1}{n2}: {linesText}': 'ਪਹਿਲਾਂ ਵਾਲਾ ਆਰਡਰ{n1}{n2}: {linesText}',
+  'The portal said: "{how}"': 'ਪੋਰਟਲ ਨੇ ਕਿਹਾ: "{how}"',
+  '⚠ Last time the funds were short — it goes through only if the money is in':
+    '⚠ ਪਿਛਲੀ ਵਾਰ ਫ਼ੰਡ ਘੱਟ ਸਨ — ਇਹ ਤਾਂ ਹੀ ਪਾਸ ਹੋਵੇਗਾ ਜੇ ਪੈਸੇ ਮੌਜੂਦ ਹੋਣ',
+  'You asked for {was} a while ago. Should that stay in this order too? Reply "yes", or say what to drop.':
+    'ਤੁਸੀਂ ਕੁਝ ਦੇਰ ਪਹਿਲਾਂ {was} ਮੰਗਿਆ ਸੀ। ਕੀ ਇਹ ਇਸ ਆਰਡਰ ਵਿੱਚ ਵੀ ਰਹੇ? "ਹਾਂ" ਲਿਖੋ, ਜਾਂ ਦੱਸੋ ਕਿ ਕੀ ਹਟਾਉਣਾ ਹੈ।',
+  "Okay — we're placing your order on IndianOil's portal now. We'll tell you here what the portal says. To stop it, write \"stop\" now.":
+    'ਠੀਕ ਹੈ — ਅਸੀਂ ਹੁਣ ਤੁਹਾਡਾ ਆਰਡਰ IndianOil ਦੇ ਪੋਰਟਲ \'ਤੇ ਦੇ ਰਹੇ ਹਾਂ। ਪੋਰਟਲ ਜੋ ਕਹੇਗਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ। ਇਸ ਨੂੰ ਰੋਕਣ ਲਈ ਹੁਣੇ "ਰੋਕੋ" ਲਿਖੋ।',
+  'Done — the order is stopped. It will not be placed on the portal. Please say the changed order once more in full.':
+    "ਹੋ ਗਿਆ — ਆਰਡਰ ਰੋਕ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਇਹ ਪੋਰਟਲ 'ਤੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਕਿਰਪਾ ਕਰਕੇ ਬਦਲਿਆ ਹੋਇਆ ਆਰਡਰ ਇੱਕ ਵਾਰ ਫਿਰ ਪੂਰਾ ਦੱਸੋ।",
+  'Done — the order is stopped. It will not be placed on the portal.':
+    "ਹੋ ਗਿਆ — ਆਰਡਰ ਰੋਕ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਇਹ ਪੋਰਟਲ 'ਤੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾਵੇਗਾ।",
+  'Done — the cancel is stopped. The order stays as it was.':
+    'ਹੋ ਗਿਆ — ਰੱਦ ਕਰਨਾ ਰੋਕ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਆਰਡਰ ਪਹਿਲਾਂ ਵਾਂਗ ਹੀ ਰਹੇਗਾ।',
+  "The cancel has already gone to the portal and cannot be stopped now. The portal's answer will come here.":
+    "ਰੱਦ ਕਰਨ ਦੀ ਬੇਨਤੀ ਪੋਰਟਲ 'ਤੇ ਜਾ ਚੁੱਕੀ ਹੈ ਅਤੇ ਹੁਣ ਰੋਕੀ ਨਹੀਂ ਜਾ ਸਕਦੀ। ਪੋਰਟਲ ਦਾ ਜਵਾਬ ਇੱਥੇ ਆਵੇਗਾ।",
+  'Order {sapOrderNo} has already gone to the portal and cannot be stopped. To cancel it, write "cancel".':
+    'ਆਰਡਰ {sapOrderNo} ਪੋਰਟਲ \'ਤੇ ਜਾ ਚੁੱਕਾ ਹੈ ਅਤੇ ਰੋਕਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਇਸ ਨੂੰ ਰੱਦ ਕਰਨ ਲਈ "ਰੱਦ ਕਰੋ" ਲਿਖੋ।',
+  'The order is being placed on the portal right now and cannot be stopped. When its answer comes, the option to cancel appears here.':
+    "ਆਰਡਰ ਹੁਣੇ ਪੋਰਟਲ 'ਤੇ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ ਅਤੇ ਰੋਕਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਜਦੋਂ ਇਸ ਦਾ ਜਵਾਬ ਆਵੇਗਾ, ਤਾਂ ਰੱਦ ਕਰਨ ਦਾ ਵਿਕਲਪ ਇੱਥੇ ਦਿਖਾਈ ਦੇਵੇਗਾ।",
+  'Fine — the order was not placed.': 'ਠੀਕ ਹੈ — ਆਰਡਰ ਦਿੱਤਾ ਨਹੀਂ ਗਿਆ।',
+  'No order is being placed right now, so there is nothing to stop.':
+    'ਹੁਣ ਕੋਈ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਰਿਹਾ, ਇਸ ਲਈ ਰੋਕਣ ਲਈ ਕੁਝ ਨਹੀਂ ਹੈ।',
+  "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
+    "ਠੀਕ ਹੈ — ਅਸੀਂ ਹੁਣ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਆਰਡਰ ਰੱਦ ਕਰ ਰਹੇ ਹਾਂ। ਪੋਰਟਲ ਜੋ ਕਹੇਗਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।",
+  'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
+    'ਉਸ ਦੀ ਥਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਬਾਲਣ, KL ਅਤੇ ਦਿਨ ਲਿਖੋ — ਇਹ ਆਰਡਰ {sapOrderNo} ਰੱਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।',
+  'Which fuel and how many KL — {n1}?': 'ਕਿਹੜਾ ਬਾਲਣ ਅਤੇ ਕਿੰਨੇ KL — {n1}?',
+  'Which fuel — {n1}?': 'ਕਿਹੜਾ ਬਾਲਣ — {n1}?',
+  'How many KL?': 'ਕਿੰਨੇ KL?',
+  'Which day should it be delivered? Please pick one of: {days}.':
+    'ਕਿਹੜੇ ਦਿਨ ਡਿਲੀਵਰੀ ਚਾਹੀਦੀ ਹੈ? ਕਿਰਪਾ ਕਰਕੇ ਇਹਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ: {days}।',
+  '{dateWords} cannot be ordered on the portal right now. ':
+    "{dateWords} ਦਾ ਆਰਡਰ ਪੋਰਟਲ 'ਤੇ ਇਸ ਵੇਲੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ।",
+  'Do you have your own tanker, or does the load come on a hired one?':
+    "ਕੀ ਤੁਹਾਡਾ ਆਪਣਾ ਟੈਂਕਰ ਹੈ, ਜਾਂ ਲੋਡ ਕਿਰਾਏ ਦੇ ਟੈਂਕਰ 'ਤੇ ਆਵੇਗਾ?",
+  'Should this load come on your own tanker or a hired one?':
+    "ਇਹ ਲੋਡ ਤੁਹਾਡੇ ਆਪਣੇ ਟੈਂਕਰ 'ਤੇ ਆਵੇ ਜਾਂ ਕਿਰਾਏ ਦੇ ਟੈਂਕਰ 'ਤੇ?",
+  'Your earlier order was sent to the portal and its answer is still being checked. Until that is clear, a new order cannot be taken — the same load could go in twice. We will tell you here the moment it is settled.':
+    'ਤੁਹਾਡਾ ਪਿਛਲਾ ਆਰਡਰ ਪੋਰਟਲ ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ ਅਤੇ ਉਸ ਦਾ ਜਵਾਬ ਹਾਲੇ ਜਾਂਚਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਜਦੋਂ ਤੱਕ ਇਹ ਸਾਫ਼ ਨਹੀਂ ਹੁੰਦਾ, ਨਵਾਂ ਆਰਡਰ ਨਹੀਂ ਲਿਆ ਜਾ ਸਕਦਾ — ਉਹੀ ਲੋਡ ਦੋ ਵਾਰ ਲੱਗ ਸਕਦਾ ਹੈ। ਜਿਵੇਂ ਹੀ ਇਹ ਤੈਅ ਹੋਵੇਗਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸ ਦੇਵਾਂਗੇ।',
+  'To cancel the order, reply "yes". If not, reply "no".':
+    'ਆਰਡਰ ਰੱਦ ਕਰਨ ਲਈ "ਹਾਂ" ਲਿਖੋ। ਨਹੀਂ ਤਾਂ "ਨਹੀਂ" ਲਿਖੋ।',
+  'To place the order, reply "yes". If anything should change, say what.':
+    'ਆਰਡਰ ਦੇਣ ਲਈ "ਹਾਂ" ਲਿਖੋ। ਜੇ ਕੁਝ ਬਦਲਣਾ ਹੈ ਤਾਂ ਦੱਸੋ ਕੀ।',
+  'To place this as one more load, reply "yes, one more". If not, reply "no".':
+    'ਇਸ ਨੂੰ ਇੱਕ ਹੋਰ ਲੋਡ ਵਜੋਂ ਦੇਣ ਲਈ "ਹਾਂ, ਇੱਕ ਹੋਰ" ਲਿਖੋ। ਨਹੀਂ ਤਾਂ "ਨਹੀਂ" ਲਿਖੋ।',
+  '{n1}This would be ONE MORE load on top of it — to place it, reply "yes, one more".':
+    '{n1}ਇਹ ਉਸ ਦੇ ਉੱਪਰ ਇੱਕ ਹੋਰ ਲੋਡ ਹੋਵੇਗਾ — ਇਸ ਨੂੰ ਦੇਣ ਲਈ "ਹਾਂ, ਇੱਕ ਹੋਰ" ਲਿਖੋ।',
+  Order: 'ਆਰਡਰ',
+  '{desc} is still open.': '{desc} ਹਾਲੇ ਖੁੱਲ੍ਹਾ ਹੈ।',
+  'These orders are still open:': 'ਇਹ ਆਰਡਰ ਹਾਲੇ ਖੁੱਲ੍ਹੇ ਹਨ:',
+  'Do you still want one more load?': 'ਕੀ ਤੁਹਾਨੂੰ ਹਾਲੇ ਵੀ ਇੱਕ ਹੋਰ ਲੋਡ ਚਾਹੀਦਾ ਹੈ?',
+  'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
+    'ਕੀ ਤੁਸੀਂ ਨਵਾਂ ਲੋਡ ਵੀ ਚਾਹੁੰਦੇ ਹੋ (ਇੱਕ ਹੋਰ), ਇੱਕ ਦੀ ਥਾਂ (ਪੁਰਾਣਾ ਰੱਦ ਕਰੋ ਅਤੇ ਨਵਾਂ ਦਿਓ), ਜਾਂ ਬੱਸ ਇੰਨਾ ਹੀ ਕਾਫ਼ੀ ਹੈ?',
+  'Which order should be cancelled? Reply with its number:':
+    'ਕਿਹੜਾ ਆਰਡਰ ਰੱਦ ਕਰਨਾ ਹੈ? ਉਸ ਦੇ ਨੰਬਰ ਨਾਲ ਜਵਾਬ ਦਿਓ:',
+  'Number {n1}': 'ਨੰਬਰ {n1}',
+  'to do': 'ਕਰਨ ਵਾਲੇ ਕੰਮ',
+  'outstanding and late': 'ਬਕਾਇਆ ਅਤੇ ਦੇਰੀ ਨਾਲ',
+  'MDG asked for it again': 'MDG ਨੇ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਮੰਗਿਆ',
+  'MDG is checking it': 'MDG ਇਸ ਦੀ ਜਾਂਚ ਕਰ ਰਿਹਾ ਹੈ',
+  "Orders can be placed only from the owners' chat. Please ask an owner to write it there.":
+    'ਆਰਡਰ ਸਿਰਫ਼ ਮਾਲਕਾਂ ਦੀ ਚੈਟ ਤੋਂ ਹੀ ਦਿੱਤੇ ਜਾ ਸਕਦੇ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਕਿਸੇ ਮਾਲਕ ਨੂੰ ਕਹੋ ਕਿ ਉਹ ਉੱਥੇ ਲਿਖੇ।',
+  'The manager asked for an order: "{quote}"': 'ਮੈਨੇਜਰ ਨੇ ਆਰਡਰ ਮੰਗਿਆ: "{quote}"',
+  'For {date}, {recorded} of {expected} checks are recorded. The {window} one is open right now.':
+    '{date} ਲਈ ਕੁੱਲ {expected} ਜਾਂਚਾਂ ਵਿੱਚੋਂ {recorded} ਜਾਂਚਾਂ ਦਰਜ ਹੋ ਚੁੱਕੀਆਂ ਹਨ। {window} ਵਾਲੀ ਇਸ ਵੇਲੇ ਖੁੱਲ੍ਹੀ ਹੈ।',
+  '{name} has {points} points for {month}.': '{name} ਕੋਲ {month} ਮਹੀਨੇ ਲਈ ਕੁੱਲ {points} ਪੁਆਇੰਟ ਹਨ।',
+  'Your {paper} — valid till {expiry}.': 'ਤੁਹਾਡਾ {paper} — ਇਸ ਦੀ ਮਿਆਦ {expiry} ਤੱਕ ਹੈ।',
+  and: 'ਅਤੇ',
+  'Your Kavach Shuruaat plan is not active yet. It starts as soon as the payment is done, and until then there are no answers here. The payment details were sent to your WhatsApp and SMS.':
+    "ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ ਹਾਲੇ ਚਾਲੂ ਨਹੀਂ ਹੋਇਆ। ਇਹ ਭੁਗਤਾਨ ਹੁੰਦੇ ਹੀ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਉਦੋਂ ਤੱਕ ਇੱਥੇ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਮਿਲਦੇ। ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ WhatsApp ਅਤੇ SMS 'ਤੇ ਭੇਜ ਦਿੱਤੀ ਗਈ ਸੀ।",
+  ' If you cannot find them, tap "Send the payment details again" in the app.':
+    ' ਜੇ ਤੁਹਾਨੂੰ ਉਹ ਨਾ ਮਿਲਣ, ਤਾਂ ਐਪ ਵਿੱਚ "ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਦੁਬਾਰਾ ਭੇਜੋ" ਦਬਾਓ।',
+  'Your Kavach Shuruaat plan is not active right now. We have sent the payment details to your {where}. Please complete the payment: as soon as it is done, answers to your questions start here.':
+    "ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ ਇਸ ਵੇਲੇ ਚਾਲੂ ਨਹੀਂ ਹੈ। ਅਸੀਂ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ {where} 'ਤੇ ਭੇਜ ਦਿੱਤੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਭੁਗਤਾਨ ਪੂਰਾ ਕਰੋ: ਜਿਵੇਂ ਹੀ ਇਹ ਹੋ ਜਾਵੇਗਾ, ਤੁਹਾਡੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਇੱਥੇ ਸ਼ੁਰੂ ਹੋ ਜਾਣਗੇ।",
+  'Your Kavach Shuruaat plan is not active right now. Sorry, we could not send the payment details just now.':
+    'ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ ਇਸ ਵੇਲੇ ਚਾਲੂ ਨਹੀਂ ਹੈ। ਅਫ਼ਸੋਸ ਹੈ, ਅਸੀਂ ਹੁਣੇ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਭੇਜ ਸਕੇ।',
+  ' In a little while, tap the button in the app that sends the payment details again.':
+    ' ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ, ਐਪ ਵਿੱਚ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਦੁਬਾਰਾ ਭੇਜਣ ਵਾਲਾ ਬਟਨ ਦਬਾਓ।',
+  'Your Kavach Shuruaat plan is paused because the payment did not come.':
+    'ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ ਫ਼ਿਲਹਾਲ ਰੋਕਿਆ ਹੋਇਆ ਹੈ ਕਿਉਂਕਿ ਭੁਗਤਾਨ ਨਹੀਂ ਆਇਆ।',
+  ' Whenever you want to start again, write anything here or tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS again.':
+    ' ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰਨਾ ਚਾਹੋ, ਇੱਥੇ ਕੁਝ ਵੀ ਲਿਖੋ ਜਾਂ ਐਪ ਵਿੱਚ "ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਦੁਬਾਰਾ ਲਓ" ਦਬਾਓ, ਤਾਂ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਦੁਬਾਰਾ ਤੁਹਾਡੇ WhatsApp ਅਤੇ SMS \'ਤੇ ਆ ਜਾਵੇਗੀ।',
+  ' To start again, tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਐਪ ਵਿੱਚ "ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਦੁਬਾਰਾ ਲਓ" ਦਬਾਓ, ਤਾਂ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ WhatsApp ਅਤੇ SMS \'ਤੇ ਆ ਜਾਵੇਗੀ।',
+  'Your Kavach Shuruaat plan has ended, so there are no answers here for now.':
+    'ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ ਖ਼ਤਮ ਹੋ ਗਿਆ ਹੈ, ਇਸ ਲਈ ਫ਼ਿਲਹਾਲ ਇੱਥੇ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਮਿਲਣਗੇ।',
+  ' To start it again, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਐਪ ਵਿੱਚ "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ" ਦਬਾਓ, ਤਾਂ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ WhatsApp ਅਤੇ SMS \'ਤੇ ਆ ਜਾਵੇਗੀ।',
+  'Your Kavach Shuruaat plan is not running, so there are no answers here for now.':
+    'ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ ਚੱਲ ਨਹੀਂ ਰਿਹਾ, ਇਸ ਲਈ ਫ਼ਿਲਹਾਲ ਇੱਥੇ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਮਿਲਣਗੇ।',
+  ' To start it, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' ਇਸ ਨੂੰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਐਪ ਵਿੱਚ "ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ" ਦਬਾਓ, ਤਾਂ ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ WhatsApp ਅਤੇ SMS \'ਤੇ ਆ ਜਾਵੇਗੀ।',
+  "You have asked all {limit} of today's questions. You can ask again from tomorrow.":
+    'ਤੁਸੀਂ ਅੱਜ ਦੇ ਸਾਰੇ {limit} ਸਵਾਲ ਪੁੱਛ ਲਏ ਹਨ। ਤੁਸੀਂ ਭਲਕੇ ਤੋਂ ਦੁਬਾਰਾ ਪੁੱਛ ਸਕਦੇ ਹੋ।',
+  "I can't read photos or files. Please type your question.":
+    'ਮੈਂ ਫੋਟੋਆਂ ਜਾਂ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਪੜ੍ਹ ਸਕਦਾ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਸਵਾਲ ਲਿਖੋ।',
+  "I couldn't make out the voice note. Please type the question or record it again.":
+    'ਮੈਂ ਵੌਇਸ ਨੋਟ ਨੂੰ ਸਮਝ ਨਹੀਂ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਸਵਾਲ ਲਿਖੋ ਜਾਂ ਦੁਬਾਰਾ ਰਿਕਾਰਡ ਕਰੋ।',
+  'I answer questions about opening and running a petrol pump. Please ask yours.':
+    'ਮੈਂ ਪੈਟਰੋਲ ਪੰਪ ਖੋਲ੍ਹਣ ਅਤੇ ਚਲਾਉਣ ਬਾਰੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਦਿੰਦਾ ਹਾਂ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਸਵਾਲ ਪੁੱਛੋ।',
+  "Sorry, I couldn't put the answer together just now. Please ask again in a little while.":
+    'ਅਫ਼ਸੋਸ ਹੈ, ਮੈਂ ਹੁਣੇ ਜਵਾਬ ਤਿਆਰ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਪੁੱਛੋ।',
+  '1 day ago': '1 ਦਿਨ ਪਹਿਲਾਂ',
+  '{d} days ago': '{d} ਦਿਨ ਪਹਿਲਾਂ',
+  '{p}% used': '{p}% ਵਰਤੀ ਗਈ',
+  '{p}% left': '{p}% ਬਾਕੀ',
+  '{amount} will be taken by autopay on {when}. Nothing to do.':
+    '{when} ਨੂੰ Autopay ਰਾਹੀਂ {amount} ਕੱਟੇ ਜਾਣਗੇ। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।',
+  '{now} taken for the first month. {amount} from {from}, then every month. Nothing to do.':
+    'ਪਹਿਲੇ ਮਹੀਨੇ ਲਈ {now} ਕੱਟੇ ਗਏ। {from} ਤੋਂ {amount}, ਫਿਰ ਹਰ ਮਹੀਨੇ। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।',
+  '{amount} will be taken each month by itself. Nothing to do.':
+    '{amount} ਹਰ ਮਹੀਨੇ ਆਪਣੇ-ਆਪ ਕੱਟੇ ਜਾਣਗੇ। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।',
+  'Nothing more will be taken automatically. Dealer Kavach works till {till}.':
+    'ਹੁਣ ਆਪਣੇ-ਆਪ ਕੋਈ ਹੋਰ ਰਕਮ ਨਹੀਂ ਕੱਟੀ ਜਾਵੇਗੀ। Dealer Kavach {till} ਤੱਕ ਕੰਮ ਕਰੇਗਾ।',
+  'Nothing more will be taken automatically.': 'ਹੁਣ ਆਪਣੇ-ਆਪ ਕੋਈ ਹੋਰ ਰਕਮ ਨਹੀਂ ਕੱਟੀ ਜਾਵੇਗੀ।',
+  'The {amount} autopay did not go through. Please check your bank balance. It will be tried again in the next few days.':
+    '{amount} ਦਾ Autopay ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ ਪੈਸੇ ਜਾਂਚੋ। ਅਗਲੇ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕੀਤਾ ਜਾਵੇਗਾ।',
+  "Autopay has ended. We have sent you a message about this month's payment.":
+    'Autopay ਖ਼ਤਮ ਹੋ ਗਿਆ ਹੈ। ਅਸੀਂ ਤੁਹਾਨੂੰ ਇਸ ਮਹੀਨੇ ਦੇ ਭੁਗਤਾਨ ਬਾਰੇ ਮੈਸੇਜ ਭੇਜਿਆ ਹੈ।',
+  'Autopay has ended.': 'Autopay ਖ਼ਤਮ ਹੋ ਗਿਆ ਹੈ।',
+  'Your first month of {amount} has been refunded.':
+    'ਤੁਹਾਡੇ ਪਹਿਲੇ ਮਹੀਨੇ ਦੇ {amount} ਦਾ ਰਿਫੰਡ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।',
+  'Your payment date for {title} is now {shortDay}.':
+    'ਤੁਹਾਡੀ {title} ਲਈ ਭੁਗਤਾਨ ਦੀ ਤਾਰੀਖ਼ ਹੁਣ {shortDay} ਹੈ।',
+  'We received {amount} for {title}. Thank you.': 'ਸਾਨੂੰ {title} ਲਈ {amount} ਮਿਲੇ ਹਨ। ਧੰਨਵਾਦ।',
+  'This is done: {named}.': 'ਇਹ ਹੋ ਗਿਆ ਹੈ: {named}।',
+  '📷 {n} photos': '📷 {n} ਫੋਟੋਆਂ',
+  '🎤 {n} voice messages': '🎤 {n} ਵੌਇਸ ਮੈਸੇਜ',
+  '📎 {n} attachments': '📎 {n} ਅਟੈਚਮੈਂਟ',
+  'The reset could not start: {reason}': 'ਰੀਸੈੱਟ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ: {reason}',
+  "MDG read today's register page.": 'MDG ਨੇ ਅੱਜ ਦੇ ਰਜਿਸਟਰ ਦਾ ਪੰਨਾ ਪੜ੍ਹ ਲਿਆ ਹੈ।',
+  "Not done yet: today's DSR has not come in.": 'ਹਾਲੇ ਨਹੀਂ ਹੋਇਆ: ਅੱਜ ਦੀ DSR ਨਹੀਂ ਆਈ।',
+  'We could not start this just now and will look into it. Please try again later, or tell us here.':
+    'ਅਸੀਂ ਇਸ ਨੂੰ ਹੁਣੇ ਸ਼ੁਰੂ ਨਹੀਂ ਕਰ ਸਕੇ ਅਤੇ ਇਸ ਦੀ ਜਾਂਚ ਕਰਾਂਗੇ। ਕਿਰਪਾ ਕਰਕੇ ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਸਾਨੂੰ ਇੱਥੇ ਦੱਸੋ।',
+  'The code ran out of time. Tap Send OTP to get a new one.':
+    'ਕੋਡ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ। ਨਵਾਂ ਕੋਡ ਲੈਣ ਲਈ Send OTP ਦਬਾਓ।',
+  'This mobile number is not registered on the weights and measures website. Check the number and try again.':
+    "ਇਹ ਮੋਬਾਈਲ ਨੰਬਰ ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਵਾਲੀ ਵੈੱਬਸਾਈਟ 'ਤੇ ਰਜਿਸਟਰ ਨਹੀਂ ਹੈ। ਨੰਬਰ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  'The website did not accept that code. Please try again.':
+    'ਵੈੱਬਸਾਈਟ ਨੇ ਉਹ ਕੋਡ ਨਹੀਂ ਮੰਨਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The website did not send a code. Please try again in a few minutes.':
+    'ਵੈੱਬਸਾਈਟ ਨੇ ਕੋਈ ਕੋਡ ਨਹੀਂ ਭੇਜਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The website has locked this login. We will help you open it.':
+    'ਵੈੱਬਸਾਈਟ ਨੇ ਇਹ ਲੌਗਇਨ ਲਾਕ ਕਰ ਦਿੱਤਾ ਹੈ। ਅਸੀਂ ਇਸ ਨੂੰ ਖੋਲ੍ਹਣ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਾਂਗੇ।',
+  'The password could not be reset this time. Please try again, or tell us here.':
+    'ਪਾਸਵਰਡ ਇਸ ਵਾਰ ਰੀਸੈੱਟ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਸਾਨੂੰ ਇੱਥੇ ਦੱਸੋ।',
+  '1. Download the letter and print it.\n2. Sign it and put your stamp on it.\n3. Send a photo or a scan of the signed letter here, with the button below.\nNo printer? Reply here and our team will help.':
+    '1. ਚਿੱਠੀ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਪ੍ਰਿੰਟ ਕਰੋ।\n2. ਇਸ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕਰੋ ਅਤੇ ਆਪਣੀ ਮੋਹਰ ਲਗਾਓ।\n3. ਹੇਠਾਂ ਦਿੱਤੇ ਬਟਨ ਨਾਲ ਦਸਤਖ਼ਤ ਕੀਤੀ ਚਿੱਠੀ ਦੀ ਫੋਟੋ ਜਾਂ ਸਕੈਨ ਇੱਥੇ ਭੇਜੋ।\nਪ੍ਰਿੰਟਰ ਨਹੀਂ ਹੈ? ਇੱਥੇ ਜਵਾਬ ਦਿਓ ਅਤੇ ਸਾਡੀ ਟੀਮ ਮਦਦ ਕਰੇਗੀ।',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.\n{en2}':
+    '{en} ਲਈ ਤੁਹਾਡੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ਵਾਸਤੇ ਤੁਹਾਡੇ ਦਸਤਖ਼ਤ ਵਾਲੀ ਚਿੱਠੀ ਚਾਹੀਦੀ ਹੈ। ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਚਿੱਠੀ ਬਣਾ ਦਿੱਤੀ ਹੈ — ਇਹ ਇਸ ਮੈਸੇਜ ਨਾਲ ਲੱਗੀ ਹੋਈ ਹੈ।\n{en2}',
+  'Please sign the calibration claim letter ({en}) and send it back':
+    'ਕਿਰਪਾ ਕਰਕੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ਦੀ ਚਿੱਠੀ ({en}) ਉੱਤੇ ਦਸਤਖ਼ਤ ਕਰਕੇ ਵਾਪਸ ਭੇਜੋ',
+  'Print the calibration claim letter ({en}), sign it and send it back.':
+    'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ਦੀ ਚਿੱਠੀ ({en}) ਪ੍ਰਿੰਟ ਕਰੋ, ਦਸਤਖ਼ਤ ਕਰੋ ਅਤੇ ਵਾਪਸ ਭੇਜੋ।',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).\n{en2}':
+    'ਯਾਦ ਦਿਵਾਉਂਦੇ ਹਾਂ — ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ({en}) ਲਈ ਤੁਹਾਡੀ ਦਸਤਖ਼ਤ ਕੀਤੀ ਚਿੱਠੀ ਦੀ ਅਸੀਂ ਹਾਲੇ ਵੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ।\n{en2}',
+  'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
+    'ਕਿਰਪਾ ਕਰਕੇ ਦਸਤਖ਼ਤ ਕੀਤੀ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ਦੀ ਚਿੱਠੀ ({en}) ਦੁਬਾਰਾ ਭੇਜੋ। {reason}\n{en2}',
+  'Still waiting for the signed calibration claim letter ({en}).':
+    'ਦਸਤਖ਼ਤ ਕੀਤੀ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ਦੀ ਚਿੱਠੀ ({en}) ਦੀ ਹਾਲੇ ਵੀ ਉਡੀਕ ਹੈ।',
+  'Signed letter: {reason}': 'ਦਸਤਖ਼ਤ ਕੀਤੀ ਚਿੱਠੀ: {reason}',
+  'Calibration certificate ({en})': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫ਼ਿਕੇਟ ({en})',
+  'Calibration fee receipt ({en})': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਫ਼ੀਸ ਦੀ ਰਸੀਦ ({en})',
+  'the calibration certificate from the weights and measures office (the Certificate of Verification)':
+    'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦਫ਼ਤਰ ਵੱਲੋਂ ਮਿਲਿਆ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫ਼ਿਕੇਟ (ਸਰਟੀਫ਼ਿਕੇਟ ਆਫ਼ ਵੈਰੀਫ਼ਿਕੇਸ਼ਨ)',
+  'the receipt for the calibration fee you paid (the treasury receipt)':
+    'ਤੁਹਾਡੇ ਵੱਲੋਂ ਭਰੀ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਫ਼ੀਸ ਦੀ ਰਸੀਦ (ਟਰੈਜ਼ਰੀ ਰਸੀਦ)',
+  'Reminder — for your calibration subsidy claim ({en}) we are still waiting for {en2}.':
+    'ਯਾਦ ਦਿਵਾਉਂਦੇ ਹਾਂ — ਤੁਹਾਡੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ({en}) ਲਈ ਅਸੀਂ ਹਾਲੇ ਵੀ {en2} ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ।',
+  'For your calibration subsidy claim ({en}), we need {en2}.':
+    'ਤੁਹਾਡੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ({en}) ਲਈ ਸਾਨੂੰ {en2} ਚਾਹੀਦਾ ਹੈ।',
+  '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
+    '{en}\neMaaptaul ਤੋਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਫਿਰ ਹੇਠਾਂ “Choose file” ਦਬਾਓ ਅਤੇ ਉਹ PDF ਚੁਣੋ। ਕਾਗਜ਼ ਦੀ ਫੋਟੋ ਨਹੀਂ ਵਰਤੀ ਜਾ ਸਕਦੀ।',
+  'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
+    'ਤੁਹਾਡੇ ਸਾਲਾਨਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ਲਈ, ਤੁਹਾਡਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫ਼ਿਕੇਟ ਅਤੇ ਫ਼ੀਸ ਦੀ ਰਸੀਦ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡੇ eMaaptaul (ਬਿਹਾਰ ਵਜ਼ਨ ਅਤੇ ਮਾਪ) ਦਾ ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ। ਹੇਠਾਂ ਭਰੋ।\nਪਾਸਵਰਡ ਭੁੱਲ ਗਏ? “Forgot password” ਦਬਾਓ ਅਤੇ ਅਸੀਂ ਤੁਹਾਡੇ ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਉੱਤੇ ਆਉਣ ਵਾਲੇ OTP ਨਾਲ ਇਸ ਨੂੰ ਰੀਸੈੱਟ ਕਰ ਦੇਵਾਂਗੇ।',
+  'We need your eMaaptaul login': 'ਸਾਨੂੰ ਤੁਹਾਡਾ eMaaptaul ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ',
+  'We need your eMaaptaul login for the calibration claim':
+    'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡਾ eMaaptaul ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ',
+  "We have submitted your calibration subsidy claim for {en} on IndianOil's portal: {nozzleCount} nozzles, {total}.{n4}":
+    'ਅਸੀਂ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ {en} ਲਈ ਤੁਹਾਡਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦਾ ਦਾਅਵਾ ਸਬਮਿਟ ਕਰ ਦਿੱਤਾ ਹੈ: {nozzleCount} ਨੋਜ਼ਲ, {total}।{n4}',
+  'We submitted your calibration claim, {total}':
+    'ਅਸੀਂ ਤੁਹਾਡਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵਾ ਸਬਮਿਟ ਕਰ ਦਿੱਤਾ, {total}',
+  'Opening the weights and measures site…': 'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦੀ ਸਾਈਟ ਖੋਲ੍ਹ ਰਹੇ ਹਾਂ…',
+  'Checking the OTP…': 'OTP ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ…',
+  'That OTP did not match. Type the latest OTP again.':
+    'ਉਹ OTP ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ। ਤਾਜ਼ਾ OTP ਦੁਬਾਰਾ ਲਿਖੋ।',
+  'Type the OTP and the letters you see in the picture.': 'OTP ਅਤੇ ਤਸਵੀਰ ਵਿੱਚ ਦਿਸਦੇ ਅੱਖਰ ਲਿਖੋ।',
+  'Several logins use this mobile. Pick the one for your pump.':
+    'ਇਸ ਮੋਬਾਈਲ ਨੰਬਰ ਨਾਲ ਕਈ ਲੌਗਇਨ ਜੁੜੇ ਹਨ। ਆਪਣੇ ਪੈਟਰੋਲ ਪੰਪ ਵਾਲਾ ਚੁਣੋ।',
+  'Setting the new password…': 'ਨਵਾਂ ਪਾਸਵਰਡ ਸੈੱਟ ਕਰ ਰਹੇ ਹਾਂ…',
+  'Done. Your login is saved and we will take it from here.':
+    'ਹੋ ਗਿਆ। ਤੁਹਾਡਾ ਲੌਗਇਨ ਸੇਵ ਹੋ ਗਿਆ ਹੈ ਅਤੇ ਅੱਗੇ ਅਸੀਂ ਸੰਭਾਲ ਲਵਾਂਗੇ।',
+  'The reset did not work. Please try again in a few minutes.':
+    'ਰੀਸੈੱਟ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The OTP timed out. Send a new one.': 'OTP ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ। ਨਵਾਂ ਭੇਜੋ।',
+  'An OTP was sent to {mobileMasked}. Type it here within 2 minutes.':
+    '{mobileMasked} ਉੱਤੇ OTP ਭੇਜਿਆ ਗਿਆ ਹੈ। ਇਸ ਨੂੰ 2 ਮਿੰਟ ਦੇ ਅੰਦਰ ਇੱਥੇ ਲਿਖੋ।',
+  'An OTP was sent to your registered mobile. Type it here within 2 minutes.':
+    'ਤੁਹਾਡੇ ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਉੱਤੇ OTP ਭੇਜਿਆ ਗਿਆ ਹੈ। ਇਸ ਨੂੰ 2 ਮਿੰਟ ਦੇ ਅੰਦਰ ਇੱਥੇ ਲਿਖੋ।',
+  'We need this from you: {w}.': 'ਸਾਨੂੰ ਤੁਹਾਡੇ ਤੋਂ ਇਹ ਚਾਹੀਦਾ ਹੈ: {w}।',
+  'Reminder — we are still waiting for: {w}.':
+    'ਯਾਦ ਦਿਵਾਉਂਦੇ ਹਾਂ — ਅਸੀਂ ਹਾਲੇ ਵੀ ਇਸ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ: {w}।',
+  'Please send this again: {w}.': 'ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਦੁਬਾਰਾ ਭੇਜੋ: {w}।',
+  '{en}: {left}. Please send the new one.': '{en}: {left}। ਕਿਰਪਾ ਕਰਕੇ ਨਵਾਂ ਭੇਜੋ।',
+  'We have received {what}, thank you.': 'ਸਾਨੂੰ {what} ਮਿਲ ਗਿਆ ਹੈ, ਧੰਨਵਾਦ।',
+  'Please send {what} again. {reason}': 'ਕਿਰਪਾ ਕਰਕੇ {what} ਦੁਬਾਰਾ ਭੇਜੋ। {reason}',
+  'We already have {en}’s page.': 'ਸਾਡੇ ਕੋਲ {en} ਦਾ ਪੰਨਾ ਪਹਿਲਾਂ ਹੀ ਹੈ।',
+  'Credit and DOD{n1}, position as of {asOfDate}.': 'ਕ੍ਰੈਡਿਟ ਅਤੇ DOD{n1}, {asOfDate} ਦੀ ਸਥਿਤੀ।',
+  'Credit and DOD{n1}, as on the IndianOil portal on {asOfDate}.':
+    'ਕ੍ਰੈਡਿਟ ਅਤੇ DOD{n1}, {asOfDate} ਨੂੰ IndianOil ਪੋਰਟਲ ਉੱਤੇ ਜਿਵੇਂ ਦਿਸ ਰਿਹਾ ਸੀ।',
+  'Credit and DOD update{n1}.': 'ਕ੍ਰੈਡਿਟ ਅਤੇ DOD ਅੱਪਡੇਟ{n1}।',
+  ', locked': ', ਲਾਕ ਹੈ',
+  locked: 'ਲਾਕ',
+  'Out of your {cur} limit, {av} is used and {free} is available{form}.':
+    'ਤੁਹਾਡੀ {cur} ਦੀ ਹੱਦ ਵਿੱਚੋਂ {av} ਵਰਤੀ ਗਈ ਹੈ ਅਤੇ {free} ਉਪਲਬਧ ਹੈ{form}।',
+  'This is the position on that past date, not today.':
+    'ਇਹ ਉਸ ਪੁਰਾਣੀ ਤਾਰੀਖ਼ ਦੀ ਸਥਿਤੀ ਹੈ, ਅੱਜ ਦੀ ਨਹੀਂ।',
+  'A payment made in the last day or two may not appear here yet.':
+    'ਪਿਛਲੇ ਇੱਕ-ਦੋ ਦਿਨ ਵਿੱਚ ਕੀਤਾ ਭੁਗਤਾਨ ਸ਼ਾਇਦ ਇੱਥੇ ਹਾਲੇ ਨਾ ਦਿਸੇ।',
+  'The deposit date has passed: {amt} was due on {since}.':
+    'ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਤਾਰੀਖ਼ ਲੰਘ ਚੁੱਕੀ ਹੈ: {amt} ਦੀ ਅੰਤਿਮ ਤਾਰੀਖ਼ {since} ਸੀ।',
+  'If you have already deposited, the portal can take a day or two to show it.':
+    'ਜੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤਾ ਹੈ, ਤਾਂ ਪੋਰਟਲ ਨੂੰ ਦਿਖਾਉਣ ਵਿੱਚ ਇੱਕ-ਦੋ ਦਿਨ ਲੱਗ ਸਕਦੇ ਹਨ।',
+  '{amt} is overdue. The deadline was {since} ({days} ago).':
+    '{amt} ਬਕਾਇਆ ਹੈ ਅਤੇ ਤਾਰੀਖ਼ ਲੰਘ ਚੁੱਕੀ ਹੈ। ਅੰਤਿਮ ਤਾਰੀਖ਼ {since} ਸੀ ({days} ਪਹਿਲਾਂ)।',
+  'Please deposit immediately.': 'ਕਿਰਪਾ ਕਰਕੇ ਤੁਰੰਤ ਜਮ੍ਹਾਂ ਕਰੋ।',
+  'This covers {n} missed deadlines.': 'ਇਸ ਵਿੱਚ {n} ਖੁੰਝੀਆਂ ਅੰਤਿਮ ਤਾਰੀਖ਼ਾਂ ਸ਼ਾਮਲ ਹਨ।',
+  'by approx. {d}': 'ਲਗਭਗ {d} ਤੱਕ',
+  'by {d}': '{d} ਤੱਕ',
+  '{amt} is due, {by}.': '{amt} ਬਕਾਇਆ ਹੈ, {by}।',
+  'No dues.': 'ਕੋਈ ਬਕਾਇਆ ਨਹੀਂ।',
+  'Your credit is locked, the review date {on} has passed.':
+    'ਤੁਹਾਡਾ ਕ੍ਰੈਡਿਟ ਲਾਕ ਹੈ, ਰਿਵਿਊ ਦੀ ਤਾਰੀਖ਼ {on} ਲੰਘ ਚੁੱਕੀ ਹੈ।',
+  'Purchases must now be paid for upfront (cash & carry).':
+    'ਹੁਣ ਖ਼ਰੀਦ ਦਾ ਭੁਗਤਾਨ ਪਹਿਲਾਂ ਕਰਨਾ ਹੋਵੇਗਾ (ਕੈਸ਼ ਐਂਡ ਕੈਰੀ)।',
+  'Contact your sales officer to get the account reopened.':
+    'ਖਾਤਾ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਵਾਉਣ ਲਈ ਆਪਣੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।',
+  ' (position on {en})': ' ({en} ਦੀ ਸਥਿਤੀ)',
+  '{amt} was due by {en}. Already paid? The portal can take 1–2 days.':
+    '{amt} ਦੀ ਅੰਤਿਮ ਤਾਰੀਖ਼ {en} ਸੀ। ਪਹਿਲਾਂ ਹੀ ਭੁਗਤਾਨ ਕਰ ਦਿੱਤਾ? ਪੋਰਟਲ ਨੂੰ 1–2 ਦਿਨ ਲੱਗ ਸਕਦੇ ਹਨ।',
+  'The IndianOil portal shows {amt} overdue, the deadline was {en}. Please deposit it now.':
+    'IndianOil ਪੋਰਟਲ ਮੁਤਾਬਕ {amt} ਬਕਾਇਆ ਹੈ ਅਤੇ ਤਾਰੀਖ਼ ਲੰਘ ਚੁੱਕੀ ਹੈ, ਅੰਤਿਮ ਤਾਰੀਖ਼ {en} ਸੀ। ਕਿਰਪਾ ਕਰਕੇ ਹੁਣੇ ਜਮ੍ਹਾਂ ਕਰੋ।',
+  'Your credit is locked, the review date {en} has passed. Please talk to your sales officer.':
+    'ਤੁਹਾਡਾ ਕ੍ਰੈਡਿਟ ਲਾਕ ਹੈ, ਰਿਵਿਊ ਦੀ ਤਾਰੀਖ਼ {en} ਲੰਘ ਚੁੱਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'The IndianOil portal shows {amt} due by about {en}. Please deposit it by then.':
+    'IndianOil ਪੋਰਟਲ ਮੁਤਾਬਕ {amt} ਲਗਭਗ {en} ਤੱਕ ਬਕਾਇਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਉਦੋਂ ਤੱਕ ਜਮ੍ਹਾਂ ਕਰੋ।',
+  'The IndianOil portal shows {amt} due by {en}. Please deposit it by then.':
+    'IndianOil ਪੋਰਟਲ ਮੁਤਾਬਕ {amt} {en} ਤੱਕ ਬਕਾਇਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਉਦੋਂ ਤੱਕ ਜਮ੍ਹਾਂ ਕਰੋ।',
+  'Indian Oil portal': 'ਇੰਡੀਅਨ ਆਇਲ ਪੋਰਟਲ',
+  'The safety declaration is filed': 'ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਹੋ ਗਈ ਹੈ',
+  "Today's safety declaration is filed": 'ਅੱਜ ਦੀ ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਹੋ ਗਈ ਹੈ',
+  "This week's washroom declaration is filed": 'ਇਸ ਹਫ਼ਤੇ ਦੀ ਵਾਸ਼ਰੂਮ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਹੋ ਗਈ ਹੈ',
+  'The washroom declaration is filed': 'ਵਾਸ਼ਰੂਮ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਹੋ ਗਈ ਹੈ',
+  'Filed every day': 'ਹਰ ਰੋਜ਼ ਦਾਖ਼ਲ ਹੁੰਦੀ ਹੈ',
+  'Filed every {everyDays} days': 'ਹਰ {everyDays} ਦਿਨ ਬਾਅਦ ਦਾਖ਼ਲ ਹੁੰਦੀ ਹੈ',
+  'Next: tomorrow': 'ਅਗਲੀ: ਭਲਕੇ',
+  Outside: 'ਬਾਹਰ',
+  Inside: 'ਅੰਦਰ',
+  "Filed by MDG's team on IndianOil's portal for you":
+    'ਤੁਹਾਡੇ ਲਈ MDG ਟੀਮ ਵੱਲੋਂ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਖ਼ਲ ਕੀਤੀ ਗਈ',
+  'Photo not available': 'ਫੋਟੋ ਮੌਜੂਦ ਨਹੀਂ',
+  'We filed the safety declaration.': 'ਅਸੀਂ ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਕਰ ਦਿੱਤੀ।',
+  "We filed today's safety declaration.": 'ਅਸੀਂ ਅੱਜ ਦੀ ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਕਰ ਦਿੱਤੀ।',
+  "We filed this week's washroom declaration.":
+    'ਅਸੀਂ ਇਸ ਹਫ਼ਤੇ ਦੀ ਵਾਸ਼ਰੂਮ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਕਰ ਦਿੱਤੀ।',
+  'We filed the washroom declaration.': 'ਅਸੀਂ ਵਾਸ਼ਰੂਮ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਕਰ ਦਿੱਤੀ।',
+  "The washroom declaration is already on IndianOil's portal.":
+    'ਵਾਸ਼ਰੂਮ ਡਿਕਲੇਰੇਸ਼ਨ ਪਹਿਲਾਂ ਹੀ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਹੈ।',
+  'We filed your washroom declaration': 'ਅਸੀਂ ਤੁਹਾਡੀ ਵਾਸ਼ਰੂਮ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਕਰ ਦਿੱਤੀ',
+  'We are still waiting for the 2 washroom photos, one from outside and one from inside. Send them below and we will file the rest.':
+    'ਅਸੀਂ ਹਾਲੇ ਵੀ ਵਾਸ਼ਰੂਮ ਦੀਆਂ 2 ਫੋਟੋਆਂ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ, ਇੱਕ ਬਾਹਰੋਂ ਅਤੇ ਇੱਕ ਅੰਦਰੋਂ। ਇਹ ਹੇਠਾਂ ਭੇਜੋ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਦਾਖ਼ਲ ਕਰ ਦੇਵਾਂਗੇ।',
+  'IndianOil needs 2 photos of your washroom this week for the cleanliness declaration, one from outside and one from inside. Send them below and we will file the rest.':
+    'IndianOil ਨੂੰ ਇਸ ਹਫ਼ਤੇ ਸਫ਼ਾਈ ਦੀ ਡਿਕਲੇਰੇਸ਼ਨ ਲਈ ਤੁਹਾਡੇ ਵਾਸ਼ਰੂਮ ਦੀਆਂ 2 ਫੋਟੋਆਂ ਚਾਹੀਦੀਆਂ ਹਨ, ਇੱਕ ਬਾਹਰੋਂ ਅਤੇ ਇੱਕ ਅੰਦਰੋਂ। ਇਹ ਹੇਠਾਂ ਭੇਜੋ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਦਾਖ਼ਲ ਕਰ ਦੇਵਾਂਗੇ।',
+  'Please send the 2 washroom photos': 'ਕਿਰਪਾ ਕਰਕੇ ਵਾਸ਼ਰੂਮ ਦੀਆਂ 2 ਫੋਟੋਆਂ ਭੇਜੋ',
+  'We need 2 washroom photos': 'ਸਾਨੂੰ ਵਾਸ਼ਰੂਮ ਦੀਆਂ 2 ਫੋਟੋਆਂ ਚਾਹੀਦੀਆਂ ਹਨ',
+  'We are still waiting for the 2 washroom photos':
+    'ਅਸੀਂ ਹਾਲੇ ਵੀ ਵਾਸ਼ਰੂਮ ਦੀਆਂ 2 ਫੋਟੋਆਂ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ',
+  'Send 2 washroom photos and we will file the rest':
+    'ਵਾਸ਼ਰੂਮ ਦੀਆਂ 2 ਫੋਟੋਆਂ ਭੇਜੋ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਦਾਖ਼ਲ ਕਰ ਦੇਵਾਂਗੇ',
+  'That photo was not uploaded for this outlet. Send it again.':
+    'ਉਹ ਫੋਟੋ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਈ। ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਭੇਜੋ।',
+  'The photo did not arrive. Send it again.': 'ਫੋਟੋ ਨਹੀਂ ਪਹੁੰਚੀ। ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਭੇਜੋ।',
+  'That photo is larger than 500 KB, which IndianOil’s page does not take. Send a smaller one, or take it again with the camera.':
+    'ਉਹ ਫੋਟੋ 500 KB ਤੋਂ ਵੱਡੀ ਹੈ, ਜੋ IndianOil ਦਾ ਪੇਜ ਨਹੀਂ ਲੈਂਦਾ। ਛੋਟੀ ਫੋਟੋ ਭੇਜੋ, ਜਾਂ ਕੈਮਰੇ ਨਾਲ ਦੁਬਾਰਾ ਖਿੱਚੋ।',
+  'That file is not a picture. Send a photo of the washroom.':
+    'ਉਹ ਫ਼ਾਈਲ ਤਸਵੀਰ ਨਹੀਂ ਹੈ। ਵਾਸ਼ਰੂਮ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'That file is not a JPEG picture, and IndianOil’s page only takes JPEG. Take a photo of the washroom with the camera and send it.':
+    'ਉਹ ਫ਼ਾਈਲ JPEG ਤਸਵੀਰ ਨਹੀਂ ਹੈ, ਅਤੇ IndianOil ਦਾ ਪੇਜ ਸਿਰਫ਼ JPEG ਲੈਂਦਾ ਹੈ। ਕੈਮਰੇ ਨਾਲ ਵਾਸ਼ਰੂਮ ਦੀ ਫੋਟੋ ਖਿੱਚ ਕੇ ਭੇਜੋ।',
+  'We are not waiting for washroom photos from this outlet right now.':
+    'ਅਸੀਂ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਤੋਂ ਵਾਸ਼ਰੂਮ ਦੀਆਂ ਫੋਟੋਆਂ ਦੀ ਹੁਣ ਉਡੀਕ ਨਹੀਂ ਕਰ ਰਹੇ।',
+  'The photos have already been sent. We are filing the declaration.':
+    'ਫੋਟੋਆਂ ਪਹਿਲਾਂ ਹੀ ਭੇਜੀਆਂ ਜਾ ਚੁੱਕੀਆਂ ਹਨ। ਅਸੀਂ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਕਰ ਰਹੇ ਹਾਂ।',
+  'We could not file the last declaration and we are looking into it. Nothing is needed from you yet.':
+    'ਅਸੀਂ ਪਿਛਲੀ ਡਿਕਲੇਰੇਸ਼ਨ ਦਾਖ਼ਲ ਨਹੀਂ ਕਰ ਸਕੇ ਅਤੇ ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ। ਹਾਲੇ ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।',
+  'Send both photos first, one from outside and one from inside the washroom.':
+    'ਪਹਿਲਾਂ ਦੋਵੇਂ ਫੋਟੋਆਂ ਭੇਜੋ, ਇੱਕ ਵਾਸ਼ਰੂਮ ਦੇ ਬਾਹਰੋਂ ਅਤੇ ਇੱਕ ਅੰਦਰੋਂ।',
+  'Please confirm that the photos were taken today of your own washroom, then send them.':
+    'ਕਿਰਪਾ ਕਰਕੇ ਪੱਕਾ ਕਰੋ ਕਿ ਫੋਟੋਆਂ ਅੱਜ ਤੁਹਾਡੇ ਆਪਣੇ ਵਾਸ਼ਰੂਮ ਦੀਆਂ ਖਿੱਚੀਆਂ ਗਈਆਂ ਹਨ, ਫਿਰ ਇਹ ਭੇਜੋ।',
+  'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
+    'ਇੱਕ ਫੋਟੋ ਪਹਿਲਾਂ ਦੇ ਕਿਸੇ ਦਿਨ ਦੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਦੋਵੇਂ ਫੋਟੋਆਂ ਅੱਜ ਦੁਬਾਰਾ ਖਿੱਚੋ, ਜਾਂ “Use the same photos” ਦਬਾਓ।',
+  'There are no photos from last time to use. Please send new photos.':
+    'ਵਰਤਣ ਲਈ ਪਿਛਲੀ ਵਾਰ ਦੀਆਂ ਕੋਈ ਫੋਟੋਆਂ ਨਹੀਂ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਨਵੀਆਂ ਫੋਟੋਆਂ ਭੇਜੋ।',
+  'The photos from last time are gone. Please send new photos.':
+    'ਪਿਛਲੀ ਵਾਰ ਦੀਆਂ ਫੋਟੋਆਂ ਹੁਣ ਨਹੀਂ ਰਹੀਆਂ। ਕਿਰਪਾ ਕਰਕੇ ਨਵੀਆਂ ਫੋਟੋਆਂ ਭੇਜੋ।',
+  'The declarations service is not switched on for this outlet.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਡਿਕਲੇਰੇਸ਼ਨ ਸੇਵਾ ਚਾਲੂ ਨਹੀਂ ਹੈ।',
+  'That just changed. Try again.': 'ਇਹ ਹੁਣੇ ਬਦਲ ਗਿਆ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  "We could not file it on IndianOil's portal. We are looking into it.":
+    'ਅਸੀਂ ਇਸ ਨੂੰ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਖ਼ਲ ਨਹੀਂ ਕਰ ਸਕੇ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ।',
+  'We need a document. Please send: {en}.': 'ਸਾਨੂੰ ਇੱਕ ਕਾਗਜ਼ ਚਾਹੀਦਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਭੇਜੋ: {en}।',
+  'Still waiting for: {en}.': 'ਹਾਲੇ ਇਸ ਦੀ ਉਡੀਕ ਹੈ: {en}।',
+  '{en} has been checked by our team. Thank you.': '{en} ਦੀ ਸਾਡੀ ਟੀਮ ਨੇ ਜਾਂਚ ਕਰ ਲਈ ਹੈ। ਧੰਨਵਾਦ।',
+  'We have received: {en}.': 'ਸਾਨੂੰ ਮਿਲ ਗਿਆ ਹੈ: {en}।',
+  'Please send {en} again.': 'ਕਿਰਪਾ ਕਰਕੇ {en} ਦੁਬਾਰਾ ਭੇਜੋ।',
+  '{en}: {en2}. Please send the new one.': '{en}: {en2}। ਕਿਰਪਾ ਕਰਕੇ ਨਵਾਂ ਭੇਜੋ।',
+  'We have sent the document you asked for in your chat.':
+    'ਤੁਹਾਡੇ ਮੰਗੇ ਹੋਏ ਕਾਗਜ਼ਾਤ ਅਸੀਂ ਤੁਹਾਡੀ ਚੈਟ ਵਿੱਚ ਭੇਜ ਦਿੱਤੇ ਹਨ।',
+  'PRODUCT : {en}': 'ਪ੍ਰੋਡਕਟ : {en}',
+  '{rate} of tank stock ({l} L)': 'ਟੈਂਕ ਸਟਾਕ ਦਾ {rate} ({l} ਲੀਟਰ)',
+  '{rate}evaporation & handling on sales ({l} L)':
+    '{rate}ਵਿਕਰੀ ਉੱਤੇ ਭਾਫ਼ ਬਣਨ ਅਤੇ ਹੈਂਡਲਿੰਗ ({l} ਲੀਟਰ)',
+  'Guideline {ref} — {rate} of tank stock plus the evaporation/handling allowance on sales':
+    'ਗਾਈਡਲਾਈਨ {ref} — ਟੈਂਕ ਸਟਾਕ ਦਾ {rate} ਅਤੇ ਵਿਕਰੀ ਉੱਤੇ ਭਾਫ਼ ਬਣਨ/ਹੈਂਡਲਿੰਗ ਦੀ ਗੁੰਜਾਇਸ਼',
+  'MDG GUIDELINE {ref}': 'MDG ਗਾਈਡਲਾਈਨ {ref}',
+  'Top up ≈ {off} L from the DU into the underground tank':
+    'DU ਤੋਂ ਜ਼ਮੀਨਦੋਜ਼ ਟੈਂਕ ਵਿੱਚ ≈ {off} ਲੀਟਰ ਪਾਓ',
+  'Account for ≈ {off} L (show testing / draw off) before the next decant':
+    'ਅਗਲੇ ਡਿਕੈਂਟ ਤੋਂ ਪਹਿਲਾਂ ≈ {off} ਲੀਟਰ ਦਾ ਹਿਸਾਬ ਦਿਖਾਓ (ਟੈਸਟਿੰਗ / ਕੱਢਿਆ ਤੇਲ ਵਿਖਾਓ)',
+  'Total receipt from {d}': '{d} ਤੋਂ ਕੁੱਲ ਪ੍ਰਾਪਤੀ',
+  'Total test from {d}': '{d} ਤੋਂ ਕੁੱਲ ਟੈਸਟ',
+  '+ sales before {d}': '+ {d} ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਵਿਕਰੀ',
+  "This month's total counts from {d}; sales before that are not in it. Send your own figure in the chat and the full total will show.":
+    'ਇਸ ਮਹੀਨੇ ਦਾ ਕੁੱਲ {d} ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ; ਉਸ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਵਿਕਰੀ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ। ਚੈਟ ਵਿੱਚ ਆਪਣਾ ਅੰਕੜਾ ਭੇਜੋ ਅਤੇ ਪੂਰਾ ਕੁੱਲ ਵਿਖਾਈ ਦੇਵੇਗਾ।',
+  'Stock and sales variation is within the permissible limit. For an even better result, aim to keep the variation on the negative side.':
+    'ਸਟਾਕ ਅਤੇ ਵਿਕਰੀ ਦਾ ਵੇਰੀਏਸ਼ਨ ਮਨਜ਼ੂਰ ਹੱਦ ਦੇ ਅੰਦਰ ਹੈ। ਹੋਰ ਵਧੀਆ ਨਤੀਜੇ ਲਈ ਵੇਰੀਏਸ਼ਨ ਨੂੰ ਮਾਈਨਸ ਵਾਲੇ ਪਾਸੇ ਰੱਖਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The stock-vs-sales variation is below the permissible limit. Draw fuel from the dispensing unit back into the underground tank to correct the stock.':
+    'ਸਟਾਕ ਅਤੇ ਵਿਕਰੀ ਦਾ ਵੇਰੀਏਸ਼ਨ ਮਨਜ਼ੂਰ ਹੱਦ ਤੋਂ ਘੱਟ ਹੈ। ਸਟਾਕ ਠੀਕ ਕਰਨ ਲਈ ਡਿਸਪੈਂਸਿੰਗ ਯੂਨਿਟ ਵਿੱਚੋਂ ਬਾਲਣ ਕੱਢ ਕੇ ਜ਼ਮੀਨਦੋਜ਼ ਟੈਂਕ ਵਿੱਚ ਵਾਪਸ ਪਾਓ।',
+  'The stock-vs-sales variation is above the permissible limit. Record testing in the D.S.R. book to correct the stock, or draw the excess into a separate drum before the next tanker decantation.':
+    'ਸਟਾਕ ਅਤੇ ਵਿਕਰੀ ਦਾ ਵੇਰੀਏਸ਼ਨ ਮਨਜ਼ੂਰ ਹੱਦ ਤੋਂ ਵੱਧ ਹੈ। ਸਟਾਕ ਠੀਕ ਕਰਨ ਲਈ D.S.R. ਰਜਿਸਟਰ ਵਿੱਚ ਟੈਸਟਿੰਗ ਦਰਜ ਕਰੋ, ਜਾਂ ਅਗਲੀ ਵਾਰ ਟੈਂਕਰ ਦਾ ਬਾਲਣ ਟੈਂਕ ਵਿੱਚ ਉਤਾਰਨ ਤੋਂ ਪਹਿਲਾਂ ਵਾਧੂ ਬਾਲਣ ਇੱਕ ਵੱਖਰੇ ਡਰੰਮ ਵਿੱਚ ਕੱਢ ਲਓ।',
+  "Our DSR starts on {en}, so sales from the 1st to {en2} are not in the month's total. Fill in this month's total sales up to {en3} (in litres) from your register, and the report will show the full month.":
+    'ਸਾਡੀ DSR {en} ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ 1 ਤਾਰੀਖ਼ ਤੋਂ {en2} ਤੱਕ ਦੀ ਵਿਕਰੀ ਮਹੀਨੇ ਦੇ ਕੁੱਲ ਵਿੱਚ ਨਹੀਂ ਹੈ। ਆਪਣੇ ਰਜਿਸਟਰ ਤੋਂ {en3} ਤੱਕ ਇਸ ਮਹੀਨੇ ਦੀ ਕੁੱਲ ਵਿਕਰੀ (ਲੀਟਰਾਂ ਵਿੱਚ) ਭਰੋ, ਅਤੇ ਰਿਪੋਰਟ ਪੂਰਾ ਮਹੀਨਾ ਵਿਖਾਏਗੀ।',
+  '{labelEn}: {litres} L looks far too high for your daily sales up to {en}. Please check your register once.':
+    '{labelEn}: {litres} L ਤੁਹਾਡੀ {en} ਤੱਕ ਦੀ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਲਈ ਬਹੁਤ ਜ਼ਿਆਦਾ ਲੱਗਦਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਾਰ ਆਪਣਾ ਰਜਿਸਟਰ ਵੇਖੋ।',
+  '{labelEn}: {litres} L looks far too low for your daily sales up to {en}. Please check your register once.':
+    '{labelEn}: {litres} L ਤੁਹਾਡੀ {en} ਤੱਕ ਦੀ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਲਈ ਬਹੁਤ ਘੱਟ ਲੱਗਦਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਾਰ ਆਪਣਾ ਰਜਿਸਟਰ ਵੇਖੋ।',
+  'We corrected the DSR for {en}. Please use this one, not the earlier copy.':
+    'ਅਸੀਂ {en} ਦੀ DSR ਠੀਕ ਕਰ ਦਿੱਤੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇਹੀ ਵਰਤੋ, ਪਹਿਲੀ ਕਾਪੀ ਨਹੀਂ।',
+  'The DSR for {en} is ready. Stock variation is within the limit.':
+    '{en} ਦੀ DSR ਤਿਆਰ ਹੈ। ਸਟਾਕ ਵੇਰੀਏਸ਼ਨ ਹੱਦ ਦੇ ਅੰਦਰ ਹੈ।',
+  'The DSR for {en} is ready. Stock variation is over the limit, please take a look.':
+    '{en} ਦੀ DSR ਤਿਆਰ ਹੈ। ਸਟਾਕ ਵੇਰੀਏਸ਼ਨ ਹੱਦ ਤੋਂ ਵੱਧ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਧਿਆਨ ਨਾਲ ਵੇਖੋ।',
+  'Here are the daily sales for {en}.': '{en} ਦੀ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਇਹ ਹੈ।',
+  'DU OTP acknowledgement pending': 'DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ',
+  'IndianOil has stopped your supply because a DU OTP acknowledgement is pending. The block stays until it is submitted.':
+    'IndianOil ਨੇ ਤੁਹਾਡੀ ਸਪਲਾਈ ਰੋਕ ਦਿੱਤੀ ਹੈ ਕਿਉਂਕਿ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਇਹ ਰੋਕ ਉਦੋਂ ਤੱਕ ਰਹੇਗੀ ਜਦੋਂ ਤੱਕ ਇਹ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕਰਵਾਈ ਜਾਂਦੀ।',
+  'A DU OTP acknowledgement is pending on the IndianOil portal. Left too long, IndianOil can stop your supply.':
+    "IndianOil ਪੋਰਟਲ 'ਤੇ ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਬਹੁਤ ਦੇਰ ਤੱਕ ਬਾਕੀ ਰਹੇ ਤਾਂ IndianOil ਤੁਹਾਡੀ ਸਪਲਾਈ ਰੋਕ ਸਕਦੀ ਹੈ।",
+  PENDING: 'ਬਾਕੀ',
+  '1 acknowledgement': '1 ਐਕਨਾਲੇਜਮੈਂਟ',
+  '{n} acknowledgements': '{n} ਐਕਨਾਲੇਜਮੈਂਟਾਂ',
+  Nozzle: 'ਨੋਜ਼ਲ',
+  'OTP date': 'OTP ਦੀ ਤਾਰੀਖ਼',
+  'and {n} more — see the app': 'ਅਤੇ {n} ਹੋਰ — ਐਪ ਵੇਖੋ',
+  'What is pending': 'ਕੀ ਬਾਕੀ ਹੈ',
+  'What MDG needs from you': 'MDG ਨੂੰ ਤੁਹਾਡੇ ਤੋਂ ਕੀ ਚਾਹੀਦਾ ਹੈ',
+  'Why the DU was opened': 'DU ਕਿਉਂ ਖੋਲ੍ਹਿਆ ਗਿਆ ਸੀ',
+  'DU service report': 'DU ਸਰਵਿਸ ਰਿਪੋਰਟ',
+  'Any other paper (if any)': 'ਕੋਈ ਹੋਰ ਕਾਗਜ਼ (ਜੇ ਹੋਵੇ)',
+  'A PDF or a photo is fine. MDG fills in the calibration date.':
+    'PDF ਜਾਂ ਫੋਟੋ ਠੀਕ ਹੈ। ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ MDG ਭਰ ਦੇਵੇਗੀ।',
+  'Tap “Do it for me” below — MDG’s team will submit it on IndianOil’s portal for you.':
+    "ਹੇਠਾਂ “Do it for me” ਦਬਾਓ — MDG ਟੀਮ ਤੁਹਾਡੇ ਲਈ ਇਸ ਨੂੰ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕਰ ਦੇਵੇਗੀ।",
+  'Read from the IndianOil portal': 'IndianOil ਪੋਰਟਲ ਤੋਂ ਪੜ੍ਹਿਆ ਗਿਆ',
+  'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
+    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ ਅਤੇ IndianOil ਨੇ ਤੁਹਾਡੀ ਸਪਲਾਈ ਰੋਕ ਦਿੱਤੀ ਹੈ। ਹੇਠਾਂ “Do it for me” ਦਬਾਓ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਕਰ ਦੇਵਾਂਗੇ।',
+  'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
+    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਹੇਠਾਂ “Do it for me” ਦਬਾਓ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਕਰ ਦੇਵਾਂਗੇ।',
+  'A DU OTP acknowledgement is pending': 'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ',
+  'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
+    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ ਅਤੇ ਸਪਲਾਈ ਬੰਦ ਹੈ। ਅਸੀਂ ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਸਬਮਿਟ ਕਰ ਸਕਦੇ ਹਾਂ।',
+  "A DU OTP acknowledgement is pending on IndianOil's portal. We can submit it for you.":
+    'IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਅਸੀਂ ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਸਬਮਿਟ ਕਰ ਸਕਦੇ ਹਾਂ।',
+  'We have submitted the DU OTP acknowledgement to IndianOil:\n{lines}':
+    'ਅਸੀਂ IndianOil ਨੂੰ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਸਬਮਿਟ ਕਰ ਦਿੱਤੀ ਹੈ:\n{lines}',
+  'We submitted the DU OTP acknowledgement': 'ਅਸੀਂ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਸਬਮਿਟ ਕਰ ਦਿੱਤੀ',
+  'We submitted your DU OTP acknowledgement to IndianOil':
+    'ਅਸੀਂ ਤੁਹਾਡੀ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ IndianOil ਨੂੰ ਸਬਮਿਟ ਕਰ ਦਿੱਤੀ',
+  "IndianOil's portal shows no open electrical audit point right now, so there was nothing to submit.":
+    'IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਇਸ ਵੇਲੇ ਬਿਜਲੀ ਆਡਿਟ ਦਾ ਕੋਈ ਖੁੱਲ੍ਹਾ ਪੁਆਇੰਟ ਨਹੀਂ ਦਿਸ ਰਿਹਾ, ਇਸ ਲਈ ਸਬਮਿਟ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ ਸੀ।',
+  'The SDMS portal did not accept your login, so the electrical audit compliance could not be done. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'SDMS ਪੋਰਟਲ ਨੇ ਤੁਹਾਡਾ ਲੌਗਇਨ ਮਨਜ਼ੂਰ ਨਹੀਂ ਕੀਤਾ, ਇਸ ਲਈ ਬਿਜਲੀ ਆਡਿਟ ਕੰਪਲਾਇੰਸ ਨਹੀਂ ਹੋ ਸਕੀ। ਪੋਰਟਲ ਉੱਤੇ ਕੁਝ ਵੀ ਸਬਮਿਟ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ ਅਤੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'The electrical audit compliance could not be done just now. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'ਬਿਜਲੀ ਆਡਿਟ ਕੰਪਲਾਇੰਸ ਹੁਣੇ ਨਹੀਂ ਹੋ ਸਕੀ। ਪੋਰਟਲ ਉੱਤੇ ਕੁਝ ਵੀ ਸਬਮਿਟ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ ਅਤੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'The electrical audit compliance stopped part-way: some points were saved, but the submit is not confirmed. We will check the portal and tell you here.':
+    'ਬਿਜਲੀ ਆਡਿਟ ਕੰਪਲਾਇੰਸ ਵਿਚਾਲੇ ਹੀ ਰੁਕ ਗਈ: ਕੁਝ ਪੁਆਇੰਟ ਸੇਵ ਹੋ ਗਏ, ਪਰ ਸਬਮਿਟ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ। ਅਸੀਂ ਪੋਰਟਲ ਵੇਖ ਕੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'The electrical audit compliance is being worked on right now. Please ask again in a little while.':
+    'ਬਿਜਲੀ ਆਡਿਟ ਕੰਪਲਾਇੰਸ ਉੱਤੇ ਇਸ ਵੇਲੇ ਕੰਮ ਚੱਲ ਰਿਹਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਪੁੱਛੋ।',
+  'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
+    'ਬਿਜਲੀ ਆਡਿਟ ਕੰਪਲਾਇੰਸ ਅੱਜ ਪਹਿਲਾਂ ਹੀ ਕਈ ਵਾਰ ਚਲਾਈ ਜਾ ਚੁੱਕੀ ਹੈ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ ਅਤੇ ਇੱਥੇ ਜਵਾਬ ਦੇਵਾਂਗੇ।',
+  'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
+    'ਬਿਜਲੀ ਆਡਿਟ ਕੰਪਲਾਇੰਸ ਸਬਮਿਟ ਹੋ ਗਈ ਹੈ। IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ {what} ਦੇ {n} ਪੁਆਇੰਟ "ਹਾਂ" (ਪਾਲਣਾ ਹੋਈ) ਵਜੋਂ ਮਾਰਕ ਕੀਤੇ ਗਏ, ਕੀਤੀ ਗਈ ਕਾਰਵਾਈ "ਹੋ ਗਿਆ" ਲਿਖੀ ਗਈ, ਅਤੇ ਸੇਵ ਤੇ ਸਬਮਿਟ ਕੀਤੇ ਗਏ।',
+  'audit no.': 'ਆਡਿਟ ਨੰ.',
+  'The portal still shows some points as open. We will check and tell you here.':
+    'ਪੋਰਟਲ ਉੱਤੇ ਹਾਲੇ ਵੀ ਕੁਝ ਪੁਆਇੰਟ ਖੁੱਲ੍ਹੇ ਦਿਸ ਰਹੇ ਹਨ। ਅਸੀਂ ਜਾਂਚ ਕੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'Page from {portal}': '{portal} ਤੋਂ ਆਇਆ ਪੇਜ',
+  Page: 'ਪੇਜ',
+  'New fuel order': 'ਨਵਾਂ ਬਾਲਣ ਆਰਡਰ',
+  'How much?': 'ਕਿੰਨਾ?',
+  'For which day?': 'ਕਿਹੜੇ ਦਿਨ ਲਈ?',
+  'Does the pump own a tanker?': 'ਕੀ ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਆਪਣਾ ਟੈਂਕਰ ਹੈ?',
+  'Which tanker?': 'ਕਿਹੜਾ ਟੈਂਕਰ?',
+  'An order for this day is already there': 'ਇਸ ਦਿਨ ਲਈ ਆਰਡਰ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ',
+  'Place order': 'ਆਰਡਰ ਦਿਓ',
+  'Not now': 'ਹੁਣੇ ਨਹੀਂ',
+  'Start a new order': 'ਨਵਾਂ ਆਰਡਰ ਸ਼ੁਰੂ ਕਰੋ',
+  'Talk to MDG': 'MDG ਨਾਲ ਗੱਲ ਕਰੋ',
+  'I want to talk to the MDG team about the fuel order.':
+    'ਮੈਨੂੰ ਬਾਲਣ ਦੇ ਆਰਡਰ ਬਾਰੇ MDG ਟੀਮ ਨਾਲ ਗੱਲ ਕਰਨੀ ਹੈ।',
+  'Stop it': 'ਰੋਕੋ',
+  'Placing the order on the portal…': "ਪੋਰਟਲ 'ਤੇ ਆਰਡਰ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ…",
+  'It takes two or three minutes. The answer comes in this card.':
+    'ਇਸ ਵਿੱਚ ਦੋ ਤੋਂ ਤਿੰਨ ਮਿੰਟ ਲੱਗਦੇ ਹਨ। ਜਵਾਬ ਇਸੇ ਕਾਰਡ ਵਿੱਚ ਆਵੇਗਾ।',
+  'We will tell you here as soon as a tanker is assigned.':
+    'ਜਿਵੇਂ ਹੀ ਟੈਂਕਰ ਅਲਾਟ ਹੋਵੇਗਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸ ਦੇਵਾਂਗੇ।',
+  'This order was not placed.': 'ਇਹ ਆਰਡਰ ਦਿੱਤਾ ਨਹੀਂ ਗਿਆ।',
+  'This order did not go through. The new one is below.':
+    'ਇਹ ਆਰਡਰ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਨਵਾਂ ਆਰਡਰ ਹੇਠਾਂ ਹੈ।',
+  'This order was left unfinished.': 'ਇਹ ਆਰਡਰ ਅਧੂਰਾ ਛੱਡ ਦਿੱਤਾ ਗਿਆ।',
+  'An order for this fuel is being placed right now. Place a new one after its answer comes.':
+    'ਇਸ ਬਾਲਣ ਦਾ ਇੱਕ ਆਰਡਰ ਹੁਣੇ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਉਸ ਦਾ ਜਵਾਬ ਆਉਣ ਤੋਂ ਬਾਅਦ ਨਵਾਂ ਆਰਡਰ ਦਿਓ।',
+  'Order number {no}': 'ਆਰਡਰ ਨੰਬਰ {no}',
+  'Your tanker: {ch} KL': 'ਤੁਹਾਡਾ ਟੈਂਕਰ: {ch} KL',
+  '₹{v} lakh': '₹{v} ਲੱਖ',
+  'This order was not found.': 'ਇਹ ਆਰਡਰ ਨਹੀਂ ਮਿਲਿਆ।',
+  'The portal did not take the order — the account is {en} short.':
+    'ਪੋਰਟਲ ਨੇ ਆਰਡਰ ਨਹੀਂ ਲਿਆ — ਖਾਤੇ ਵਿੱਚ {en} ਦੀ ਕਮੀ ਹੈ।',
+  'Deposit the money, then try again.': 'ਪੈਸੇ ਜਮ੍ਹਾਂ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The portal did not take the order — the account is short of money.':
+    'ਪੋਰਟਲ ਨੇ ਆਰਡਰ ਨਹੀਂ ਲਿਆ — ਖਾਤੇ ਵਿੱਚ ਪੈਸੇ ਘੱਟ ਹਨ।',
+  "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
+    'ਪੋਰਟਲ ਨੇ ਆਰਡਰ ਨਹੀਂ ਲਿਆ — ਡਿਪੂ ਦਾ ਟੈਂਕਰ {kl} KL ਤੋਂ ਵੱਡਾ ਹੈ।',
+  'Increase the total and try again.': 'ਕੁੱਲ ਮਾਤਰਾ ਵਧਾਓ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The portal did not take the order. Nothing was ordered.':
+    'ਪੋਰਟਲ ਨੇ ਆਰਡਰ ਨਹੀਂ ਲਿਆ। ਕੁਝ ਵੀ ਆਰਡਰ ਨਹੀਂ ਹੋਇਆ।',
+  'Our team is looking into it.': 'ਸਾਡੀ ਟੀਮ ਇਸ ਦੀ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ।',
+  'The portal said: "{said}"': 'ਪੋਰਟਲ ਨੇ ਕਿਹਾ: "{said}"',
+  'We could not tell whether the order went through — our team is checking the portal.':
+    'ਅਸੀਂ ਇਹ ਨਹੀਂ ਦੱਸ ਸਕੇ ਕਿ ਆਰਡਰ ਗਿਆ ਜਾਂ ਨਹੀਂ — ਸਾਡੀ ਟੀਮ ਪੋਰਟਲ ਜਾਂਚ ਰਹੀ ਹੈ।',
+  'The portal did not open in time, so the order was not placed.':
+    'ਪੋਰਟਲ ਸਮੇਂ ਸਿਰ ਨਹੀਂ ਖੁੱਲ੍ਹਿਆ, ਇਸ ਲਈ ਆਰਡਰ ਦਿੱਤਾ ਨਹੀਂ ਗਿਆ।',
+  'Only an owner can place an order.': 'ਸਿਰਫ਼ ਮਾਲਕ ਹੀ ਆਰਡਰ ਦੇ ਸਕਦਾ ਹੈ।',
+  'This order can no longer be changed.': 'ਇਹ ਆਰਡਰ ਹੁਣ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+  'That day can no longer be ordered. Pick another day.':
+    'ਉਸ ਦਿਨ ਲਈ ਹੁਣ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ। ਕੋਈ ਹੋਰ ਦਿਨ ਚੁਣੋ।',
+  'The portal does not offer this fuel for this pump.':
+    'ਪੋਰਟਲ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਇਹ ਬਾਲਣ ਨਹੀਂ ਦਿੰਦਾ।',
+  'One order cannot carry more than 100 KL.': 'ਇੱਕ ਆਰਡਰ ਵਿੱਚ 100 KL ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦਾ।',
+  'The depot does not take a load this small. Increase it.':
+    'ਡਿਪੂ ਇੰਨਾ ਛੋਟਾ ਲੋਡ ਨਹੀਂ ਲੈਂਦਾ। ਇਸ ਨੂੰ ਵਧਾਓ।',
+  'That amount cannot be ordered: 1 to 100 KL.': 'ਇੰਨੀ ਮਾਤਰਾ ਦਾ ਆਰਡਰ ਨਹੀਂ ਹੋ ਸਕਦਾ: 1 ਤੋਂ 100 KL।',
+  'That answer was not understood.': 'ਉਹ ਜਵਾਬ ਸਮਝ ਨਹੀਂ ਆਇਆ।',
+  'It can no longer be stopped.': 'ਇਸ ਨੂੰ ਹੁਣ ਰੋਕਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+  'The order has gone to the portal; it can no longer be stopped.':
+    "ਆਰਡਰ ਪੋਰਟਲ 'ਤੇ ਜਾ ਚੁੱਕਾ ਹੈ; ਇਸ ਨੂੰ ਹੁਣ ਰੋਕਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।",
+  'That button was not understood.': 'ਉਹ ਬਟਨ ਸਮਝ ਨਹੀਂ ਆਇਆ।',
+  'This order has already moved on.': 'ਇਹ ਆਰਡਰ ਪਹਿਲਾਂ ਹੀ ਅੱਗੇ ਵਧ ਚੁੱਕਾ ਹੈ।',
+  'The order has changed. Please check the card again.':
+    'ਆਰਡਰ ਬਦਲ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਕਾਰਡ ਦੁਬਾਰਾ ਜਾਂਚੋ।',
+  'First tell us: is this one more load?': 'ਪਹਿਲਾਂ ਸਾਨੂੰ ਦੱਸੋ: ਕੀ ਇਹ ਇੱਕ ਹੋਰ ਲੋਡ ਹੈ?',
+  'The order is not complete or has changed. Please check the card.':
+    'ਆਰਡਰ ਪੂਰਾ ਨਹੀਂ ਹੈ ਜਾਂ ਬਦਲ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਕਾਰਡ ਜਾਂਚੋ।',
+  'An order for this fuel is being placed now. Place this one after its answer.':
+    'ਇਸ ਬਾਲਣ ਦਾ ਆਰਡਰ ਹੁਣ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਇਹ ਵਾਲਾ ਉਸ ਦਾ ਜਵਾਬ ਆਉਣ ਤੋਂ ਬਾਅਦ ਦਿਓ।',
+  'The last order’s answer is still coming. We will tell you here.':
+    'ਪਿਛਲੇ ਆਰਡਰ ਦਾ ਜਵਾਬ ਹਾਲੇ ਆ ਰਿਹਾ ਹੈ। ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
+    'SDMS ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ, ਇਸ ਲਈ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ। "SDMS ਲੌਗਇਨ" ਲਿਖੋ।',
+  'A new order for this day has appeared. Please check the card again.':
+    'ਇਸ ਦਿਨ ਲਈ ਨਵਾਂ ਆਰਡਰ ਆ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਕਾਰਡ ਦੁਬਾਰਾ ਜਾਂਚੋ।',
+  'Placing orders through us is off right now. Please talk to our team.':
+    'ਸਾਡੇ ਰਾਹੀਂ ਆਰਡਰ ਦੇਣਾ ਇਸ ਵੇਲੇ ਬੰਦ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸਾਡੀ ਟੀਮ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'This order is too old. Start a new one.': 'ਇਹ ਆਰਡਰ ਬਹੁਤ ਪੁਰਾਣਾ ਹੋ ਗਿਆ ਹੈ। ਨਵਾਂ ਸ਼ੁਰੂ ਕਰੋ।',
+  'The order could not be placed just now. Please talk to our team.':
+    'ਆਰਡਰ ਹੁਣੇ ਦਿੱਤਾ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਸਾਡੀ ਟੀਮ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'This order is still open.': 'ਇਹ ਆਰਡਰ ਹਾਲੇ ਖੁੱਲ੍ਹਾ ਹੈ।',
+  'This order’s chat was not found.': 'ਇਸ ਆਰਡਰ ਦੀ ਚੈਟ ਨਹੀਂ ਮਿਲੀ।',
+  'New fuel order — choose in the card below and tap "Place order".':
+    'ਨਵਾਂ ਬਾਲਣ ਆਰਡਰ — ਹੇਠਾਂ ਕਾਰਡ ਵਿੱਚ ਚੁਣੋ ਅਤੇ "ਆਰਡਰ ਦਿਓ" ਦਬਾਓ।',
+  'The same order is ready again — check it once and tap "Place order".':
+    'ਉਹੀ ਆਰਡਰ ਫਿਰ ਤਿਆਰ ਹੈ — ਇੱਕ ਵਾਰ ਜਾਂਚੋ ਅਤੇ "ਆਰਡਰ ਦਿਓ" ਦਬਾਓ।',
+  'The card could not be made just now. Please try again shortly.':
+    'ਕਾਰਡ ਹੁਣੇ ਬਣ ਨਹੀਂ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'Fuel order — please check:': 'ਬਾਲਣ ਆਰਡਰ — ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ:',
+  'Fuel order — pump {code} — please check:': 'ਬਾਲਣ ਆਰਡਰ — ਪੈਟਰੋਲ ਪੰਪ {code} — ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ:',
+  'your own tanker': 'ਤੁਹਾਡਾ ਆਪਣਾ ਟੈਂਕਰ',
+  'a hired tanker (IndianOil assigns one)': 'ਕਿਰਾਏ ਦਾ ਟੈਂਕਰ (IndianOil ਵੱਲੋਂ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ)',
+  'Split load: yes': 'ਵੰਡਿਆ ਹੋਇਆ ਲੋਡ: ਹਾਂ',
+  Total: 'ਕੁੱਲ',
+  'Reply "yes" to place it': 'ਆਰਡਰ ਦੇਣ ਲਈ "ਹਾਂ" ਲਿਖੋ',
+  'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
+    'ਇਹ ਆਰਡਰ ਉੱਪਰ ਵਾਲੇ ਆਰਡਰ ਤੋਂ ਇਲਾਵਾ ਇੱਕ ਹੋਰ ਲੋਡ ਹੈ। ਇਸ ਨੂੰ ਦੇਣ ਲਈ "ਹਾਂ, ਇੱਕ ਹੋਰ" ਲਿਖੋ',
+  today: 'ਅੱਜ',
+  tomorrow: 'ਭਲਕੇ',
+  'day after tomorrow': 'ਪਰਸੋਂ',
+  'It is placed only after the old order {no} is cancelled':
+    'ਇਹ ਪੁਰਾਣਾ ਆਰਡਰ {no} ਰੱਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ',
+  'Another order for that day': 'ਉਸ ਦਿਨ ਦਾ ਇੱਕ ਹੋਰ ਆਰਡਰ',
+  'An order for a day nearby': 'ਨੇੜੇ ਦੇ ਦਿਨ ਦਾ ਆਰਡਰ',
+  'Being cancelled': 'ਰੱਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ',
+  'being placed now': 'ਹੁਣ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ',
+  'order {no}': 'ਆਰਡਰ {no}',
+  'your order': 'ਤੁਹਾਡਾ ਆਰਡਰ',
+  "The portal's order list was last read at {at}; it is read again before placing":
+    'ਪੋਰਟਲ ਦੀ ਆਰਡਰ ਸੂਚੀ ਆਖ਼ਰੀ ਵਾਰ {at} ਨੂੰ ਪੜ੍ਹੀ ਗਈ ਸੀ; ਆਰਡਰ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਦੁਬਾਰਾ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ',
+  "The portal's order list has not been read yet; it is read before placing":
+    'ਪੋਰਟਲ ਦੀ ਆਰਡਰ ਸੂਚੀ ਹਾਲੇ ਪੜ੍ਹੀ ਨਹੀਂ ਗਈ; ਆਰਡਰ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ',
+  'Understood from a voice note — please check the figures':
+    'ਵੌਇਸ ਨੋਟ ਤੋਂ ਸਮਝਿਆ ਗਿਆ — ਕਿਰਪਾ ਕਰਕੇ ਅੰਕੜੇ ਜਾਂਚੋ',
+  'IndianOil checks the funds; if they are short, the order is not taken':
+    'IndianOil ਫ਼ੰਡ ਜਾਂਚਦਾ ਹੈ; ਜੇ ਉਹ ਘੱਟ ਹੋਣ ਤਾਂ ਆਰਡਰ ਨਹੀਂ ਲਿਆ ਜਾਂਦਾ',
+  'Please check the {en} once more': 'ਕਿਰਪਾ ਕਰਕੇ {en} ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',
+  date: 'ਤਾਰੀਖ਼',
+  fuel: 'ਬਾਲਣ',
+  quantity: 'ਮਾਤਰਾ',
+  tanker: 'ਟੈਂਕਰ',
+  'split load': 'ਵੰਡਿਆ ਲੋਡ',
+  pump: 'ਪੈਟਰੋਲ ਪੰਪ',
+  order: 'ਆਰਡਰ',
+  '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
+    '{fuel}: {k} KL ਸਾਰੇ ਟੈਂਕਾਂ ਦੀ ਕੁੱਲ ਸਮਰੱਥਾ ({k2} KL) ਤੋਂ ਵੱਧ ਹੈ',
+  '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
+    '{fuel}: ਉਸ ਦਿਨ ਲਗਭਗ {k} KL ਲਈ ਥਾਂ ਹੋਵੇਗੀ ({asOf} ਦੇ ਲੋਡ ਪਲਾਨ ਮੁਤਾਬਕ); ਆਰਡਰ {k2} KL ਦਾ ਹੈ',
+  '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
+    '{fuel}: {k} KL ਪਿਛਲੇ 2 ਮਹੀਨਿਆਂ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਆਰਡਰ ({k2} KL) ਤੋਂ ਕਾਫ਼ੀ ਵੱਧ ਹੈ',
+  '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
+    'ਕੁੱਲ {k} KL ਤੁਹਾਡੇ ਆਮ ਟੈਂਕਰ ({k2} KL) ਤੋਂ ਘੱਟ ਹੈ — ਪਲਾਂਟ ਇਸ ਨੂੰ ਨਾਂਹ ਕਰ ਸਕਦਾ ਹੈ',
+  "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
+    'ਤੁਹਾਡੇ ਟੈਂਕਰ ਦੇ ਚੈਂਬਰ ({ch} KL) ਪੂਰੇ ਨਹੀਂ ਭਰਨਗੇ — ਕਿਰਪਾ ਕਰਕੇ ਮਾਤਰਾ ਜਾਂਚੋ',
+  'The depot is closed on {day} — the load may leave on the next open day':
+    '{day} ਨੂੰ ਡਿਪੂ ਬੰਦ ਹੈ — ਲੋਡ ਅਗਲੇ ਖੁੱਲ੍ਹੇ ਦਿਨ ਰਵਾਨਾ ਹੋ ਸਕਦਾ ਹੈ',
+  'The portal has been failing since {at} — placing it may take longer':
+    'ਪੋਰਟਲ {at} ਤੋਂ ਠੀਕ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ — ਆਰਡਰ ਦੇਣ ਵਿੱਚ ਜ਼ਿਆਦਾ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ',
+  'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
+    '{at} ਨੂੰ IndianOil ਨੇ ਸਪਲਾਈ ਬੰਦ ਦਿਖਾਈ{said} — ਜੇ ਹਾਲੇ ਵੀ ਬੰਦ ਹੈ, ਤਾਂ ਆਰਡਰ ਨੂੰ ਮਨ੍ਹਾ ਕਰ ਦਿੱਤਾ ਜਾਵੇਗਾ',
+  'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
+    'ਪਿਛਲਾ ਆਰਡਰ ਫ਼ੰਡ ਘੱਟ ਹੋਣ ਕਰਕੇ ਮਨ੍ਹਾ ਕਰ ਦਿੱਤਾ ਗਿਆ ਸੀ, ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਕੋਈ ਕ੍ਰੈਡਿਟ ਰਿਪੋਰਟ ਨਹੀਂ ਆਈ — ਇਹ ਤਾਂ ਹੀ ਪਾਸ ਹੋਵੇਗਾ ਜੇ ਪੈਸੇ ਮੌਜੂਦ ਹੋਣਗੇ',
+  'The portal said: "{text}"': 'ਪੋਰਟਲ ਨੇ ਕਿਹਾ: "{text}"',
+  'A tanker had been assigned — {no} (seen on the portal just now).':
+    "ਇੱਕ ਟੈਂਕਰ ਲਗਾਇਆ ਜਾ ਚੁੱਕਾ ਸੀ — {no} (ਹੁਣੇ ਪੋਰਟਲ 'ਤੇ ਵੇਖਿਆ)।",
+  'Tanker assigned — {no}.': 'ਟੈਂਕਰ ਲਗਾਇਆ ਗਿਆ — {no}।',
+  'Tanker number: *{tt}*': 'ਟੈਂਕਰ ਨੰਬਰ: *{tt}*',
+  'Tanker assigned: {tt}': 'ਟੈਂਕਰ ਲਗਾਇਆ ਗਿਆ: {tt}',
+  'Tanker was assigned': 'ਟੈਂਕਰ ਲਗਾਇਆ ਗਿਆ ਸੀ',
+  Delivery: 'ਡਿਲੀਵਰੀ',
+  'It was tanker {oldTt} before.': 'ਪਹਿਲਾਂ ਇਹ ਟੈਂਕਰ {oldTt} ਸੀ।',
+  "This order is already on IndianOil's portal ({no}), so it was not placed again.":
+    "ਇਹ ਆਰਡਰ ਪਹਿਲਾਂ ਹੀ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਹੈ ({no}), ਇਸ ਲਈ ਦੁਬਾਰਾ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।",
+  "Your fuel order went through on IndianOil's portal — it is on the order list ({no}).":
+    "ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਹੋ ਗਿਆ ਹੈ — ਇਹ ਆਰਡਰ ਸੂਚੀ ਵਿੱਚ ਹੈ ({no})।",
+  "Your fuel order is placed on IndianOil's portal{n1}.":
+    "ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਦੇ ਦਿੱਤਾ ਗਿਆ ਹੈ{n1}।",
+  'You asked to stop it, but it was already placed. To cancel it, write "cancel" — it is cancelled only after your "yes".':
+    'ਤੁਸੀਂ ਇਸ ਨੂੰ ਰੋਕਣ ਲਈ ਕਿਹਾ ਸੀ, ਪਰ ਇਹ ਪਹਿਲਾਂ ਹੀ ਦਿੱਤਾ ਜਾ ਚੁੱਕਾ ਸੀ। ਇਸ ਨੂੰ ਰੱਦ ਕਰਨ ਲਈ "ਰੱਦ" ਲਿਖੋ — ਇਹ ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ ਬਾਅਦ ਹੀ ਰੱਦ ਹੁੰਦਾ ਹੈ।',
+  "IndianOil's portal did not accept your fuel order. Nothing was ordered.":
+    'IndianOil ਦੇ ਪੋਰਟਲ ਨੇ ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਮੰਨਿਆ। ਕੁਝ ਵੀ ਆਰਡਰ ਨਹੀਂ ਹੋਇਆ।',
+  'available limit {v}': 'ਉਪਲਬਧ ਲਿਮਿਟ {v}',
+  'due {v}{n2}': 'ਬਕਾਇਆ {v}{n2}',
+  'overdue {v}': 'ਮਿਆਦ ਲੰਘ ਚੁੱਕਾ ਬਕਾਇਆ {v}',
+  'paid in advance {v}': 'ਪਹਿਲਾਂ ਤੋਂ ਭੁਗਤਾਨ ਕੀਤਾ {v}',
+  'Your last credit report ({asOf}): {list}.':
+    'ਤੁਹਾਡੀ ਆਖ਼ਰੀ ਕ੍ਰੈਡਿਟ ਰਿਪੋਰਟ ({asOf} ਮੁਤਾਬਕ): {list}।',
+  'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
+    "ਤੁਹਾਡਾ ਖਾਤਾ Cash & Carry 'ਤੇ ਹੈ — ਕੋਈ ਕ੍ਰੈਡਿਟ ਨਹੀਂ ਹੈ; ਆਰਡਰ ਤੋਂ ਪਹਿਲਾਂ ਪੈਸੇ ਜਮ੍ਹਾਂ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।",
+  "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
+    'ਤੁਹਾਡੀ ਕ੍ਰੈਡਿਟ ਲਿਮਿਟ ਦੀ ਸਮੀਖਿਆ ਦੀ ਤਾਰੀਖ਼ ਲੰਘ ਚੁੱਕੀ ਹੈ — IndianOil ਲਿਮਿਟ ਰੋਕ ਸਕਦੀ ਹੈ; ਕਿਰਪਾ ਕਰਕੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'Deposit that amount, then ask for the order again — it will be read back to you and placed after your "yes".':
+    'ਉਹ ਰਕਮ ਜਮ੍ਹਾਂ ਕਰੋ, ਫਿਰ ਆਰਡਰ ਲਈ ਦੁਬਾਰਾ ਕਹੋ — ਇਹ ਤੁਹਾਨੂੰ ਪੜ੍ਹ ਕੇ ਸੁਣਾਇਆ ਜਾਵੇਗਾ ਅਤੇ ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ ਬਾਅਦ ਦਿੱਤਾ ਜਾਵੇਗਾ।',
+  "The plant's smallest tanker is bigger than this order — {total} KL in all is too little.{n2} and order again.":
+    'ਪਲਾਂਟ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਟੈਂਕਰ ਇਸ ਆਰਡਰ ਤੋਂ ਵੱਡਾ ਹੈ — ਕੁੱਲ {total} KL ਬਹੁਤ ਘੱਟ ਹੈ।{n2} ਅਤੇ ਦੁਬਾਰਾ ਆਰਡਰ ਕਰੋ।',
+  'Our team is looking into it; if needed, speak to the sales officer.':
+    'ਸਾਡੀ ਟੀਮ ਇਸ ਦੀ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ; ਲੋੜ ਪਵੇ ਤਾਂ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  "Your fuel order was sent to the portal, but the portal's answer could not be read. We are checking the portal's order list and will tell you here.":
+    'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਪੋਰਟਲ ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ, ਪਰ ਪੋਰਟਲ ਦਾ ਜਵਾਬ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਅਸੀਂ ਪੋਰਟਲ ਦੀ ਆਰਡਰ ਸੂਚੀ ਜਾਂਚ ਰਹੇ ਹਾਂ ਅਤੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'Until then, please do not place the same order on the portal yourself.':
+    "ਉਦੋਂ ਤੱਕ, ਕਿਰਪਾ ਕਰਕੇ ਉਹੀ ਆਰਡਰ ਆਪ ਪੋਰਟਲ 'ਤੇ ਨਾ ਦਿਓ।",
+  'it could not be placed on the portal within 30 minutes of your "yes"':
+    'ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ 30 ਮਿੰਟਾਂ ਦੇ ਅੰਦਰ ਇਹ ਪੋਰਟਲ \'ਤੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਿਆ',
+  'placing orders is switched off just now': 'ਆਰਡਰ ਦੇਣਾ ਹੁਣੇ ਬੰਦ ਕੀਤਾ ਹੋਇਆ ਹੈ',
+  "the portal's form did not match your order, so Submit was not pressed":
+    'ਪੋਰਟਲ ਦਾ ਫ਼ਾਰਮ ਤੁਹਾਡੇ ਆਰਡਰ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ ਸੀ, ਇਸ ਲਈ Submit ਨਹੀਂ ਦਬਾਇਆ ਗਿਆ',
+  'the portal does not offer that fuel for your outlet':
+    'ਪੋਰਟਲ ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਉਹ ਬਾਲਣ ਨਹੀਂ ਦਿੰਦਾ',
+  'the portal did not accept the delivery date': 'ਪੋਰਟਲ ਨੇ ਡਿਲੀਵਰੀ ਦੀ ਤਾਰੀਖ਼ ਨਹੀਂ ਮੰਨੀ',
+  'the portal did not accept the quantity': 'ਪੋਰਟਲ ਨੇ ਮਾਤਰਾ ਨਹੀਂ ਮੰਨੀ',
+  "the portal's order screen did not look the way it should":
+    'ਪੋਰਟਲ ਦੀ ਆਰਡਰ ਸਕ੍ਰੀਨ ਉਸ ਤਰ੍ਹਾਂ ਦੀ ਨਹੀਂ ਸੀ ਜਿਵੇਂ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ',
+  'the portal was too slow': 'ਪੋਰਟਲ ਬਹੁਤ ਹੌਲੀ ਸੀ',
+  'the last check before pressing Submit did not allow it':
+    'Submit ਦਬਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਆਖ਼ਰੀ ਜਾਂਚ ਨੇ ਇਸ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੱਤੀ',
+  "IndianOil refused the pump's SDMS password": 'IndianOil ਨੇ ਪੈਟਰੋਲ ਪੰਪ ਦਾ SDMS ਪਾਸਵਰਡ ਨਹੀਂ ਮੰਨਿਆ',
+  "we do not have the pump's SDMS login": 'ਸਾਡੇ ਕੋਲ ਪੈਟਰੋਲ ਪੰਪ ਦਾ SDMS ਲੌਗਇਨ ਨਹੀਂ ਹੈ',
+  'fuel ordering is paused for this pump on our side':
+    "ਸਾਡੇ ਵੱਲੋਂ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਬਾਲਣ ਦਾ ਆਰਡਰ ਆਰਜ਼ੀ ਤੌਰ 'ਤੇ ਰੋਕਿਆ ਹੋਇਆ ਹੈ",
+  'placing orders through us is not switched on for this pump yet':
+    'ਸਾਡੇ ਰਾਹੀਂ ਆਰਡਰ ਦੇਣਾ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਹਾਲੇ ਚਾਲੂ ਨਹੀਂ ਕੀਤਾ ਗਿਆ',
+  'ordering through us is not set up for this pump':
+    'ਸਾਡੇ ਰਾਹੀਂ ਆਰਡਰ ਦੇਣਾ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਸੈੱਟ ਨਹੀਂ ਕੀਤਾ ਗਿਆ',
+  'we have paused placing orders for now': "ਅਸੀਂ ਹੁਣ ਲਈ ਆਰਡਰ ਦੇਣਾ ਆਰਜ਼ੀ ਤੌਰ 'ਤੇ ਰੋਕ ਦਿੱਤਾ ਹੈ",
+  'the portal did not open in the 30 minutes after your "yes"':
+    'ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ ਬਾਅਦ 30 ਮਿੰਟਾਂ ਵਿੱਚ ਪੋਰਟਲ ਖੁੱਲ੍ਹਿਆ ਨਹੀਂ',
+  'the portal\'s captcha could not be passed in the 30 minutes after your "yes"':
+    'ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ ਬਾਅਦ 30 ਮਿੰਟਾਂ ਵਿੱਚ ਪੋਰਟਲ ਦਾ ਕੈਪਚਾ ਪਾਸ ਨਹੀਂ ਹੋ ਸਕਿਆ',
+  'the portal had this login on hold for a while':
+    'ਪੋਰਟਲ ਨੇ ਇਸ ਲੌਗਇਨ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਰੋਕਿਆ ਹੋਇਆ ਸੀ',
+  'someone was working on the portal with the same login':
+    "ਕੋਈ ਹੋਰ ਉਸੇ ਲੌਗਇਨ ਨਾਲ ਪੋਰਟਲ 'ਤੇ ਕੰਮ ਕਰ ਰਿਹਾ ਸੀ",
+  'the delivery date passed before it could be placed':
+    'ਆਰਡਰ ਦਿੱਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਡਿਲੀਵਰੀ ਦੀ ਤਾਰੀਖ਼ ਲੰਘ ਗਈ',
+  "the portal's order list did not reach that date, so a duplicate could not be ruled out":
+    'ਪੋਰਟਲ ਦੀ ਆਰਡਰ ਸੂਚੀ ਉਸ ਤਾਰੀਖ਼ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚੀ, ਇਸ ਲਈ ਦੁਬਾਰਾ ਆਰਡਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਰੱਦ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ',
+  'after your "yes", another order of the same kind appeared on the portal':
+    'ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ ਬਾਅਦ ਪੋਰਟਲ \'ਤੇ ਉਸੇ ਕਿਸਮ ਦਾ ਇੱਕ ਹੋਰ ਆਰਡਰ ਆ ਗਿਆ',
+  'the old order was not cancelled, so the new one was not placed':
+    'ਪੁਰਾਣਾ ਆਰਡਰ ਰੱਦ ਨਹੀਂ ਹੋਇਆ, ਇਸ ਲਈ ਨਵਾਂ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ',
+  'we could not confirm the old order was cancelled, so the new one was not placed':
+    'ਅਸੀਂ ਪੱਕਾ ਨਹੀਂ ਕਰ ਸਕੇ ਕਿ ਪੁਰਾਣਾ ਆਰਡਰ ਰੱਦ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਨਵਾਂ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ',
+  'you asked to stop it': 'ਤੁਸੀਂ ਇਸ ਨੂੰ ਰੋਕਣ ਲਈ ਕਿਹਾ ਸੀ',
+  'this fuel is on a contract at your pump; we do not order contract fuels':
+    "ਇਹ ਬਾਲਣ ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ 'ਤੇ ਕੰਟਰੈਕਟ 'ਤੇ ਹੈ; ਅਸੀਂ ਕੰਟਰੈਕਟ ਵਾਲੇ ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਦਿੰਦੇ",
+  'our team checked the portal: this order was not placed':
+    'ਸਾਡੀ ਟੀਮ ਨੇ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕੀਤੀ: ਇਹ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ',
+  'your earlier order was sent to the portal and its answer is still being checked; so that the same order is not placed twice, this one was not sent. Our team will check and tell you here':
+    'ਤੁਹਾਡਾ ਪਿਛਲਾ ਆਰਡਰ ਪੋਰਟਲ ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ ਅਤੇ ਉਸ ਦਾ ਜਵਾਬ ਹਾਲੇ ਜਾਂਚਿਆ ਜਾ ਰਿਹਾ ਹੈ; ਤਾਂ ਜੋ ਉਹੀ ਆਰਡਰ ਦੋ ਵਾਰ ਨਾ ਲੱਗੇ, ਇਹ ਨਹੀਂ ਭੇਜਿਆ ਗਿਆ। ਸਾਡੀ ਟੀਮ ਜਾਂਚ ਕਰੇਗੀ ਅਤੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸੇਗੀ',
+  'Put the new password in the SDMS password box in the chat (write "SDMS password"), then ask for the order again. Meanwhile you can place it on the portal yourself.':
+    'ਨਵਾਂ ਪਾਸਵਰਡ ਚੈਟ ਵਿੱਚ SDMS ਪਾਸਵਰਡ ਵਾਲੇ ਡੱਬੇ ਵਿੱਚ ਪਾਓ ("SDMS password" ਲਿਖੋ), ਫਿਰ ਆਰਡਰ ਲਈ ਦੁਬਾਰਾ ਕਹੋ। ਇਸ ਦੌਰਾਨ ਤੁਸੀਂ ਇਹ ਆਪ ਪੋਰਟਲ \'ਤੇ ਦੇ ਸਕਦੇ ਹੋ।',
+  'You can place it on the portal yourself, or tell us here.':
+    "ਤੁਸੀਂ ਇਹ ਆਪ ਪੋਰਟਲ 'ਤੇ ਦੇ ਸਕਦੇ ਹੋ, ਜਾਂ ਸਾਨੂੰ ਇੱਥੇ ਦੱਸ ਸਕਦੇ ਹੋ।",
+  'If it is urgent, place it on the portal yourself; otherwise ask again in a while.':
+    "ਜੇ ਜ਼ਰੂਰੀ ਹੈ ਤਾਂ ਆਪ ਪੋਰਟਲ 'ਤੇ ਦੇ ਦਿਓ; ਨਹੀਂ ਤਾਂ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕਹੋ।",
+  'If you want one more load, ask again — the order already there will be shown first.':
+    'ਜੇ ਤੁਹਾਨੂੰ ਇੱਕ ਹੋਰ ਲੋਡ ਚਾਹੀਦਾ ਹੈ ਤਾਂ ਦੁਬਾਰਾ ਕਹੋ — ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਆਰਡਰ ਪਹਿਲਾਂ ਵਿਖਾਇਆ ਜਾਵੇਗਾ।',
+  'Ask again if you still need it.': 'ਜੇ ਹਾਲੇ ਵੀ ਲੋੜ ਹੈ ਤਾਂ ਦੁਬਾਰਾ ਕਹੋ।',
+  'Your fuel order was NOT placed{n1}. Nothing was ordered.':
+    'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ{n1}। ਕੁਝ ਵੀ ਆਰਡਰ ਨਹੀਂ ਹੋਇਆ।',
+  'Already on the portal: {n1}': "ਪੋਰਟਲ 'ਤੇ ਪਹਿਲਾਂ ਹੀ ਹੈ: {n1}",
+  '{No} is cancelled on the portal.': "{No} ਪੋਰਟਲ 'ਤੇ ਰੱਦ ਹੋ ਗਿਆ ਹੈ।",
+  'The portal did not cancel {no}.': 'ਪੋਰਟਲ ਨੇ {no} ਰੱਦ ਨਹੀਂ ਕੀਤਾ।',
+  "Cancel was pressed for {no}, but the portal's answer could not be read. We will check the order list and tell you.":
+    '{no} ਲਈ ਰੱਦ ਦਾ ਬਟਨ ਦਬਾਇਆ ਗਿਆ ਸੀ, ਪਰ ਪੋਰਟਲ ਦਾ ਜਵਾਬ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਅਸੀਂ ਆਰਡਰ ਸੂਚੀ ਜਾਂਚ ਕੇ ਤੁਹਾਨੂੰ ਦੱਸਾਂਗੇ।',
+  '{No} was not cancelled — the portal could not be reached within 30 minutes.':
+    '{No} ਰੱਦ ਨਹੀਂ ਹੋਇਆ — 30 ਮਿੰਟਾਂ ਦੇ ਅੰਦਰ ਪੋਰਟਲ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਸਕੀ।',
+  "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    '{No} ਹੁਣ IndianOil ਦੀ ਆਰਡਰ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਰੱਦ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ ਬਚਿਆ। ਅਸੀਂ ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।',
+  'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
+    'ਪੋਰਟਲ ਕਿਸੇ ਨਾ ਪੂਰੇ ਹੋਏ ਆਰਡਰ ਨੂੰ ਰੱਦ ਜਾਂ ਵਾਪਸ ਲਏ ਜਾਣ ਤੋਂ ਬਾਅਦ ਸੂਚੀ ਵਿੱਚੋਂ ਹਟਾ ਦਿੰਦਾ ਹੈ — ਇਹ ਉਸ ਨੂੰ "Cancelled" ਨਹੀਂ ਵਿਖਾਉਂਦਾ। ਜੇ ਤੁਹਾਨੂੰ ਉਸ ਦਿਨ ਲਈ ਹਾਲੇ ਵੀ ਬਾਲਣ ਚਾਹੀਦਾ ਹੈ ਤਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਕਹੋ।',
+  '{No} was not cancelled — {en}. Nothing changed.': '{No} ਰੱਦ ਨਹੀਂ ਹੋਇਆ — {en}। ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।',
+  '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    '{No} ਰੱਦ ਨਹੀਂ ਹੋਇਆ — ਪੋਰਟਲ ਨੇ ਇਸ ਨੂੰ ਰੱਦ ਕਰਨ ਦੀ ਪੇਸ਼ਕਸ਼ ਨਹੀਂ ਕੀਤੀ, ਜਾਂ ਕੋਈ ਅਜਿਹਾ ਕਾਰਨ ਨਹੀਂ ਦਿੱਤਾ ਜੋ ਅਸੀਂ ਚੁਣ ਸਕਦੇ। ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।',
+  'If needed, you can cancel it on the portal yourself.':
+    "ਲੋੜ ਪਵੇ ਤਾਂ ਤੁਸੀਂ ਇਸ ਨੂੰ ਆਪ ਪੋਰਟਲ 'ਤੇ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ।",
+  'a tanker is already on it, and it is not certain a cancel would stop the tanker':
+    "ਇਸ 'ਤੇ ਟੈਂਕਰ ਪਹਿਲਾਂ ਹੀ ਲੱਗਾ ਹੋਇਆ ਹੈ, ਅਤੇ ਪੱਕਾ ਨਹੀਂ ਕਿ ਰੱਦ ਕਰਨ ਨਾਲ ਟੈਂਕਰ ਰੁਕ ਜਾਵੇਗਾ",
+  'Please speak to the depot or the sales officer at once; our team is looking too.':
+    'ਕਿਰਪਾ ਕਰਕੇ ਤੁਰੰਤ ਡਿਪੂ ਜਾਂ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ; ਸਾਡੀ ਟੀਮ ਵੀ ਵੇਖ ਰਹੀ ਹੈ।',
+  "the portal's list of cancel reasons had none that we could pick on your behalf":
+    'ਪੋਰਟਲ ਦੀ ਰੱਦ ਕਰਨ ਦੇ ਕਾਰਨਾਂ ਦੀ ਸੂਚੀ ਵਿੱਚ ਕੋਈ ਵੀ ਅਜਿਹਾ ਨਹੀਂ ਸੀ ਜੋ ਅਸੀਂ ਤੁਹਾਡੇ ਵੱਲੋਂ ਚੁਣ ਸਕਦੇ',
+  "We'll look into it and tell you here. If you need to, you can also cancel it on the portal yourself.":
+    "ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ ਕਰਕੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ। ਜੇ ਲੋੜ ਹੋਵੇ ਤਾਂ ਤੁਸੀਂ ਇਸ ਨੂੰ ਆਪ ਵੀ ਪੋਰਟਲ 'ਤੇ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ।",
+  "this order is no longer on the portal's list — it may already be gone":
+    'ਇਹ ਆਰਡਰ ਹੁਣ ਪੋਰਟਲ ਦੀ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹੈ — ਹੋ ਸਕਦਾ ਹੈ ਇਹ ਪਹਿਲਾਂ ਹੀ ਹਟ ਗਿਆ ਹੋਵੇ',
+  "We'll check the portal and tell you here.": 'ਅਸੀਂ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰਕੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'Write "SDMS password" in the chat and put in the new one. Meanwhile you can cancel it on the portal yourself.':
+    'ਚੈਟ ਵਿੱਚ "SDMS password" ਲਿਖੋ ਅਤੇ ਨਵਾਂ ਪਾਸਵਰਡ ਪਾਓ। ਇਸ ਦੌਰਾਨ ਤੁਸੀਂ ਇਸ ਨੂੰ ਆਪ ਪੋਰਟਲ \'ਤੇ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ।',
+  'This order': 'ਇਹ ਆਰਡਰ',
+  ' — as checked at {seen}': ' — {seen} ਦੀ ਜਾਂਚ ਮੁਤਾਬਕ',
+  '{no} was NOT placed on the portal{n2} ({what})': "{no} ਪੋਰਟਲ 'ਤੇ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ{n2} ({what})",
+  '{no} was sent to the portal but its answer could not be read ({what}) — the order list is being checked; please do not place it again meanwhile':
+    '{no} ਪੋਰਟਲ ਨੂੰ ਭੇਜਿਆ ਗਿਆ ਸੀ ਪਰ ਉਸ ਦਾ ਜਵਾਬ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ ({what}) — ਆਰਡਰ ਸੂਚੀ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ; ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਦੌਰਾਨ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਨਾ ਦਿਓ',
+  '{no} is being placed on the portal now ({what}) — the answer comes here in a few minutes':
+    "{no} ਹੁਣ ਪੋਰਟਲ 'ਤੇ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ ({what}) — ਜਵਾਬ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਇੱਥੇ ਆਵੇਗਾ",
+  'shipment {ship}': 'ਸ਼ਿਪਮੈਂਟ {ship}',
+  '{no} is invoiced (invoice {n2}{n3}{n4}) ({what}){checked}':
+    '{no} ਦਾ ਇਨਵੌਇਸ ਬਣ ਗਿਆ ਹੈ (ਇਨਵੌਇਸ {n2}{n3}{n4}) ({what}){checked}',
+  '{no} is closed on the portal{status} — we did not cancel it ({what}){checked}':
+    "{no} ਪੋਰਟਲ 'ਤੇ ਬੰਦ ਹੈ{status} — ਅਸੀਂ ਇਸ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕੀਤਾ ({what}){checked}",
+  'The portal did not accept this order ({what}){n2}': 'ਪੋਰਟਲ ਨੇ ਇਹ ਆਰਡਰ ਨਹੀਂ ਮੰਨਿਆ ({what}){n2}',
+  '{no} is cancelled ({what})': '{no} ਰੱਦ ਹੋ ਗਿਆ ਹੈ ({what})',
+  'If needed, speak to the sales officer.': 'ਲੋੜ ਪਵੇ ਤਾਂ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  '{orderLabel} — delivery is today, but no tanker was assigned by the 3 pm check.':
+    '{orderLabel} — ਡਿਲੀਵਰੀ ਅੱਜ ਹੈ, ਪਰ ਦੁਪਹਿਰ 3 ਵਜੇ ਦੀ ਜਾਂਚ ਤੱਕ ਕੋਈ ਟੈਂਕਰ ਨਹੀਂ ਲੱਗਾ।',
+  'If needed, speak to the depot or the sales officer. We will tell you here as soon as a tanker is assigned.':
+    'ਲੋੜ ਪਵੇ ਤਾਂ ਡਿਪੂ ਜਾਂ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ। ਜਿਵੇਂ ਹੀ ਟੈਂਕਰ ਲੱਗੇਗਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸ ਦੇਵਾਂਗੇ।',
+  'Status on the portal: "{status}"': 'ਪੋਰਟਲ \'ਤੇ ਸਥਿਤੀ: "{status}"',
+  'If you no longer need it, write "cancel" — it is cancelled only after your "yes". If you do, speak to the sales officer.':
+    'ਜੇ ਤੁਹਾਨੂੰ ਹੁਣ ਇਸ ਦੀ ਲੋੜ ਨਹੀਂ ਤਾਂ "ਰੱਦ" ਲਿਖੋ — ਇਹ ਤੁਹਾਡੇ "ਹਾਂ" ਤੋਂ ਬਾਅਦ ਹੀ ਰੱਦ ਹੁੰਦਾ ਹੈ। ਜੇ ਲੋੜ ਹੈ ਤਾਂ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  '{orderLabel} was closed on the portal — we did not cancel it.':
+    "{orderLabel} ਪੋਰਟਲ 'ਤੇ ਬੰਦ ਕੀਤਾ ਗਿਆ ਸੀ — ਅਸੀਂ ਇਸ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕੀਤਾ।",
+  'The tanker told earlier will not come on this order.':
+    "ਪਹਿਲਾਂ ਦੱਸਿਆ ਗਿਆ ਟੈਂਕਰ ਇਸ ਆਰਡਰ 'ਤੇ ਨਹੀਂ ਆਵੇਗਾ।",
+  'If you still need the fuel, ask for a new order, or speak to the sales officer.':
+    'ਜੇ ਤੁਹਾਨੂੰ ਹਾਲੇ ਵੀ ਬਾਲਣ ਚਾਹੀਦਾ ਹੈ ਤਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਕਹੋ, ਜਾਂ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'The tanker on {orderLabel} has changed.': '{orderLabel} ਦਾ ਟੈਂਕਰ ਬਦਲ ਗਿਆ ਹੈ।',
+  'Tanker number now: {tt}{n2}': 'ਹੁਣ ਟੈਂਕਰ ਨੰਬਰ: {tt}{n2}',
+  'Shipment: {ship}': 'ਸ਼ਿਪਮੈਂਟ: {ship}',
+  'More details are in for the tanker on {orderLabel}.':
+    '{orderLabel} ਦੇ ਟੈਂਕਰ ਬਾਰੇ ਹੋਰ ਜਾਣਕਾਰੀ ਆ ਗਈ ਹੈ।',
+  'Note: the portal has two open orders for the same day and fuel — {orderLabel} and order {other}.':
+    "ਧਿਆਨ ਦਿਓ: ਪੋਰਟਲ 'ਤੇ ਇੱਕੋ ਦਿਨ ਅਤੇ ਇੱਕੋ ਬਾਲਣ ਲਈ ਦੋ ਖੁੱਲ੍ਹੇ ਆਰਡਰ ਹਨ — {orderLabel} ਅਤੇ ਆਰਡਰ {other}।",
+  'If you want both, nothing to do. If one is a mistake, tell us — we never cancel anything by ourselves.':
+    'ਜੇ ਤੁਹਾਨੂੰ ਦੋਵੇਂ ਚਾਹੀਦੇ ਹਨ ਤਾਂ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਜੇ ਇੱਕ ਗ਼ਲਤੀ ਨਾਲ ਹੋਇਆ ਹੈ ਤਾਂ ਸਾਨੂੰ ਦੱਸੋ — ਅਸੀਂ ਆਪਣੇ ਆਪ ਕਦੇ ਕੁਝ ਰੱਦ ਨਹੀਂ ਕਰਦੇ।',
+  "the portal's captcha is not getting through": 'ਪੋਰਟਲ ਦਾ ਕੈਪਚਾ ਪਾਸ ਨਹੀਂ ਹੋ ਰਿਹਾ',
+  'the portal has put the login on hold for a while':
+    'ਪੋਰਟਲ ਨੇ ਲੌਗਇਨ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਰੋਕਿਆ ਹੋਇਆ ਹੈ',
+  'someone is working on the portal with the same login':
+    "ਕੋਈ ਹੋਰ ਉਸੇ ਲੌਗਇਨ ਨਾਲ ਪੋਰਟਲ 'ਤੇ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ",
+  'the portal is not opening just now': 'ਪੋਰਟਲ ਹੁਣੇ ਖੁੱਲ੍ਹ ਨਹੀਂ ਰਿਹਾ',
+  'Your fuel order is not placed yet — {en}.': 'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਹਾਲੇ ਦਿੱਤਾ ਨਹੀਂ ਗਿਆ — {en}।',
+  'We will keep trying until {n1} and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    "ਅਸੀਂ {n1} ਤੱਕ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਰਹਾਂਗੇ ਅਤੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ। ਜੇ ਜ਼ਰੂਰੀ ਹੈ ਤਾਂ ਤੁਸੀਂ ਆਪ ਪੋਰਟਲ 'ਤੇ ਦੇ ਸਕਦੇ ਹੋ — ਫਿਰ ਸਾਨੂੰ ਇੱਥੇ ਦੱਸੋ, ਤਾਂ ਜੋ ਇਹ ਦੋ ਵਾਰ ਨਾ ਲੱਗੇ।",
+  "The pump's SDMS password is not working, so we cannot look at your open orders on the portal — you will not hear about tankers for now.":
+    "ਪੈਟਰੋਲ ਪੰਪ ਦਾ SDMS ਪਾਸਵਰਡ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ, ਇਸ ਲਈ ਅਸੀਂ ਪੋਰਟਲ 'ਤੇ ਤੁਹਾਡੇ ਖੁੱਲ੍ਹੇ ਆਰਡਰ ਨਹੀਂ ਵੇਖ ਸਕਦੇ — ਹੁਣ ਲਈ ਤੁਹਾਨੂੰ ਟੈਂਕਰਾਂ ਬਾਰੇ ਪਤਾ ਨਹੀਂ ਲੱਗੇਗਾ।",
+  'Checking the fuel orders is paused for this pump on our side, so you will not hear about tankers for now.':
+    "ਸਾਡੇ ਵੱਲੋਂ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਬਾਲਣ ਦੇ ਆਰਡਰਾਂ ਦੀ ਜਾਂਚ ਆਰਜ਼ੀ ਤੌਰ 'ਤੇ ਰੋਕੀ ਹੋਈ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਲਈ ਤੁਹਾਨੂੰ ਟੈਂਕਰਾਂ ਬਾਰੇ ਪਤਾ ਨਹੀਂ ਲੱਗੇਗਾ।",
+  'Write "SDMS password" in the chat and put in the new one; the checks start again by themselves.':
+    'ਚੈਟ ਵਿੱਚ "SDMS password" ਲਿਖੋ ਅਤੇ ਨਵਾਂ ਪਾਸਵਰਡ ਪਾਓ; ਜਾਂਚ ਆਪਣੇ ਆਪ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਹੋ ਜਾਵੇਗੀ।',
+  'Meanwhile you can check the portal yourself, or tell us here.':
+    'ਇਸ ਦੌਰਾਨ ਤੁਸੀਂ ਆਪ ਪੋਰਟਲ ਵੇਖ ਸਕਦੇ ਹੋ, ਜਾਂ ਸਾਨੂੰ ਇੱਥੇ ਦੱਸ ਸਕਦੇ ਹੋ।',
+  'The portal did not open just now{n1}.': 'ਪੋਰਟਲ ਹੁਣੇ ਖੁੱਲ੍ਹਿਆ ਨਹੀਂ{n1}।',
+  'Checked the portal just now ({istClock}):': 'ਹੁਣੇ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕੀਤੀ ({istClock}):',
+  'There is no open order.': 'ਕੋਈ ਖੁੱਲ੍ਹਾ ਆਰਡਰ ਨਹੀਂ ਹੈ।',
+  'Diesel (HSD)': 'ਡੀਜ਼ਲ (HSD)',
+  'Petrol (MS)': 'ਪੈਟਰੋਲ (MS)',
+  'The photo is not clear': 'ਫੋਟੋ ਸਾਫ਼ ਨਹੀਂ ਹੈ',
+  'It is the wrong page': 'ਇਹ ਗ਼ਲਤ ਪੰਨਾ ਹੈ',
+  "The numbers don't match": 'ਅੰਕੜੇ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ',
+  'It is not updated for today': 'ਇਹ ਅੱਜ ਲਈ ਅੱਪਡੇਟ ਨਹੀਂ ਕੀਤਾ ਗਿਆ',
+  'Kavach: please send again': 'Kavach: ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਭੇਜੋ',
+  'Kavach: a note from MDG': 'Kavach: MDG ਵੱਲੋਂ ਤੁਹਾਡੇ ਲਈ ਇੱਕ ਨੋਟ',
+  Opening: 'ਓਪਨਿੰਗ',
+  'DSR book — figures of {label}': 'DSR ਰਜਿਸਟਰ — {label} ਦੇ ਅੰਕੜੇ',
+  Time: 'ਸਮਾਂ',
+  'Floor clean': 'ਫ਼ਰਸ਼ ਸਾਫ਼',
+  'Soap / tissue': 'ਸਾਬਣ / ਟਿਸ਼ੂ',
+  'Cleaned by': 'ਸਫ਼ਾਈ ਕਰਨ ਵਾਲਾ',
+  Signature: 'ਦਸਤਖ਼ਤ',
+  'Toilet inspection sheet — {shortDate}': 'ਟਾਇਲਟ ਨਿਰੀਖਣ ਸ਼ੀਟ — {shortDate}',
+  Cleaned: 'ਸਾਫ਼ ਕੀਤਾ',
+  Sign: 'ਸਾਈਨ',
+  'Bathroom cleaning sheet — display on the door': 'ਬਾਥਰੂਮ ਸਫ਼ਾਈ ਸ਼ੀਟ — ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਲਗਾਓ',
+  'Outlet phone': 'ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਫ਼ੋਨ',
+  'Waiting for the DSR of {label}.': '{label} ਦੀ DSR ਦੀ ਉਡੀਕ ਹੈ।',
+  'The DSR of {label} is being made again.': '{label} ਦੀ DSR ਦੁਬਾਰਾ ਬਣਾਈ ਜਾ ਰਹੀ ਹੈ।',
+  'The DSR of {label} is being checked.': '{label} ਦੀ DSR ਦੀ ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ।',
+  'The DSR of {label} has no figures yet.': '{label} ਦੀ DSR ਵਿੱਚ ਹਾਲੇ ਕੋਈ ਅੰਕੜਾ ਨਹੀਂ ਹੈ।',
+  'Variation is outside the limit for {names} on {label}.':
+    '{label} ਨੂੰ {names} ਲਈ ਵੇਰੀਏਸ਼ਨ ਹੱਦ ਤੋਂ ਬਾਹਰ ਹੈ।',
+  'All products within the limit on {label}.': '{label} ਨੂੰ ਸਾਰੇ ਪ੍ਰੋਡਕਟ ਹੱਦ ਦੇ ਅੰਦਰ ਹਨ।',
+  'Register page of {label} received.': '{label} ਦਾ ਰਜਿਸਟਰ ਪੰਨਾ ਮਿਲ ਗਿਆ।',
+  'Waiting for the register page photo of {label}.': '{label} ਦੇ ਰਜਿਸਟਰ ਪੰਨੇ ਦੀ ਫੋਟੋ ਦੀ ਉਡੀਕ ਹੈ।',
+  'Weights & measures certificate': 'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦਾ ਸਰਟੀਫ਼ਿਕੇਟ',
+  'PESO licence': 'PESO ਲਾਇਸੈਂਸ',
+  'Your {en} expiry date is not filled in yet.':
+    'ਤੁਹਾਡੀ {en} ਦੀ ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ਼ ਅਜੇ ਭਰੀ ਨਹੀਂ ਗਈ।',
+  'Your {en} expiry date could not be read.':
+    'ਤੁਹਾਡੀ {en} ਦੀ ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ਼ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ।',
+  'Your {en} ran out on {expiresOn}. Renew it.':
+    'ਤੁਹਾਡੀ {en} ਦੀ ਮਿਆਦ {expiresOn} ਨੂੰ ਪੁੱਗ ਗਈ। ਇਸ ਨੂੰ ਨਵਾਂ ਕਰਵਾਓ।',
+  'Valid till {expiresOn}.': 'ਇਸ ਦੀ ਮਿਆਦ {expiresOn} ਤੱਕ ਹੈ।',
+  'No mock drill has been filed yet.': 'ਮੌਕ ਡ੍ਰਿਲ ਹਾਲੇ ਤੱਕ ਫ਼ਾਈਲ ਨਹੀਂ ਕੀਤੀ ਗਈ।',
+  'The last mock drill is too old. A new one is due.':
+    'ਪਿਛਲੀ ਮੌਕ ਡ੍ਰਿਲ ਬਹੁਤ ਪੁਰਾਣੀ ਹੋ ਗਈ ਹੈ। ਨਵੀਂ ਕਰਨੀ ਬਣਦੀ ਹੈ।',
+  'Mock drill filed on {istDateKey}.': 'ਮੌਕ ਡ੍ਰਿਲ {istDateKey} ਨੂੰ ਫ਼ਾਈਲ ਕੀਤੀ ਗਈ।',
+  'The safety declaration of {label} is not filed yet.':
+    '{label} ਦੀ ਸੇਫ਼ਟੀ ਡਿਕਲੇਰੇਸ਼ਨ ਹਾਲੇ ਫ਼ਾਈਲ ਨਹੀਂ ਕੀਤੀ ਗਈ।',
+  'Safety declaration of {label} filed.': '{label} ਦੀ ਸੇਫ਼ਟੀ ਡਿਕਲੇਰੇਸ਼ਨ ਫ਼ਾਈਲ ਹੋ ਗਈ।',
+  'The safety declaration of {label} did not go through. MDG is looking at it.':
+    '{label} ਦੀ ਸੇਫ਼ਟੀ ਡਿਕਲੇਰੇਸ਼ਨ ਪੂਰੀ ਨਹੀਂ ਹੋ ਸਕੀ। MDG ਇਸ ਨੂੰ ਵੇਖ ਰਹੀ ਹੈ।',
+  'MDG is checking this.': 'MDG ਇਸ ਦੀ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ।',
+  'Entries other than fuel and payments': 'ਬਾਲਣ ਅਤੇ ਭੁਗਤਾਨਾਂ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਐਂਟਰੀਆਂ',
+  'Nothing unusual': 'ਕੁਝ ਵੀ ਅਸਧਾਰਨ ਨਹੀਂ',
+  'Nothing came up outside fuel, your deposits and your card sales {p}.':
+    'ਬਾਲਣ, ਤੁਹਾਡੀਆਂ ਜਮ੍ਹਾਂ ਰਕਮਾਂ ਅਤੇ ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ ਤੋਂ ਬਾਹਰ ਕੁਝ ਨਹੀਂ ਆਇਆ {p}।',
+  'Nothing outside the usual — only fuel, your deposits and your card sales.':
+    'ਆਮ ਤੋਂ ਬਾਹਰ ਕੁਝ ਨਹੀਂ — ਸਿਰਫ਼ ਬਾਲਣ, ਤੁਹਾਡੀਆਂ ਜਮ੍ਹਾਂ ਰਕਮਾਂ ਅਤੇ ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ।',
+  'Entries other than fuel and your deposits':
+    'ਬਾਲਣ ਅਤੇ ਤੁਹਾਡੀਆਂ ਜਮ੍ਹਾਂ ਰਕਮਾਂ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਐਂਟਰੀਆਂ',
+  'The last {n} {n2} on your account that were not fuel, not your deposit and not your card sales.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਦੀਆਂ ਆਖ਼ਰੀ {n} {n2} ਜੋ ਨਾ ਬਾਲਣ ਸਨ, ਨਾ ਤੁਹਾਡੀ ਜਮ੍ਹਾਂ ਰਕਮ ਅਤੇ ਨਾ ਹੀ ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ।',
+  '{n} of {m} · full list in the app': '{m} ਵਿੱਚੋਂ {n} · ਪੂਰੀ ਸੂਚੀ ਐਪ ਵਿੱਚ',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਦੀਆਂ ਐਂਟਰੀਆਂ {p} ਜੋ ਨਾ ਬਾਲਣ ਸਨ, ਨਾ ਤੁਹਾਡੀ ਜਮ੍ਹਾਂ ਰਕਮ ਅਤੇ ਨਾ ਹੀ ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ — ਕੁੱਲ {all}।',
+  'Showing the {shown} most recent of {all} — the totals below cover all {all2}':
+    'ਕੁੱਲ {all} ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਤਾਜ਼ਾ {shown} ਵਿਖਾਈਆਂ ਗਈਆਂ ਹਨ — ਹੇਠਾਂ ਦੇ ਕੁੱਲ ਸਾਰੀਆਂ {all2} ਨੂੰ ਗਿਣਦੇ ਹਨ',
+  charged: 'ਚਾਰਜ ਕੀਤੇ ਗਏ',
+  'paid to you': 'ਤੁਹਾਨੂੰ ਦਿੱਤੇ ਗਏ',
+  'Charged, of these {n}': 'ਚਾਰਜ ਕੀਤੇ, ਇਹਨਾਂ {n} ਵਿੱਚੋਂ',
+  'Paid to you, of these {n}': 'ਤੁਹਾਨੂੰ ਦਿੱਤੇ, ਇਹਨਾਂ {n} ਵਿੱਚੋਂ',
+  'This is not your DOD deposit amount': 'ਇਹ ਤੁਹਾਡੀ DOD ਜਮ੍ਹਾਂ ਰਕਮ ਨਹੀਂ ਹੈ',
+  'on {from}': '{from} ਵਾਲੇ ਦਿਨ',
+  'between {from} and {to}': '{from} ਅਤੇ {to} ਦੇ ਵਿਚਕਾਰ',
+  'There {n1} on your account {n2}besides fuel, deposits and card sales. Please have a look at the report.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ {n2}ਬਾਲਣ, ਜਮ੍ਹਾਂ ਰਕਮਾਂ ਅਤੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ ਤੋਂ ਇਲਾਵਾ {n1}। ਕਿਰਪਾ ਕਰਕੇ ਰਿਪੋਰਟ ਵੇਖੋ।',
+  'Next tanker': 'ਅਗਲਾ ਟੈਂਕਰ',
+  'Stock at 6 AM, {d}': '{d} ਨੂੰ ਸਵੇਰੇ 6 ਵਜੇ ਦਾ ਸਟਾਕ',
+  'Tanker {n}': 'ਟੈਂਕਰ {n}',
+  'At the low-stock line': "ਘੱਟ-ਸਟਾਕ ਦੀ ਲਕੀਰ 'ਤੇ",
+  'Runs out': 'ਖ਼ਤਮ ਹੋ ਜਾਵੇਗਾ',
+  days: 'ਦਿਨ',
+  'Loads at depot': "ਡਿਪੂ 'ਤੇ ਲੋਡ ਹੁੰਦਾ ਹੈ",
+  Unloads: 'ਅਨਲੋਡ ਹੁੰਦਾ ਹੈ',
+  about: 'ਲਗਭਗ',
+  'Order on {d}': '{d} ਨੂੰ ਆਰਡਰ ਕਰੋ',
+  'Unload on {d}': '{d} ਨੂੰ ਅਨਲੋਡ',
+  'Orders for the next {n} days': 'ਅਗਲੇ {n} ਦਿਨਾਂ ਲਈ ਆਰਡਰ',
+  '{n} tanker{n2}': '{n} ਟੈਂਕਰ{n2}',
+  'On the way: about {l} {n2}, billed {d}': 'ਰਾਹ ਵਿੱਚ: ਲਗਭਗ {l} {n2}, {d} ਨੂੰ ਬਿੱਲ ਕੀਤਾ ਗਿਆ',
+  'On the way: {l} {n2}, invoiced {d}': 'ਰਾਹ ਵਿੱਚ: {l} {n2}, {d} ਨੂੰ ਇਨਵੌਇਸ ਹੋਇਆ',
+  'Deposit {r} before ordering': 'ਆਰਡਰ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ {r} ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Credit covers this tanker ({r} available)': 'ਇਸ ਟੈਂਕਰ ਲਈ ਕ੍ਰੈਡਿਟ ਕਾਫ਼ੀ ਹੈ ({r} ਉਪਲਬਧ)',
+  'Daily sale = average of recent normal days.': 'ਰੋਜ਼ ਦੀ ਵਿਕਰੀ = ਹਾਲੀਆ ਆਮ ਦਿਨਾਂ ਦੀ ਔਸਤ।',
+  'No order needed today — next order on {shortDate}':
+    'ਅੱਜ ਆਰਡਰ ਦੀ ਲੋੜ ਨਹੀਂ — ਅਗਲਾ ਆਰਡਰ {shortDate} ਨੂੰ',
+  'No order needed in the next {horizonDays} days':
+    'ਅਗਲੇ {horizonDays} ਦਿਨਾਂ ਵਿੱਚ ਆਰਡਰ ਦੀ ਲੋੜ ਨਹੀਂ',
+  'Your tanker plan is ready. {headlineSentences}':
+    'ਤੁਹਾਡੇ ਟੈਂਕਰ ਦਾ ਪਲਾਨ ਬਣ ਕੇ ਤਿਆਰ ਹੋ ਗਿਆ ਹੈ। {headlineSentences}',
+  'This code works for {MINUTES} minutes.': 'ਇਹ ਕੋਡ {MINUTES} ਮਿੰਟ ਲਈ ਚੱਲੇਗਾ।',
+  'Do not share this code with anyone.': 'ਇਹ ਕੋਡ ਕਿਸੇ ਨਾਲ ਸਾਂਝਾ ਨਾ ਕਰੋ।',
+  'If you did not ask for a code, ignore this email. Your password stays as it is.':
+    'ਜੇ ਤੁਸੀਂ ਕੋਡ ਨਹੀਂ ਮੰਗਿਆ ਸੀ, ਤਾਂ ਇਸ ਈ-ਮੇਲ ਵੱਲ ਧਿਆਨ ਨਾ ਦਿਓ। ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਜਿਉਂ ਦਾ ਤਿਉਂ ਰਹੇਗਾ।',
+  'Alright, I did not file a new one. {n1} now: {en}.':
+    'ਠੀਕ ਹੈ, ਮੈਂ ਨਵੀਂ ਦਰਜ ਨਹੀਂ ਕੀਤੀ। ਹੁਣ {n1}: {en}।',
+  'That complaint is already being filed again. Check the summary above and say yes there.':
+    'ਉਹ ਸ਼ਿਕਾਇਤ ਪਹਿਲਾਂ ਹੀ ਦੁਬਾਰਾ ਦਰਜ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ। ਉੱਪਰ ਦਾ ਸਾਰ ਵੇਖੋ ਅਤੇ ਉੱਥੇ ਹੀ ਹਾਂ ਕਹੋ।',
+  'That question is closed now. Please look at the box above.':
+    'ਉਹ ਸਵਾਲ ਹੁਣ ਬੰਦ ਹੋ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਉੱਪਰ ਦਾ ਬਾਕਸ ਵੇਖੋ।',
+  'Your yes came too late, so nothing was filed. Tell me again if you still want it.':
+    'ਤੁਹਾਡੀ ਹਾਂ ਬਹੁਤ ਦੇਰ ਨਾਲ ਆਈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਦਰਜ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਜੇ ਤੁਸੀਂ ਹਾਲੇ ਵੀ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਮੈਨੂੰ ਦੁਬਾਰਾ ਦੱਸੋ।',
+  'There was no answer in 30 minutes, so nothing was filed. Tell me again if you still want it.':
+    '30 ਮਿੰਟਾਂ ਵਿੱਚ ਕੋਈ ਜਵਾਬ ਨਹੀਂ ਆਇਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਦਰਜ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਜੇ ਤੁਸੀਂ ਹਾਲੇ ਵੀ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਮੈਨੂੰ ਦੁਬਾਰਾ ਦੱਸੋ।',
+  'XP petrol': 'XP ਪੈਟਰੋਲ',
+  'Dispenser {label}': 'ਡਿਸਪੈਂਸਰ {label}',
+  'Tank {no}': 'ਟੈਂਕ {no}',
+  'Card machine {s}': 'ਕਾਰਡ ਮਸ਼ੀਨ {s}',
+  'Dispenser {en}': 'ਡਿਸਪੈਂਸਰ {en}',
+  Dispenser: 'ਡਿਸਪੈਂਸਰ',
+  Complaint: 'ਸ਼ਿਕਾਇਤ',
+  'Goes to': 'ਇਸ ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ',
+  'Which machine': 'ਕਿਹੜੀ ਮਸ਼ੀਨ',
+  'E-mail to the card machine company': 'ਕਾਰਡ ਮਸ਼ੀਨ ਕੰਪਨੀ ਨੂੰ ਈ-ਮੇਲ',
+  'We sent it on {en}': 'ਅਸੀਂ ਇਹ {en} ਦੇ ਦਿਨ ਭੇਜਿਆ',
+  'Sent by you on {en}': 'ਤੁਹਾਡੇ ਵੱਲੋਂ {en} ਦੇ ਦਿਨ ਭੇਜਿਆ ਗਿਆ',
+  'Nozzles not working': 'ਨੋਜ਼ਲ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੇ',
+  'Product dip': 'ਪ੍ਰੋਡਕਟ ਡਿੱਪ',
+  'Sales stopped': 'ਵਿਕਰੀ ਬੰਦ',
+  Fuels: 'ਬਾਲਣ',
+  'Dispensers closed': 'ਡਿਸਪੈਂਸਰ ਬੰਦ',
+  'Nozzles closed': 'ਨੋਜ਼ਲ ਬੰਦ',
+  'You said': 'ਤੁਸੀਂ ਕਿਹਾ',
+  'If there is a leak or fire risk right now, stop sales first.':
+    'ਜੇ ਹੁਣੇ ਲੀਕ ਜਾਂ ਅੱਗ ਦਾ ਖ਼ਤਰਾ ਹੈ ਤਾਂ ਪਹਿਲਾਂ ਵਿਕਰੀ ਬੰਦ ਕਰੋ।',
+  'Is this right? Shall I file it? Write "yes" or tap the button.':
+    'ਕੀ ਇਹ ਠੀਕ ਹੈ? ਕੀ ਮੈਂ ਇਸ ਨੂੰ ਦਰਜ ਕਰਾਂ? "ਹਾਂ" ਲਿਖੋ ਜਾਂ ਬਟਨ ਦਬਾਓ।',
+  'Complaint ready: {en}': 'ਸ਼ਿਕਾਇਤ ਤਿਆਰ ਹੈ: {en}',
+  'Complaint filed again{n1}.': 'ਸ਼ਿਕਾਇਤ ਦੁਬਾਰਾ ਦਰਜ ਕੀਤੀ ਗਈ{n1}।',
+  'Complaint filed{n1}.': 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਕੀਤੀ ਗਈ{n1}।',
+  'I will tell you as soon as an engineer is on it.':
+    "ਇੰਜੀਨੀਅਰ ਦੇ ਇਸ 'ਤੇ ਲੱਗਦੇ ਹੀ ਤੁਹਾਨੂੰ ਦੱਸ ਦਿੱਤਾ ਜਾਵੇਗਾ।",
+  'Complaint filed{n1}': 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਕੀਤੀ ਗਈ{n1}',
+  'This complaint is already filed{n1}{n2}.': 'ਇਹ ਸ਼ਿਕਾਇਤ ਪਹਿਲਾਂ ਹੀ ਦਰਜ ਹੈ{n1}{n2}।',
+  'Now: {en}. I am following that one.': "ਹੁਣ: {en}। ਉਸ ਸ਼ਿਕਾਇਤ 'ਤੇ ਨਜ਼ਰ ਰੱਖੀ ਜਾ ਰਹੀ ਹੈ।",
+  'This complaint is already filed': 'ਇਹ ਸ਼ਿਕਾਇਤ ਪਹਿਲਾਂ ਹੀ ਦਰਜ ਹੈ',
+  'The complaint could not be filed{n1}': 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਨਹੀਂ ਹੋ ਸਕੀ{n1}',
+  'The complaint could not be filed': 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਨਹੀਂ ਹੋ ਸਕੀ',
+  'Engineer {name}{n2} is on it.': "ਇੰਜੀਨੀਅਰ {name}{n2} ਇਸ 'ਤੇ ਲੱਗਾ ਹੋਇਆ ਹੈ।",
+  'An engineer is on it.': "ਇੱਕ ਇੰਜੀਨੀਅਰ ਇਸ 'ਤੇ ਲੱਗਾ ਹੋਇਆ ਹੈ।",
+  'He is expected within {etaHours} hours.': 'ਉਸ ਦੇ {etaHours} ਘੰਟਿਆਂ ਦੇ ਅੰਦਰ ਪਹੁੰਚਣ ਦੀ ਉਮੀਦ ਹੈ।',
+  'An engineer is on it': "ਇੱਕ ਇੰਜੀਨੀਅਰ ਇਸ 'ਤੇ ਲੱਗਾ ਹੋਇਆ ਹੈ",
+  'The engineer says "{en}" is fixed.': 'ਇੰਜੀਨੀਅਰ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ "{en}" ਠੀਕ ਹੋ ਗਿਆ ਹੈ।',
+  'Is it working now? If it is still not working, tap "No, still not working" and I will reopen it.':
+    'ਕੀ ਇਹ ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ? ਜੇ ਇਹ ਹਾਲੇ ਵੀ ਨਹੀਂ ਚੱਲ ਰਿਹਾ ਤਾਂ "ਨਹੀਂ, ਹਾਲੇ ਵੀ ਨਹੀਂ ਚੱਲ ਰਿਹਾ" ਦਬਾਓ, ਅਸੀਂ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਖੋਲ੍ਹ ਦੇਵਾਂਗੇ।',
+  'Is it working now?': 'ਕੀ ਇਹ ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ?',
+  'A reminder: is "{en}" working now?': 'ਯਾਦ ਦਿਵਾਉਣ ਲਈ: ਕੀ "{en}" ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ?',
+  'If there is no answer IndianOil may close it by itself.':
+    'ਜੇ ਕੋਈ ਜਵਾਬ ਨਾ ਆਇਆ ਤਾਂ IndianOil ਇਸ ਨੂੰ ਆਪਣੇ ਆਪ ਬੰਦ ਕਰ ਸਕਦੀ ਹੈ।',
+  'Complaint{n1} has not moved': 'ਸ਼ਿਕਾਇਤ{n1} ਅੱਗੇ ਨਹੀਂ ਵਧੀ',
+  'Complaint closed ({en})': 'ਸ਼ਿਕਾਇਤ ਬੰਦ ਹੋ ਗਈ ({en})',
+  'Complaint closed': 'ਸ਼ਿਕਾਇਤ ਬੰਦ ਹੋ ਗਈ',
+  'The complaint has been re-opened.': 'ਸ਼ਿਕਾਇਤ ਦੁਬਾਰਾ ਖੋਲ੍ਹ ਦਿੱਤੀ ਗਈ ਹੈ।',
+  'The engineer will come again.': 'ਇੰਜੀਨੀਅਰ ਦੁਬਾਰਾ ਆਵੇਗਾ।',
+  'Complaint re-opened': 'ਸ਼ਿਕਾਇਤ ਦੁਬਾਰਾ ਖੋਲ੍ਹੀ ਗਈ',
+  'The vendor sent the complaint back{n1}': 'ਵੈਂਡਰ ਨੇ ਸ਼ਿਕਾਇਤ ਵਾਪਸ ਭੇਜ ਦਿੱਤੀ{n1}',
+  'Complaint sent back': 'ਸ਼ਿਕਾਇਤ ਵਾਪਸ ਭੇਜੀ ਗਈ',
+  'IndianOil will do this work itself.': 'IndianOil ਇਹ ਕੰਮ ਆਪ ਕਰੇਗੀ।',
+  'I will keep you posted.': 'ਅਸੀਂ ਤੁਹਾਨੂੰ ਜਾਣਕਾਰੀ ਦਿੰਦੇ ਰਹਾਂਗੇ।',
+  "IndianOil's system closed this complaint.": 'IndianOil ਦੇ ਸਿਸਟਮ ਨੇ ਇਹ ਸ਼ਿਕਾਇਤ ਬੰਦ ਕਰ ਦਿੱਤੀ।',
+  'Tell me if the problem is still there.': 'ਜੇ ਸਮੱਸਿਆ ਹਾਲੇ ਵੀ ਹੈ ਤਾਂ ਸਾਨੂੰ ਦੱਸੋ।',
+  'Complaint closed by the system': 'ਸ਼ਿਕਾਇਤ ਸਿਸਟਮ ਵੱਲੋਂ ਬੰਦ ਕੀਤੀ ਗਈ',
+  'Done, we are taking it up now.': 'ਹੋ ਗਿਆ, ਅਸੀਂ ਹੁਣ ਇਸ ਨੂੰ ਹੱਥ ਵਿੱਚ ਲੈ ਰਹੇ ਹਾਂ।',
+  'We already know about this one.': 'ਸਾਨੂੰ ਇਸ ਬਾਰੇ ਪਹਿਲਾਂ ਹੀ ਪਤਾ ਹੈ।',
+  'That did not go through just now. Please try again in a little while.':
+    'ਉਹ ਹੁਣੇ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'I have e-mailed the card machine company a reminder. You are in copy.':
+    'ਮੈਂ ਕਾਰਡ ਮਸ਼ੀਨ ਕੰਪਨੀ ਨੂੰ ਯਾਦ-ਦਹਾਨੀ ਦੀ ਈ-ਮੇਲ ਭੇਜ ਦਿੱਤੀ ਹੈ। ਤੁਸੀਂ ਕਾਪੀ ਵਿੱਚ ਹੋ।',
+  "I do not have the card machine company's address right now.":
+    'ਇਸ ਵੇਲੇ ਮੇਰੇ ਕੋਲ ਕਾਰਡ ਮਸ਼ੀਨ ਕੰਪਨੀ ਦਾ ਪਤਾ ਨਹੀਂ ਹੈ।',
+  'I cannot send this e-mail right now. You can send it yourself.':
+    'ਮੈਂ ਇਹ ਈ-ਮੇਲ ਹੁਣ ਨਹੀਂ ਭੇਜ ਸਕਦਾ। ਤੁਸੀਂ ਇਹ ਆਪ ਭੇਜ ਸਕਦੇ ਹੋ।',
+  'Noted that you reminded the card machine company. I will keep following it.':
+    'ਨੋਟ ਕਰ ਲਿਆ ਕਿ ਤੁਸੀਂ ਕਾਰਡ ਮਸ਼ੀਨ ਕੰਪਨੀ ਨੂੰ ਯਾਦ ਕਰਵਾਇਆ ਹੈ। ਮੈਂ ਇਸ ਦੇ ਪਿੱਛੇ ਲੱਗਿਆ ਰਹਾਂਗਾ।',
+  'Card machine': 'ਕਾਰਡ ਮਸ਼ੀਨ',
+  Automation: 'ਆਟੋਮੇਸ਼ਨ',
+  'Other facility': 'ਹੋਰ ਸਹੂਲਤ',
+  'Card (swipe) machine, paper roll, card money': 'ਕਾਰਡ (ਸਵਾਈਪ) ਮਸ਼ੀਨ, ਪੇਪਰ ਰੋਲ, ਕਾਰਡ ਦੀ ਰਕਮ',
+  'Automation, BOS computer, tank probe (ATG), UPS, router':
+    'ਆਟੋਮੇਸ਼ਨ, BOS ਕੰਪਿਊਟਰ, ਟੈਂਕ ਪ੍ਰੋਬ (ATG), UPS, ਰਾਊਟਰ',
+  'Dispenser meter, nozzle, motor, display, hose': 'ਡਿਸਪੈਂਸਰ ਮੀਟਰ, ਨੋਜ਼ਲ, ਮੋਟਰ, ਡਿਸਪਲੇ, ਹੋਜ਼',
+  'Tank, pipeline, high mast, hoarding, lights': 'ਟੈਂਕ, ਪਾਈਪਲਾਈਨ, ਹਾਈ ਮਾਸਟ, ਹੋਰਡਿੰਗ, ਲਾਈਟਾਂ',
+  'Card machine vendor': 'ਕਾਰਡ ਮਸ਼ੀਨ ਵੈਂਡਰ',
+  'Automation vendor': 'ਆਟੋਮੇਸ਼ਨ ਵੈਂਡਰ',
+  'Dispenser company engineer': 'ਡਿਸਪੈਂਸਰ ਕੰਪਨੀ ਦਾ ਇੰਜੀਨੀਅਰ',
+  'Card machine fault': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੀ ਖ਼ਰਾਬੀ',
+  'Paper roll': 'ਪੇਪਰ ਰੋਲ',
+  'Money, changes or help': 'ਰਕਮ, ਬਦਲਾਅ ਜਾਂ ਮਦਦ',
+  'Fleet card (XTRAPOWER)': 'ਫਲੀਟ ਕਾਰਡ (XTRAPOWER)',
+  'Card machine not working': 'ਕਾਰਡ ਮਸ਼ੀਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀ',
+  'Card machine charger problem': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੇ ਚਾਰਜਰ ਦੀ ਸਮੱਸਿਆ',
+  'Card machine screen problem': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੀ ਸਕਰੀਨ ਦੀ ਸਮੱਸਿਆ',
+  'Card machine buttons not working': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੇ ਬਟਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੇ',
+  'Card machine broken': 'ਕਾਰਡ ਮਸ਼ੀਨ ਟੁੱਟ ਗਈ ਹੈ',
+  'Card machine not getting network': 'ਕਾਰਡ ਮਸ਼ੀਨ ਨੂੰ ਨੈੱਟਵਰਕ ਨਹੀਂ ਮਿਲ ਰਿਹਾ',
+  'Cards not being accepted': 'ਕਾਰਡ ਸਵੀਕਾਰ ਨਹੀਂ ਹੋ ਰਹੇ',
+  'Card machine slip not printing': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੀ ਪਰਚੀ ਨਹੀਂ ਛਪ ਰਹੀ',
+  'Card machine software problem': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੇ ਸਾਫ਼ਟਵੇਅਰ ਦੀ ਸਮੱਸਿਆ',
+  'Card machine locked': 'ਕਾਰਡ ਮਸ਼ੀਨ ਲੌਕ ਹੋ ਗਈ ਹੈ',
+  'Paper roll stuck or print faint': 'ਪੇਪਰ ਰੋਲ ਫਸ ਗਿਆ ਹੈ ਜਾਂ ਛਪਾਈ ਧੁੰਦਲੀ ਹੈ',
+  'Card machine charger or accessories lost': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦਾ ਚਾਰਜਰ ਜਾਂ ਹੋਰ ਸਮਾਨ ਗੁਆਚ ਗਿਆ ਹੈ',
+  'Card machine broken or stolen': 'ਕਾਰਡ ਮਸ਼ੀਨ ਟੁੱਟ ਗਈ ਹੈ ਜਾਂ ਚੋਰੀ ਹੋ ਗਈ ਹੈ',
+  'Paper rolls needed': 'ਪੇਪਰ ਰੋਲ ਚਾਹੀਦੇ ਹਨ',
+  'Card settlement problem': 'ਕਾਰਡ ਸੈਟਲਮੈਂਟ ਦੀ ਸਮੱਸਿਆ',
+  'Card money received does not match': 'ਕਾਰਡ ਰਾਹੀਂ ਮਿਲੀ ਰਕਮ ਮੇਲ ਨਹੀਂ ਖਾਂਦੀ',
+  'A card sale is missing from the settlement': 'ਸੈਟਲਮੈਂਟ ਵਿੱਚ ਇੱਕ ਕਾਰਡ ਦੀ ਵਿਕਰੀ ਘੱਟ ਹੈ',
+  'Card money not received by the next day': 'ਕਾਰਡ ਦੀ ਰਕਮ ਅਗਲੇ ਦਿਨ ਤੱਕ ਨਹੀਂ ਮਿਲੀ',
+  'Change the bank account for card settlement': 'ਕਾਰਡ ਸੈਟਲਮੈਂਟ ਲਈ ਬੈਂਕ ਖਾਤਾ ਬਦਲੋ',
+  'Change the registered mobile number': 'ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਨੰਬਰ ਬਦਲੋ',
+  'Change the registered email': 'ਰਜਿਸਟਰਡ ਈ-ਮੇਲ ਬਦਲੋ',
+  'Change of ownership': 'ਮਾਲਕੀ ਦੀ ਤਬਦੀਲੀ',
+  'Training on the card machine': 'ਕਾਰਡ ਮਸ਼ੀਨ ਦੀ ਸਿਖਲਾਈ',
+  'Help with the card machine': 'ਕਾਰਡ ਮਸ਼ੀਨ ਬਾਰੇ ਮਦਦ',
+  'XTRAPOWER card activation problem': 'XTRAPOWER ਕਾਰਡ ਐਕਟੀਵੇਸ਼ਨ ਦੀ ਸਮੱਸਿਆ',
+  'XTRAPOWER batch settlement problem': 'XTRAPOWER ਬੈਚ ਸੈਟਲਮੈਂਟ ਦੀ ਸਮੱਸਿਆ',
+  'XTRAPOWER transaction problem': 'XTRAPOWER ਲੈਣ-ਦੇਣ ਦੀ ਸਮੱਸਿਆ',
+  'Other XTRAPOWER problem': 'XTRAPOWER ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Dispenser stuck in auto mode': 'ਡਿਸਪੈਂਸਰ ਆਟੋ ਮੋਡ ਵਿੱਚ ਅਟਕਿਆ ਹੋਇਆ ਹੈ',
+  'FCC (automation main unit) not working': 'FCC (ਆਟੋਮੇਸ਼ਨ ਦੀ ਮੁੱਖ ਯੂਨਿਟ) ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀ',
+  'UPS battery backup problem': 'UPS ਬੈਟਰੀ ਬੈਕਅੱਪ ਦੀ ਸਮੱਸਿਆ',
+  'Both UPS down': 'ਦੋਵੇਂ UPS ਬੰਦ ਹਨ',
+  'UPS keeps restarting': 'UPS ਵਾਰ-ਵਾਰ ਰੀਸਟਾਰਟ ਹੋ ਰਿਹਾ ਹੈ',
+  'Price not updating on any dispenser': 'ਕਿਸੇ ਵੀ ਡਿਸਪੈਂਸਰ ਉੱਤੇ ਕੀਮਤ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਰਹੀ',
+  'Price on all dispensers differs from automation':
+    'ਸਾਰੇ ਡਿਸਪੈਂਸਰਾਂ ਉੱਤੇ ਕੀਮਤ ਆਟੋਮੇਸ਼ਨ ਨਾਲੋਂ ਵੱਖਰੀ ਹੈ',
+  'Dispenser not giving fuel in auto mode': 'ਆਟੋ ਮੋਡ ਵਿੱਚ ਡਿਸਪੈਂਸਰ ਬਾਲਣ ਨਹੀਂ ਦੇ ਰਿਹਾ',
+  'Totaliser reading differs from automation': 'ਟੋਟਲਾਈਜ਼ਰ ਰੀਡਿੰਗ ਆਟੋਮੇਸ਼ਨ ਨਾਲੋਂ ਵੱਖਰੀ ਹੈ',
+  'Price not updating on a dispenser': 'ਇੱਕ ਡਿਸਪੈਂਸਰ ਉੱਤੇ ਕੀਮਤ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਰਹੀ',
+  'Dispenser price differs from automation': 'ਡਿਸਪੈਂਸਰ ਦੀ ਕੀਮਤ ਆਟੋਮੇਸ਼ਨ ਨਾਲੋਂ ਵੱਖਰੀ ਹੈ',
+  'Probe not working on any tank': 'ਕਿਸੇ ਵੀ ਟੈਂਕ ਵਿੱਚ ਪ੍ਰੋਬ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Wrong readings on all tanks': 'ਸਾਰੇ ਟੈਂਕਾਂ ਦੀਆਂ ਰੀਡਿੰਗਾਂ ਗ਼ਲਤ ਹਨ',
+  'Wrong tank reading': 'ਟੈਂਕ ਦੀ ਰੀਡਿੰਗ ਗ਼ਲਤ ਹੈ',
+  'Tank probe not working': 'ਟੈਂਕ ਪ੍ਰੋਬ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'ATG works but readings do not reach the BOS computer':
+    'ATG ਚੱਲ ਰਿਹਾ ਹੈ ਪਰ ਰੀਡਿੰਗਾਂ BOS ਕੰਪਿਊਟਰ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਰਹੀਆਂ',
+  'ATG console screen is blank': 'ATG ਕੰਸੋਲ ਦੀ ਸਕਰੀਨ ਖ਼ਾਲੀ ਹੈ',
+  'ATG console not working': 'ATG ਕੰਸੋਲ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Automation software not opening': 'ਆਟੋਮੇਸ਼ਨ ਸਾਫ਼ਟਵੇਅਰ ਨਹੀਂ ਖੁੱਲ੍ਹ ਰਿਹਾ',
+  'BOS computer not working': 'BOS ਕੰਪਿਊਟਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'FCC communication failure alarm in BOS': 'BOS ਵਿੱਚ FCC ਸੰਪਰਕ ਫੇਲ੍ਹ ਹੋਣ ਦਾ ਅਲਾਰਮ',
+  'FCC keeps rebooting': 'FCC ਵਾਰ-ਵਾਰ ਰੀਬੂਟ ਹੋ ਰਿਹਾ ਹੈ',
+  'Monitor not working': 'ਮਾਨੀਟਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Cannot mark testing in automation': 'ਆਟੋਮੇਸ਼ਨ ਵਿੱਚ ਟੈਸਟਿੰਗ ਦਾ ਨਿਸ਼ਾਨ ਨਹੀਂ ਲੱਗ ਰਿਹਾ',
+  'Internet dongle not working': 'ਇੰਟਰਨੈੱਟ ਡੌਂਗਲ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Router not working': 'ਰਾਊਟਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Totaliser readings on all dispensers differ from automation':
+    'ਸਾਰੇ ਡਿਸਪੈਂਸਰਾਂ ਦੀਆਂ ਟੋਟਲਾਈਜ਼ਰ ਰੀਡਿੰਗਾਂ ਆਟੋਮੇਸ਼ਨ ਨਾਲੋਂ ਵੱਖਰੀਆਂ ਹਨ',
+  'Dispenser RFID tag reader with display not connecting':
+    'ਡਿਸਪਲੇ ਵਾਲਾ ਡਿਸਪੈਂਸਰ RFID ਟੈਗ ਰੀਡਰ ਜੁੜ ਨਹੀਂ ਰਿਹਾ',
+  'Tanker delivery recorded wrongly': 'ਟੈਂਕਰ ਡਿਲੀਵਰੀ ਗ਼ਲਤ ਦਰਜ ਹੋਈ ਹੈ',
+  'Invoice not available for the TT receipt entry': 'TT ਰਸੀਦ ਦੀ ਐਂਟਰੀ ਲਈ ਇਨਵੌਇਸ ਉਪਲਬਧ ਨਹੀਂ ਹੈ',
+  'Hand-held tag reader not working': 'ਹੱਥ ਵਾਲਾ ਟੈਗ ਰੀਡਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Nozzle tag reader not working': 'ਨੋਜ਼ਲ ਟੈਗ ਰੀਡਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Wrong date or time in BOS/FCC': 'BOS/FCC ਵਿੱਚ ਤਾਰੀਖ਼ ਜਾਂ ਸਮਾਂ ਗ਼ਲਤ ਹੈ',
+  'Wrong master data in automation': 'ਆਟੋਮੇਸ਼ਨ ਵਿੱਚ ਮਾਸਟਰ ਡੇਟਾ ਗ਼ਲਤ ਹੈ',
+  'Dispenser totaliser mismatch': 'ਡਿਸਪੈਂਸਰ ਟੋਟਲਾਈਜ਼ਰ ਦਾ ਮੇਲ ਨਹੀਂ ਖਾ ਰਿਹਾ',
+  'New tank not connected to automation': 'ਨਵਾਂ ਟੈਂਕ ਆਟੋਮੇਸ਼ਨ ਨਾਲ ਜੁੜਿਆ ਨਹੀਂ ਹੈ',
+  'Payment or loyalty not working from automation data':
+    'ਆਟੋਮੇਸ਼ਨ ਦੇ ਡੇਟਾ ਤੋਂ ਭੁਗਤਾਨ ਜਾਂ ਲੌਇਲਟੀ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀ',
+  'Keyboard not working': 'ਕੀਬੋਰਡ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Mouse not working': 'ਮਾਊਸ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  "Data not reaching IndianOil's server": 'ਡੇਟਾ IndianOil ਦੇ ਸਰਵਰ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਰਿਹਾ',
+  'Thermal printer print not visible': 'ਥਰਮਲ ਪ੍ਰਿੰਟਰ ਦੀ ਛਪਾਈ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦੀ',
+  'Printer display not working': 'ਪ੍ਰਿੰਟਰ ਦੀ ਡਿਸਪਲੇ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀ',
+  'Printer keypad not working': 'ਪ੍ਰਿੰਟਰ ਦਾ ਕੀਪੈਡ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Printer paper jammed': 'ਪ੍ਰਿੰਟਰ ਵਿੱਚ ਕਾਗਜ਼ ਫਸ ਗਿਆ ਹੈ',
+  'Printer keeps restarting': 'ਪ੍ਰਿੰਟਰ ਵਾਰ-ਵਾਰ ਰੀਸਟਾਰਟ ਹੋ ਰਿਹਾ ਹੈ',
+  'Thermal printer not working': 'ਥਰਮਲ ਪ੍ਰਿੰਟਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'One UPS down': 'ਇੱਕ UPS ਬੰਦ ਹੈ',
+  'All dispensers stuck in auto mode': 'ਸਾਰੇ ਡਿਸਪੈਂਸਰ ਆਟੋ ਮੋਡ ਵਿੱਚ ਅਟਕੇ ਹੋਏ ਹਨ',
+  Meter: 'ਮੀਟਰ',
+  'Pump and motor': 'ਪੰਪ ਅਤੇ ਮੋਟਰ',
+  'Reading and display': 'ਰੀਡਿੰਗ ਅਤੇ ਡਿਸਪਲੇ',
+  'Nozzle, hose, printer': 'ਨੋਜ਼ਲ, ਹੋਜ਼, ਪ੍ਰਿੰਟਰ',
+  Vigilance: 'ਵਿਜੀਲੈਂਸ',
+  'Excess delivery': 'ਵੱਧ ਡਿਲੀਵਰੀ',
+  'Short delivery': 'ਘੱਟ ਡਿਲੀਵਰੀ',
+  'Slow delivery': 'ਹੌਲੀ ਡਿਲੀਵਰੀ',
+  'Meter variation': 'ਮੀਟਰ ਵਿੱਚ ਫ਼ਰਕ',
+  'Leak from the meter dome seal': 'ਮੀਟਰ ਦੇ ਡੋਮ ਸੀਲ ਤੋਂ ਲੀਕ',
+  'Leak at the meter inlet': 'ਮੀਟਰ ਦੇ ਇਨਲੈੱਟ ਉੱਤੇ ਲੀਕ',
+  'Re-calibration needed': 'ਦੁਬਾਰਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦੀ ਲੋੜ ਹੈ',
+  'Meter O-ring swollen': 'ਮੀਟਰ ਦੀ O-ਰਿੰਗ ਫੁੱਲ ਗਈ ਹੈ',
+  'Other meter problem': 'ਮੀਟਰ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Pump not drawing fuel': 'ਪੰਪ ਬਾਲਣ ਨਹੀਂ ਖਿੱਚ ਰਿਹਾ',
+  'Inlet filter clogged': 'ਇਨਲੈੱਟ ਫਿਲਟਰ ਬੰਦ ਹੋ ਗਿਆ ਹੈ',
+  'Pump rotor jammed': 'ਪੰਪ ਦਾ ਰੋਟਰ ਜਾਮ ਹੋ ਗਿਆ ਹੈ',
+  'Pump bush worn out': 'ਪੰਪ ਦੀ ਬੁਸ਼ ਘਿਸ ਗਈ ਹੈ',
+  'Carbon blades worn out': 'ਕਾਰਬਨ ਬਲੇਡ ਘਿਸ ਗਏ ਹਨ',
+  'Strange noise from the pump': 'ਪੰਪ ਵਿੱਚੋਂ ਅਜੀਬ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ',
+  'Leak from the filter cover': 'ਫਿਲਟਰ ਦੇ ਢੱਕਣ ਤੋਂ ਲੀਕ',
+  'Micro switch problem': 'ਮਾਈਕ੍ਰੋ ਸਵਿੱਚ ਦੀ ਸਮੱਸਿਆ',
+  'Toggle switch problem': 'ਟੌਗਲ ਸਵਿੱਚ ਦੀ ਸਮੱਸਿਆ',
+  '2T dosing pump problem': '2T ਡੋਜ਼ਿੰਗ ਪੰਪ ਦੀ ਸਮੱਸਿਆ',
+  'Fuel overflowing through the vent': 'ਵੈਂਟ ਰਾਹੀਂ ਬਾਲਣ ਉੱਛਲ ਰਿਹਾ ਹੈ',
+  'Water entered the motor': 'ਮੋਟਰ ਵਿੱਚ ਪਾਣੀ ਵੜ ਗਿਆ ਹੈ',
+  'Motor burnt': 'ਮੋਟਰ ਸੜ ਗਈ ਹੈ',
+  'Motor overheating': 'ਮੋਟਰ ਬਹੁਤ ਗਰਮ ਹੋ ਰਹੀ ਹੈ',
+  'Relay failure': 'ਰੀਲੇ ਫੇਲ੍ਹ ਹੋ ਗਿਆ ਹੈ',
+  'MCB problem or tripping': 'MCB ਦੀ ਸਮੱਸਿਆ ਜਾਂ ਟ੍ਰਿੱਪ ਹੋਣਾ',
+  'Other pump unit problem': 'ਪੰਪ ਯੂਨਿਟ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Decimal point jumping on the display': 'ਡਿਸਪਲੇ ਉੱਤੇ ਦਸ਼ਮਲਵ ਬਿੰਦੀ ਉੱਛਲ ਰਹੀ ਹੈ',
+  'Register display not working': 'ਰਜਿਸਟਰ ਡਿਸਪਲੇ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀ',
+  'Register card failure': 'ਰਜਿਸਟਰ ਕਾਰਡ ਫੇਲ੍ਹ ਹੋ ਗਿਆ ਹੈ',
+  'Totaliser not working': 'ਟੋਟਲਾਈਜ਼ਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Short circuit': 'ਸ਼ਾਰਟ ਸਰਕਟ',
+  'Motherboard failure': 'ਮਦਰਬੋਰਡ ਫੇਲ੍ਹ ਹੋ ਗਿਆ ਹੈ',
+  'Other register problem': 'ਰਜਿਸਟਰ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Nozzle trigger hard to press': 'ਨੋਜ਼ਲ ਦਾ ਟ੍ਰਿੱਗਰ ਦਬਾਉਣਾ ਔਖਾ ਹੈ',
+  'Auto nozzle problem': 'ਆਟੋ ਨੋਜ਼ਲ ਦੀ ਸਮੱਸਿਆ',
+  'Nozzle or spout leaking': 'ਨੋਜ਼ਲ ਜਾਂ ਟੂਟੀ ਤੋਂ ਲੀਕ',
+  'Spout damaged': 'ਟੂਟੀ ਟੁੱਟ ਗਈ ਹੈ',
+  'Auto cut-off not working': 'ਆਟੋ ਕੱਟ-ਆਫ਼ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Breakaway coupling problem': 'ਬ੍ਰੇਕਅਵੇ ਕਪਲਿੰਗ ਦੀ ਸਮੱਸਿਆ',
+  'Hose pipe damaged': 'ਹੋਜ਼ ਪਾਈਪ ਟੁੱਟ ਗਈ ਹੈ',
+  'Other nozzle or hose problem': 'ਨੋਜ਼ਲ ਜਾਂ ਹੋਜ਼ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Dispenser printer not working': 'ਡਿਸਪੈਂਸਰ ਦਾ ਪ੍ਰਿੰਟਰ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Print button not working': 'ਪ੍ਰਿੰਟ ਬਟਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Dispenser printer paper jammed': 'ਡਿਸਪੈਂਸਰ ਦੇ ਪ੍ਰਿੰਟਰ ਵਿੱਚ ਕਾਗਜ਼ ਫਸ ਗਿਆ ਹੈ',
+  'Print not visible on paper': 'ਕਾਗਜ਼ ਉੱਤੇ ਛਪਾਈ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦੀ',
+  'Printout incomplete or wrong': 'ਪ੍ਰਿੰਟਆਊਟ ਅਧੂਰਾ ਜਾਂ ਗ਼ਲਤ ਹੈ',
+  'Pump inspection by vigilance or QRC': 'ਵਿਜੀਲੈਂਸ ਜਾਂ QRC ਵੱਲੋਂ ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਨਿਰੀਖਣ',
+  'Civil or electrical work for automation': 'ਆਟੋਮੇਸ਼ਨ ਲਈ ਸਿਵਲ ਜਾਂ ਬਿਜਲੀ ਦਾ ਕੰਮ',
+  'Dispenser electrical or pipeline': 'ਡਿਸਪੈਂਸਰ ਦੀ ਬਿਜਲੀ ਜਾਂ ਪਾਈਪਲਾਈਨ',
+  'High mast': 'ਹਾਈ ਮਾਸਟ',
+  Hoarding: 'ਹੋਰਡਿੰਗ',
+  'Monolith or unipole': 'ਮੋਨੋਲਿਥ ਜਾਂ ਯੂਨੀਪੋਲ',
+  Pipeline: 'ਪਾਈਪਲਾਈਨ',
+  'Storage tank': 'ਸਟੋਰੇਜ ਟੈਂਕ',
+  'CNG maintenance work': 'CNG ਦੀ ਮੁਰੰਮਤ ਦਾ ਕੰਮ',
+  'Dispenser electrical fault': 'ਡਿਸਪੈਂਸਰ ਦੀ ਬਿਜਲੀ ਦੀ ਖ਼ਰਾਬੀ',
+  'Dispenser pipeline fault': 'ਡਿਸਪੈਂਸਰ ਦੀ ਪਾਈਪਲਾਈਨ ਦੀ ਖ਼ਰਾਬੀ',
+  'Other dispenser problem': 'ਡਿਸਪੈਂਸਰ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'High mast panel damaged': 'ਹਾਈ ਮਾਸਟ ਦਾ ਪੈਨਲ ਟੁੱਟ ਗਿਆ ਹੈ',
+  'Other high mast problem': 'ਹਾਈ ਮਾਸਟ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Hoarding structure damaged': 'ਹੋਰਡਿੰਗ ਦਾ ਢਾਂਚਾ ਟੁੱਟ ਗਿਆ ਹੈ',
+  'Hoarding lights faulty': 'ਹੋਰਡਿੰਗ ਦੀਆਂ ਲਾਈਟਾਂ ਖ਼ਰਾਬ ਹਨ',
+  'Other hoarding problem': 'ਹੋਰਡਿੰਗ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Monolith lights not working': 'ਮੋਨੋਲਿਥ ਦੀਆਂ ਲਾਈਟਾਂ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੀਆਂ',
+  'Monolith vinyl faded': 'ਮੋਨੋਲਿਥ ਦਾ ਵਿਨਾਇਲ ਫਿੱਕਾ ਪੈ ਗਿਆ ਹੈ',
+  'Monolith panels damaged': 'ਮੋਨੋਲਿਥ ਦੇ ਪੈਨਲ ਟੁੱਟ ਗਏ ਹਨ',
+  'Monolith granite pedestal damaged': 'ਮੋਨੋਲਿਥ ਦਾ ਗ੍ਰੇਨਾਈਟ ਚਬੂਤਰਾ ਟੁੱਟ ਗਿਆ ਹੈ',
+  'Other monolith problem': 'ਮੋਨੋਲਿਥ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Product pipeline leaking': 'ਪ੍ਰੋਡਕਟ ਪਾਈਪਲਾਈਨ ਲੀਕ ਕਰ ਰਹੀ ਹੈ',
+  'Pipeline not drawing fuel': 'ਪਾਈਪਲਾਈਨ ਬਾਲਣ ਨਹੀਂ ਖਿੱਚ ਰਹੀ',
+  'Check valve faulty': 'ਚੈੱਕ ਵਾਲਵ ਖ਼ਰਾਬ ਹੈ',
+  'Other pipeline problem': 'ਪਾਈਪਲਾਈਨ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Water entering the tank': 'ਟੈਂਕ ਵਿੱਚ ਪਾਣੀ ਵੜ ਰਿਹਾ ਹੈ',
+  'Camlock coupling missing': 'ਕੈਮਲੌਕ ਕਪਲਿੰਗ ਗੁੰਮ ਹੈ',
+  'Camlock coupling leaking': 'ਕੈਮਲੌਕ ਕਪਲਿੰਗ ਲੀਕ ਕਰ ਰਹੀ ਹੈ',
+  'Earthing or bonding faulty': 'ਅਰਥਿੰਗ ਜਾਂ ਬੌਂਡਿੰਗ ਖ਼ਰਾਬ ਹੈ',
+  'Vent pipe choked': 'ਵੈਂਟ ਪਾਈਪ ਬੰਦ ਹੋ ਗਈ ਹੈ',
+  'Manhole chambers damaged': 'ਮੈਨਹੋਲ ਚੈਂਬਰ ਟੁੱਟ ਗਏ ਹਨ',
+  'Other tank problem': 'ਟੈਂਕ ਦੀ ਹੋਰ ਸਮੱਸਿਆ',
+  'Another fuel': 'ਹੋਰ ਬਾਲਣ',
+  'Complaint filed': 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਹੋ ਗਈ',
+  'Engineer assigned': 'ਇੰਜੀਨੀਅਰ ਲਗਾ ਦਿੱਤਾ ਗਿਆ',
+  'Engineer says fixed': 'ਇੰਜੀਨੀਅਰ ਕਹਿੰਦਾ ਹੈ ਠੀਕ ਹੋ ਗਿਆ',
+  'I am asking a few things': 'ਮੈਂ ਕੁਝ ਗੱਲਾਂ ਪੁੱਛ ਰਿਹਾ ਹਾਂ',
+  'Waiting for your yes': 'ਤੁਹਾਡੀ ਹਾਂ ਦੀ ਉਡੀਕ ਹੈ',
+  'Filing the complaint': 'ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰ ਰਹੇ ਹਾਂ',
+  'Filed, waiting for an engineer': 'ਦਰਜ ਹੋ ਗਈ, ਇੰਜੀਨੀਅਰ ਦੀ ਉਡੀਕ ਹੈ',
+  'IndianOil approved it, waiting for an engineer':
+    'IndianOil ਨੇ ਮਨਜ਼ੂਰ ਕਰ ਦਿੱਤੀ, ਇੰਜੀਨੀਅਰ ਦੀ ਉਡੀਕ ਹੈ',
+  'Engineer says it is fixed': 'ਇੰਜੀਨੀਅਰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਠੀਕ ਹੋ ਗਿਆ ਹੈ',
+  'Sending your answer': 'ਤੁਹਾਡਾ ਜਵਾਬ ਭੇਜ ਰਹੇ ਹਾਂ',
+  'Re-opened, the engineer will come again': 'ਦੁਬਾਰਾ ਖੋਲ੍ਹੀ ਗਈ, ਇੰਜੀਨੀਅਰ ਫਿਰ ਆਵੇਗਾ',
+  'Sent back by the vendor, our team is looking': 'ਵੈਂਡਰ ਨੇ ਵਾਪਸ ਭੇਜ ਦਿੱਤੀ, ਸਾਡੀ ਟੀਮ ਵੇਖ ਰਹੀ ਹੈ',
+  'Closed by the system': 'ਸਿਸਟਮ ਨੇ ਬੰਦ ਕਰ ਦਿੱਤੀ',
+  'You left it': 'ਤੁਸੀਂ ਇਸ ਨੂੰ ਛੱਡ ਦਿੱਤਾ',
+  'Your yes ran out, not filed': 'ਤੁਹਾਡੀ ਹਾਂ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ, ਦਰਜ ਨਹੀਂ ਹੋਈ',
+  'Could not be filed, our team is looking': 'ਦਰਜ ਨਹੀਂ ਹੋ ਸਕੀ, ਸਾਡੀ ਟੀਮ ਵੇਖ ਰਹੀ ਹੈ',
+  'Checking whether it was filed': 'ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ ਕਿ ਦਰਜ ਹੋਈ ਜਾਂ ਨਹੀਂ',
+  'Already filed': 'ਪਹਿਲਾਂ ਹੀ ਦਰਜ ਹੈ',
+  'Checking where it stands': 'ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ ਕਿ ਹੁਣ ਕਿੱਥੇ ਪਹੁੰਚੀ ਹੈ',
+  'Dispensers and automation': 'ਡਿਸਪੈਂਸਰ ਅਤੇ ਆਟੋਮੇਸ਼ਨ',
+  'Tanks, probes and ATG': 'ਟੈਂਕ, ਪ੍ਰੋਬ ਅਤੇ ATG',
+  'Computer, UPS, internet, printer': 'ਕੰਪਿਊਟਰ, UPS, ਇੰਟਰਨੈੱਟ, ਪ੍ਰਿੰਟਰ',
+  'Wrong data or readings': 'ਗ਼ਲਤ ਡੇਟਾ ਜਾਂ ਰੀਡਿੰਗਾਂ',
+  'Test run: the form was filled and checked, all correct, but not sent to IndianOil yet':
+    'ਟੈਸਟ ਰਨ: ਫਾਰਮ ਭਰਿਆ ਅਤੇ ਜਾਂਚਿਆ ਗਿਆ, ਸਭ ਠੀਕ ਹੈ, ਪਰ ਹਾਲੇ IndianOil ਨੂੰ ਭੇਜਿਆ ਨਹੀਂ ਗਿਆ',
+  'What is the problem with?': 'ਸਮੱਸਿਆ ਕਿਸ ਬਾਰੇ ਹੈ?',
+  'Which card machine?': 'ਕਿਹੜੀ ਕਾਰਡ ਮਸ਼ੀਨ?',
+  'Which dispenser?': 'ਕਿਹੜਾ ਡਿਸਪੈਂਸਰ?',
+  'Which tank?': 'ਕਿਹੜਾ ਟੈਂਕ?',
+  'What is the product dip in the tank? Measure with the dip rod and tell me (in mm).':
+    'ਟੈਂਕ ਵਿੱਚ ਪ੍ਰੋਡਕਟ ਦੀ ਡਿੱਪ ਕਿੰਨੀ ਹੈ? ਡਿੱਪ ਰਾਡ ਨਾਲ ਮਾਪ ਕੇ ਦੱਸੋ (mm ਵਿੱਚ)।',
+  'And the water dip? (in mm, 0 if there is no water)':
+    'ਅਤੇ ਪਾਣੀ ਦੀ ਡਿੱਪ? (mm ਵਿੱਚ, ਪਾਣੀ ਨਾ ਹੋਵੇ ਤਾਂ 0)',
+  'How many nozzles does that dispenser have in all? (write the number)':
+    'ਉਸ ਡਿਸਪੈਂਸਰ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਨੋਜ਼ਲ ਹਨ? (ਗਿਣਤੀ ਲਿਖੋ)',
+  'How many nozzles are not working?': 'ਕਿੰਨੇ ਨੋਜ਼ਲ ਕੰਮ ਨਹੀਂ ਕਰ ਰਹੇ?',
+  'Has this stopped sales?': 'ਕੀ ਇਸ ਨਾਲ ਵਿਕਰੀ ਰੁਕ ਗਈ ਹੈ?',
+  'Which fuel is not being sold? (pick one or more)':
+    'ਕਿਹੜਾ ਬਾਲਣ ਨਹੀਂ ਵਿਕ ਰਿਹਾ? (ਇੱਕ ਜਾਂ ਵੱਧ ਚੁਣੋ)',
+  'How many dispensers are closed?': 'ਕਿੰਨੇ ਡਿਸਪੈਂਸਰ ਬੰਦ ਹਨ?',
+  'Send it for me': 'ਮੇਰੇ ਲਈ ਭੇਜੋ',
+  'Your e-mail is copied in': 'ਤੁਹਾਡੀ ਈ-ਮੇਲ ਕਾਪੀ ਵਿੱਚ ਹੈ',
+  "I'll send it myself": 'ਮੈਂ ਆਪ ਹੀ ਭੇਜ ਦਿਆਂ',
+  'I write the mail, you just send it': 'ਮੇਲ ਮੈਂ ਲਿਖਾਂ, ਤੁਸੀਂ ਸਿਰਫ਼ ਭੇਜੋ',
+  'Our e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'ਸਾਡੀ ਈ-ਮੇਲ ਸ਼ਾਇਦ ਪਹਿਲਾਂ ਹੀ ਜਾ ਚੁੱਕੀ ਹੋਵੇ: ਮੇਲ ਸਰਵਰ ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਤੁਸੀਂ ਕਾਪੀ ਵਿੱਚ ਹੋ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਆਪਣਾ ਇਨਬਾਕਸ ਵੇਖੋ। ਉੱਥੇ ਨਾ ਹੋਵੇ ਤਾਂ ਆਪ ਭੇਜੋ; ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਲਿਖ ਦੇਵਾਂਗੇ।',
+  'We could not send the e-mail just now. You can send it yourself; I will write it for you.':
+    'ਅਸੀਂ ਹੁਣੇ ਈ-ਮੇਲ ਨਹੀਂ ਭੇਜ ਸਕੇ। ਤੁਸੀਂ ਆਪ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਲਿਖ ਦੇਵਾਂਗੇ।',
+  'IndianOil asks that the card machine company gets an e-mail about this first. How should it be sent?':
+    'IndianOil ਚਾਹੁੰਦਾ ਹੈ ਕਿ ਇਸ ਬਾਰੇ ਪਹਿਲਾਂ ਕਾਰਡ ਮਸ਼ੀਨ ਵਾਲੀ ਕੰਪਨੀ ਨੂੰ ਈ-ਮੇਲ ਜਾਵੇ। ਇਹ ਕਿਵੇਂ ਭੇਜੀ ਜਾਵੇ?',
+  'The full e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'ਪੂਰੀ ਈ-ਮੇਲ ਹੇਠਾਂ ਹੈ। ਭੇਜਣ ਤੋਂ ਬਾਅਦ ਸਾਨੂੰ ਦੱਸੋ: ਕੀ ਤੁਸੀਂ ਭੇਜ ਦਿੱਤੀ?',
+  'Yes, sent today': 'ਹਾਂ, ਅੱਜ ਭੇਜੀ',
+  'Yes, on another day': 'ਹਾਂ, ਕਿਸੇ ਹੋਰ ਦਿਨ',
+  'Which day did you send it?': 'ਤੁਸੀਂ ਕਿਸ ਦਿਨ ਭੇਜੀ?',
+  Yesterday: 'ਬੀਤੇ ਕੱਲ੍ਹ',
+  'How many nozzles are closed in all?': 'ਕੁੱਲ ਕਿੰਨੇ ਨੋਜ਼ਲ ਬੰਦ ਹਨ?',
+  'What should change?': 'ਕੀ ਬਦਲਣਾ ਚਾਹੀਦਾ ਹੈ?',
+  'Add something': 'ਕੁਝ ਜੋੜੋ',
+  'What should I add? Write it here.': 'ਅਸੀਂ ਕੀ ਜੋੜੀਏ? ਇੱਥੇ ਲਿਖੋ।',
+  'What is still wrong?': 'ਅਜੇ ਵੀ ਕੀ ਗ਼ਲਤ ਹੈ?',
+  'Same problem again': 'ਉਹੀ ਸਮੱਸਿਆ ਫਿਰ',
+  'Better, but not fully fixed': 'ਪਹਿਲਾਂ ਨਾਲੋਂ ਠੀਕ, ਪਰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਠੀਕ ਨਹੀਂ ਹੋਈ',
+  'No engineer came': 'ਕੋਈ ਇੰਜੀਨੀਅਰ ਨਹੀਂ ਆਇਆ',
+  'File a new one anyway': 'ਫਿਰ ਵੀ ਨਵੀਂ ਦਰਜ ਕਰੋ',
+  'Leave it': 'ਰਹਿਣ ਦਿਓ',
+  'Yes, reopen it': 'ਹਾਂ, ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ',
+  'I will file the same complaint again, with the same details':
+    'ਅਸੀਂ ਉਹੀ ਸ਼ਿਕਾਇਤ ਉਹੀ ਵੇਰਵਿਆਂ ਨਾਲ ਦੁਬਾਰਾ ਦਰਜ ਕਰਾਂਗੇ',
+  'IndianOil will be told it is not fixed': 'IndianOil ਨੂੰ ਦੱਸਿਆ ਜਾਵੇਗਾ ਕਿ ਇਹ ਠੀਕ ਨਹੀਂ ਹੋਈ',
+  'No, leave it': 'ਨਹੀਂ, ਰਹਿਣ ਦਿਓ',
+  'Remind the card-machine company': 'ਕਾਰਡ ਮਸ਼ੀਨ ਵਾਲੀ ਕੰਪਨੀ ਨੂੰ ਯਾਦ ਕਰਾਓ',
+  'Tell us': 'ਸਾਨੂੰ ਦੱਸੋ',
+  "I'll wait": 'ਮੈਂ ਉਡੀਕ ਕਰਾਂਗਾ',
+  'Our reminder e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'ਸਾਡੀ ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀ ਈ-ਮੇਲ ਸ਼ਾਇਦ ਪਹਿਲਾਂ ਹੀ ਜਾ ਚੁੱਕੀ ਹੋਵੇ: ਮੇਲ ਸਰਵਰ ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਤੁਸੀਂ ਕਾਪੀ ਵਿੱਚ ਹੋ, ਇਸ ਲਈ ਪਹਿਲਾਂ ਆਪਣਾ ਇਨਬਾਕਸ ਵੇਖੋ। ਉੱਥੇ ਨਾ ਹੋਵੇ ਤਾਂ ਆਪ ਭੇਜੋ; ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਲਿਖ ਦੇਵਾਂਗੇ।',
+  'We could not send the reminder e-mail just now. You can send it yourself; I will write it for you.':
+    'ਅਸੀਂ ਹੁਣੇ ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀ ਈ-ਮੇਲ ਨਹੀਂ ਭੇਜ ਸਕੇ। ਤੁਸੀਂ ਆਪ ਭੇਜ ਸਕਦੇ ਹੋ; ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਲਿਖ ਦੇਵਾਂਗੇ।',
+  'How should the reminder e-mail to the card machine company be sent?':
+    'ਕਾਰਡ ਮਸ਼ੀਨ ਵਾਲੀ ਕੰਪਨੀ ਨੂੰ ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀ ਈ-ਮੇਲ ਕਿਵੇਂ ਭੇਜੀ ਜਾਵੇ?',
+  'The reminder e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'ਯਾਦ ਦਿਵਾਉਣ ਵਾਲੀ ਈ-ਮੇਲ ਹੇਠਾਂ ਹੈ। ਭੇਜਣ ਤੋਂ ਬਾਅਦ ਸਾਨੂੰ ਦੱਸੋ: ਕੀ ਤੁਸੀਂ ਭੇਜ ਦਿੱਤੀ?',
+  'Yes, I sent it': 'ਹਾਂ, ਮੈਂ ਭੇਜ ਦਿੱਤੀ',
+  'Checking your machines…': 'ਤੁਹਾਡੀਆਂ ਮਸ਼ੀਨਾਂ ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ…',
+  'What is wrong?': 'ਕੀ ਗ਼ਲਤ ਹੈ?',
+  'Something else': 'ਕੁਝ ਹੋਰ',
+  'The engineer says {n1} ({en}){n3} is fixed, and you have not confirmed it yet. Is it still not working?':
+    'ਇੰਜੀਨੀਅਰ ਕਹਿੰਦਾ ਹੈ ਕਿ {n1} ({en}){n3} ਠੀਕ ਹੋ ਗਿਆ ਹੈ, ਅਤੇ ਤੁਸੀਂ ਅਜੇ ਇਸ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ। ਕੀ ਇਹ ਅਜੇ ਵੀ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ?',
+  'Complaint{num} ({en}) has not moved for {days} days. IndianOil still shows it as: {en2}.':
+    'ਸ਼ਿਕਾਇਤ{num} ({en}) {days} ਦਿਨਾਂ ਤੋਂ ਅੱਗੇ ਨਹੀਂ ਵਧੀ। IndianOil ਹਾਲੇ ਵੀ ਇਸ ਨੂੰ ਇਹ ਦਿਖਾ ਰਿਹਾ ਹੈ: {en2}।',
+  'Attach a photo of a cancelled cheque': 'ਰੱਦ ਕੀਤੇ ਚੈੱਕ ਦੀ ਫੋਟੋ ਲਗਾਓ',
+  'Attach a screenshot or photo of the missing transaction':
+    'ਨਾ ਮਿਲ ਰਹੇ ਲੈਣ-ਦੇਣ ਦਾ ਸਕ੍ਰੀਨਸ਼ਾਟ ਜਾਂ ਫੋਟੋ ਲਗਾਓ',
+  ' {eta} hours promised.': ' {eta} ਘੰਟਿਆਂ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਗਿਆ ਹੈ।',
+  'Engineer {name} is on it.{en}': 'ਇੰਜੀਨੀਅਰ {name} ਇਸ ਉੱਤੇ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ।{en}',
+  'Already filed, number {number}': 'ਪਹਿਲਾਂ ਹੀ ਦਰਜ ਹੈ, ਨੰਬਰ {number}',
+  'Not fixed, so it was filed again': 'ਠੀਕ ਨਹੀਂ ਹੋਇਆ, ਇਸ ਲਈ ਦੁਬਾਰਾ ਦਰਜ ਕੀਤਾ ਗਿਆ',
+  'For the mock drill report, choose below which emergency you practised and send 2 photos. We will fill in the rest.':
+    'ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਲਈ, ਹੇਠਾਂ ਚੁਣੋ ਕਿ ਤੁਸੀਂ ਕਿਹੜੀ ਐਮਰਜੈਂਸੀ ਦਾ ਅਭਿਆਸ ਕੀਤਾ ਅਤੇ 2 ਫੋਟੋਆਂ ਭੇਜੋ। ਬਾਕੀ ਅਸੀਂ ਭਰ ਦੇਵਾਂਗੇ।',
+  'Please send the mock drill report': 'ਕਿਰਪਾ ਕਰਕੇ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਭੇਜੋ',
+  'Send 2 photos for the mock drill report and we will fill in the rest':
+    'ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਲਈ 2 ਫੋਟੋਆਂ ਭੇਜੋ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਭਰ ਦੇਵਾਂਗੇ',
+  'Please send the mock drill photos again. {reason}':
+    'ਕਿਰਪਾ ਕਰਕੇ ਮੌਕ ਡ੍ਰਿਲ ਦੀਆਂ ਫੋਟੋਆਂ ਦੁਬਾਰਾ ਭੇਜੋ। {reason}',
+  'Please send the mock drill photos again': 'ਕਿਰਪਾ ਕਰਕੇ ਮੌਕ ਡ੍ਰਿਲ ਦੀਆਂ ਫੋਟੋਆਂ ਦੁਬਾਰਾ ਭੇਜੋ',
+  'The mock drill photos need to be sent again, please open the chat':
+    'ਮੌਕ ਡ੍ਰਿਲ ਦੀਆਂ ਫੋਟੋਆਂ ਦੁਬਾਰਾ ਭੇਜਣ ਦੀ ਲੋੜ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਚੈਟ ਖੋਲ੍ਹੋ',
+  'We have your mock drill report. We are checking the photos, and after that we will file it on the IndianOil portal.':
+    "ਸਾਨੂੰ ਤੁਹਾਡੀ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਮਿਲ ਗਈ ਹੈ। ਅਸੀਂ ਫੋਟੋਆਂ ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ, ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਇਸ ਨੂੰ IndianOil ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕਰਾਂਗੇ।",
+  'We have your mock drill report': 'ਸਾਨੂੰ ਤੁਹਾਡੀ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਮਿਲ ਗਈ ਹੈ',
+  'We have filed the mock drill report on the IndianOil portal. Now we are waiting for the Field Officer’s approval.':
+    "ਅਸੀਂ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ IndianOil ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤੀ ਹੈ। ਹੁਣ ਅਸੀਂ ਫ਼ੀਲਡ ਅਫ਼ਸਰ ਦੀ ਮਨਜ਼ੂਰੀ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ।",
+  'We filed the mock drill report': 'ਅਸੀਂ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤੀ',
+  'We filed your mock drill report on the IndianOil portal':
+    "ਅਸੀਂ ਤੁਹਾਡੀ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ IndianOil ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤੀ",
+  'We have sent your bill again. Please check {places}.':
+    'ਅਸੀਂ ਤੁਹਾਡਾ ਬਿੱਲ ਦੁਬਾਰਾ ਭੇਜ ਦਿੱਤਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ {places} ਵੇਖੋ।',
+  "Your Dealer's Kavach bill was due on {en}.{en2}":
+    'ਤੁਹਾਡੇ Dealer Kavach ਦੇ ਬਿੱਲ ਦੀ ਅੰਤਿਮ ਤਾਰੀਖ਼ {en} ਸੀ।{en2}',
+  'Good news: the fee for Kavach Shuruaat has been removed, and you can use our services. It is a special sale for a limited time, so ask your questions here as you like. There is nothing to pay.':
+    'ਖ਼ੁਸ਼ਖ਼ਬਰੀ: Kavach Shuruaat ਦੀ ਫ਼ੀਸ ਹਟਾ ਦਿੱਤੀ ਗਈ ਹੈ, ਅਤੇ ਤੁਸੀਂ ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ ਵਰਤ ਸਕਦੇ ਹੋ। ਇਹ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਇੱਕ ਖ਼ਾਸ ਸੇਲ ਹੈ, ਇਸ ਲਈ ਇੱਥੇ ਜਿੰਨੇ ਮਰਜ਼ੀ ਸਵਾਲ ਪੁੱਛੋ। ਕੁਝ ਵੀ ਭੁਗਤਾਨ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।',
+  'Payment received, thank you. Your Kavach Shuruaat plan is active until {day}. Ask your first question now.':
+    'ਭੁਗਤਾਨ ਮਿਲ ਗਿਆ, ਧੰਨਵਾਦ। ਤੁਹਾਡਾ Kavach Shuruaat ਪਲਾਨ {day} ਤੱਕ ਚਾਲੂ ਹੈ। ਹੁਣ ਆਪਣਾ ਪਹਿਲਾ ਸਵਾਲ ਪੁੱਛੋ।',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nA special sale is on: Kavach Shuruaat is free for a limited time. There is nothing to pay, and you can start asking now.':
+    '{n1}, Kavach Shuruaat ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ।\n\nਇੱਥੇ ਪੈਟਰੋਲ ਪੰਪ ਖੋਲ੍ਹਣ ਬਾਰੇ ਕੋਈ ਵੀ ਸਵਾਲ ਪੁੱਛੋ: ਜ਼ਮੀਨ, ਦੂਰੀ ਦੇ ਨਿਯਮ, ਲਾਇਸੈਂਸ, ਡੀਲਰ ਦੀ ਚੋਣ, ਇਮਾਰਤ ਅਤੇ ਚਾਲੂ ਕਰਨਾ। ਜਵਾਬ ਤੇਲ ਕੰਪਨੀਆਂ ਅਤੇ ਸਰਕਾਰ ਦੀਆਂ ਸਰਕਾਰੀ ਨਿਯਮ-ਪੁਸਤਕਾਂ ਤੋਂ ਆਉਂਦੇ ਹਨ। ਇਹ ਆਮ ਸੇਧ ਹੈ, ਮਨਜ਼ੂਰੀ ਨਹੀਂ: ਤੇਲ ਕੰਪਨੀ, PESO ਅਤੇ ਹਾਈਵੇ ਅਥਾਰਟੀ ਫ਼ੈਸਲਾ ਕਰਦੇ ਹਨ।\n\nਇੱਕ ਖ਼ਾਸ ਪੇਸ਼ਕਸ਼ ਚੱਲ ਰਹੀ ਹੈ: Kavach Shuruaat ਕੁਝ ਸਮੇਂ ਲਈ ਮੁਫ਼ਤ ਹੈ। ਕੁਝ ਵੀ ਭੁਗਤਾਨ ਨਹੀਂ ਕਰਨਾ, ਅਤੇ ਤੁਸੀਂ ਹੁਣੇ ਪੁੱਛਣਾ ਸ਼ੁਰੂ ਕਰ ਸਕਦੇ ਹੋ।',
+  ' If it has not reached you, you can ask for it again from the app.':
+    ' ਜੇ ਇਹ ਤੁਹਾਡੇ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਿਆ, ਤਾਂ ਤੁਸੀਂ ਐਪ ਤੋਂ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਮੰਗ ਸਕਦੇ ਹੋ।',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nThe plan is monthly, and it starts as soon as the first payment is done. The payment details have been sent to your WhatsApp and SMS.{en}':
+    '{n1}, Kavach Shuruaat ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ।\n\nਇੱਥੇ ਪੈਟਰੋਲ ਪੰਪ ਖੋਲ੍ਹਣ ਬਾਰੇ ਕੋਈ ਵੀ ਸਵਾਲ ਪੁੱਛੋ: ਜ਼ਮੀਨ, ਦੂਰੀ ਦੇ ਨਿਯਮ, ਲਾਇਸੈਂਸ, ਡੀਲਰ ਦੀ ਚੋਣ, ਇਮਾਰਤ ਅਤੇ ਚਾਲੂ ਕਰਨਾ। ਜਵਾਬ ਤੇਲ ਕੰਪਨੀਆਂ ਅਤੇ ਸਰਕਾਰ ਦੀਆਂ ਸਰਕਾਰੀ ਨਿਯਮ-ਪੁਸਤਕਾਂ ਤੋਂ ਆਉਂਦੇ ਹਨ। ਇਹ ਆਮ ਸੇਧ ਹੈ, ਮਨਜ਼ੂਰੀ ਨਹੀਂ: ਤੇਲ ਕੰਪਨੀ, PESO ਅਤੇ ਹਾਈਵੇ ਅਥਾਰਟੀ ਫ਼ੈਸਲਾ ਕਰਦੇ ਹਨ।\n\nਪਲਾਨ ਮਹੀਨਾਵਾਰ ਹੈ, ਅਤੇ ਇਹ ਪਹਿਲਾ ਭੁਗਤਾਨ ਹੁੰਦੇ ਹੀ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦਾ ਹੈ। ਭੁਗਤਾਨ ਦੀ ਜਾਣਕਾਰੀ ਤੁਹਾਡੇ WhatsApp ਅਤੇ SMS ਉੱਤੇ ਭੇਜ ਦਿੱਤੀ ਗਈ ਹੈ।{en}',
+  'Enter the new {en} password in the box below — it is never shown in the chat.':
+    'ਨਵਾਂ {en} ਪਾਸਵਰਡ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਲਿਖੋ — ਇਹ ਚੈਟ ਵਿੱਚ ਕਦੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ।',
+  "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
+    '{en} ਆਪਣਾ {en2} ਲੌਗਇਨ (IndianOil ਦਾ ਬਿਜ਼ਨਸ ਲੌਗਇਨ) ਵੀ ਭਰੋ — ਸਾਨੂੰ ਇੱਕ ਕੰਮ ਲਈ ਇਸ ਦੀ ਲੋੜ ਹੈ।',
+  'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
+    'ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਇੱਕ ਕੰਮ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡਾ {en} ਲੌਗਇਨ (IndianOil ਦਾ ਬਿਜ਼ਨਸ ਲੌਗਇਨ) ਚਾਹੀਦਾ ਹੈ। ਇਸ ਨੂੰ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਭਰੋ — ਇਹ ਚੈਟ ਵਿੱਚ ਕਦੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ। ਪਾਸਵਰਡ ਯਾਦ ਨਹੀਂ? "Forgot password?" ਦਬਾਓ — ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਉੱਤੇ OTP ਆਵੇਗਾ।',
+  'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
+    'ਤੁਹਾਡਾ ਪੁਰਾਣਾ {en} ਪਾਸਵਰਡ ਹੁਣ ਕੰਮ ਨਹੀਂ ਕਰਦਾ — ਸ਼ਾਇਦ ਇਹ ਬਦਲ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਨਵਾਂ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਭਰੋ।',
+  'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
+    'ਤੁਹਾਡੀਆਂ ਸੇਵਾਵਾਂ ਚਲਾਉਣ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡਾ {en} ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ। ਇਸ ਨੂੰ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਭਰੋ — ਇਹ ਚੈਟ ਵਿੱਚ ਕਦੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ।',
+  'Please add your {slash} login': 'ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ {slash} ਲੌਗਇਨ ਜੋੜੋ',
+  'We need your {slash} login': 'ਸਾਨੂੰ ਤੁਹਾਡਾ {slash} ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ',
+  'Got your {name} login, thank you. We will use it for the work we asked for.':
+    'ਸਾਨੂੰ ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਮਿਲ ਗਿਆ, ਧੰਨਵਾਦ। ਮੰਗੇ ਹੋਏ ਕੰਮ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਵਰਤਾਂਗੇ।',
+  "Got your {name} login, thank you. We will use it to do your services' work.":
+    'ਸਾਨੂੰ ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਮਿਲ ਗਿਆ, ਧੰਨਵਾਦ। ਤੁਹਾਡੀਆਂ ਸੇਵਾਵਾਂ ਦਾ ਕੰਮ ਕਰਨ ਲਈ ਅਸੀਂ ਇਸ ਨੂੰ ਵਰਤਾਂਗੇ।',
+  'We got your {name} login': 'ਸਾਨੂੰ ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਮਿਲ ਗਿਆ',
+  'We entered your {name} login for you.': 'ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਭਰ ਦਿੱਤਾ ਹੈ।',
+  'We entered your {name} login': 'ਅਸੀਂ ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਭਰ ਦਿੱਤਾ',
+  'We tried your {name} login and it works.':
+    'ਅਸੀਂ ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਅਜ਼ਮਾਇਆ ਅਤੇ ਇਹ ਚੱਲ ਰਿਹਾ ਹੈ।',
+  'Your {name} login did not work. Please check the ID and password and enter them again.':
+    'ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕੀਤਾ। ਕਿਰਪਾ ਕਰਕੇ ਆਈਡੀ ਅਤੇ ਪਾਸਵਰਡ ਜਾਂਚ ਕੇ ਦੁਬਾਰਾ ਭਰੋ।',
+  'Your {name} login works': 'ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਕੰਮ ਕਰਦਾ ਹੈ',
+  'Your {name} login did not work': 'ਤੁਹਾਡਾ {name} ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕੀਤਾ',
+  'IndianOil has sent a new {name} password to your registered mobile or email. Enter it in the login box when it arrives.':
+    'IndianOil ਨੇ ਤੁਹਾਡੇ ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਜਾਂ ਈਮੇਲ ਉੱਤੇ ਨਵਾਂ {name} ਪਾਸਵਰਡ ਭੇਜਿਆ ਹੈ। ਜਦੋਂ ਆ ਜਾਵੇ, ਇਸ ਨੂੰ ਲੌਗਇਨ ਬਾਕਸ ਵਿੱਚ ਭਰੋ।',
+  'We have asked IndianOil for a new {name} password. If it reaches your registered mobile or email, enter it in the login box.':
+    'ਅਸੀਂ IndianOil ਤੋਂ ਨਵਾਂ {name} ਪਾਸਵਰਡ ਮੰਗਿਆ ਹੈ। ਜੇ ਇਹ ਤੁਹਾਡੇ ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਜਾਂ ਈਮੇਲ ਉੱਤੇ ਪਹੁੰਚ ਜਾਵੇ, ਤਾਂ ਇਸ ਨੂੰ ਲੌਗਇਨ ਬਾਕਸ ਵਿੱਚ ਭਰੋ।',
+  'IndianOil did not recognise that {name} user ID. Check the ID (your vendor SAP code) in the login box and try again.':
+    'IndianOil ਨੇ ਉਹ {name} ਯੂਜ਼ਰ ਆਈਡੀ ਨਹੀਂ ਪਛਾਣੀ। ਲੌਗਇਨ ਬਾਕਸ ਵਿੱਚ ਆਈਡੀ (ਤੁਹਾਡਾ ਵੈਂਡਰ SAP ਕੋਡ) ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'We could not reset your {name} password just now. Please try again from the login box in a while.':
+    'ਅਸੀਂ ਹੁਣੇ ਤੁਹਾਡਾ {name} ਪਾਸਵਰਡ ਰੀਸੈੱਟ ਨਹੀਂ ਕਰ ਸਕੇ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਲੌਗਇਨ ਬਾਕਸ ਤੋਂ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'A new {name} password was sent': 'ਨਵਾਂ {name} ਪਾਸਵਰਡ ਭੇਜਿਆ ਗਿਆ',
+  'We asked IndianOil for a new {name} password': 'ਅਸੀਂ IndianOil ਤੋਂ ਨਵਾਂ {name} ਪਾਸਵਰਡ ਮੰਗਿਆ',
+  '{name} password was not reset': '{name} ਪਾਸਵਰਡ ਰੀਸੈੱਟ ਨਹੀਂ ਹੋਇਆ',
+  'Can your outlet lift fuel': 'ਕੀ ਤੁਹਾਡਾ ਪੈਟਰੋਲ ਪੰਪ ਬਾਲਣ ਚੁੱਕ ਸਕਦਾ ਹੈ',
+  '1 item': '1 ਚੀਜ਼',
+  '{n} items': '{n} ਚੀਜ਼ਾਂ',
+  'Fuel lifting is stopped': 'ਬਾਲਣ ਚੁੱਕਣਾ ਬੰਦ ਹੈ',
+  'Your outlet cannot lift fuel from Indian Oil right now. The block stays until the work below is done.':
+    'ਤੁਹਾਡਾ ਪੈਟਰੋਲ ਪੰਪ ਇਸ ਸਮੇਂ Indian Oil ਤੋਂ ਬਾਲਣ ਨਹੀਂ ਚੁੱਕ ਸਕਦਾ। ਇਹ ਰੋਕ ਉਦੋਂ ਤੱਕ ਰਹੇਗੀ ਜਦੋਂ ਤੱਕ ਹੇਠਾਂ ਦਾ ਕੰਮ ਪੂਰਾ ਨਹੀਂ ਹੁੰਦਾ।',
+  '{n1} pending': '{n1} ਬਾਕੀ',
+  'Any one of these can stop your outlet buying fuel. Supply is running today — clear them while it is.':
+    'ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਇੱਕ ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੀ ਬਾਲਣ ਖਰੀਦ ਰੋਕ ਸਕਦਾ ਹੈ। ਸਪਲਾਈ ਅੱਜ ਚੱਲ ਰਹੀ ਹੈ — ਜਦੋਂ ਤੱਕ ਚੱਲ ਰਹੀ ਹੈ, ਇਹਨਾਂ ਨੂੰ ਸਾਫ਼ ਕਰ ਲਵੋ।',
+  'Nothing pending': 'ਕੁਝ ਵੀ ਬਾਕੀ ਨਹੀਂ',
+  'Nothing is holding up your supply at the moment, and your outlet can lift fuel.':
+    'ਇਸ ਸਮੇਂ ਕੁਝ ਵੀ ਤੁਹਾਡੀ ਸਪਲਾਈ ਨੂੰ ਨਹੀਂ ਰੋਕ ਰਿਹਾ, ਅਤੇ ਤੁਹਾਡਾ ਪੈਟਰੋਲ ਪੰਪ ਬਾਲਣ ਚੁੱਕ ਸਕਦਾ ਹੈ।',
+  'Status unclear': 'ਸਥਿਤੀ ਸਾਫ਼ ਨਹੀਂ',
+  'The portal answered in wording we could not read. Please check the portal yourself.':
+    'ਪੋਰਟਲ ਨੇ ਅਜਿਹੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਜਵਾਬ ਦਿੱਤਾ ਜੋ ਅਸੀਂ ਪੜ੍ਹ ਨਹੀਂ ਸਕੇ। ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਆਪ ਵੇਖੋ।',
+  Unknown: 'ਅਣਜਾਣ',
+  'Any ONE of these conditions left unmet is enough for Indian Oil to stop your outlet buying fuel.':
+    'ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਇੱਕ ਸ਼ਰਤ ਪੂਰੀ ਨਾ ਹੋਵੇ ਤਾਂ ਵੀ Indian Oil ਲਈ ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੀ ਬਾਲਣ ਖਰੀਦ ਰੋਕਣ ਲਈ ਕਾਫ਼ੀ ਹੈ।',
+  '{n} condition(s) could not be read from the portal — please check those directly.':
+    '{n} ਸ਼ਰਤ(ਾਂ) ਪੋਰਟਲ ਤੋਂ ਪੜ੍ਹੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ — ਕਿਰਪਾ ਕਰਕੇ ਉਹਨਾਂ ਨੂੰ ਸਿੱਧਾ ਵੇਖੋ।',
+  'Already clear': 'ਪਹਿਲਾਂ ਹੀ ਸਾਫ਼',
+  'Read from the Indian Oil portal': 'Indian Oil ਪੋਰਟਲ ਤੋਂ ਪੜ੍ਹਿਆ ਗਿਆ',
+  'Supply status not stated on the portal': "ਪੋਰਟਲ 'ਤੇ ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ ਦੱਸੀ ਨਹੀਂ ਗਈ",
+  'Your outlet cannot lift fuel right now. The supply report shows the work still pending. Please get it done so fuel can be lifted again.':
+    'ਤੁਹਾਡਾ ਪੈਟਰੋਲ ਪੰਪ ਇਸ ਵੇਲੇ ਬਾਲਣ ਨਹੀਂ ਚੁੱਕ ਸਕਦਾ। ਸਪਲਾਈ ਰਿਪੋਰਟ ਵਿੱਚ ਕੰਮ ਅਜੇ ਬਾਕੀ ਦਿਸ ਰਿਹਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇਹ ਪੂਰਾ ਕਰਵਾਓ ਤਾਂ ਜੋ ਬਾਲਣ ਦੁਬਾਰਾ ਚੁੱਕਿਆ ਜਾ ਸਕੇ।',
+  '{n1} in your supply {n2} still not clear, and any one of them can stop your fuel. Please look at the supply report.':
+    '{n1} ਤੁਹਾਡੀ ਸਪਲਾਈ ਵਿੱਚ {n2} ਅਜੇ ਸਾਫ਼ ਨਹੀਂ ਹਨ, ਅਤੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਇੱਕ ਤੁਹਾਡਾ ਬਾਲਣ ਰੋਕ ਸਕਦਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸਪਲਾਈ ਰਿਪੋਰਟ ਵੇਖੋ।',
+  'Your supply report is ready. Nothing is holding up your supply at the moment.':
+    'ਤੁਹਾਡੀ ਸਪਲਾਈ ਰਿਪੋਰਟ ਤਿਆਰ ਹੈ। ਇਸ ਵੇਲੇ ਤੁਹਾਡੀ ਸਪਲਾਈ ਨੂੰ ਕੁਝ ਵੀ ਨਹੀਂ ਰੋਕ ਰਿਹਾ।',
+  'We could not get a clear answer from the portal. Please look at the supply report and check the portal yourself too.':
+    'ਸਾਨੂੰ ਪੋਰਟਲ ਤੋਂ ਸਾਫ਼ ਜਵਾਬ ਨਹੀਂ ਮਿਲ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਸਪਲਾਈ ਰਿਪੋਰਟ ਵੇਖੋ ਅਤੇ ਪੋਰਟਲ ਆਪ ਵੀ ਜਾਂਚੋ।',
+  'Stopped: {byName} saved the new password in the box instead.':
+    'ਰੁਕ ਗਿਆ: {byName} ਨੇ ਨਵਾਂ ਪਾਸਵਰਡ ਇਸ ਦੀ ਥਾਂ ਡੱਬੇ ਵਿੱਚ ਸੇਵ ਕਰ ਦਿੱਤਾ।',
+  "IndianOil's website did not accept that user ID for a reset. Type your Old SDMS user ID in the box, then tap Forgot password again.":
+    'IndianOil ਦੀ ਵੈੱਬਸਾਈਟ ਨੇ ਰੀਸੈੱਟ ਲਈ ਉਹ ਯੂਜ਼ਰ ਆਈਡੀ ਨਹੀਂ ਮੰਨੀ। ਬਾਕਸ ਵਿੱਚ ਆਪਣੀ ਪੁਰਾਣੀ SDMS ਯੂਜ਼ਰ ਆਈਡੀ ਲਿਖੋ, ਫਿਰ Forgot password ਦੁਬਾਰਾ ਦਬਾਓ।',
+  'A reminder — we have not received your last inspection report yet. Your stock variation sheet cannot be made without it, and your services start only after it.\n{en}\n{en2}':
+    'ਯਾਦ ਦਿਵਾਉਣ ਲਈ — ਸਾਨੂੰ ਤੁਹਾਡੀ ਆਖ਼ਰੀ ਨਿਰੀਖਣ ਰਿਪੋਰਟ ਹਾਲੇ ਨਹੀਂ ਮਿਲੀ। ਇਸ ਦੇ ਬਿਨਾਂ ਤੁਹਾਡੀ ਸਟਾਕ ਵੈਰੀਏਸ਼ਨ ਸ਼ੀਟ ਨਹੀਂ ਬਣ ਸਕਦੀ, ਅਤੇ ਤੁਹਾਡੀਆਂ ਸੇਵਾਵਾਂ ਇਸ ਤੋਂ ਬਾਅਦ ਹੀ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ।\n{en}\n{en2}',
+  "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
+    'ਤੁਹਾਡੀ ਸਟਾਕ ਵੈਰੀਏਸ਼ਨ ਸ਼ੀਟ ਬਣਾਉਣ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡੀ ਆਖ਼ਰੀ ਨਿਰੀਖਣ ਰਿਪੋਰਟ ਚਾਹੀਦੀ ਹੈ — ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਪਿਛਲੇ ਨਿਰੀਖਣ ਤੋਂ ਬਾਅਦ HPCL ਦੇ ਅਫ਼ਸਰ ਨੇ ਤੁਹਾਨੂੰ ਜੋ ਕਾਗਜ਼ ਦਿੱਤਾ ਸੀ।\n{en}\n{en2}\nਤੁਹਾਡੀਆਂ ਸੇਵਾਵਾਂ ਰਿਪੋਰਟ ਆਉਣ ਤੋਂ ਬਾਅਦ ਹੀ ਸ਼ੁਰੂ ਹੋਣਗੀਆਂ।',
+  'IRAS reading': 'IRAS ਰੀਡਿੰਗ',
+  Outlet: 'ਪੈਟਰੋਲ ਪੰਪ',
+  'Tank {n}': 'ਟੈਂਕ {n}',
+  "This tank's gauge is not sending readings to IRAS":
+    'ਇਸ ਟੈਂਕ ਦਾ ਗੇਜ IRAS ਨੂੰ ਰੀਡਿੰਗ ਨਹੀਂ ਭੇਜ ਰਿਹਾ',
+  '{f} total ({n} tanks)': 'ਕੁੱਲ {f} ({n} ਟੈਂਕ)',
+  '{n} tank{n2} gave no reading and {n3} not counted':
+    '{n} ਟੈਂਕ{n2} ਨੇ ਕੋਈ ਰੀਡਿੰਗ ਨਹੀਂ ਦਿੱਤੀ ਅਤੇ {n3} ਗਿਣੇ ਨਹੀਂ ਗਏ',
+  'Read at {t}': "{t} 'ਤੇ ਪੜ੍ਹਿਆ ਗਿਆ",
+  "Please note: IRAS's last reading is from {w}. No newer reading has come from the pump's automation since, so the stock now may differ.":
+    'ਕਿਰਪਾ ਕਰਕੇ ਧਿਆਨ ਦਿਓ: IRAS ਦੀ ਆਖ਼ਰੀ ਰੀਡਿੰਗ {w} ਦੀ ਹੈ। ਉਸ ਤੋਂ ਬਾਅਦ ਪੰਪ ਦੇ ਆਟੋਮੇਸ਼ਨ ਤੋਂ ਕੋਈ ਨਵੀਂ ਰੀਡਿੰਗ ਨਹੀਂ ਆਈ, ਇਸ ਲਈ ਹੁਣ ਦਾ ਸਟਾਕ ਵੱਖਰਾ ਹੋ ਸਕਦਾ ਹੈ।',
+  'Stock = fuel in the tank, without the water under it. IRAS reads the tanks every 30 minutes.':
+    'ਸਟਾਕ = ਟੈਂਕ ਵਿੱਚ ਬਾਲਣ, ਹੇਠਲੇ ਪਾਣੀ ਤੋਂ ਬਿਨਾਂ। IRAS ਹਰ 30 ਮਿੰਟ ਬਾਅਦ ਟੈਂਕ ਪੜ੍ਹਦਾ ਹੈ।',
+  'From the IndianOil IRAS portal · fetched by MDG at your request':
+    "IndianOil IRAS ਪੋਰਟਲ ਤੋਂ · ਤੁਹਾਡੀ ਬੇਨਤੀ 'ਤੇ MDG ਵੱਲੋਂ ਲਿਆਂਦਾ ਗਿਆ",
+  'Tanker paper expired': 'ਟੈਂਕਰ ਦੇ ਕਾਗਜ਼ਾਤ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ',
+  'Tanker papers running out': 'ਟੈਂਕਰ ਦੇ ਕਾਗਜ਼ਾਤ ਮੁੱਕਣ ਵਾਲੇ ਹਨ',
+  'Please get it renewed soon. Once the new date is on IndianOil Partners, we see it the next day.':
+    'ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਨੂੰ ਜਲਦੀ ਨਵਾਂ ਕਰਵਾਓ। IndianOil Partners ਉੱਤੇ ਨਵੀਂ ਤਾਰੀਖ਼ ਆਉਣ ਤੋਂ ਅਗਲੇ ਦਿਨ ਅਸੀਂ ਉਸ ਨੂੰ ਵੇਖ ਲੈਂਦੇ ਹਾਂ।',
+  'Please renew in time. Once the new date is on IndianOil Partners, we see it the next day.':
+    'ਕਿਰਪਾ ਕਰਕੇ ਸਮੇਂ ਸਿਰ ਨਵਾਂ ਕਰਵਾਓ। IndianOil Partners ਉੱਤੇ ਨਵੀਂ ਤਾਰੀਖ਼ ਆਉਣ ਤੋਂ ਅਗਲੇ ਦਿਨ ਅਸੀਂ ਉਸ ਨੂੰ ਵੇਖ ਲੈਂਦੇ ਹਾਂ।',
+  'A DU OTP acknowledgement is waiting': 'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਉਡੀਕ ਵਿੱਚ ਹੈ',
+  'Your {names} login is not working': 'ਤੁਹਾਡਾ {names} ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
+  'Enter your {names} login': 'ਆਪਣਾ {names} ਲੌਗਇਨ ਭਰੋ',
+  'Tanker receipt acknowledged': 'ਟੈਂਕਰ ਦੀ ਰਸੀਦ ਦੀ ਐਕਨਾਲੇਜਮੈਂਟ ਹੋ ਗਈ',
+  'On the IndianOil portal, on your behalf': "IndianOil ਪੋਰਟਲ 'ਤੇ, ਤੁਹਾਡੇ ਵੱਲੋਂ",
+  'Vehicle condition entered': 'ਗੱਡੀ ਦੀ ਹਾਲਤ ਦਰਜ ਕੀਤੀ ਗਈ',
+  Acknowledged: 'ਐਕਨਾਲੇਜਮੈਂਟ ਹੋ ਗਈ',
+  'Please note: the portal shows a shortage. Speak to your IndianOil sales officer about it.':
+    'ਕਿਰਪਾ ਕਰਕੇ ਧਿਆਨ ਦਿਓ: ਪੋਰਟਲ ਵਿੱਚ ਘਾਟ ਵਿਖਾਈ ਦੇ ਰਹੀ ਹੈ। ਇਸ ਬਾਰੇ ਆਪਣੇ IndianOil ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'MDG’s team entered this acknowledgement on your behalf.':
+    'MDG ਟੀਮ ਨੇ ਇਹ ਐਕਨਾਲੇਜਮੈਂਟ ਤੁਹਾਡੇ ਵੱਲੋਂ ਦਰਜ ਕੀਤੀ ਹੈ।',
+  'As confirmed by the IndianOil portal': 'IndianOil ਪੋਰਟਲ ਵੱਲੋਂ ਪੁਸ਼ਟੀ ਕੀਤੇ ਅਨੁਸਾਰ',
+  'See the shortage details on the portal': "ਘਾਟ ਦਾ ਵੇਰਵਾ ਪੋਰਟਲ 'ਤੇ ਵੇਖੋ",
+  'Short: {l} L': 'ਘਾਟ: {l} L',
+  '{p}: total short {t} L · claim short {c} L': '{p}: ਕੁੱਲ ਘਾਟ {t} L · ਕਲੇਮ ਲਈ ਘਾਟ {c} L',
+  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
+    'ਅਸੀਂ ਤੁਹਾਡੇ ਵੱਲੋਂ ਟੈਂਕਰ{truck}{n2} ਦੀ ਐਕਨਾਲਿਜਮੈਂਟ ਦਰਜ ਕਰ ਦਿੱਤੀ ਹੈ। ਗੱਡੀ ਦੀ ਹਾਲਤ {VEHICLE_CONDITION} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ; ਅਸੀਂ ਗੱਡੀ ਦਾ ਨਿਰੀਖਣ ਨਹੀਂ ਕੀਤਾ।',
+  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    '{en}\nਧਿਆਨ ਦਿਓ: ਪੋਰਟਲ ਵਿੱਚ ਘਾਟ ਵਿਖਾਈ ਦੇ ਰਹੀ ਹੈ। ਅਸੀਂ ਕੋਈ ਕਲੇਮ ਦਰਜ ਨਹੀਂ ਕੀਤਾ; ਬਦਲਾਅ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ IndianOil ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  '• Invoice {named}: acknowledged': '• ਇਨਵੌਇਸ {named}: ਐਕਨਾਲਿਜਮੈਂਟ ਹੋ ਗਈ',
+  'Write this density in your register.': 'ਇਹ ਘਣਤਾ ਆਪਣੇ ਰਜਿਸਟਰ ਵਿੱਚ ਲਿਖੋ।',
+  'From the IndianOil invoice': 'ਇੰਡੀਅਨ ਆਇਲ ਦੇ ਇਨਵੌਇਸ ਤੋਂ',
+  'We have the density for tanker {truck}.': 'ਸਾਡੇ ਕੋਲ ਟੈਂਕਰ {truck} ਦੀ ਘਣਤਾ ਹੈ।',
+  'We have the density for the new tanker.': 'ਸਾਡੇ ਕੋਲ ਨਵੇਂ ਟੈਂਕਰ ਦੀ ਘਣਤਾ ਹੈ।',
+  'Daily check for water in the tanks': 'ਟੈਂਕਾਂ ਵਿੱਚ ਪਾਣੀ ਦੀ ਰੋਜ਼ਾਨਾ ਜਾਂਚ',
+  '{r} of {t} windows recorded': '{t} ਵਿੱਚੋਂ {r} ਵਿੰਡੋ ਦਰਜ ਹੋਈਆਂ',
+  'FOR THE DAY': 'ਦਿਨ ਲਈ',
+  'Nothing missed so far': 'ਹੁਣ ਤੱਕ ਕੁਝ ਵੀ ਨਹੀਂ ਖੁੰਝਿਆ',
+  'Nothing missed': 'ਕੁਝ ਵੀ ਨਹੀਂ ਖੁੰਝਿਆ',
+  'Not stated': 'ਦੱਸਿਆ ਨਹੀਂ',
+  'Round the clock': 'ਸਾਰਾ ਦਿਨ-ਰਾਤ',
+  '{enWindows} closed without being recorded: {labels}. A window can only be filled in while the clock is inside it, so these cannot be recovered.':
+    '{enWindows} ਬਿਨਾਂ ਦਰਜ ਹੋਏ ਬੰਦ ਹੋ ਗਈਆਂ: {labels}। ਵਿੰਡੋ ਸਿਰਫ਼ ਉਦੋਂ ਭਰੀ ਜਾ ਸਕਦੀ ਹੈ ਜਦੋਂ ਘੜੀ ਉਸ ਦੇ ਅੰਦਰ ਹੋਵੇ, ਇਸ ਲਈ ਇਹ ਦੁਬਾਰਾ ਨਹੀਂ ਭਰੀਆਂ ਜਾ ਸਕਦੀਆਂ।',
+  'Every window that has closed was recorded.': 'ਜਿੰਨੀਆਂ ਵਿੰਡੋ ਬੰਦ ਹੋ ਚੁੱਕੀਆਂ ਹਨ, ਸਭ ਦਰਜ ਹੋਈਆਂ।',
+  'This day is still running — {enWindows} have yet to close, so the figure above is not final.':
+    'ਇਹ ਦਿਨ ਹਾਲੇ ਚੱਲ ਰਿਹਾ ਹੈ — {enWindows} ਹਾਲੇ ਬੰਦ ਹੋਣੀਆਂ ਬਾਕੀ ਹਨ, ਇਸ ਲਈ ਉੱਪਰ ਦਾ ਅੰਕੜਾ ਅੰਤਿਮ ਨਹੀਂ ਹੈ।',
+  'The last attempt did not complete ({reason}), so the grid below is as of the last successful read.':
+    'ਆਖ਼ਰੀ ਕੋਸ਼ਿਸ਼ ਪੂਰੀ ਨਹੀਂ ਹੋਈ ({reason}), ਇਸ ਲਈ ਹੇਠਾਂ ਦਾ ਗ੍ਰਿਡ ਆਖ਼ਰੀ ਸਫਲ ਪੜ੍ਹਾਈ ਮੁਤਾਬਕ ਹੈ।',
+  STATUS: 'ਸਥਿਤੀ',
+  Recorded: 'ਦਰਜ ਹੋਇਆ',
+  'Still open': 'ਹਾਲੇ ਖੁੱਲ੍ਹੀ',
+  'None found': 'ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded and the rest were missed. Please open the report to see which.':
+    '{en} ਦੀ ਪਾਣੀ ਜਾਂਚ ਰਿਪੋਰਟ ਤਿਆਰ ਹੈ। {totalSlots} ਵਿੱਚੋਂ {recordedSlots} ਸਲਾਟ ਦਰਜ ਹੋਏ ਅਤੇ ਬਾਕੀ ਖੁੰਝ ਗਏ। ਕਿਰਪਾ ਕਰਕੇ ਰਿਪੋਰਟ ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਕਿਹੜੇ।',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows recorded so far.':
+    '{en} ਦੀ ਪਾਣੀ ਜਾਂਚ ਰਿਪੋਰਟ ਤਿਆਰ ਹੈ। ਹੁਣ ਤੱਕ {totalSlots} ਵਿੱਚੋਂ {recordedSlots} ਸਲਾਟ ਦਰਜ ਹੋਏ ਹਨ।',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded.':
+    '{en} ਦੀ ਪਾਣੀ ਜਾਂਚ ਰਿਪੋਰਟ ਤਿਆਰ ਹੈ। {totalSlots} ਵਿੱਚੋਂ {recordedSlots} ਸਲਾਟ ਦਰਜ ਹੋਏ ਹਨ।',
+  '{n1} hours from now (starts in {START_IN_MINUTES} minutes)':
+    'ਹੁਣ ਤੋਂ {n1} ਘੰਟੇ ਬਾਅਦ (ਇਹ {START_IN_MINUTES} ਮਿੰਟਾਂ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਵੇਗਾ)',
+  'An Aadhaar number has 12 digits. Please type the whole number again.':
+    'ਆਧਾਰ ਨੰਬਰ ਵਿੱਚ 12 ਅੰਕ ਹੁੰਦੇ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਪੂਰਾ ਨੰਬਰ ਦੁਬਾਰਾ ਲਿਖੋ।',
+  'Type a 10-digit mobile number, e.g. 9876543210.':
+    '10 ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖੋ, ਜਿਵੇਂ 9876543210।',
+  'Type the date of birth like 15/08/1990, or pick it above.':
+    'ਜਨਮ ਤਾਰੀਖ਼ 15/08/1990 ਵਾਂਗ ਲਿਖੋ, ਜਾਂ ਉੱਪਰੋਂ ਚੁਣੋ।',
+  'Type the full e-mail, e.g. name@gmail.com.': 'ਪੂਰੀ ਈ-ਮੇਲ ਲਿਖੋ, ਜਿਵੇਂ ਕਿ name@gmail.com।',
+  'The person present during the work must be 18 or older. Please type the right date of birth.':
+    'ਕੰਮ ਦੌਰਾਨ ਮੌਜੂਦ ਵਿਅਕਤੀ 18 ਸਾਲ ਜਾਂ ਇਸ ਤੋਂ ਵੱਡਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਜਨਮ ਤਾਰੀਖ਼ ਲਿਖੋ।',
+  'That photo did not work ({n1}). Please send it again.':
+    'ਉਹ ਫੋਟੋ ਨਹੀਂ ਚੱਲੀ ({n1})। ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਭੇਜੋ।',
+  'Work permit': 'ਵਰਕ ਪਰਮਿਟ',
+  'Check the permit details': 'ਪਰਮਿਟ ਦੀ ਜਾਣਕਾਰੀ ਜਾਂਚੋ',
+  'Permit {number} issued': 'ਪਰਮਿਟ {number} ਜਾਰੀ ਹੋ ਗਿਆ',
+  "Send the engineer's company vendor code (a 10-digit number — the engineer has it).":
+    'ਇੰਜੀਨੀਅਰ ਦੀ ਕੰਪਨੀ ਦਾ ਵੈਂਡਰ ਕੋਡ ਭੇਜੋ (10 ਅੰਕਾਂ ਦਾ ਨੰਬਰ — ਇਹ ਇੰਜੀਨੀਅਰ ਕੋਲ ਹੁੰਦਾ ਹੈ)।',
+  'SDMS has no company with that code. Ask the engineer again and send it.':
+    'SDMS ਵਿੱਚ ਉਸ ਕੋਡ ਵਾਲੀ ਕੋਈ ਕੰਪਨੀ ਨਹੀਂ ਹੈ। ਇੰਜੀਨੀਅਰ ਤੋਂ ਦੁਬਾਰਾ ਪੁੱਛੋ ਅਤੇ ਭੇਜੋ।',
+  'What will the engineer do? In your own words — e.g. "repair dispenser 2".':
+    'ਇੰਜੀਨੀਅਰ ਕੀ ਕੰਮ ਕਰੇਗਾ? ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਿਖੋ — ਜਿਵੇਂ "ਡਿਸਪੈਂਸਰ 2 ਦੀ ਮੁਰੰਮਤ"।',
+  'Which of these is the work?': 'ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕੰਮ ਹੈ?',
+  'Which complaint is this work for?': 'ਇਹ ਕੰਮ ਕਿਹੜੀ ਸ਼ਿਕਾਇਤ ਲਈ ਹੈ?',
+  'Which engineer has come?': 'ਕਿਹੜਾ ਇੰਜੀਨੀਅਰ ਆਇਆ ਹੈ?',
+  'Who from the pump will be present during the work?':
+    'ਕੰਮ ਦੌਰਾਨ ਪੈਟਰੋਲ ਪੰਪ ਵੱਲੋਂ ਕੌਣ ਮੌਜੂਦ ਰਹੇਗਾ?',
+  'Is there a work order number? Type it, or tap "None".':
+    'ਕੀ ਵਰਕ ਆਰਡਰ ਨੰਬਰ ਹੈ? ਇਸ ਨੂੰ ਲਿਖੋ, ਜਾਂ "ਕੋਈ ਨਹੀਂ" ਦਬਾਓ।',
+  "We make the engineer's letter of authorization and submit it — you don't sign anything. Which letterhead should it be on? (you choose once)":
+    'ਇੰਜੀਨੀਅਰ ਦਾ ਅਥਾਰਟੀ ਪੱਤਰ ਅਸੀਂ ਬਣਾ ਕੇ ਜਮ੍ਹਾਂ ਕਰਦੇ ਹਾਂ — ਤੁਹਾਨੂੰ ਕਿਸੇ ਚੀਜ਼ ਉੱਤੇ ਦਸਤਖ਼ਤ ਨਹੀਂ ਕਰਨੇ। ਇਹ ਕਿਸ ਲੈਟਰਹੈੱਡ ਉੱਤੇ ਬਣੇ? (ਤੁਸੀਂ ਇੱਕ ਵਾਰ ਚੁਣਦੇ ਹੋ)',
+  'Send a straight, clear photo of one blank sheet of your letterhead (the whole page).':
+    'ਆਪਣੇ ਲੈਟਰਹੈੱਡ ਦੇ ਇੱਕ ਖ਼ਾਲੀ ਕਾਗਜ਼ ਦੀ ਸਿੱਧੀ, ਸਾਫ਼ ਫੋਟੋ ਭੇਜੋ (ਪੂਰਾ ਪੰਨਾ)।',
+  'Type the full name of the person who will be present.':
+    'ਮੌਜੂਦ ਰਹਿਣ ਵਾਲੇ ਵਿਅਕਤੀ ਦਾ ਪੂਰਾ ਨਾਮ ਲਿਖੋ।',
+  'Their mobile number?': 'ਉਨ੍ਹਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ?',
+  'Their date of birth?': 'ਉਨ੍ਹਾਂ ਦੀ ਜਨਮ ਤਾਰੀਖ਼?',
+  'Male or female?': 'ਪੁਰਸ਼ ਜਾਂ ਔਰਤ?',
+  'Their e-mail?': 'ਉਨ੍ਹਾਂ ਦੀ ਈਮੇਲ?',
+  'Their Aadhaar number (12 digits). It is only used to add them on SDMS.':
+    'ਉਨ੍ਹਾਂ ਦਾ ਆਧਾਰ ਨੰਬਰ (12 ਅੰਕ)। ਇਹ ਸਿਰਫ਼ ਉਨ੍ਹਾਂ ਨੂੰ SDMS ਉੱਤੇ ਜੋੜਨ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।',
+  "Is the engineer's work finished?": 'ਕੀ ਇੰਜੀਨੀਅਰ ਦਾ ਕੰਮ ਪੂਰਾ ਹੋ ਗਿਆ ਹੈ?',
+  'Send a photo of your letterhead once and every letter is made on it.':
+    'ਆਪਣੇ ਲੈਟਰਹੈੱਡ ਦੀ ਫੋਟੋ ਇੱਕ ਵਾਰ ਭੇਜੋ ਅਤੇ ਹਰ ਪੱਤਰ ਉਸੇ ਉੱਤੇ ਬਣਾਇਆ ਜਾਵੇਗਾ।',
+  "{name}'s SDMS validity ended on {till}.": '{name} ਦੀ SDMS ਦੀ ਮਿਆਦ {till} ਨੂੰ ਖ਼ਤਮ ਹੋ ਗਈ।',
+  'Show more names': 'ਹੋਰ ਨਾਮ ਵੇਖੋ',
+  "Something else — I'll type it": 'ਕੁਝ ਹੋਰ — ਮੈਂ ਲਿਖਾਂਗਾ',
+  'Not for a complaint': 'ਸ਼ਿਕਾਇਤ ਲਈ ਨਹੀਂ',
+  '{name} — extend by 1 year': '{name} — 1 ਸਾਲ ਵਧਾਓ',
+  'Someone else will be there': 'ਕੋਈ ਹੋਰ ਮੌਜੂਦ ਹੋਵੇਗਾ',
+  Male: 'ਪੁਰਸ਼',
+  Female: 'ਔਰਤ',
+  "MDG's letterhead (with the pump's name and code)":
+    'MDG ਦਾ ਲੈਟਰਹੈੱਡ (ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਨਾਮ ਅਤੇ ਕੋਡ ਨਾਲ)',
+  "I'll send a photo of a blank letterhead sheet": 'ਮੈਂ ਖ਼ਾਲੀ ਲੈਟਰਹੈੱਡ ਕਾਗਜ਼ ਦੀ ਫੋਟੋ ਭੇਜਾਂਗਾ',
+  'Yes, work is done': 'ਹਾਂ, ਕੰਮ ਹੋ ਗਿਆ',
+  'Needs more time': 'ਹੋਰ ਸਮਾਂ ਚਾਹੀਦਾ ਹੈ',
+  Company: 'ਕੰਪਨੀ',
+  Engineer: 'ਇੰਜੀਨੀਅਰ',
+  Work: 'ਕੰਮ',
+  'From the pump': 'ਪੈਟਰੋਲ ਪੰਪ ਵੱਲੋਂ',
+  'Work order': 'ਵਰਕ ਆਰਡਰ',
+  'A few things are needed for the permit.': 'ਪਰਮਿਟ ਲਈ ਕੁਝ ਚੀਜ਼ਾਂ ਚਾਹੀਦੀਆਂ ਹਨ।',
+  'Looking up the company and its engineers on SDMS — a minute or two.':
+    'SDMS ਉੱਤੇ ਕੰਪਨੀ ਅਤੇ ਇਸ ਦੇ ਇੰਜੀਨੀਅਰ ਵੇਖ ਰਹੇ ਹਾਂ — ਇੱਕ-ਦੋ ਮਿੰਟ ਲੱਗਣਗੇ।',
+  'If all is right, tap "Issue permit".': 'ਜੇ ਸਭ ਕੁਝ ਠੀਕ ਹੈ, ਤਾਂ "ਪਰਮਿਟ ਜਾਰੀ ਕਰੋ" ਦਬਾਓ।',
+  'Issuing the permit on SDMS…': 'SDMS ਉੱਤੇ ਪਰਮਿਟ ਜਾਰੀ ਕਰ ਰਹੇ ਹਾਂ…',
+  'Permit {n} is issued — valid till {till}. The PDF is below; show it to the engineer.':
+    'ਪਰਮਿਟ {n} ਜਾਰੀ ਹੋ ਗਿਆ ਹੈ — {till} ਤੱਕ ਚੱਲੇਗਾ। PDF ਹੇਠਾਂ ਹੈ; ਇਹ ਇੰਜੀਨੀਅਰ ਨੂੰ ਵਿਖਾਓ।',
+  'This was a test: the form was filled and checked, but not submitted on SDMS.':
+    'ਇਹ ਇੱਕ ਟੈਸਟ ਸੀ: ਫਾਰਮ ਭਰਿਆ ਅਤੇ ਜਾਂਚਿਆ ਗਿਆ, ਪਰ SDMS ਉੱਤੇ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।',
+  'The permit could not be issued. We are looking into it and will tell you.':
+    'ਪਰਮਿਟ ਜਾਰੀ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ ਅਤੇ ਤੁਹਾਨੂੰ ਦੱਸਾਂਗੇ।',
+  "The permit was sent but SDMS's answer was lost. The team will check — it will not be sent twice.":
+    'ਪਰਮਿਟ ਭੇਜ ਦਿੱਤਾ ਗਿਆ ਸੀ ਪਰ SDMS ਦਾ ਜਵਾਬ ਗੁਆਚ ਗਿਆ। ਟੀਮ ਜਾਂਚ ਕਰੇਗੀ — ਇਹ ਦੋ ਵਾਰ ਨਹੀਂ ਭੇਜਿਆ ਜਾਵੇਗਾ।',
+  'Closing the permit on SDMS…': 'SDMS ਉੱਤੇ ਪਰਮਿਟ ਬੰਦ ਕਰ ਰਹੇ ਹਾਂ…',
+  'Permit {n} is closed.': 'ਪਰਮਿਟ {n} ਬੰਦ ਹੋ ਗਿਆ ਹੈ।',
+  'Okay, no permit was issued.': 'ਠੀਕ ਹੈ, ਕੋਈ ਪਰਮਿਟ ਜਾਰੀ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।',
+  'The permit could not be issued within 30 minutes of your yes. Ask again if you still need it.':
+    'ਤੁਹਾਡੇ ਹਾਂ ਕਹਿਣ ਦੇ 30 ਮਿੰਟਾਂ ਦੇ ਅੰਦਰ ਪਰਮਿਟ ਜਾਰੀ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਜੇ ਹਾਲੇ ਵੀ ਲੋੜ ਹੈ ਤਾਂ ਦੁਬਾਰਾ ਮੰਗੋ।',
+  "Permit {n}'s time is over. Tell us when the work is done and we'll close it.":
+    'ਪਰਮਿਟ {n} ਦਾ ਸਮਾਂ ਖ਼ਤਮ ਹੋ ਗਿਆ ਹੈ। ਕੰਮ ਪੂਰਾ ਹੋਣ ਉੱਤੇ ਸਾਨੂੰ ਦੱਸੋ ਅਤੇ ਅਸੀਂ ਇਸ ਨੂੰ ਬੰਦ ਕਰ ਦੇਵਾਂਗੇ।',
+  'The permit could not be closed on SDMS. We are looking into it — you can tap "Yes, work is done" again.':
+    'SDMS ਉੱਤੇ ਪਰਮਿਟ ਬੰਦ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ — ਤੁਸੀਂ "ਹਾਂ, ਕੰਮ ਹੋ ਗਿਆ" ਦੁਬਾਰਾ ਦਬਾ ਸਕਦੇ ਹੋ।',
+  "SDMS did not give the company's details. We are looking into it — if it is urgent, issue the permit on SDMS yourself.":
+    'SDMS ਨੇ ਕੰਪਨੀ ਦੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਦਿੱਤੀ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ — ਜੇ ਜ਼ਰੂਰੀ ਹੈ, ਤਾਂ ਪਰਮਿਟ SDMS ਉੱਤੇ ਆਪ ਜਾਰੀ ਕਰੋ।',
+  'No engineer of this company is valid on SDMS right now. The company must add its engineer on SDMS — we have been told too.':
+    'ਇਸ ਕੰਪਨੀ ਦਾ ਕੋਈ ਵੀ ਇੰਜੀਨੀਅਰ ਇਸ ਵੇਲੇ SDMS ਉੱਤੇ ਮਿਆਦ ਵਿੱਚ ਨਹੀਂ ਹੈ। ਕੰਪਨੀ ਨੂੰ ਆਪਣਾ ਇੰਜੀਨੀਅਰ SDMS ਉੱਤੇ ਜੋੜਨਾ ਪਵੇਗਾ — ਸਾਨੂੰ ਵੀ ਦੱਸਿਆ ਗਿਆ ਹੈ।',
+  'Here is a short video for each of your services, and sentences you can use to ask in this chat. Watch one to get a ✓.':
+    'ਇਹ ਤੁਹਾਡੀ ਹਰ ਸੇਵਾ ਲਈ ਇੱਕ ਛੋਟੀ ਵੀਡੀਓ ਹੈ, ਅਤੇ ਉਹ ਵਾਕ ਜੋ ਤੁਸੀਂ ਇਸ ਚੈਟ ਵਿੱਚ ਪੁੱਛਣ ਲਈ ਵਰਤ ਸਕਦੇ ਹੋ। ਇੱਕ ਵੇਖੋ ਤਾਂ ਤੁਹਾਨੂੰ ✓ ਮਿਲੇਗਾ।',
+  'Your videos': 'ਤੁਹਾਡੀਆਂ ਵੀਡੀਓ',
+  point: 'ਪੁਆਇੰਟ',
+  diesel: 'ਡੀਜ਼ਲ',
+  petrol: 'ਪੈਟਰੋਲ',
+  "Filed by MDG's team on IndianOil's portal for you.":
+    "MDG ਟੀਮ ਨੇ ਤੁਹਾਡੇ ਲਈ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕੀਤਾ।",
+  'Photo is not shown here': 'ਫੋਟੋ ਇੱਥੇ ਨਹੀਂ ਵਿਖਾਈ ਗਈ',
+  'Photo did not open': 'ਫੋਟੋ ਖੁੱਲ੍ਹੀ ਨਹੀਂ',
+  'Open full screen': "ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਖੋਲ੍ਹੋ",
+  Copy: 'ਕਾਪੀ ਕਰੋ',
+  Copied: 'ਕਾਪੀ ਹੋ ਗਿਆ',
+  'Press and hold to copy': 'ਕਾਪੀ ਕਰਨ ਲਈ ਦਬਾ ਕੇ ਰੱਖੋ',
+  New: 'ਨਵਾਂ',
+  Notice: 'ਸੂਚਨਾ',
+  Important: 'ਜ਼ਰੂਰੀ',
+  'From MDG': 'MDG ਵੱਲੋਂ',
+  'This one is important. Please read it all.': 'ਇਹ ਜ਼ਰੂਰੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪੂਰਾ ਪੜ੍ਹੋ।',
+  'opens in the browser': 'ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ',
+  'Watch the video': 'ਵੀਡੀਓ ਵੇਖੋ',
+  'Play the video: {title}': 'ਵੀਡੀਓ ਚਲਾਓ: {title}',
+  'For outlets with {name}': '{name} ਵਾਲੇ ਪੈਟਰੋਲ ਪੰਪਾਂ ਲਈ',
+  'Sent {when}': '{when} ਭੇਜਿਆ ਗਿਆ',
+  'MDG has something important. Please read it.': 'MDG ਕੋਲ ਕੁਝ ਜ਼ਰੂਰੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪੜ੍ਹੋ।',
+  'A letter from MDG': 'MDG ਵੱਲੋਂ ਇੱਕ ਚਿੱਠੀ',
+  'Not in this claim': 'ਇਸ ਕਲੇਮ ਵਿੱਚ ਨਹੀਂ',
+  Dispensers: 'ਡਿਸਪੈਂਸਰ',
+  'No reference shown by the portal.': 'ਪੋਰਟਲ ਵੱਲੋਂ ਕੋਈ ਹਵਾਲਾ ਨੰਬਰ ਨਹੀਂ ਦਿਖਾਇਆ ਗਿਆ।',
+  Year: 'ਸਾਲ',
+  'We filed your calibration subsidy claim for {fy}.':
+    'ਅਸੀਂ {fy} ਲਈ ਤੁਹਾਡਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦਾ ਦਾਅਵਾ ਦਾਖ਼ਲ ਕੀਤਾ ਹੈ।',
+  'In this claim': 'ਇਸ ਦਾਅਵੇ ਵਿੱਚ',
+  'Deposit by {day}': '{day} ਤੱਕ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Amount to deposit': 'ਜਮ੍ਹਾਂ ਕਰਨ ਵਾਲੀ ਰਕਮ',
+  'Deposit today': 'ਅੱਜ ਜਮ੍ਹਾਂ ਕਰੋ',
+  Overdue: 'ਮਿਆਦ ਲੰਘ ਗਈ',
+  'Deadline passed': 'ਅੰਤਿਮ ਤਾਰੀਖ਼ ਲੰਘ ਗਈ',
+  'IndianOil holds your advance': 'IndianOil ਕੋਲ ਤੁਹਾਡੀ ਅਗਾਊਂ ਰਕਮ ਹੈ',
+  'Nothing due': 'ਕੁਝ ਵੀ ਬਕਾਇਆ ਨਹੀਂ',
+  'No dues': 'ਕੋਈ ਬਕਾਇਆ ਨਹੀਂ',
+  'Nothing is due on your IndianOil account.': 'ਤੁਹਾਡੇ IndianOil ਖਾਤੇ ਵਿੱਚ ਕੁਝ ਵੀ ਬਕਾਇਆ ਨਹੀਂ ਹੈ।',
+  'Due soon': 'ਜਲਦੀ ਦੇਣਾ ਹੈ',
+  'To deposit': 'ਜਮ੍ਹਾਂ ਕਰਨਾ ਹੈ',
+  Advance: 'ਅਗਾਊਂ ਰਕਮ',
+  Settled: 'ਨਿਪਟਾਰਾ ਹੋ ਗਿਆ',
+  'Deadline was {day}': 'ਅੰਤਿਮ ਤਾਰੀਖ਼ {day} ਸੀ',
+  'Deadline was about {day}': 'ਅੰਤਿਮ ਤਾਰੀਖ਼ ਲਗਭਗ {day} ਸੀ',
+  '{d} overdue': 'ਮਿਆਦ ਲੰਘੀ ਨੂੰ {d}',
+  'At least {d} overdue': 'ਮਿਆਦ ਲੰਘੀ ਨੂੰ ਘੱਟੋ-ਘੱਟ {d}',
+  'Covers {n} missed deadlines': 'ਇਸ ਵਿੱਚ {n} ਖੁੰਝੀਆਂ ਅੰਤਿਮ ਤਾਰੀਖ਼ਾਂ ਸ਼ਾਮਲ ਹਨ',
+  'Part of this: {n} is the oldest due, the rest is also overdue.':
+    'ਇਸ ਵਿੱਚੋਂ: {n} ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਬਕਾਇਆ ਹੈ, ਬਾਕੀ ਦੀ ਮਿਆਦ ਵੀ ਲੰਘ ਚੁੱਕੀ ਹੈ।',
+  'Your payment may not be posted yet.': 'ਹੋ ਸਕਦਾ ਹੈ ਤੁਹਾਡਾ ਭੁਗਤਾਨ ਹਾਲੇ ਦਰਜ ਨਾ ਹੋਇਆ ਹੋਵੇ।',
+  'by about {day}': 'ਲਗਭਗ {day} ਤੱਕ',
+  'last day today': 'ਅੱਜ ਆਖ਼ਰੀ ਦਿਨ',
+  'last day tomorrow': 'ਭਲਕੇ ਆਖ਼ਰੀ ਦਿਨ',
+  '{d} left': '{d} ਬਾਕੀ',
+  'Position as of {day}, not today.': '{day} ਦੀ ਸਥਿਤੀ, ਅੱਜ ਦੀ ਨਹੀਂ।',
+  'Credit is locked': 'ਕ੍ਰੈਡਿਟ ਲੌਕ ਹੈ',
+  'Pay for each purchase before loading. Call your sales officer.':
+    'ਹਰ ਖ਼ਰੀਦ ਦਾ ਭੁਗਤਾਨ ਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕਰੋ। ਆਪਣੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨੂੰ ਫ਼ੋਨ ਕਰੋ।',
+  'The review date, {day}, passed {d} ago.': 'ਰਿਵਿਊ ਦੀ ਤਾਰੀਖ਼, {day}, {d} ਪਹਿਲਾਂ ਲੰਘ ਚੁੱਕੀ ਹੈ।',
+  Locked: 'ਲੌਕ',
+  'This remaining amount cannot be used': 'ਇਹ ਬਚੀ ਹੋਈ ਰਕਮ ਵਰਤੀ ਨਹੀਂ ਜਾ ਸਕਦੀ',
+  used: 'ਵਰਤਿਆ',
+  'Used {p} percent of the limit': 'ਲਿਮਿਟ ਦਾ {p} ਪ੍ਰਤੀਸ਼ਤ ਵਰਤਿਆ',
+  'Credit is locked, the limit cannot be used': 'ਕ੍ਰੈਡਿਟ ਲੌਕ ਹੈ, ਲਿਮਿਟ ਵਰਤੀ ਨਹੀਂ ਜਾ ਸਕਦੀ',
+  'Used {n}': 'ਵਰਤਿਆ {n}',
+  'Left {n}': 'ਬਾਕੀ {n}',
+  'The limit is nearly full': 'ਲਿਮਿਟ ਲਗਭਗ ਪੂਰੀ ਹੋ ਗਈ ਹੈ',
+  Limit: 'ਲਿਮਿਟ',
+  Used: 'ਵਰਤਿਆ',
+  Left: 'ਬਾਕੀ',
+  'Form of limit': 'ਲਿਮਿਟ ਦੀ ਕਿਸਮ',
+  'Open purchases': 'ਖੁੱਲ੍ਹੀਆਂ ਖ਼ਰੀਦਾਂ',
+  'Bought {day}': '{day} ਨੂੰ ਖ਼ਰੀਦਿਆ',
+  'deposit by {day}': '{day} ਤੱਕ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Credit review on {day} ({d})': 'ਕ੍ਰੈਡਿਟ ਰਿਵਿਊ {day} ਨੂੰ ({d})',
+  'Credit review is today': 'ਕ੍ਰੈਡਿਟ ਰਿਵਿਊ ਅੱਜ ਹੈ',
+  'More details: exact amounts': 'ਹੋਰ ਵੇਰਵੇ: ਸਹੀ ਰਕਮਾਂ',
+  'Figures are up to {when}.': 'ਅੰਕੜੇ {when} ਤੱਕ ਦੇ ਹਨ।',
+  'Later purchases and payments are not in it.':
+    'ਇਸ ਤੋਂ ਬਾਅਦ ਦੀਆਂ ਖ਼ਰੀਦਾਂ ਅਤੇ ਭੁਗਤਾਨ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।',
+  'Deposit it with IndianOil now.': 'ਇਹ IndianOil ਕੋਲ ਹੁਣੇ ਜਮ੍ਹਾਂ ਕਰੋ।',
+  ' Credit is also locked.': ' ਕ੍ਰੈਡਿਟ ਵੀ ਲੌਕ ਹੈ।',
+  'The deposit deadline passed': 'ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਅੰਤਿਮ ਤਾਰੀਖ਼ ਲੰਘ ਗਈ',
+  '{n} to deposit by {day}': '{day} ਤੱਕ {n} ਜਮ੍ਹਾਂ ਕਰਨੇ ਹਨ',
+  '{n} to deposit': '{n} ਜਮ੍ਹਾਂ ਕਰਨੇ ਹਨ',
+  '{n} to deposit today': 'ਅੱਜ {n} ਜਮ੍ਹਾਂ ਕਰਨੇ ਹਨ',
+  '{n} overdue': '{n} ਦੀ ਮਿਆਦ ਲੰਘ ਚੁੱਕੀ ਹੈ',
+  '{n}: deadline passed': '{n}: ਅੰਤਿਮ ਤਾਰੀਖ਼ ਲੰਘ ਗਈ',
+  'Payment may not be posted': 'ਭੁਗਤਾਨ ਸ਼ਾਇਦ ਦਰਜ ਨਾ ਹੋਇਆ ਹੋਵੇ',
+  'IndianOil holds it for you': 'IndianOil ਕੋਲ ਇਹ ਤੁਹਾਡੇ ਲਈ ਹੈ',
+  'Limit left {n}': 'ਲਿਮਿਟ ਬਾਕੀ {n}',
+  'Credit locked': 'ਕ੍ਰੈਡਿਟ ਲੌਕ',
+  'As of {day}': '{day} ਦੀ ਸਥਿਤੀ',
+  'Position as of {when}': '{when} ਦੀ ਸਥਿਤੀ',
+  'Already there': 'ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ',
+  'Safety declaration': 'ਸੁਰੱਖਿਆ ਘੋਸ਼ਣਾ',
+  'Washroom declaration': 'ਵਾਸ਼ਰੂਮ ਘੋਸ਼ਣਾ',
+  'Last 14 days': 'ਪਿਛਲੇ 14 ਦਿਨ',
+  Filed: 'ਦਾਖ਼ਲ ਕੀਤਾ',
+  'No filing': 'ਦਾਖ਼ਲ ਨਹੀਂ ਕੀਤਾ',
+  'This report': 'ਇਹ ਰਿਪੋਰਟ',
+  'Outside photo': 'ਬਾਹਰ ਦੀ ਫੋਟੋ',
+  'Inside photo': 'ਅੰਦਰ ਦੀ ਫੋਟੋ',
+  'Same photos as last time': 'ਪਿਛਲੀ ਵਾਰ ਵਾਲੀਆਂ ਹੀ ਫੋਟੋਆਂ',
+  'The photos for this one are not kept here.': 'ਇਸ ਦੀਆਂ ਫੋਟੋਆਂ ਇੱਥੇ ਨਹੀਂ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ।',
+  "This was already on IndianOil's portal. MDG did not file it.":
+    'ਇਹ ਪਹਿਲਾਂ ਹੀ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਸੀ। MDG ਨੇ ਇਹ ਦਾਖ਼ਲ ਨਹੀਂ ਕੀਤਾ।',
+  "The safety declaration for {d} is filed on IndianOil's portal.":
+    '{d} ਦੀ ਸੁਰੱਖਿਆ ਘੋਸ਼ਣਾ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਖ਼ਲ ਹੈ।',
+  "The washroom declaration for {d} is filed on IndianOil's portal.":
+    '{d} ਦੀ ਵਾਸ਼ਰੂਮ ਘੋਸ਼ਣਾ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਖ਼ਲ ਹੈ।',
+  'It was for {forDay}. It went in on {filed}.': 'ਇਹ {forDay} ਲਈ ਸੀ। ਇਹ {filed} ਨੂੰ ਦਾਖ਼ਲ ਹੋਇਆ।',
+  'Filed every day.': 'ਹਰ ਰੋਜ਼ ਦਾਖ਼ਲ ਕੀਤਾ।',
+  'Filed every {days} days.': 'ਹਰ {days} ਦਿਨਾਂ ਬਾਅਦ ਦਾਖ਼ਲ ਕੀਤਾ।',
+  'Filed {filed}.': 'ਦਾਖ਼ਲ ਕੀਤਾ {filed}।',
+  'Already on the portal, {fmtDay}': 'ਪੋਰਟਲ ਉੱਤੇ ਪਹਿਲਾਂ ਹੀ, {fmtDay}',
+  '{streak} days in a row': 'ਲਗਾਤਾਰ {streak} ਦਿਨ',
+  'Before this: {fmtDay}': 'ਇਸ ਤੋਂ ਪਹਿਲਾਂ: {fmtDay}',
+  '{n} was already on the portal, {d}': '{n} ਪੋਰਟਲ ਉੱਤੇ ਪਹਿਲਾਂ ਹੀ ਸੀ, {d}',
+  '{n} filed, {d}': '{n} ਦਾਖ਼ਲ ਕੀਤੇ, {d}',
+  "Filed by MDG's team on IndianOil's portal.":
+    'MDG ਦੀ ਟੀਮ ਵੱਲੋਂ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਖ਼ਲ ਕੀਤਾ ਗਿਆ।',
+  Sold: 'ਵਿਕਿਆ',
+  'Stock this morning': 'ਅੱਜ ਸਵੇਰ ਦਾ ਸਟਾਕ',
+  Received: 'ਪ੍ਰਾਪਤ ਹੋਇਆ',
+  'Not worked out yet': 'ਹਾਲੇ ਹਿਸਾਬ ਨਹੀਂ ਲਗਾਇਆ ਗਿਆ',
+  'Not enough weeks to compare yet': 'ਤੁਲਨਾ ਲਈ ਹਾਲੇ ਹਫ਼ਤੇ ਕਾਫ਼ੀ ਨਹੀਂ ਹਨ',
+  'from the portal record': 'ਪੋਰਟਲ ਦੇ ਰਿਕਾਰਡ ਤੋਂ',
+  'entered by hand': 'ਹੱਥੀਂ ਭਰਿਆ ਗਿਆ',
+  'worked out from the tank dip': 'ਟੈਂਕ ਡਿਪ ਤੋਂ ਹਿਸਾਬ ਲਗਾਇਆ ਗਿਆ',
+  'by hand': 'ਹੱਥੀਂ',
+  'from dip': 'ਡਿਪ ਤੋਂ',
+  'This is a corrected copy. Use this one in place of the earlier copy.':
+    'ਇਹ ਸੁਧਾਰੀ ਹੋਈ ਕਾਪੀ ਹੈ। ਪਹਿਲੀ ਕਾਪੀ ਦੀ ਥਾਂ ਇਹ ਵਰਤੋ।',
+  'Jump to a fuel': 'ਕਿਸੇ ਬਾਲਣ ਉੱਤੇ ਜਾਓ',
+  'Scroll sideways to see all columns': 'ਸਾਰੇ ਕਾਲਮ ਵੇਖਣ ਲਈ ਪਾਸੇ ਵੱਲ ਸਕ੍ਰੋਲ ਕਰੋ',
+  Date: 'ਤਾਰੀਖ਼',
+  Dip: 'ਡਿਪ',
+  Water: 'ਪਾਣੀ',
+  'Opening stock': 'ਸ਼ੁਰੂਆਤੀ ਸਟਾਕ',
+  'Total stock': 'ਕੁੱਲ ਸਟਾਕ',
+  Testing: 'ਟੈਸਟਿੰਗ',
+  Sales: 'ਵਿਕਰੀ',
+  'This month': 'ਇਹ ਮਹੀਨਾ',
+  Remarks: 'ਟਿੱਪਣੀਆਂ',
+  'Report day': 'ਰਿਪੋਰਟ ਦਾ ਦਿਨ',
+  'Open day': 'ਖੁੱਲ੍ਹਾ ਦਿਨ',
+  'New month': 'ਨਵਾਂ ਮਹੀਨਾ',
+  'Sales for the open day are worked out on the next reading.':
+    'ਖੁੱਲ੍ਹੇ ਦਿਨ ਦੀ ਵਿਕਰੀ ਦਾ ਹਿਸਾਬ ਅਗਲੀ ਰੀਡਿੰਗ ਉੱਤੇ ਲਗਾਇਆ ਜਾਂਦਾ ਹੈ।',
+  'More details': 'ਹੋਰ ਵੇਰਵੇ',
+  'Received: "by hand" means someone typed it in. "from dip" means we worked it out from the tank dip. Anything else is from the portal record.':
+    'ਪ੍ਰਾਪਤ ਹੋਇਆ: "ਹੱਥੀਂ" ਦਾ ਮਤਲਬ ਹੈ ਕਿਸੇ ਨੇ ਇਹ ਟਾਈਪ ਕੀਤਾ ਹੈ। "ਡਿਪ ਤੋਂ" ਦਾ ਮਤਲਬ ਹੈ ਅਸੀਂ ਟੈਂਕ ਡਿਪ ਤੋਂ ਹਿਸਾਬ ਲਗਾਇਆ ਹੈ। ਬਾਕੀ ਸਭ ਕੁਝ ਪੋਰਟਲ ਦੇ ਰਿਕਾਰਡ ਤੋਂ ਹੈ।',
+  'T4 means tank 4.': 'T4 ਦਾ ਮਤਲਬ ਹੈ ਟੈਂਕ 4।',
+  'Remarks are shown as they were typed.':
+    'ਟਿੱਪਣੀਆਂ ਉਸੇ ਤਰ੍ਹਾਂ ਦਿਖਾਈਆਂ ਗਈਆਂ ਹਨ ਜਿਵੇਂ ਟਾਈਪ ਕੀਤੀਆਂ ਗਈਆਂ ਸਨ।',
+  'Retired nozzles (meter stopped)': 'ਬੰਦ ਕੀਤੀਆਂ ਨੋਜ਼ਲਾਂ (ਮੀਟਰ ਰੁਕ ਗਿਆ)',
+  'as of': 'ਅਨੁਸਾਰ',
+  'Water dip': 'ਪਾਣੀ ਦਾ ਡਿਪ',
+  Stock: 'ਸਟਾਕ',
+  Receipt: 'ਰਸੀਦ',
+  'Opening meter reading': 'ਸ਼ੁਰੂ ਦੀ ਮੀਟਰ ਰੀਡਿੰਗ',
+  'Cumulative sales': 'ਕੁੱਲ ਜੋੜੀ ਵਿਕਰੀ',
+  Today: 'ਅੱਜ',
+  'XP95 petrol': 'XP95 ਪੈਟਰੋਲ',
+  'XG diesel': 'XG ਡੀਜ਼ਲ',
+  Short: 'ਘੱਟ',
+  Over: 'ਵੱਧ',
+  'Within limit': 'ਹੱਦ ਦੇ ਅੰਦਰ',
+  'Not counted yet': 'ਹਾਲੇ ਗਿਣਿਆ ਨਹੀਂ ਗਿਆ',
+  'Counting starts after the inspection': 'ਗਿਣਤੀ ਨਿਰੀਖਣ ਤੋਂ ਬਾਅਦ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ',
+  'This day is before the first inspection, so there is no stock variation to judge. The figures are for information.':
+    'ਇਹ ਦਿਨ ਪਹਿਲੇ ਨਿਰੀਖਣ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਹੈ, ਇਸ ਲਈ ਪਰਖਣ ਲਈ ਕੋਈ ਸਟਾਕ ਵੈਰੀਏਸ਼ਨ ਨਹੀਂ ਹੈ। ਅੰਕੜੇ ਸਿਰਫ਼ ਜਾਣਕਾਰੀ ਲਈ ਹਨ।',
+  'You may be asked to explain': 'ਤੁਹਾਨੂੰ ਸਫ਼ਾਈ ਦੇਣ ਲਈ ਕਿਹਾ ਜਾ ਸਕਦਾ ਹੈ',
+  'Sales can be stopped': 'ਵਿਕਰੀ ਬੰਦ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ',
+  Variation: 'ਵੈਰੀਏਸ਼ਨ',
+  'Permissible variation': 'ਮਨਜ਼ੂਰ ਵੈਰੀਏਸ਼ਨ',
+  'Beyond the limit': 'ਹੱਦ ਤੋਂ ਬਾਹਰ',
+  'The evaporation allowance counts only when stock is short.':
+    'ਭਾਫ਼ ਬਣ ਕੇ ਉੱਡਣ ਦੀ ਗੁੰਜਾਇਸ਼ ਸਿਰਫ਼ ਉਦੋਂ ਗਿਣੀ ਜਾਂਦੀ ਹੈ ਜਦੋਂ ਸਟਾਕ ਘੱਟ ਹੋਵੇ।',
+  'What to do': 'ਕੀ ਕਰਨਾ ਹੈ',
+  'How we worked this out': 'ਅਸੀਂ ਇਹ ਹਿਸਾਬ ਕਿਵੇਂ ਲਗਾਇਆ',
+  'Meter sales': 'ਮੀਟਰ ਦੀ ਵਿਕਰੀ',
+  'Sales after testing': 'ਟੈਸਟਿੰਗ ਤੋਂ ਬਾਅਦ ਦੀ ਵਿਕਰੀ',
+  'Total stock (book)': 'ਕੁੱਲ ਸਟਾਕ (ਕਿਤਾਬ ਅਨੁਸਾਰ)',
+  'Stock by dip': 'ਡਿਪ ਅਨੁਸਾਰ ਸਟਾਕ',
+  'Sales by dip': 'ਡਿਪ ਅਨੁਸਾਰ ਵਿਕਰੀ',
+  'This is a corrected copy.': 'ਇਹ ਸੁਧਾਰੀ ਹੋਈ ਕਾਪੀ ਹੈ।',
+  'Daily sales sheet': 'ਰੋਜ਼ ਦੀ ਵਿਕਰੀ ਸ਼ੀਟ',
+  'E-calibration': 'ਈ-ਕੈਲੀਬ੍ਰੇਸ਼ਨ',
+  'Pulsar repair': 'ਪਲਸਰ ਦੀ ਮੁਰੰਮਤ',
+  'Part replaced': 'ਪੁਰਜ਼ਾ ਬਦਲਿਆ ਗਿਆ',
+  'Other reason': 'ਹੋਰ ਕਾਰਨ',
+  'Supply is stopped': 'ਸਪਲਾਈ ਬੰਦ ਹੈ',
+  'Supply may stop if this waits': 'ਜੇ ਇਹ ਰੁਕਿਆ ਰਿਹਾ ਤਾਂ ਸਪਲਾਈ ਬੰਦ ਹੋ ਸਕਦੀ ਹੈ',
+  'We are checking the supply': 'ਅਸੀਂ ਸਪਲਾਈ ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ',
+  Submitted: 'ਸਬਮਿਟ ਕੀਤਾ ਗਿਆ',
+  'A dispenser was opened or re-checked. IndianOil wants a paper from you.':
+    'ਇੱਕ ਡਿਸਪੈਂਸਰ ਖੋਲ੍ਹਿਆ ਗਿਆ ਜਾਂ ਦੁਬਾਰਾ ਜਾਂਚਿਆ ਗਿਆ। IndianOil ਤੁਹਾਡੇ ਤੋਂ ਇੱਕ ਕਾਗਜ਼ ਮੰਗਦਾ ਹੈ।',
+  'We submitted this to IndianOil{n1}. Nothing to do.':
+    'ਅਸੀਂ ਇਹ IndianOil ਨੂੰ ਸਬਮਿਟ ਕੀਤਾ{n1}। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।',
+  '1 dispenser': '1 ਡਿਸਪੈਂਸਰ',
+  '{n} dispensers': '{n} ਡਿਸਪੈਂਸਰ',
+  'Serial {s}': 'ਸੀਰੀਅਲ {s}',
+  Nozzles: 'ਨੋਜ਼ਲਾਂ',
+  'Nozzle {n}': 'ਨੋਜ਼ਲ {n}',
+  'Date: {d}': 'ਤਾਰੀਖ਼: {d}',
+  'On the portal': "ਪੋਰਟਲ 'ਤੇ",
+  'and 1 more dispenser': 'ਅਤੇ 1 ਹੋਰ ਡਿਸਪੈਂਸਰ',
+  'and {n} more dispensers': 'ਅਤੇ {n} ਹੋਰ ਡਿਸਪੈਂਸਰ',
+  '1 more entry is in the chat': '1 ਹੋਰ ਐਂਟਰੀ ਚੈਟ ਵਿੱਚ ਹੈ',
+  '{n} more entries are in the chat': '{n} ਹੋਰ ਐਂਟਰੀਆਂ ਚੈਟ ਵਿੱਚ ਹਨ',
+  'What we need from you': 'ਸਾਨੂੰ ਤੁਹਾਡੇ ਤੋਂ ਕੀ ਚਾਹੀਦਾ ਹੈ',
+  'Why it was opened': 'ਇਹ ਕਿਉਂ ਖੋਲ੍ਹਿਆ ਗਿਆ',
+  'Calibration certificate': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫਿਕੇਟ',
+  'Service report': 'ਸਰਵਿਸ ਰਿਪੋਰਟ',
+  'A short remark': 'ਇੱਕ ਛੋਟੀ ਟਿੱਪਣੀ',
+  'A PDF or a photo is fine.': 'PDF ਜਾਂ ਫੋਟੋ ਚੱਲੇਗੀ।',
+  'Papers sent': 'ਕਾਗਜ਼ਾਤ ਭੇਜ ਦਿੱਤੇ',
+  Sent: 'ਭੇਜ ਦਿੱਤਾ',
+  'Not sent': 'ਨਹੀਂ ਭੇਜਿਆ',
+  'Another paper': 'ਇੱਕ ਹੋਰ ਕਾਗਜ਼',
+  Reason: 'ਕਾਰਨ',
+  'VC number: {n}': 'VC ਨੰਬਰ: {n}',
+  'Calibration date: {d}': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼: {d}',
+  'Read from the portal {when}': 'ਪੋਰਟਲ ਤੋਂ {when} ਪੜ੍ਹਿਆ ਗਿਆ',
+  'Submitted {when}': '{when} ਸਬਮਿਟ ਕੀਤਾ ਗਿਆ',
+  'This message has no list of dispensers.': 'ਇਸ ਮੈਸੇਜ ਵਿੱਚ ਡਿਸਪੈਂਸਰਾਂ ਦੀ ਸੂਚੀ ਨਹੀਂ ਹੈ।',
+  'Supply is stopped: {n} {n2} a paper': 'ਸਪਲਾਈ ਬੰਦ ਹੈ: {n} {n2} ਇੱਕ ਕਾਗਜ਼',
+  '{n} {n2} a paper from you': '{n} {n2} ਤੁਹਾਡੇ ਤੋਂ ਇੱਕ ਕਾਗਜ਼',
+  'DU OTP filed: {n} {n2}': 'DU OTP ਦਾਖ਼ਲ ਕੀਤਾ: {n} {n2}',
+  'A dispenser paper is needed': 'ਡਿਸਪੈਂਸਰ ਦਾ ਕਾਗਜ਼ ਚਾਹੀਦਾ ਹੈ',
+  'DU OTP filed': 'DU OTP ਜਮ੍ਹਾਂ ਕੀਤਾ ਗਿਆ',
+  'Open the DU OTP work': 'DU OTP ਦਾ ਕੰਮ ਖੋਲ੍ਹੋ',
+  'Saved, not confirmed': 'ਸੇਵ ਹੋਇਆ, ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ',
+  'Not done': 'ਨਹੀਂ ਹੋਇਆ',
+  'Audit {no}': 'ਆਡਿਟ {no}',
+  'No audit is open right now.': 'ਇਸ ਵੇਲੇ ਕੋਈ ਆਡਿਟ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਹੈ।',
+  'Audit checklist': 'ਆਡਿਟ ਚੈੱਕਲਿਸਟ',
+  "We marked {fmtPoints} as done on IndianOil's portal and submitted them.":
+    'ਅਸੀਂ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ {fmtPoints} ਨੂੰ ਪੂਰਾ ਕਰ ਦਿੱਤਾ ਹੈ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤਾ ਹੈ।',
+  'Nothing was open to do.': 'ਕਰਨ ਲਈ ਕੁਝ ਵੀ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਸੀ।',
+  'We stopped part-way. Points are saved but the submit is not confirmed. We are looking into it.':
+    'ਅਸੀਂ ਵਿਚਾਲੇ ਹੀ ਰੁਕ ਗਏ। ਪੁਆਇੰਟ ਸੇਵ ਹੋ ਗਏ ਹਨ ਪਰ ਜਮ੍ਹਾਂ ਕਰਨ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ।',
+  "IndianOil's portal did not accept the login, so nothing was filed. We are looking into it.":
+    'IndianOil ਦੇ ਪੋਰਟਲ ਨੇ ਲੌਗਇਨ ਨਹੀਂ ਮੰਨਿਆ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਜਮ੍ਹਾਂ ਨਹੀਂ ਹੋਇਆ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ।',
+  'The audit did not go through. We are looking into it.':
+    'ਆਡਿਟ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ।',
+  'Still open on the portal: {fmtPoints}': 'ਪੋਰਟਲ ਉੱਤੇ ਹਾਲੇ ਵੀ ਖੁੱਲ੍ਹਾ: {fmtPoints}',
+  'Electrical audit filed: {fmtPoints}': 'ਬਿਜਲੀ ਦਾ ਆਡਿਟ ਜਮ੍ਹਾਂ ਕੀਤਾ ਗਿਆ: {fmtPoints}',
+  'Electrical audit: nothing was open': 'ਬਿਜਲੀ ਦਾ ਆਡਿਟ: ਕੁਝ ਵੀ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਸੀ',
+  'Electrical audit stopped part-way{n1}': 'ਬਿਜਲੀ ਦਾ ਆਡਿਟ ਵਿਚਾਲੇ ਹੀ ਰੁਕ ਗਿਆ{n1}',
+  'Electrical audit did not go through': 'ਬਿਜਲੀ ਦਾ ਆਡਿਟ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ',
+  'The audit stopped part-way': 'ਆਡਿਟ ਵਿਚਾਲੇ ਹੀ ਰੁਕ ਗਿਆ',
+  'The audit did not go through': 'ਆਡਿਟ ਪੂਰਾ ਨਹੀਂ ਹੋ ਸਕਿਆ',
+  'We are looking into it. You do not need to do anything yet.':
+    'ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ। ਤੁਹਾਨੂੰ ਹਾਲੇ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।',
+  'Order placed': 'ਆਰਡਰ ਦਿੱਤਾ ਗਿਆ',
+  'Tanker assigned': 'ਟੈਂਕਰ ਤੈਅ ਹੋ ਗਿਆ',
+  Loaded: 'ਲੋਡ ਹੋ ਗਿਆ',
+  Delivered: 'ਡਿਲੀਵਰ ਹੋ ਗਿਆ',
+  Closed: 'ਬੰਦ',
+  'Order journey': 'ਆਰਡਰ ਦਾ ਸਫ਼ਰ',
+  'Step {i} of 4': '4 ਵਿੱਚੋਂ ਕਦਮ {i}',
+  current: 'ਚੱਲ ਰਿਹਾ',
+  done: 'ਹੋ ਗਿਆ',
+  'not yet': 'ਹਾਲੇ ਨਹੀਂ',
+  'This order did not go further': 'ਇਹ ਆਰਡਰ ਅੱਗੇ ਨਹੀਂ ਵਧਿਆ',
+  'Placing the order': 'ਆਰਡਰ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ',
+  'Tanker on the way': 'ਟੈਂਕਰ ਰਸਤੇ ਵਿੱਚ',
+  'Order closed': 'ਆਰਡਰ ਬੰਦ',
+  'Order not taken': 'ਆਰਡਰ ਨਹੀਂ ਲਿਆ ਗਿਆ',
+  'Order cancelled': 'ਆਰਡਰ ਰੱਦ ਕੀਤਾ ਗਿਆ',
+  'Order not placed': 'ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ',
+  '{n} orders': '{n} ਆਰਡਰ',
+  '1 order': '1 ਆਰਡਰ',
+  'Tanker number': 'ਟੈਂਕਰ ਨੰਬਰ',
+  'Tanker not assigned yet': 'ਟੈਂਕਰ ਹਾਲੇ ਤੈਅ ਨਹੀਂ ਹੋਇਆ',
+  'Earlier tanker': 'ਪਹਿਲਾਂ ਵਾਲਾ ਟੈਂਕਰ',
+  'Delivery day': 'ਡਿਲੀਵਰੀ ਦਾ ਦਿਨ',
+  Shipment: 'ਖੇਪ',
+  'Order number': 'ਆਰਡਰ ਨੰਬਰ',
+  'MDG placed this for you': 'ਇਹ ਆਰਡਰ MDG ਨੇ ਤੁਹਾਡੇ ਲਈ ਦਿੱਤਾ',
+  'Placed by you': 'ਤੁਹਾਡੇ ਵੱਲੋਂ ਦਿੱਤਾ ਗਿਆ',
+  'Order source': 'ਆਰਡਰ ਦਾ ਸਰੋਤ',
+  'Seen on the portal just now.': 'ਹੁਣੇ ਪੋਰਟਲ ਉੱਤੇ ਵੇਖਿਆ ਗਿਆ।',
+  'Total {kl}': 'ਕੁੱਲ {kl}',
+  'KL not shown': 'KL ਨਹੀਂ ਦਿਸ ਰਿਹਾ',
+  'As of {when}': '{when} ਮੁਤਾਬਕ',
+  Status: 'ਸਥਿਤੀ',
+  'Not taken': 'ਨਹੀਂ ਲਿਆ ਗਿਆ',
+  'Not sure': 'ਪੱਕਾ ਨਹੀਂ',
+  'Not placed': 'ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ',
+  Cancelled: 'ਰੱਦ ਕੀਤਾ ਗਿਆ',
+  Cancelling: 'ਰੱਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ',
+  'Not run': 'ਚਲਾਇਆ ਨਹੀਂ ਗਿਆ',
+  'No tanker yet': 'ਹਾਲੇ ਕੋਈ ਟੈਂਕਰ ਨਹੀਂ',
+  Lapsed: 'ਮਿਆਦ ਪੁੱਗ ਗਈ',
+  'Tanker changed': 'ਟੈਂਕਰ ਬਦਲਿਆ ਗਿਆ',
+  'Tanker details': 'ਟੈਂਕਰ ਦੀ ਜਾਣਕਾਰੀ',
+  'Maybe a repeat': 'ਸ਼ਾਇਦ ਦੁਬਾਰਾ ਹੈ',
+  'Taking longer': 'ਵੱਧ ਸਮਾਂ ਲੱਗ ਰਿਹਾ',
+  'Open orders': 'ਖੁੱਲ੍ਹੇ ਆਰਡਰ',
+  'Not following': 'ਨਜ਼ਰ ਨਹੀਂ ਰੱਖ ਰਹੇ',
+  "Your fuel order is placed on IndianOil's portal. We will tell you here as soon as a tanker is assigned.":
+    'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦੇ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਟੈਂਕਰ ਤੈਅ ਹੁੰਦੇ ਹੀ ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
+  'IndianOil did not take your fuel order.': 'IndianOil ਨੇ ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਲਿਆ।',
+  'We could not confirm that the order went through. Please check the portal.':
+    'ਅਸੀਂ ਇਸ ਗੱਲ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕੇ ਕਿ ਆਰਡਰ ਲੱਗ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਵੇਖੋ।',
+  'Your fuel order was not placed.': 'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।',
+  'Your tanker is assigned: {tt}. Delivery {day}.':
+    'ਤੁਹਾਡਾ ਟੈਂਕਰ ਤੈਅ ਹੋ ਗਿਆ ਹੈ: {tt}। ਡਿਲੀਵਰੀ {day}।',
+  'Your tanker is assigned: {tt}.': 'ਤੁਹਾਡਾ ਟੈਂਕਰ ਤੈਅ ਹੋ ਗਿਆ ਹੈ: {tt}।',
+  'Your tanker {tt} was assigned earlier.': 'ਤੁਹਾਡਾ ਟੈਂਕਰ {tt} ਪਹਿਲਾਂ ਹੀ ਤੈਅ ਹੋ ਗਿਆ ਸੀ।',
+  'Your tanker is assigned.': 'ਤੁਹਾਡਾ ਟੈਂਕਰ ਤੈਅ ਹੋ ਗਿਆ ਹੈ।',
+  'Your fuel order is cancelled.': 'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਰੱਦ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।',
+  'Your fuel order is being cancelled.': 'ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਰੱਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।',
+  'The portal did not let us cancel. The order is still on.':
+    'ਪੋਰਟਲ ਨੇ ਸਾਨੂੰ ਰੱਦ ਨਹੀਂ ਕਰਨ ਦਿੱਤਾ। ਆਰਡਰ ਹਾਲੇ ਵੀ ਚੱਲ ਰਿਹਾ ਹੈ।',
+  'We could not confirm that the order was cancelled. Please check the portal.':
+    'ਅਸੀਂ ਇਸ ਗੱਲ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕੇ ਕਿ ਆਰਡਰ ਰੱਦ ਹੋ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਵੇਖੋ।',
+  'The order was not cancelled.': 'ਆਰਡਰ ਰੱਦ ਨਹੀਂ ਹੋਇਆ।',
+  'The order had already run out of time.': 'ਆਰਡਰ ਦਾ ਸਮਾਂ ਪਹਿਲਾਂ ਹੀ ਲੰਘ ਚੁੱਕਾ ਸੀ।',
+  'IndianOil has not run this order.': 'IndianOil ਨੇ ਇਹ ਆਰਡਰ ਚਲਾਇਆ ਨਹੀਂ ਹੈ।',
+  'No tanker has been assigned to this order by the afternoon.':
+    'ਦੁਪਹਿਰ ਤੱਕ ਇਸ ਆਰਡਰ ਲਈ ਕੋਈ ਟੈਂਕਰ ਤੈਅ ਨਹੀਂ ਹੋਇਆ।',
+  'The order ran out of time without IndianOil running it.':
+    'ਆਰਡਰ ਦਾ ਸਮਾਂ ਲੰਘ ਗਿਆ ਅਤੇ IndianOil ਨੇ ਇਸ ਨੂੰ ਚਲਾਇਆ ਨਹੀਂ।',
+  'This order is closed on the portal.': 'ਇਹ ਆਰਡਰ ਪੋਰਟਲ ਉੱਤੇ ਬੰਦ ਹੈ।',
+  'Your tanker has changed. The new tanker is {tt}.':
+    'ਤੁਹਾਡਾ ਟੈਂਕਰ ਬਦਲ ਗਿਆ ਹੈ। ਨਵਾਂ ਟੈਂਕਰ {tt} ਹੈ।',
+  'Your tanker has changed.': 'ਤੁਹਾਡਾ ਟੈਂਕਰ ਬਦਲ ਗਿਆ ਹੈ।',
+  'Tanker details added: {tt}.': 'ਟੈਂਕਰ ਦੀ ਜਾਣਕਾਰੀ ਜੋੜੀ ਗਈ: {tt}।',
+  'Tanker details added.': 'ਟੈਂਕਰ ਦੀ ਜਾਣਕਾਰੀ ਜੋੜੀ ਗਈ।',
+  'This looks like the same order as {other}.': 'ਇਹ {other} ਵਾਲਾ ਹੀ ਆਰਡਰ ਲੱਗਦਾ ਹੈ।',
+  'This looks like the same order as another one.': 'ਇਹ ਕਿਸੇ ਹੋਰ ਆਰਡਰ ਵਾਲਾ ਹੀ ਆਰਡਰ ਲੱਗਦਾ ਹੈ।',
+  'Placing your order is taking longer than usual.':
+    'ਤੁਹਾਡਾ ਆਰਡਰ ਦੇਣ ਵਿੱਚ ਆਮ ਨਾਲੋਂ ਵੱਧ ਸਮਾਂ ਲੱਗ ਰਿਹਾ ਹੈ।',
+  'We are not able to follow this order.': 'ਅਸੀਂ ਇਸ ਆਰਡਰ ਉੱਤੇ ਨਜ਼ਰ ਨਹੀਂ ਰੱਖ ਸਕਦੇ।',
+  'Your open fuel orders as of {when}.': '{when} ਮੁਤਾਬਕ ਤੁਹਾਡੇ ਖੁੱਲ੍ਹੇ ਬਾਲਣ ਦੇ ਆਰਡਰ।',
+  'You have no open fuel orders right now.': 'ਇਸ ਵੇਲੇ ਤੁਹਾਡਾ ਕੋਈ ਬਾਲਣ ਦਾ ਆਰਡਰ ਖੁੱਲ੍ਹਾ ਨਹੀਂ ਹੈ।',
+  'Next check {when}': 'ਅਗਲੀ ਜਾਂਚ {when}',
+  'Short by {n}': '{n} ਦੀ ਕਮੀ',
+  'Your credit limit was not enough for this order.':
+    'ਤੁਹਾਡੀ ਕ੍ਰੈਡਿਟ ਲਿਮਿਟ ਇਸ ਆਰਡਰ ਲਈ ਕਾਫ਼ੀ ਨਹੀਂ ਸੀ।',
+  'Your credit position ({when})': 'ਤੁਹਾਡੀ ਕ੍ਰੈਡਿਟ ਸਥਿਤੀ ({when})',
+  'To deposit {n}': 'ਜਮ੍ਹਾਂ ਕਰਨ ਲਈ {n}',
+  'To deposit {n} by {day}': '{day} ਤੱਕ ਜਮ੍ਹਾਂ ਕਰਨ ਲਈ {n}',
+  'Overdue {n}': 'ਮਿਆਦ ਲੰਘ ਚੁੱਕਾ ਬਕਾਇਆ {n}',
+  'IndianOil holds your advance {n}': 'IndianOil ਕੋਲ ਤੁਹਾਡੀ ਅਗਾਊਂ ਰਕਮ {n} ਹੈ',
+  'Your usual tanker size is {kl}.': 'ਤੁਹਾਡੇ ਟੈਂਕਰ ਦਾ ਆਮ ਆਕਾਰ {kl} ਹੈ।',
+  'We could not sign in to IndianOil, so the order was not placed.':
+    'ਅਸੀਂ IndianOil ਵਿੱਚ ਲੌਗਇਨ ਨਹੀਂ ਕਰ ਸਕੇ, ਇਸ ਲਈ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।',
+  'The order ran out of time.': 'ਆਰਡਰ ਦਾ ਸਮਾਂ ਲੰਘ ਗਿਆ।',
+  "IndianOil's site asked for a check. We will try again.":
+    'IndianOil ਦੀ ਸਾਈਟ ਨੇ ਜਾਂਚ ਮੰਗੀ। ਅਸੀਂ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗੇ।',
+  'We are waiting a little before trying again.':
+    'ਅਸੀਂ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਥੋੜ੍ਹਾ ਇੰਤਜ਼ਾਰ ਕਰ ਰਹੇ ਹਾਂ।',
+  "IndianOil's site is busy. We will try again.":
+    'IndianOil ਦੀ ਸਾਈਟ ਉੱਤੇ ਭੀੜ ਹੈ। ਅਸੀਂ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗੇ।',
+  "We cannot reach IndianOil's site right now. We will try again.":
+    'ਅਸੀਂ ਇਸ ਵੇਲੇ IndianOil ਦੀ ਸਾਈਟ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਸਕਦੇ। ਅਸੀਂ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗੇ।',
+  'We will keep trying until {when}.': 'ਅਸੀਂ {when} ਤੱਕ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਰਹਾਂਗੇ।',
+  'The fuel order service is paused, so we are not following this order.':
+    'ਬਾਲਣ ਆਰਡਰ ਦੀ ਸੇਵਾ ਅਸਥਾਈ ਤੌਰ ਉੱਤੇ ਰੁਕੀ ਹੋਈ ਹੈ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਆਰਡਰ ਉੱਤੇ ਨਜ਼ਰ ਨਹੀਂ ਰੱਖ ਰਹੇ।',
+  'IndianOil login is not working, so we cannot follow this order.':
+    'IndianOil ਦਾ ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ, ਇਸ ਲਈ ਅਸੀਂ ਇਸ ਆਰਡਰ ਉੱਤੇ ਨਜ਼ਰ ਨਹੀਂ ਰੱਖ ਸਕਦੇ।',
+  'Fuel order not placed: short of funds': 'ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ: ਰਕਮ ਘੱਟ ਸੀ',
+  'IndianOil did not take your fuel order': 'IndianOil ਨੇ ਤੁਹਾਡਾ ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਲਿਆ',
+  'See the reason in the report.': 'ਕਾਰਨ ਰਿਪੋਰਟ ਵਿੱਚ ਵੇਖੋ।',
+  'Fuel order was not placed': 'ਬਾਲਣ ਦਾ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ',
+  'Not sure the order went through': 'ਪੱਕਾ ਨਹੀਂ ਕਿ ਆਰਡਰ ਲੱਗਿਆ ਜਾਂ ਨਹੀਂ',
+  'Please check the portal.': 'ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਵੇਖੋ।',
+  'New tanker {tt}.': 'ਨਵਾਂ ਟੈਂਕਰ {tt}।',
+  'We are watching the portal.': 'ਅਸੀਂ ਪੋਰਟਲ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖ ਰਹੇ ਹਾਂ।',
+  'IndianOil has not run the order': 'IndianOil ਨੇ ਆਰਡਰ ਚਲਾਇਆ ਨਹੀਂ',
+  'The order ran out of time': 'ਆਰਡਰ ਦਾ ਸਮਾਂ ਲੰਘ ਗਿਆ',
+  'This order may be a repeat': 'ਹੋ ਸਕਦਾ ਹੈ ਇਹ ਆਰਡਰ ਦੁਹਰਾਇਆ ਗਿਆ ਹੋਵੇ',
+  'We cannot follow this order': 'ਅਸੀਂ ਇਸ ਆਰਡਰ ਉੱਤੇ ਨਜ਼ਰ ਨਹੀਂ ਰੱਖ ਸਕਦੇ',
+  'Order {no}': 'ਆਰਡਰ {no}',
+  '{n} entries on your account that are not fuel and not your deposits.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ {n} ਐਂਟਰੀਆਂ ਹਨ ਜੋ ਨਾ ਬਾਲਣ ਦੀਆਂ ਹਨ ਅਤੇ ਨਾ ਹੀ ਤੁਹਾਡੀਆਂ ਜਮ੍ਹਾਂ ਰਕਮਾਂ ਦੀਆਂ।',
+  '1 entry on your account that is not fuel and not your deposit.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ 1 ਐਂਟਰੀ ਹੈ ਜੋ ਨਾ ਬਾਲਣ ਦੀ ਹੈ ਅਤੇ ਨਾ ਹੀ ਤੁਹਾਡੀ ਜਮ੍ਹਾਂ ਰਕਮ ਦੀ।',
+  Period: 'ਸਮਾਂ ਮਿਆਦ',
+  '{a} to {b}': '{a} ਤੋਂ ਲੈ ਕੇ {b} ਤੱਕ',
+  'on {a}': '{a} ਨੂੰ',
+  'Showing the {shown} newest of {total}. Totals cover all {total}.':
+    '{total} ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਨਵੀਆਂ {shown} ਵਿਖਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ। ਕੁੱਲ ਜੋੜ ਸਾਰੀਆਂ {total} ਦਾ ਹੈ।',
+  'Showing the {shown} newest of {total}. The totals below are of these {shown}.':
+    '{total} ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਨਵੀਆਂ {shown} ਵਿਖਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ। ਹੇਠਾਂ ਦਿੱਤੇ ਕੁੱਲ ਜੋੜ ਇਨ੍ਹਾਂ {shown} ਦੇ ਹਨ।',
+  'What it was': 'ਇਹ ਕੀ ਸੀ',
+  Amount: 'ਰਕਮ',
+  Charged: 'ਵਸੂਲੇ ਗਏ',
+  'Paid to you': 'ਤੁਹਾਨੂੰ ਅਦਾ ਕੀਤੇ ਗਏ',
+  'Entry we do not know yet': 'ਐਂਟਰੀ ਜਿਸ ਬਾਰੇ ਸਾਨੂੰ ਹਾਲੇ ਪਤਾ ਨਹੀਂ',
+  'We are looking into it': 'ਅਸੀਂ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ',
+  'Charged (of these {n})': 'ਵਸੂਲੇ ਗਏ (ਇਨ੍ਹਾਂ {n} ਵਿੱਚੋਂ)',
+  'Paid to you (of these {n})': 'ਤੁਹਾਨੂੰ ਅਦਾ ਕੀਤੇ ਗਏ (ਇਨ੍ਹਾਂ {n} ਵਿੱਚੋਂ)',
+  'Charged (all {n})': 'ਵਸੂਲੇ ਗਏ (ਸਾਰੇ {n})',
+  'Paid to you (all {n})': 'ਤੁਹਾਨੂੰ ਅਦਾ ਕੀਤੇ ਗਏ (ਸਾਰੇ {n})',
+  'This is not your DOD deposit amount.': 'ਇਹ ਤੁਹਾਡੀ DOD ਜਮ੍ਹਾਂ ਰਕਮ ਨਹੀਂ ਹੈ।',
+  '{n} other entries on your account': 'ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ {n} ਹੋਰ ਐਂਟਰੀਆਂ',
+  '1 other entry on your account': 'ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ 1 ਹੋਰ ਐਂਟਰੀ',
+  '{c} charged, {r} paid to you': '{c} ਵਸੂਲੇ ਗਏ, {r} ਤੁਹਾਨੂੰ ਅਦਾ ਕੀਤੇ ਗਏ',
+  '{n} other entries: {money}': '{n} ਹੋਰ ਐਂਟਰੀਆਂ: {money}',
+  '1 other entry: {money}': '1 ਹੋਰ ਐਂਟਰੀ: {money}',
+  'Outlet {code}': 'ਪੈਟਰੋਲ ਪੰਪ {code}',
+  'Order now': 'ਹੁਣੇ ਆਰਡਰ ਕਰੋ',
+  'Order today': 'ਅੱਜ ਆਰਡਰ ਕਰੋ',
+  'No order today': 'ਅੱਜ ਕੋਈ ਆਰਡਰ ਨਹੀਂ',
+  'Order a tanker now.': 'ਹੁਣੇ ਟੈਂਕਰ ਦਾ ਆਰਡਰ ਕਰੋ।',
+  'Order a tanker today.': 'ਅੱਜ ਟੈਂਕਰ ਦਾ ਆਰਡਰ ਕਰੋ।',
+  'No order needed today.': 'ਅੱਜ ਆਰਡਰ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।',
+  'What to order': 'ਕੀ ਆਰਡਰ ਕਰਨਾ ਹੈ',
+  'Stock and days left': 'ਸਟਾਕ ਅਤੇ ਬਾਕੀ ਦਿਨ',
+  Fuel: 'ਬਾਲਣ',
+  'Days left': 'ਬਾਕੀ ਦਿਨ',
+  'not enough days of sales yet': 'ਵਿਕਰੀ ਦੇ ਹਾਲੇ ਲੋੜੀਂਦੇ ਦਿਨ ਨਹੀਂ ਹੋਏ',
+  'At the minimum': 'ਘੱਟੋ-ਘੱਟ ਪੱਧਰ ਉੱਤੇ',
+  'Next 4 days': 'ਅਗਲੇ 4 ਦਿਨ',
+  'No order': 'ਆਰਡਰ ਨਹੀਂ',
+  'Depot closed': 'ਡਿਪੂ ਬੰਦ',
+  'Copy all order lines': 'ਸਾਰੀਆਂ ਆਰਡਰ ਲਾਈਨਾਂ ਕਾਪੀ ਕਰੋ',
+  'On the way': 'ਰਸਤੇ ਵਿੱਚ',
+  Empty: 'ਖਾਲੀ',
+  'Not a full tanker': 'ਪੂਰਾ ਟੈਂਕਰ ਨਹੀਂ',
+  'No tanker is planned yet.': 'ਹਾਲੇ ਕਿਸੇ ਟੈਂਕਰ ਦੀ ਯੋਜਨਾ ਨਹੀਂ ਹੈ।',
+  'Credit is enough': 'ਕ੍ਰੈਡਿਟ ਕਾਫ਼ੀ ਹੈ',
+  '"About" means the tank size or the invoice litres are an estimate. The plan is made from the morning reading.':
+    '"ਲਗਭਗ" ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਟੈਂਕ ਦਾ ਆਕਾਰ ਜਾਂ ਇਨਵੌਇਸ ਦੇ ਲੀਟਰ ਅੰਦਾਜ਼ੇ ਨਾਲ ਹਨ। ਯੋਜਨਾ ਸਵੇਰ ਦੀ ਰੀਡਿੰਗ ਤੋਂ ਬਣਾਈ ਜਾਂਦੀ ਹੈ।',
+  Chamber: 'ਚੈਂਬਰ',
+  Litres: 'ਲੀਟਰ',
+  Fire: 'ਅੱਗ',
+  'Fuel spill': 'ਬਾਲਣ ਦਾ ਡੁੱਲ੍ਹਣਾ',
+  Leak: 'ਲੀਕੇਜ',
+  Electrical: 'ਬਿਜਲੀ ਸਬੰਧੀ',
+  Vehicle: 'ਵਾਹਨ',
+  Injury: 'ਸੱਟ',
+  'Security threat': 'ਸੁਰੱਖਿਆ ਖ਼ਤਰਾ',
+  'Natural disaster': 'ਕੁਦਰਤੀ ਆਫ਼ਤ',
+  Explosion: 'ਧਮਾਕਾ',
+  Siren: 'ਸਾਇਰਨ',
+  'Chief controller': 'ਚੀਫ਼ ਕੰਟਰੋਲਰ',
+  'Site controller': 'ਸਾਈਟ ਕੰਟਰੋਲਰ',
+  'Fire team': 'ਫਾਇਰ ਟੀਮ',
+  'Medical team': 'ਮੈਡੀਕਲ ਟੀਮ',
+  Security: 'ਸੁਰੱਖਿਆ',
+  'Mutual aid': 'ਆਪਸੀ ਮਦਦ',
+  'Emergency team': 'ਐਮਰਜੈਂਸੀ ਟੀਮ',
+  Others: 'ਹੋਰ',
+  'How fast each step started': 'ਹਰ ਕਦਮ ਕਿੰਨੀ ਜਲਦੀ ਸ਼ੁਰੂ ਹੋਇਆ',
+  Expected: 'ਉਮੀਦ',
+  Actual: 'ਅਸਲ',
+  'Photo 1': 'ਫੋਟੋ 1',
+  'Photo 2': 'ਫੋਟੋ 2',
+  'Where it stands': 'ਹੁਣ ਕੀ ਸਥਿਤੀ ਹੈ',
+  Now: 'ਹੁਣ',
+  Next: 'ਅਗਲਾ',
+  'Step {n1}': 'ਕਦਮ {n1}',
+  'We are checking your photos. Then we file it.':
+    'ਅਸੀਂ ਤੁਹਾਡੀਆਂ ਫੋਟੋਆਂ ਦੀ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ। ਫਿਰ ਅਸੀਂ ਇਸ ਨੂੰ ਫਾਈਲ ਕਰਾਂਗੇ।',
+  "We filed your mock drill report on IndianOil's portal.":
+    'ਅਸੀਂ ਤੁਹਾਡੀ ਮੌਕ ਡ੍ਰਿੱਲ ਦੀ ਰਿਪੋਰਟ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਫਾਈਲ ਕਰ ਦਿੱਤੀ ਹੈ।',
+  "IndianOil's officer approves": 'IndianOil ਦਾ ਅਧਿਕਾਰੀ ਮਨਜ਼ੂਰੀ ਦਿੰਦਾ ਹੈ',
+  "Waiting for IndianOil's officer (as of {day})":
+    'IndianOil ਦੇ ਅਧਿਕਾਰੀ ਦੀ ਉਡੀਕ ਹੈ ({day} ਦੀ ਸਥਿਤੀ ਅਨੁਸਾਰ)',
+  'IndianOil sent it back. Please send the photos again in the chat.':
+    'IndianOil ਨੇ ਇਸ ਨੂੰ ਵਾਪਸ ਭੇਜ ਦਿੱਤਾ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਫੋਟੋਆਂ ਚੈਟ ਵਿੱਚ ਦੁਬਾਰਾ ਭੇਜੋ।',
+  "Filed {day}. The approval is IndianOil's.": '{day} ਨੂੰ ਫਾਈਲ ਕੀਤੀ ਗਈ। ਮਨਜ਼ੂਰੀ IndianOil ਦੀ ਹੈ।',
+  'Your report arrived': 'ਤੁਹਾਡੀ ਰਿਪੋਰਟ ਪਹੁੰਚ ਗਈ',
+  'We checked the photos': 'ਅਸੀਂ ਫੋਟੋਆਂ ਦੀ ਜਾਂਚ ਕੀਤੀ',
+  'Filed on the portal': 'ਪੋਰਟਲ ਉੱਤੇ ਫਾਈਲ ਕੀਤੀ ਗਈ',
+  'Started {start}': 'ਸ਼ੁਰੂ ਹੋਇਆ {start}',
+  'Level {level} drill': 'ਪੱਧਰ {level} ਦੀ ਡ੍ਰਿੱਲ',
+  'Mock drill received, checking the photos': 'ਮੌਕ ਡ੍ਰਿੱਲ ਮਿਲ ਗਈ, ਫੋਟੋਆਂ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ',
+  'Mock drill filed, {d}{len}': 'ਮੌਕ ਡ੍ਰਿੱਲ ਫਾਈਲ ਹੋ ਗਈ, {d}{len}',
+  'Send photos again': 'ਫੋਟੋਆਂ ਦੁਬਾਰਾ ਭੇਜੋ',
+  'Road permit': 'ਰੋਡ ਪਰਮਿਟ',
+  'Explosive licence': 'ਵਿਸਫੋਟਕ ਲਾਇਸੈਂਸ',
+  Insurance: 'ਬੀਮਾ',
+  'Fitness certificate': 'ਫਿਟਨੈਸ ਸਰਟੀਫਿਕੇਟ',
+  'Pollution (PUC)': 'ਪ੍ਰਦੂਸ਼ਣ (PUC)',
+  'Date of manufacture': 'ਬਣਨ ਦੀ ਤਾਰੀਖ਼',
+  'days left': 'ਦਿਨ ਬਾਕੀ',
+  'day left': 'ਦਿਨ ਬਾਕੀ',
+  'days ago': 'ਦਿਨ ਪਹਿਲਾਂ',
+  'day ago': 'ਦਿਨ ਪਹਿਲਾਂ',
+  'Ran out': 'ਮਿਆਦ ਪੁੱਗ ਗਈ',
+  'Last day': 'ਆਖ਼ਰੀ ਦਿਨ',
+  Papers: 'ਕਾਗਜ਼ਾਤ',
+  'ran out {fmtDays} ago': '{fmtDays} ਪਹਿਲਾਂ ਮਿਆਦ ਪੁੱਗ ਗਈ',
+  'ends today': 'ਅੱਜ ਖ਼ਤਮ ਹੋ ਰਹੀ ਹੈ',
+  'ends in {fmtDays}': '{fmtDays} ਵਿੱਚ ਖ਼ਤਮ ਹੋਵੇਗੀ',
+  'No paper is running out.': 'ਕੋਈ ਕਾਗਜ਼ ਖ਼ਤਮ ਹੋਣ ਵਾਲਾ ਨਹੀਂ ਹੈ।',
+  'Renew with the authority. We will see the new date in our daily read. Nothing to upload.':
+    'ਅਥਾਰਟੀ ਤੋਂ ਰੀਨਿਊ ਕਰਵਾਓ। ਨਵੀਂ ਤਾਰੀਖ਼ ਸਾਨੂੰ ਸਾਡੀ ਰੋਜ਼ਾਨਾ ਜਾਂਚ ਵਿੱਚ ਦਿਸ ਜਾਵੇਗੀ। ਕੁਝ ਵੀ ਅੱਪਲੋਡ ਨਹੀਂ ਕਰਨਾ।',
+  'Please send us the new paper. We will file it.':
+    'ਕਿਰਪਾ ਕਰਕੇ ਸਾਨੂੰ ਨਵਾਂ ਕਾਗਜ਼ ਭੇਜੋ। ਅਸੀਂ ਇਸ ਨੂੰ ਫਾਈਲ ਕਰ ਦੇਵਾਂਗੇ।',
+  'Renew it with the authority, then send us the new paper.':
+    'ਇਸ ਨੂੰ ਅਥਾਰਟੀ ਤੋਂ ਰੀਨਿਊ ਕਰਵਾਓ, ਫਿਰ ਸਾਨੂੰ ਨਵਾਂ ਕਾਗਜ਼ ਭੇਜੋ।',
+  'Every paper on this list has run out.': 'ਇਸ ਸੂਚੀ ਦੇ ਹਰ ਕਾਗਜ਼ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ।',
+  'and {more} more {n2}': 'ਅਤੇ {more} ਹੋਰ {n2}',
+  'Days counted from {fmtDay}': 'ਦਿਨ {fmtDay} ਤੋਂ ਗਿਣੇ ਗਏ',
+  'Renew it with the authority. Nothing to upload.':
+    'ਇਸ ਨੂੰ ਅਥਾਰਟੀ ਤੋਂ ਰੀਨਿਊ ਕਰਵਾਓ। ਕੁਝ ਵੀ ਅੱਪਲੋਡ ਨਹੀਂ ਕਰਨਾ।',
+  'Papers running out (as of {fmtDay})': 'ਖ਼ਤਮ ਹੋਣ ਵਾਲੇ ਕਾਗਜ਼ਾਤ ({fmtDay} ਦੀ ਸਥਿਤੀ ਅਨੁਸਾਰ)',
+  You: 'ਤੁਸੀਂ',
+  'Your vendor': 'ਤੁਹਾਡਾ ਵੈਂਡਰ',
+  'Your sales officer': 'ਤੁਹਾਡਾ ਸੇਲਜ਼ ਅਫ਼ਸਰ',
+  'Automation data has not reached the portal': 'ਆਟੋਮੇਸ਼ਨ ਦਾ ਡਾਟਾ ਪੋਰਟਲ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਿਆ',
+  'Automation data is reaching the portal': 'ਆਟੋਮੇਸ਼ਨ ਦਾ ਡਾਟਾ ਪੋਰਟਲ ਤੱਕ ਪਹੁੰਚ ਰਿਹਾ ਹੈ',
+  'Get the automation link at the pump working again. Your vendor fixes this.':
+    'ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਆਟੋਮੇਸ਼ਨ ਲਿੰਕ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰਵਾਓ। ਇਹ ਤੁਹਾਡਾ ਵੈਂਡਰ ਠੀਕ ਕਰਦਾ ਹੈ।',
+  'An OTP approval is waiting': 'ਇੱਕ OTP ਮਨਜ਼ੂਰੀ ਉਡੀਕ ਵਿੱਚ ਹੈ',
+  'No OTP pending': 'ਕੋਈ OTP ਬਾਕੀ ਨਹੀਂ',
+  'Do the DU OTP for the dispenser. We can do it for you.':
+    'ਡਿਸਪੈਂਸਰ ਲਈ DU OTP ਕਰੋ। ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਇਹ ਕਰ ਸਕਦੇ ਹਾਂ।',
+  'A block is set in SDMS-DAR': 'SDMS-DAR ਵਿੱਚ ਰੋਕ ਲੱਗੀ ਹੋਈ ਹੈ',
+  'No block in SDMS-DAR': 'SDMS-DAR ਵਿੱਚ ਕੋਈ ਰੋਕ ਨਹੀਂ',
+  'Talk to your sales officer. The block is set on their side.':
+    'ਆਪਣੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ। ਰੋਕ ਉਨ੍ਹਾਂ ਦੇ ਪਾਸਿਓਂ ਲੱਗੀ ਹੈ।',
+  'No machine or tank data for 24 hours': '24 ਘੰਟੇ ਤੋਂ ਮਸ਼ੀਨ ਜਾਂ ਟੈਂਕ ਦਾ ਕੋਈ ਡਾਟਾ ਨਹੀਂ',
+  'Machine and tank data is reaching the portal': 'ਮਸ਼ੀਨ ਅਤੇ ਟੈਂਕ ਦਾ ਡਾਟਾ ਪੋਰਟਲ ਤੱਕ ਪਹੁੰਚ ਰਿਹਾ ਹੈ',
+  'Check that every dispenser and tank is reporting again. Ask your vendor.':
+    'ਜਾਂਚ ਕਰੋ ਕਿ ਹਰ ਡਿਸਪੈਂਸਰ ਅਤੇ ਟੈਂਕ ਦੁਬਾਰਾ ਡਾਟਾ ਭੇਜ ਰਿਹਾ ਹੈ। ਆਪਣੇ ਵੈਂਡਰ ਨੂੰ ਪੁੱਛੋ।',
+  'The quarterly mock drill has not been done': 'ਤਿਮਾਹੀ ਮੌਕ ਡ੍ਰਿੱਲ ਨਹੀਂ ਕੀਤੀ ਗਈ',
+  'The quarterly mock drill is done': 'ਤਿਮਾਹੀ ਮੌਕ ਡ੍ਰਿੱਲ ਹੋ ਗਈ ਹੈ',
+  'Do the mock drill and file the declaration on the portal.':
+    'ਮੌਕ ਡ੍ਰਿੱਲ ਕਰੋ ਅਤੇ ਪੋਰਟਲ ਉੱਤੇ ਡਿਕਲੇਰੇਸ਼ਨ ਫਾਈਲ ਕਰੋ।',
+  'Open the mock drill work': 'ਮੌਕ ਡ੍ਰਿੱਲ ਦਾ ਕੰਮ ਖੋਲ੍ਹੋ',
+  'Electrical audit points are still open': 'ਬਿਜਲੀ ਆਡਿਟ ਦੇ ਨੁਕਤੇ ਹਾਲੇ ਖੁੱਲ੍ਹੇ ਹਨ',
+  'Electrical audit points are closed': 'ਬਿਜਲੀ ਆਡਿਟ ਦੇ ਨੁਕਤੇ ਬੰਦ ਹੋ ਗਏ ਹਨ',
+  'Close the audit points and send the proof. We will file it.':
+    'ਆਡਿਟ ਦੇ ਨੁਕਤੇ ਬੰਦ ਕਰੋ ਅਤੇ ਸਬੂਤ ਭੇਜੋ। ਅਸੀਂ ਇਸ ਨੂੰ ਫਾਈਲ ਕਰ ਦੇਵਾਂਗੇ।',
+  'Ask MDG to file it': 'MDG ਨੂੰ ਫਾਈਲ ਕਰਨ ਲਈ ਕਹੋ',
+  'The pump is not on automation': 'ਪੈਟਰੋਲ ਪੰਪ ਆਟੋਮੇਸ਼ਨ ਉੱਤੇ ਨਹੀਂ ਹੈ',
+  'The pump is on automation': 'ਪੈਟਰੋਲ ਪੰਪ ਆਟੋਮੇਸ਼ਨ ਉੱਤੇ ਹੈ',
+  'Put the pump back on automation. Ask your vendor.':
+    'ਪੈਟਰੋਲ ਪੰਪ ਨੂੰ ਦੁਬਾਰਾ ਆਟੋਮੇਸ਼ਨ ਉੱਤੇ ਲਗਵਾਓ। ਆਪਣੇ ਵੈਂਡਰ ਨੂੰ ਪੁੱਛੋ।',
+  'Your fuel lifting is stopped.': 'ਤੁਹਾਡਾ ਬਾਲਣ ਚੁੱਕਣਾ ਰੋਕ ਦਿੱਤਾ ਗਿਆ ਹੈ।',
+  'The stop stays until the work below is done.': 'ਹੇਠਾਂ ਦਿੱਤਾ ਕੰਮ ਪੂਰਾ ਹੋਣ ਤੱਕ ਇਹ ਰੋਕ ਰਹੇਗੀ।',
+  'Nothing is listed below, but IndianOil still shows a stop. Talk to your sales officer.':
+    'ਹੇਠਾਂ ਕੁਝ ਨਹੀਂ ਲਿਖਿਆ, ਪਰ IndianOil ਹਾਲੇ ਵੀ ਰੋਕ ਦਿਖਾ ਰਿਹਾ ਹੈ। ਆਪਣੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  '{n} {n2} pending. Any one can stop your fuel.':
+    '{n} {n2} ਬਾਕੀ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨਾਲ ਵੀ ਤੁਹਾਡਾ ਬਾਲਣ ਰੁਕ ਸਕਦਾ ਹੈ।',
+  'All clear. Your pump can lift fuel.': 'ਸਭ ਠੀਕ ਹੈ। ਤੁਹਾਡਾ ਪੈਟਰੋਲ ਪੰਪ ਬਾਲਣ ਚੁੱਕ ਸਕਦਾ ਹੈ।',
+  'We could not read the supply status. Please check the portal.':
+    'ਅਸੀਂ ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ। ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰੋ।',
+  'Work pending': 'ਕੰਮ ਬਾਕੀ',
+  'All clear': 'ਸਭ ਕੁਝ ਸਾਫ਼',
+  'Could not read': 'ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ',
+  'Any one of these left undone is enough for IndianOil to stop your fuel.':
+    'ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੋਈ ਇੱਕ ਵੀ ਅਧੂਰਾ ਰਹਿ ਜਾਵੇ ਤਾਂ IndianOil ਲਈ ਤੁਹਾਡਾ ਬਾਲਣ ਰੋਕਣ ਵਾਸਤੇ ਕਾਫ਼ੀ ਹੈ।',
+  'Every condition': 'ਹਰ ਸ਼ਰਤ',
+  'Who fixes it: {who}': 'ਕੌਣ ਠੀਕ ਕਰੇਗਾ: {who}',
+  'On the portal: {term}': 'ਪੋਰਟਲ ਉੱਤੇ: {term}',
+  "The portal's own words": 'ਪੋਰਟਲ ਦੇ ਆਪਣੇ ਸ਼ਬਦ',
+  'We could not read this one. Please check the portal.':
+    'ਅਸੀਂ ਇਸ ਨੂੰ ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ। ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰੋ।',
+  Fine: 'ਠੀਕ ਹੈ',
+  'Part of the list could not be read.': 'ਸੂਚੀ ਦਾ ਇੱਕ ਹਿੱਸਾ ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।',
+  'We could not read {n} {n2}. Please check the portal.':
+    'ਅਸੀਂ {n} {n2} ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ। ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰੋ।',
+  'The last check could not finish. This list is from the last good check{n1}.':
+    'ਪਿਛਲੀ ਜਾਂਚ ਪੂਰੀ ਨਹੀਂ ਹੋ ਸਕੀ। ਇਹ ਸੂਚੀ ਆਖ਼ਰੀ ਠੀਕ ਜਾਂਚ{n1} ਦੀ ਹੈ।',
+  'Checked {when}': 'ਜਾਂਚ ਕੀਤੀ {when}',
+  'Fuel lifting stopped': 'ਬਾਲਣ ਚੁੱਕਣਾ ਰੁਕਿਆ',
+  '1 item pending': '1 ਚੀਜ਼ ਬਾਕੀ',
+  '{n} items pending': '{n} ਚੀਜ਼ਾਂ ਬਾਕੀ',
+  Unclear: 'ਸਾਫ਼ ਨਹੀਂ',
+  'Supply has stopped': 'ਸਪਲਾਈ ਰੁਕ ਗਈ ਹੈ',
+  'IndianOil has stopped fuel lifting. Here is what to do.':
+    'IndianOil ਨੇ ਬਾਲਣ ਚੁੱਕਣਾ ਰੋਕ ਦਿੱਤਾ ਹੈ। ਇਹ ਹੈ ਕਿ ਕੀ ਕਰਨਾ ਹੈ।',
+  '1 supply item is pending': 'ਸਪਲਾਈ ਦੀ 1 ਚੀਜ਼ ਬਾਕੀ ਹੈ',
+  '{n} supply items are pending': 'ਸਪਲਾਈ ਦੀਆਂ {n} ਚੀਜ਼ਾਂ ਬਾਕੀ ਹਨ',
+  'Any one can stop your fuel. Take a look.': 'ਇੱਕ ਨਾਲ ਵੀ ਤੁਹਾਡਾ ਬਾਲਣ ਰੁਕ ਸਕਦਾ ਹੈ। ਇੱਕ ਨਜ਼ਰ ਮਾਰੋ।',
+  'Supply status is unclear': 'ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ ਸਾਫ਼ ਨਹੀਂ ਹੈ',
+  'Please check the IndianOil portal yourself.': 'ਕਿਰਪਾ ਕਰਕੇ IndianOil ਦੇ ਪੋਰਟਲ ਦੀ ਆਪ ਜਾਂਚ ਕਰੋ।',
+  Reading: 'ਰੀਡਿੰਗ',
+  'Reading time not known': 'ਰੀਡਿੰਗ ਦਾ ਸਮਾਂ ਪਤਾ ਨਹੀਂ',
+  'This reading is old. Stock now may be different.':
+    'ਇਹ ਰੀਡਿੰਗ ਪੁਰਾਣੀ ਹੈ। ਹੁਣ ਦਾ ਸਟਾਕ ਵੱਖਰਾ ਹੋ ਸਕਦਾ ਹੈ।',
+  'Stock reading is old': 'ਸਟਾਕ ਦੀ ਰੀਡਿੰਗ ਪੁਰਾਣੀ ਹੈ',
+  'No reading': 'ਕੋਈ ਰੀਡਿੰਗ ਨਹੀਂ',
+  "This tank's gauge is not sending a reading": 'ਇਸ ਟੈਂਕ ਦਾ ਗੇਜ ਰੀਡਿੰਗ ਨਹੀਂ ਭੇਜ ਰਿਹਾ',
+  'Size not known': 'ਆਕਾਰ ਪਤਾ ਨਹੀਂ',
+  'Size is an estimate': 'ਆਕਾਰ ਅੰਦਾਜ਼ਾ ਹੈ',
+  Low: 'ਘੱਟ',
+  "Stock means fuel without water. IndianOil's tank gauge reads every 30 minutes. We fetched this reading when you asked.":
+    'ਸਟਾਕ ਦਾ ਮਤਲਬ ਹੈ ਪਾਣੀ ਤੋਂ ਬਿਨਾਂ ਬਾਲਣ। IndianOil ਦਾ ਟੈਂਕ ਗੇਜ ਹਰ 30 ਮਿੰਟ ਬਾਅਦ ਰੀਡਿੰਗ ਲੈਂਦਾ ਹੈ। ਤੁਹਾਡੇ ਪੁੱਛਣ ਉੱਤੇ ਅਸੀਂ ਇਹ ਰੀਡਿੰਗ ਲਿਆਂਦੀ ਹੈ।',
+  'Ask again': 'ਦੁਬਾਰਾ ਪੁੱਛੋ',
+  'How much stock is there now?': 'ਹੁਣ ਕਿੰਨਾ ਸਟਾਕ ਹੈ?',
+  'Asked. The new reading will come in your chat.':
+    'ਪੁੱਛ ਲਿਆ ਹੈ। ਨਵੀਂ ਰੀਡਿੰਗ ਤੁਹਾਡੀ ਚੈਟ ਵਿੱਚ ਆਵੇਗੀ।',
+  'Newest reading possible at {clock}': 'ਸਭ ਤੋਂ ਨਵੀਂ ਰੀਡਿੰਗ {clock} ਉੱਤੇ ਮਿਲ ਸਕਦੀ ਹੈ',
+  'Tanker {v} has come. Write the density below in your register.':
+    'ਟੈਂਕਰ {v} ਆ ਗਿਆ ਹੈ। ਹੇਠਾਂ ਦਿੱਤੀ ਘਣਤਾ ਆਪਣੇ ਰਜਿਸਟਰ ਵਿੱਚ ਲਿਖੋ।',
+  'A tanker has come. Write the density below in your register.':
+    'ਇੱਕ ਟੈਂਕਰ ਆ ਗਿਆ ਹੈ। ਹੇਠਾਂ ਦਿੱਤੀ ਘਣਤਾ ਆਪਣੇ ਰਜਿਸਟਰ ਵਿੱਚ ਲਿਖੋ।',
+  'We could not read a density on this invoice. Please look at the IndianOil invoice.':
+    'ਅਸੀਂ ਇਸ ਇਨਵੌਇਸ ਉੱਤੇ ਘਣਤਾ ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ। ਕਿਰਪਾ ਕਰਕੇ IndianOil ਦਾ ਇਨਵੌਇਸ ਵੇਖੋ।',
+  'Tanker number is not on the invoice': 'ਟੈਂਕਰ ਦਾ ਨੰਬਰ ਇਨਵੌਇਸ ਉੱਤੇ ਨਹੀਂ ਹੈ',
+  'Write this in your register': 'ਇਹ ਆਪਣੇ ਰਜਿਸਟਰ ਵਿੱਚ ਲਿਖੋ',
+  Density: 'ਘਣਤਾ',
+  Quantity: 'ਮਾਤਰਾ',
+  'Copy all': 'ਸਭ ਕਾਪੀ ਕਰੋ',
+  'Copy density': 'ਘਣਤਾ ਕਾਪੀ ਕਰੋ',
+  'Could not copy. Press and hold the number to copy it.':
+    'ਕਾਪੀ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਾਪੀ ਕਰਨ ਲਈ ਨੰਬਰ ਨੂੰ ਦਬਾ ਕੇ ਰੱਖੋ।',
+  'IndianOil invoice': 'ਇੰਡੀਅਨ ਆਇਲ ਇਨਵੌਇਸ',
+  'Invoice number': 'ਇਨਵੌਇਸ ਨੰਬਰ',
+  'From the IndianOil invoice. We check nothing here.':
+    'IndianOil ਦੇ ਇਨਵੌਇਸ ਤੋਂ। ਅਸੀਂ ਇੱਥੇ ਕੁਝ ਵੀ ਜਾਂਚਦੇ ਨਹੀਂ।',
+  '{n} more lines on the invoice': 'ਇਨਵੌਇਸ ਉੱਤੇ {n} ਹੋਰ ਲਾਈਨਾਂ',
+  '1 more line on the invoice': 'ਇਨਵੌਇਸ ਉੱਤੇ 1 ਹੋਰ ਲਾਈਨ',
+  'Tanker number not recorded': 'ਟੈਂਕਰ ਦਾ ਨੰਬਰ ਦਰਜ ਨਹੀਂ ਹੈ',
+  "We marked this tanker as received on IndianOil's portal for you.":
+    'ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਇਸ ਟੈਂਕਰ ਨੂੰ ਮਿਲਿਆ ਹੋਇਆ ਦਰਜ ਕਰ ਦਿੱਤਾ ਹੈ।',
+  'The portal shows {n} short.': 'ਪੋਰਟਲ ਵਿੱਚ {n} ਘੱਟ ਦਿਖ ਰਿਹਾ ਹੈ।',
+  'The portal shows this tanker came short.': 'ਪੋਰਟਲ ਦੇ ਮੁਤਾਬਕ ਇਹ ਟੈਂਕਰ ਘੱਟ ਆਇਆ ਹੈ।',
+  "We marked this tanker as received. We could not read the portal's shortage figure, so please check the portal.":
+    'ਅਸੀਂ ਇਸ ਟੈਂਕਰ ਨੂੰ ਮਿਲਿਆ ਹੋਇਆ ਦਰਜ ਕੀਤਾ ਹੈ। ਅਸੀਂ ਪੋਰਟਲ ਦਾ ਘਾਟੇ ਦਾ ਅੰਕੜਾ ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ, ਇਸ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰੋ।',
+  Entered: 'ਦਰਜ ਕੀਤਾ',
+  'Condition entered': 'ਹਾਲਤ ਦਰਜ ਕੀਤੀ',
+  'No shortage': 'ਕੋਈ ਘਾਟ ਨਹੀਂ',
+  'Short {n}': 'ਘੱਟ {n}',
+  'See the portal': 'ਪੋਰਟਲ ਵੇਖੋ',
+  "We could not read the portal's shortage figure. Check the portal.":
+    'ਅਸੀਂ ਪੋਰਟਲ ਦਾ ਘਾਟੇ ਦਾ ਅੰਕੜਾ ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ। ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰੋ।',
+  'Speak to your IndianOil sales officer': 'ਆਪਣੇ IndianOil ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ',
+  "Received: the tanker is marked as received on IndianOil's portal":
+    'ਮਿਲ ਗਿਆ: IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਟੈਂਕਰ ਮਿਲਿਆ ਹੋਇਆ ਦਰਜ ਹੈ',
+  'Short: the portal shows litres short': 'ਘੱਟ: ਪੋਰਟਲ ਲੀਟਰ ਘੱਟ ਦਿਖਾ ਰਿਹਾ ਹੈ',
+  "MDG's team entered this for you.": 'MDG ਦੀ ਟੀਮ ਨੇ ਇਹ ਤੁਹਾਡੇ ਲਈ ਦਰਜ ਕੀਤਾ ਹੈ।',
+  'MDG did not inspect the vehicle and filed no claim.':
+    'MDG ਨੇ ਗੱਡੀ ਦਾ ਨਿਰੀਖਣ ਨਹੀਂ ਕੀਤਾ ਅਤੇ ਕੋਈ ਕਲੇਮ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕੀਤਾ।',
+  'For any change, speak to your IndianOil sales officer.':
+    'ਕਿਸੇ ਵੀ ਬਦਲਾਅ ਲਈ ਆਪਣੇ IndianOil ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'Tanker came short by {n}': 'ਟੈਂਕਰ {n} ਘੱਟ ਆਇਆ',
+  'Tanker came short': 'ਟੈਂਕਰ ਘੱਟ ਆਇਆ',
+  'Speak to your IndianOil sales officer.': 'ਆਪਣੇ IndianOil ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
+  'Tanker receipt: check the shortage on the portal':
+    'ਟੈਂਕਰ ਦੀ ਪ੍ਰਾਪਤੀ: ਪੋਰਟਲ ਉੱਤੇ ਘਾਟੇ ਦੀ ਜਾਂਚ ਕਰੋ',
+  'We could not read the shortage figure. We are looking too.':
+    'ਅਸੀਂ ਘਾਟੇ ਦਾ ਅੰਕੜਾ ਨਹੀਂ ਪੜ੍ਹ ਸਕੇ। ਅਸੀਂ ਵੀ ਇਸ ਦੀ ਜਾਂਚ-ਪੜਤਾਲ ਕਰ ਰਹੇ ਹਾਂ।',
+  'Tanker {v}: received, no shortage': 'ਟੈਂਕਰ {v}: ਮਿਲ ਗਿਆ, ਕੋਈ ਘਾਟਾ ਨਹੀਂ',
+  'Tanker {v}: {n} short': 'ਟੈਂਕਰ {v}: {n} ਘੱਟ',
+  'Tanker {v}: check the portal for shortage': 'ਟੈਂਕਰ {v}: ਘਾਟੇ ਲਈ ਪੋਰਟਲ ਦੀ ਜਾਂਚ ਕਰੋ',
+  'Tanker receipt (acknowledged on the IndianOil portal)':
+    'ਟੈਂਕਰ ਦੀ ਪ੍ਰਾਪਤੀ (IndianOil ਪੋਰਟਲ ਉੱਤੇ ਐਕਨੌਲੇਜਮੈਂਟ ਹੋ ਚੁੱਕੀ)',
+  "MDG's team entered this at the dealer's word. MDG did not inspect the vehicle and filed no claim.":
+    'MDG ਦੀ ਟੀਮ ਨੇ ਇਹ ਡੀਲਰ ਦੇ ਕਹਿਣ ਉੱਤੇ ਦਰਜ ਕੀਤਾ ਹੈ। MDG ਨੇ ਵਾਹਨ ਦਾ ਨਿਰੀਖਣ ਨਹੀਂ ਕੀਤਾ ਅਤੇ ਕੋਈ ਕਲੇਮ ਫਾਈਲ ਨਹੀਂ ਕੀਤਾ।',
+  Missed: 'ਖੁੰਝਿਆ',
+  Open: 'ਖੁੱਲ੍ਹਾ',
+  'All {n} water checks are done.': 'ਸਾਰੀਆਂ {n} ਪਾਣੀ ਦੀਆਂ ਜਾਂਚਾਂ ਹੋ ਗਈਆਂ ਹਨ।',
+  'Water was checked in {done} of {total} windows.':
+    '{total} ਵਿੱਚੋਂ {done} ਵਿੰਡੋ ਵਿੱਚ ਪਾਣੀ ਦੀ ਜਾਂਚ ਹੋਈ।',
+  'So far {done} of {total}. The day is not over.':
+    'ਹੁਣ ਤੱਕ {total} ਵਿੱਚੋਂ {done}। ਦਿਨ ਹਾਲੇ ਖ਼ਤਮ ਨਹੀਂ ਹੋਇਆ।',
+  'The list of checks for this day is empty.': 'ਇਸ ਦਿਨ ਦੀਆਂ ਜਾਂਚਾਂ ਦੀ ਸੂਚੀ ਖਾਲੀ ਹੈ।',
+  '1 window closed before it was recorded. A window can only be recorded in its own time, so it cannot be done now. You do not need to do anything. We are looking at why.':
+    '1 ਵਿੰਡੋ ਦਰਜ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦ ਹੋ ਗਈ। ਵਿੰਡੋ ਸਿਰਫ਼ ਆਪਣੇ ਸਮੇਂ ਵਿੱਚ ਹੀ ਦਰਜ ਹੋ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਇਹ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ। ਅਸੀਂ ਵੇਖ ਰਹੇ ਹਾਂ ਕਿ ਅਜਿਹਾ ਕਿਉਂ ਹੋਇਆ।',
+  '{n} windows closed before they were recorded. A window can only be recorded in its own time, so it cannot be done now. You do not need to do anything. We are looking at why.':
+    '{n} ਵਿੰਡੋਆਂ ਦਰਜ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦ ਹੋ ਗਈਆਂ। ਵਿੰਡੋ ਸਿਰਫ਼ ਆਪਣੇ ਸਮੇਂ ਵਿੱਚ ਹੀ ਦਰਜ ਹੋ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਇਹ ਨਹੀਂ ਹੋ ਸਕਦੀਆਂ। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ। ਅਸੀਂ ਵੇਖ ਰਹੇ ਹਾਂ ਕਿ ਅਜਿਹਾ ਕਿਉਂ ਹੋਇਆ।',
+  'This is not final. It can change until the day ends.':
+    'ਇਹ ਅੰਤਿਮ ਨਹੀਂ ਹੈ। ਦਿਨ ਖ਼ਤਮ ਹੋਣ ਤੱਕ ਇਹ ਬਦਲ ਸਕਦਾ ਹੈ।',
+  '{n} {n2} recorded by your own staff, the rest by our service.':
+    '{n} {n2} ਤੁਹਾਡੇ ਆਪਣੇ ਸਟਾਫ਼ ਨੇ ਦਰਜ ਕੀਤੇ, ਬਾਕੀ ਸਾਡੀ ਸਰਵਿਸ ਨੇ।',
+  'Last checked {when}': 'ਆਖ਼ਰੀ ਜਾਂਚ {when}',
+  'Pump hours {from} to {to}': 'ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਸਮਾਂ {from} ਤੋਂ {to} ਤੱਕ',
+  'Pump open round the clock': 'ਪੈਟਰੋਲ ਪੰਪ ਚੌਵੀ ਘੰਟੇ ਖੁੱਲ੍ਹਾ ਹੈ',
+  'Pump hours are not on the portal': 'ਪੋਰਟਲ ਉੱਤੇ ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਸਮਾਂ ਨਹੀਂ ਹੈ',
+  'Time windows of the day': 'ਦਿਨ ਦੀਆਂ ਸਮਾਂ ਵਿੰਡੋਆਂ',
+  "IndianOil's names for these windows": 'ਇਨ੍ਹਾਂ ਵਿੰਡੋਆਂ ਲਈ IndianOil ਦੇ ਨਾਮ',
+  'These are the names on the portal.': 'ਇਹ ਪੋਰਟਲ ਉੱਤੇ ਲਿਖੇ ਨਾਮ ਹਨ।',
+  'so far': 'ਹੁਣ ਤੱਕ',
+  'done, {n} missed': 'ਹੋ ਗਈਆਂ, {n} ਛੁੱਟ ਗਈਆਂ',
+  '1 water check was missed': 'ਪਾਣੀ ਦੀ 1 ਜਾਂਚ ਛੁੱਟ ਗਈ',
+  '{n} water checks were missed': 'ਪਾਣੀ ਦੀਆਂ {n} ਜਾਂਚਾਂ ਛੁੱਟ ਗਈਆਂ',
+  'It cannot be recorded now. You do not need to do anything.':
+    'ਇਹ ਹੁਣ ਦਰਜ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਤੁਹਾਨੂੰ ਕੁਝ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।',
+  'Check windows': 'ਜਾਂਚ ਵਿੰਡੋਆਂ',
+  '1 missed': '1 ਛੁੱਟ ਗਈ',
+  '{n} missed': '{n} ਛੁੱਟ ਗਈਆਂ',
+  'Daily sales (DSR)': 'ਰੋਜ਼ ਦੀ ਵਿਕਰੀ (DSR)',
+  'See sales report': 'ਵਿਕਰੀ ਰਿਪੋਰਟ ਵੇਖੋ',
+  'Stock variation': 'ਸਟਾਕ ਵੇਰੀਏਸ਼ਨ',
+  'See stock variation': 'ਸਟਾਕ ਵੇਰੀਏਸ਼ਨ ਵੇਖੋ',
+  'Tank stock': 'ਟੈਂਕ ਸਟਾਕ',
+  'See tank stock': 'ਟੈਂਕ ਸਟਾਕ ਵੇਖੋ',
+  'Next tanker plan': 'ਅਗਲੇ ਟੈਂਕਰ ਦੀ ਯੋਜਨਾ',
+  'See next tanker plan': 'ਅਗਲੇ ਟੈਂਕਰ ਦੀ ਯੋਜਨਾ ਵੇਖੋ',
+  'Tanker density': 'ਟੈਂਕਰ ਦੀ ਘਣਤਾ',
+  'See tanker density': 'ਟੈਂਕਰ ਦੀ ਘਣਤਾ ਵੇਖੋ',
+  'Tanker receipt': 'ਟੈਂਕਰ ਦੀ ਰਸੀਦ',
+  'See tanker receipt': 'ਟੈਂਕਰ ਦੀ ਰਸੀਦ ਵੇਖੋ',
+  'Fuel order': 'ਬਾਲਣ ਦਾ ਆਰਡਰ',
+  'See fuel order': 'ਬਾਲਣ ਦਾ ਆਰਡਰ ਵੇਖੋ',
+  'Credit & DOD': 'ਕ੍ਰੈਡਿਟ ਅਤੇ DOD',
+  'See Credit & DOD': 'ਕ੍ਰੈਡਿਟ ਅਤੇ DOD ਵੇਖੋ',
+  'Other ledger entries': 'ਹੋਰ ਖਾਤੇ ਦੀਆਂ ਐਂਟਰੀਆਂ',
+  'See other ledger entries': 'ਹੋਰ ਖਾਤੇ ਦੀਆਂ ਐਂਟਰੀਆਂ ਵੇਖੋ',
+  'Calibration subsidy': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ',
+  'See calibration subsidy': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਵੇਖੋ',
+  'Water checks': 'ਪਾਣੀ ਦੀ ਜਾਂਚ',
+  'See water checks': 'ਪਾਣੀ ਦੀ ਜਾਂਚ ਵੇਖੋ',
+  'Supply status': 'ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ',
+  'See supply status': 'ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ ਵੇਖੋ',
+  'See DU OTP': 'DU OTP ਦਾ ਕੰਮ ਵੇਖੋ',
+  'Declaration filed': 'ਡਿਕਲੇਰੇਸ਼ਨ ਜਮ੍ਹਾਂ ਕੀਤੀ ਗਈ',
+  'See declaration filed': 'ਜਮ੍ਹਾਂ ਕੀਤੀ ਡਿਕਲੇਰੇਸ਼ਨ ਵੇਖੋ',
+  'Mock drill': 'ਮੌਕ ਡਰਿੱਲ',
+  'See mock drill': 'ਮੌਕ ਡਰਿੱਲ ਵੇਖੋ',
+  'Electrical audit': 'ਬਿਜਲੀ ਦਾ ਆਡਿਟ',
+  'See electrical audit': 'ਬਿਜਲੀ ਦਾ ਆਡਿਟ ਵੇਖੋ',
+  'Papers running out': 'ਕਾਗਜ਼ਾਤ ਮੁੱਕਣ ਵਾਲੇ ਹਨ',
+  'See papers running out': 'ਮੁੱਕਣ ਵਾਲੇ ਕਾਗਜ਼ਾਤ ਵੇਖੋ',
+  'News from MDG': 'MDG ਵੱਲੋਂ ਖ਼ਬਰਾਂ',
+  'Open news from MDG': 'MDG ਵੱਲੋਂ ਖ਼ਬਰਾਂ ਖੋਲ੍ਹੋ',
+  'Sales & stock': 'ਵਿਕਰੀ ਅਤੇ ਸਟਾਕ',
+  Tanker: 'ਟੈਂਕਰ',
+  Money: 'ਪੈਸੇ',
+  'Water & supply': 'ਪਾਣੀ ਅਤੇ ਸਪਲਾਈ',
+  'Papers & filings': 'ਕਾਗਜ਼ਾਤ ਅਤੇ ਫ਼ਾਈਲਿੰਗ',
+  All: 'ਸਾਰੇ',
+  Problem: 'ਸਮੱਸਿਆ',
+  'We are on it': 'ਅਸੀਂ ਇਸ ਉੱਤੇ ਕੰਮ ਕਰ ਰਹੇ ਹਾਂ',
+  'All fine': 'ਸਭ ਠੀਕ ਹੈ',
+  Info: 'ਜਾਣਕਾਰੀ',
+  Pending: 'ਬਕਾਇਆ',
+  'Pending — needs attention': 'ਬਕਾਇਆ — ਧਿਆਨ ਦੀ ਲੋੜ ਹੈ',
+  'Carried forward': 'ਅੱਗੇ ਲਿਜਾਇਆ ਗਿਆ',
+  confirmed: 'ਪੁਸ਼ਟੀ ਹੋ ਗਈ',
+  'Daily target': 'ਰੋਜ਼ ਦਾ ਟੀਚਾ',
+  'No confirmed submissions for this day yet.':
+    'ਇਸ ਦਿਨ ਲਈ ਹਾਲੇ ਕੋਈ ਪੁਸ਼ਟੀ ਕੀਤੀ ਹੋਈ ਸਬਮਿਸ਼ਨ ਨਹੀਂ ਹੈ।',
+  'Confirmation screenshots': 'ਪੁਸ਼ਟੀ ਦੇ ਸਕ੍ਰੀਨਸ਼ਾਟ',
+  Confirmation: 'ਪੁਸ਼ਟੀ',
+  'No confirmation screenshots saved yet.': 'ਹਾਲੇ ਕੋਈ ਪੁਸ਼ਟੀ ਦਾ ਸਕ੍ਰੀਨਸ਼ਾਟ ਸੰਭਾਲਿਆ ਨਹੀਂ ਗਿਆ।',
+  'Nightly summary sent to your chat.': 'ਰਾਤ ਦਾ ਸਾਰ ਤੁਹਾਡੀ ਚੈਟ ਵਿੱਚ ਭੇਜ ਦਿੱਤਾ ਗਿਆ ਹੈ।',
+  'Summary scheduled for 10 pm IST the following day.': 'ਸਾਰ ਅਗਲੇ ਦਿਨ ਰਾਤ 10 ਵਜੇ IST ਲਈ ਤੈਅ ਹੈ।',
+  Day: 'ਦਿਨ',
+  'Could not load Darpan reports.': 'Darpan ਰਿਪੋਰਟਾਂ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀਆਂ।',
+  'No Darpan entries for this period.': 'ਇਸ ਸਮੇਂ ਲਈ ਕੋਈ Darpan ਐਂਟਰੀ ਨਹੀਂ ਹੈ।',
+  'SAFETY DECLARATION': 'ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ',
+  'WASHROOM CLEANLINESS': 'ਵਾਸ਼ਰੂਮ ਦੀ ਸਫ਼ਾਈ',
+  'DU OTP ACKNOWLEDGEMENT': 'DU OTP ਐਕਨਾਲੇਜਮੈਂਟ',
+  'SUPPLY IS STOPPED': 'ਸਪਲਾਈ ਬੰਦ ਹੈ',
+  'ACKNOWLEDGEMENT PENDING': 'ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ',
+  'EMERGENCY NUMBERS': 'ਐਮਰਜੈਂਸੀ ਨੰਬਰ',
+  'OTHER MOVEMENTS': 'ਹੋਰ ਲੈਣ-ਦੇਣ',
+  'RO SUPPLY STATUS': 'RO ਸਪਲਾਈ ਦੀ ਸਥਿਤੀ',
+  'PENDING WORK': 'ਬਾਕੀ ਕੰਮ',
+  '{n1} NOT CLEAR': '{n1} ਸਾਫ਼ ਨਹੀਂ',
+  'ALL CLEAR': 'ਸਭ ਕੁਝ ਸਾਫ਼',
+  'STATUS UNCLEAR': 'ਸਥਿਤੀ ਸਾਫ਼ ਨਹੀਂ',
+  'TANKER DENSITY': 'ਟੈਂਕਰ ਦੀ ਘਣਤਾ',
+  'TANKER NUMBER': 'ਟੈਂਕਰ ਨੰਬਰ',
+  INVOICE: 'ਇਨਵੌਇਸ',
+  DENSITY: 'ਘਣਤਾ',
+  'WATER INGRESS TESTING': 'ਪਾਣੀ ਅੰਦਰ ਆਉਣ ਦੀ ਜਾਂਚ',
+  COMPLIANCE: 'ਪਾਲਣਾ',
+  'WINDOWS RECORDED': 'ਦਰਜ ਹੋਈਆਂ ਵਿੰਡੋ',
+  MISSED: 'ਖੁੰਝੀਆਂ',
+  'OPERATING HOURS': 'ਕੰਮ ਦੇ ਘੰਟੇ',
+  'LAST CHECKED': 'ਆਖ਼ਰੀ ਜਾਂਚ',
+  'TIME SLOT': 'ਸਮੇਂ ਦੀ ਵਿੰਡੋ',
+  'WATER INGRESS': 'ਪਾਣੀ ਅੰਦਰ ਆਉਣਾ',
+  'UPDATED ON': 'ਅੱਪਡੇਟ ਦੀ ਤਾਰੀਖ਼',
+  'ON PORTAL': 'ਪੋਰਟਲ ਉੱਤੇ',
+  'SHORT {n}': 'ਘੱਟ {n}',
+  SHORT: 'ਘੱਟ',
+  FILED: 'ਦਾਖ਼ਲ',
 };
