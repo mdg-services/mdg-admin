@@ -3607,4 +3607,90 @@ export const words: Readonly<Record<string, string>> = {
   'Indian Oil': 'ಇಂಡಿಯನ್ ಆಯಿಲ್',
   'Bharat Petroleum': 'ಭಾರತ್ ಪೆಟ್ರೋಲಿಯಂ',
   'Hindustan Petroleum': 'ಹಿಂದೂಸ್ತಾನ್ ಪೆಟ್ರೋಲಿಯಂ',
+  '{0} tank gave no reading and is not counted':
+    '{0} ಟ್ಯಾಂಕ್ ಯಾವುದೇ ರೀಡಿಂಗ್ ನೀಡಿಲ್ಲ, ಆದ್ದರಿಂದ ಲೆಕ್ಕಕ್ಕೆ ಸೇರಿಸಿಲ್ಲ',
+  '{0} tanks gave no reading and are not counted':
+    '{0} ಟ್ಯಾಂಕ್‌ಗಳು ಯಾವುದೇ ರೀಡಿಂಗ್ ನೀಡಿಲ್ಲ, ಆದ್ದರಿಂದ ಲೆಕ್ಕಕ್ಕೆ ಸೇರಿಸಿಲ್ಲ',
+  'Complaint filed, number {0}.': 'ದೂರು ದಾಖಲಾಗಿದೆ, ಸಂಖ್ಯೆ {0}.',
+  'Complaint filed.': 'ದೂರು ದಾಖಲಾಗಿದೆ.',
+  'Complaint filed again, new number {0}.': 'ದೂರು ಮತ್ತೆ ದಾಖಲಾಗಿದೆ, ಹೊಸ ಸಂಖ್ಯೆ {0}.',
+  'Complaint filed again.': 'ದೂರು ಮತ್ತೆ ದಾಖಲಾಗಿದೆ.',
+  'Complaint filed ({0})': 'ದೂರು ದಾಖಲಾಗಿದೆ ({0})',
+  'Engineer {0} ({1}) is on it.': 'ಎಂಜಿನಿಯರ್ {0} ({1}) ಇದನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ.',
+  'Engineer {0} is on it.': 'ಎಂಜಿನಿಯರ್ {0} ಇದನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆ.',
+  'He is expected within {0} hours.': 'ಅವರು {0} ಗಂಟೆಗಳ ಒಳಗೆ ಬರುವ ನಿರೀಕ್ಷೆ ಇದೆ.',
+  "Your Dealer's Kavach bill was due on {0}.":
+    'ನಿಮ್ಮ Dealer Kavach ಬಿಲ್ ಪಾವತಿಸಬೇಕಾದ ದಿನಾಂಕ {0} ಆಗಿತ್ತು.',
+  'Tanker number now: {0} (was {1})': 'ಟ್ಯಾಂಕರ್ ಸಂಖ್ಯೆ ಈಗ: {0} (ಮೊದಲು {1} ಇತ್ತು)',
+  'Tanker number now: {0}': 'ಟ್ಯಾಂಕರ್ ಸಂಖ್ಯೆ ಈಗ: {0}',
+  'We have entered the acknowledgement for tanker {0} on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ಟ್ಯಾಂಕರ್ {0} ಗೆ ನಿಮ್ಮ ಪರವಾಗಿ ನಾವು ಸ್ವೀಕೃತಿಯನ್ನು ನಮೂದಿಸಿದ್ದೇವೆ. ವಾಹನದ ಸ್ಥಿತಿಯನ್ನು {1} ಎಂದು ನಮೂದಿಸಲಾಗಿದೆ; ನಾವು ವಾಹನವನ್ನು ತಪಾಸಣೆ ಮಾಡಿಲ್ಲ.',
+  'We have entered the acknowledgement for tanker {0} ({1} invoices) on your behalf. The vehicle condition is entered as {2}; we have not inspected the vehicle.':
+    'ಟ್ಯಾಂಕರ್ {0} ({1} ಇನ್ವಾಯ್ಸ್‌ಗಳು) ಗೆ ನಿಮ್ಮ ಪರವಾಗಿ ನಾವು ಸ್ವೀಕೃತಿಯನ್ನು ನಮೂದಿಸಿದ್ದೇವೆ. ವಾಹನದ ಸ್ಥಿತಿಯನ್ನು {2} ಎಂದು ನಮೂದಿಸಲಾಗಿದೆ; ನಾವು ವಾಹನವನ್ನು ತಪಾಸಣೆ ಮಾಡಿಲ್ಲ.',
+  'We have entered the acknowledgement for tanker on your behalf. The vehicle condition is entered as {0}; we have not inspected the vehicle.':
+    'ಟ್ಯಾಂಕರ್‌ಗೆ ನಿಮ್ಮ ಪರವಾಗಿ ನಾವು ಸ್ವೀಕೃತಿಯನ್ನು ನಮೂದಿಸಿದ್ದೇವೆ. ವಾಹನದ ಸ್ಥಿತಿಯನ್ನು {0} ಎಂದು ನಮೂದಿಸಲಾಗಿದೆ; ನಾವು ವಾಹನವನ್ನು ತಪಾಸಣೆ ಮಾಡಿಲ್ಲ.',
+  'We have entered the acknowledgement for tanker ({0} invoices) on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ಟ್ಯಾಂಕರ್‌ಗೆ ({0} ಇನ್ವಾಯ್ಸ್‌ಗಳು) ನಿಮ್ಮ ಪರವಾಗಿ ನಾವು ಸ್ವೀಕೃತಿಯನ್ನು ನಮೂದಿಸಿದ್ದೇವೆ. ವಾಹನದ ಸ್ಥಿತಿಯನ್ನು {1} ಎಂದು ನಮೂದಿಸಲಾಗಿದೆ; ನಾವು ವಾಹನವನ್ನು ತಪಾಸಣೆ ಮಾಡಿಲ್ಲ.',
+  'Please note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    'ದಯವಿಟ್ಟು ಗಮನಿಸಿ: ಪೋರ್ಟಲ್ ಕೊರತೆಯನ್ನು ತೋರಿಸುತ್ತಿದೆ. ನಾವು ಯಾವುದೇ ಕ್ಲೈಮ್ ಸಲ್ಲಿಸಿಲ್ಲ; ಬದಲಾವಣೆ ಬೇಕಿದ್ದರೆ ದಯವಿಟ್ಟು ನಿಮ್ಮ IndianOil ಸೇಲ್ಸ್ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ {0} DU OTP ಸ್ವೀಕೃತಿಗಳು ಬಾಕಿ ಇವೆ:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಒಂದು DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ:',
+  '• DU {0}, nozzle {1} — {2}': '• ಡಿಸ್ಪೆನ್ಸರ್ {0}, ನಾಜಲ್ {1} — {2}',
+  'Tank {0}': 'ಟ್ಯಾಂಕ್ {0}',
+  '{0} total ({1} tanks)': 'ಒಟ್ಟು {0} ({1} ಟ್ಯಾಂಕ್‌ಗಳು)',
+  'Read at {0}': '{0} ಕ್ಕೆ ಓದಿದ್ದು',
+  '{0} of {1} windows recorded': '{1} ಅವಧಿಗಳ ಪೈಕಿ {0} ದಾಖಲಾಗಿವೆ',
+  '{0} to {1}': '{0} ರಿಂದ {1}',
+  '{0}evaporation & handling on sales ({1} L)':
+    '{0}ಮಾರಾಟದ ಮೇಲೆ ಆವಿಯಾಗುವಿಕೆ ಮತ್ತು ನಿರ್ವಹಣೆ ({1} ಲೀಟರ್)',
+  'Stock at 6 AM, {0}': 'ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಯ ಸ್ಟಾಕ್, {0}',
+  'Tanker {0}': 'ಟ್ಯಾಂಕರ್ {0}',
+  'Order on {0}': '{0} ರಂದು ಆರ್ಡರ್',
+  'Unload on {0}': '{0} ರಂದು ಅನ್‌ಲೋಡ್',
+  'Orders for the next {0} days': 'ಮುಂದಿನ {0} ದಿನಗಳ ಆರ್ಡರ್‌ಗಳು',
+  'Deposit {0} before ordering': 'ಆರ್ಡರ್ ಮಾಡುವ ಮೊದಲು {0} ಜಮಾ ಮಾಡಿ',
+  'Credit covers this tanker ({0} available)': 'ಕ್ರೆಡಿಟ್ ಈ ಟ್ಯಾಂಕರ್‌ಗೆ ಸಾಕಾಗುತ್ತದೆ ({0} ಲಭ್ಯವಿದೆ)',
+  '{0} of {1} · full list in the app': '{1} ರಲ್ಲಿ {0} · ಪೂರ್ಣ ಪಟ್ಟಿ ಆ್ಯಪ್‌ನಲ್ಲಿದೆ',
+  'Showing the {0} most recent of {1} — the totals below cover all {1}':
+    '{1} ರಲ್ಲಿ ಇತ್ತೀಚಿನ {0} ತೋರಿಸಲಾಗಿದೆ — ಕೆಳಗಿನ ಮೊತ್ತಗಳು ಎಲ್ಲಾ {1} ಅನ್ನೂ ಒಳಗೊಂಡಿವೆ',
+  'Charged, of these {0}': 'ಚಾರ್ಜ್ ಮಾಡಲಾಗಿದೆ, ಇವುಗಳಲ್ಲಿ {0}',
+  'Paid to you, of these {0}': 'ನಿಮಗೆ ಪಾವತಿಸಲಾಗಿದೆ, ಇವುಗಳಲ್ಲಿ {0}',
+  '{0} condition(s) could not be read from the portal — please check those directly.':
+    '{0} ಸ್ಥಿತಿ(ಗಳನ್ನು) ಪೋರ್ಟಲ್‌ನಿಂದ ಓದಲು ಆಗಲಿಲ್ಲ — ದಯವಿಟ್ಟು ಅವುಗಳನ್ನು ನೇರವಾಗಿ ಪರಿಶೀಲಿಸಿ.',
+  'Short: {0} L': 'ಕೊರತೆ: {0} L',
+  '{0}: total short {1} L · claim short {2} L': '{0}: ಒಟ್ಟು ಕೊರತೆ {1} L · ಕ್ಲೈಮ್ ಕೊರತೆ {2} L',
+  'and {0} more — see the app': 'ಮತ್ತು ಇನ್ನೂ {0} — ಆ್ಯಪ್‌ನಲ್ಲಿ ನೋಡಿ',
+  '{0} items': '{0} ಐಟಂಗಳು',
+  '{0} items pending': '{0} ಐಟಂಗಳು ಬಾಕಿ ಇವೆ',
+  '{0} acknowledgements': '{0} ಸ್ವೀಕೃತಿಗಳು',
+  'Order {0} is cancelled on the portal.': 'ಆರ್ಡರ್ {0} ಅನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ರದ್ದುಮಾಡಲಾಗಿದೆ.',
+  'Your order is cancelled on the portal.': 'ನಿಮ್ಮ ಆರ್ಡರ್ ಅನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ರದ್ದುಮಾಡಲಾಗಿದೆ.',
+  'The portal did not cancel order {0}.': 'ಪೋರ್ಟಲ್ ಆರ್ಡರ್ {0} ಅನ್ನು ರದ್ದುಮಾಡಲಿಲ್ಲ.',
+  'The portal did not cancel your order.': 'ಪೋರ್ಟಲ್ ನಿಮ್ಮ ಆರ್ಡರ್ ಅನ್ನು ರದ್ದುಮಾಡಲಿಲ್ಲ.',
+  "Cancel was pressed for order {0}, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ಆರ್ಡರ್ {0} ಗೆ ರದ್ದುಮಾಡಿ ಒತ್ತಲಾಗಿತ್ತು, ಆದರೆ ಪೋರ್ಟಲ್‌ನ ಉತ್ತರವನ್ನು ಓದಲು ಆಗಲಿಲ್ಲ. ನಾವು ಆರ್ಡರ್ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತಿಳಿಸುತ್ತೇವೆ.',
+  "Cancel was pressed for your order, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ನಿಮ್ಮ ಆರ್ಡರ್‌ಗೆ ರದ್ದುಮಾಡಿ ಒತ್ತಲಾಗಿತ್ತು, ಆದರೆ ಪೋರ್ಟಲ್‌ನ ಉತ್ತರವನ್ನು ಓದಲು ಆಗಲಿಲ್ಲ. ನಾವು ಆರ್ಡರ್ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ನಿಮಗೆ ತಿಳಿಸುತ್ತೇವೆ.',
+  'Order {0} was not cancelled — the portal could not be reached within 30 minutes.':
+    'ಆರ್ಡರ್ {0} ಅನ್ನು ರದ್ದುಮಾಡಲಾಗಿಲ್ಲ — 30 ನಿಮಿಷಗಳೊಳಗೆ ಪೋರ್ಟಲ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಆಗಲಿಲ್ಲ.',
+  'Your order was not cancelled — the portal could not be reached within 30 minutes.':
+    'ನಿಮ್ಮ ಆರ್ಡರ್ ಅನ್ನು ರದ್ದುಮಾಡಲಾಗಿಲ್ಲ — 30 ನಿಮಿಷಗಳೊಳಗೆ ಪೋರ್ಟಲ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಲು ಆಗಲಿಲ್ಲ.',
+  "Order {0} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ಆರ್ಡರ್ {0} ಈಗ IndianOil ಆರ್ಡರ್ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ರದ್ದುಮಾಡಲು ಏನೂ ಉಳಿದಿಲ್ಲ. ನಾವು ಏನನ್ನೂ ಬದಲಾಯಿಸಿಲ್ಲ.',
+  "Your order is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ನಿಮ್ಮ ಆರ್ಡರ್ ಈಗ IndianOil ಆರ್ಡರ್ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ರದ್ದುಮಾಡಲು ಏನೂ ಉಳಿದಿಲ್ಲ. ನಾವು ಏನನ್ನೂ ಬದಲಾಯಿಸಿಲ್ಲ.',
+  'Order {0} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ಆರ್ಡರ್ {0} ಅನ್ನು ರದ್ದುಮಾಡಲಾಗಿಲ್ಲ — ಪೋರ್ಟಲ್ ಅದನ್ನು ರದ್ದುಮಾಡುವ ಆಯ್ಕೆಯನ್ನು ನೀಡಲಿಲ್ಲ, ಅಥವಾ ನಾವು ಆಯ್ಕೆಮಾಡಬಹುದಾದ ಯಾವುದೇ ಕಾರಣವನ್ನು ನೀಡಲಿಲ್ಲ. ಏನೂ ಬದಲಾಗಿಲ್ಲ.',
+  'Your order was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ನಿಮ್ಮ ಆರ್ಡರ್ ಅನ್ನು ರದ್ದುಮಾಡಲಾಗಿಲ್ಲ — ಪೋರ್ಟಲ್ ಅದನ್ನು ರದ್ದುಮಾಡುವ ಆಯ್ಕೆಯನ್ನು ನೀಡಲಿಲ್ಲ, ಅಥವಾ ನಾವು ಆಯ್ಕೆಮಾಡಬಹುದಾದ ಯಾವುದೇ ಕಾರಣವನ್ನು ನೀಡಲಿಲ್ಲ. ಏನೂ ಬದಲಾಗಿಲ್ಲ.',
+  'IndianOil has stopped your supply until it is submitted.':
+    'ಸಲ್ಲಿಸುವವರೆಗೆ IndianOil ನಿಮ್ಮ ಪೂರೈಕೆಯನ್ನು ನಿಲ್ಲಿಸಿದೆ.',
+  'It must be submitted soon, or IndianOil may stop your supply.':
+    'ಇದನ್ನು ಬೇಗ ಸಲ್ಲಿಸಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ IndianOil ನಿಮ್ಮ ಪೂರೈಕೆಯನ್ನು ನಿಲ್ಲಿಸಬಹುದು.',
+  'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
+    'ನಾವು ಇದನ್ನು ನಿಮ್ಮ ಪರವಾಗಿ ಸಲ್ಲಿಸುತ್ತೇವೆ. ಕೆಳಗಿನ “Do it for me” ಒತ್ತಿ, ಅದು ಕೇಳುವುದನ್ನು ಕಳುಹಿಸಿ.',
+  'We have submitted the DU OTP acknowledgement to IndianOil:':
+    'ನಾವು DU OTP ಸ್ವೀಕೃತಿಯನ್ನು IndianOil ಗೆ ಸಲ್ಲಿಸಿದ್ದೇವೆ:',
 };
