@@ -4184,4 +4184,18 @@ export const words: Readonly<Record<string, string>> = {
   'Filed {fmtDay}': '{fmtDay} रोजी भरले आहे',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
     '{en}\neMaaptaul वरून PDF डाउनलोड करा, मग खाली “फाइल निवडा” दाबा आणि तीच PDF निवडा. कागदाचा फोटो वापरता येत नाही.',
+  'Next check: {nextWords}': 'पुढची तपासणी: {nextWords}',
+  'FY {financialYear}': 'आर्थिक वर्ष {financialYear}',
+  'Filed, {fmtDay}': 'भरले आहे, {fmtDay}',
+  'Before this: {fmtDay}': 'याआधी: {fmtDay}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} मध्ये (अपेक्षित {fmtSeconds2})',
+  '+{more} more': 'आणखी +{more}',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'कॅलिब्रेशन सबसिडी क्लेम {financialYear}: {fmtRs}',
+  'Next: {nextDate}': 'पुढचे: {nextDate}',
+  '…and {hidden} more.': '…आणि आणखी {hidden}.',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} पोर्टलवर आहे ({what}){status}; अजून टँकर नाही{checked}',
+  'Your tanker plan is ready. {headlineSentences}':
+    'तुमचा टँकर प्लॅन तयार आहे. {headlineSentences}',
 };
