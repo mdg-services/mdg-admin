@@ -3688,4 +3688,83 @@ export const words: Readonly<Record<string, string>> = {
   'Indian Oil': 'ഇന്ത്യൻ ഓയിൽ',
   'Bharat Petroleum': 'ഭാരത് പെട്രോളിയം',
   'Hindustan Petroleum': 'ഹിന്ദുസ്ഥാൻ പെട്രോളിയം',
+  '{0} tank gave no reading and is not counted':
+    '{0} ടാങ്ക് റീഡിങ് തന്നില്ല, അത് കണക്കിൽ എടുത്തിട്ടില്ല',
+  '{0} tanks gave no reading and are not counted':
+    '{0} ടാങ്കുകൾ റീഡിങ് തന്നില്ല, അവ കണക്കിൽ എടുത്തിട്ടില്ല',
+  'Complaint filed, number {0}.': 'പരാതി രജിസ്റ്റർ ചെയ്തു, നമ്പർ {0}.',
+  'Complaint filed.': 'പരാതി രജിസ്റ്റർ ചെയ്തു.',
+  'Complaint filed again, new number {0}.': 'പരാതി വീണ്ടും രജിസ്റ്റർ ചെയ്തു, പുതിയ നമ്പർ {0}.',
+  'Complaint filed again.': 'പരാതി വീണ്ടും രജിസ്റ്റർ ചെയ്തു.',
+  'Complaint filed ({0})': 'പരാതി രജിസ്റ്റർ ചെയ്തു ({0})',
+  'Engineer {0} ({1}) is on it.': 'എൻജിനീയർ {0} ({1}) ഇത് നോക്കുന്നുണ്ട്.',
+  'Engineer {0} is on it.': 'എൻജിനീയർ {0} ഇത് നോക്കുന്നുണ്ട്.',
+  'He is expected within {0} hours.': 'അദ്ദേഹം {0} മണിക്കൂറിനുള്ളിൽ എത്തുമെന്ന് പ്രതീക്ഷിക്കുന്നു.',
+  "Your Dealer's Kavach bill was due on {0}.":
+    'നിങ്ങളുടെ Dealer Kavach ബിൽ {0}-ന് അടയ്ക്കേണ്ടതായിരുന്നു.',
+  'Tanker number now: {0} (was {1})': 'ടാങ്കർ നമ്പർ ഇപ്പോൾ: {0} (മുൻപ് {1})',
+  'Tanker number now: {0}': 'ടാങ്കർ നമ്പർ ഇപ്പോൾ: {0}',
+  'We have entered the acknowledgement for tanker {0} on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ടാങ്കർ {0}-ന്റെ acknowledgement ഞങ്ങൾ നിങ്ങൾക്കു വേണ്ടി നൽകിയിട്ടുണ്ട്. വാഹനത്തിന്റെ അവസ്ഥ {1} എന്നാണ് നൽകിയിരിക്കുന്നത്; ഞങ്ങൾ വാഹനം പരിശോധിച്ചിട്ടില്ല.',
+  'We have entered the acknowledgement for tanker {0} ({1} invoices) on your behalf. The vehicle condition is entered as {2}; we have not inspected the vehicle.':
+    'ടാങ്കർ {0}-ന്റെ ({1} ഇൻവോയ്സുകൾ) acknowledgement ഞങ്ങൾ നിങ്ങൾക്കു വേണ്ടി നൽകിയിട്ടുണ്ട്. വാഹനത്തിന്റെ അവസ്ഥ {2} എന്നാണ് നൽകിയിരിക്കുന്നത്; ഞങ്ങൾ വാഹനം പരിശോധിച്ചിട്ടില്ല.',
+  'We have entered the acknowledgement for tanker on your behalf. The vehicle condition is entered as {0}; we have not inspected the vehicle.':
+    'ടാങ്കറിന്റെ acknowledgement ഞങ്ങൾ നിങ്ങൾക്കു വേണ്ടി നൽകിയിട്ടുണ്ട്. വാഹനത്തിന്റെ അവസ്ഥ {0} എന്നാണ് നൽകിയിരിക്കുന്നത്; ഞങ്ങൾ വാഹനം പരിശോധിച്ചിട്ടില്ല.',
+  'We have entered the acknowledgement for tanker ({0} invoices) on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ടാങ്കറിന്റെ ({0} ഇൻവോയ്സുകൾ) acknowledgement ഞങ്ങൾ നിങ്ങൾക്കു വേണ്ടി നൽകിയിട്ടുണ്ട്. വാഹനത്തിന്റെ അവസ്ഥ {1} എന്നാണ് നൽകിയിരിക്കുന്നത്; ഞങ്ങൾ വാഹനം പരിശോധിച്ചിട്ടില്ല.',
+  'Please note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    'ശ്രദ്ധിക്കൂ: പോർട്ടലിൽ കുറവ് കാണിക്കുന്നുണ്ട്. ഞങ്ങൾ ക്ലെയിം ഒന്നും നൽകിയിട്ടില്ല; മാറ്റം വേണമെങ്കിൽ നിങ്ങളുടെ IndianOil സെയിൽസ് ഓഫീസറോട് സംസാരിക്കൂ.',
+  '• DU {0}, nozzle {1} — {2}': '• DU {0}, നോസിൽ {1} — {2}',
+  'Tank {0}': 'ടാങ്ക് {0}',
+  '{0} total ({1} tanks)': 'ആകെ {0} ({1} ടാങ്ക്)',
+  'Read at {0}': '{0}-ന് എടുത്ത റീഡിങ്',
+  '{0} of {1} windows recorded': '{1}-ൽ {0} എണ്ണം രേഖപ്പെടുത്തി',
+  '{0} to {1}': '{0} മുതൽ {1} വരെ',
+  '{0}evaporation & handling on sales ({1} L)':
+    '{0}വിൽപ്പനയിലെ ബാഷ്പീകരണവും കൈകാര്യം ചെയ്യലും ({1} ലിറ്റർ)',
+  'Stock at 6 AM, {0}': 'രാവിലെ 6 മണിയിലെ സ്റ്റോക്ക്, {0}',
+  'Tanker {0}': 'ടാങ്കർ {0}',
+  'Order on {0}': '{0}-ലെ ഓർഡർ',
+  'Unload on {0}': '{0}-ലെ ഇറക്കം',
+  'Orders for the next {0} days': 'അടുത്ത {0} ദിവസത്തെ ഓർഡറുകൾ',
+  'Deposit {0} before ordering': 'ഓർഡർ ചെയ്യുന്നതിന് മുൻപ് {0} നിക്ഷേപിക്കൂ',
+  'Credit covers this tanker ({0} available)': 'ക്രെഡിറ്റ് ഈ ടാങ്കറിന് മതിയാകും ({0} ലഭ്യമാണ്)',
+  '{0} of {1} · full list in the app': '{1}-ൽ {0} · മുഴുവൻ പട്ടികയും ആപ്പിൽ',
+  'Showing the {0} most recent of {1} — the totals below cover all {1}':
+    '{1}-ൽ ഏറ്റവും പുതിയ {0} കാണിക്കുന്നു — താഴെയുള്ള ആകെത്തുക എല്ലാ {1}-നെയും ഉൾക്കൊള്ളുന്നു',
+  'Charged, of these {0}': 'ഈടാക്കിയത്, ഇതിൽ {0}',
+  'Paid to you, of these {0}': 'നിങ്ങൾക്ക് നൽകിയത്, ഇതിൽ {0}',
+  '{0} condition(s) could not be read from the portal — please check those directly.':
+    '{0} അവസ്ഥകൾ പോർട്ടലിൽ നിന്ന് വായിക്കാൻ കഴിഞ്ഞില്ല — അവ നേരിട്ട് പരിശോധിക്കൂ.',
+  'Short: {0} L': 'കുറവ്: {0} L',
+  '{0}: total short {1} L · claim short {2} L': '{0}: ആകെ കുറവ് {1} L · ക്ലെയിം കുറവ് {2} L',
+  'and {0} more — see the app': 'ഇനിയും {0} എണ്ണം കൂടി ഉണ്ട് — ആപ്പ് നോക്കൂ',
+  '{0} items': '{0} ഇനങ്ങൾ',
+  '{0} items pending': '{0} ഇനങ്ങൾ ബാക്കി',
+  'Order {0} is cancelled on the portal.': 'ഓർഡർ {0} പോർട്ടലിൽ റദ്ദാക്കിയിട്ടുണ്ട്.',
+  'Your order is cancelled on the portal.': 'നിങ്ങളുടെ ഓർഡർ പോർട്ടലിൽ റദ്ദാക്കിയിട്ടുണ്ട്.',
+  'The portal did not cancel order {0}.': 'പോർട്ടൽ ഓർഡർ {0} റദ്ദാക്കിയില്ല.',
+  'The portal did not cancel your order.': 'പോർട്ടൽ നിങ്ങളുടെ ഓർഡർ റദ്ദാക്കിയില്ല.',
+  "Cancel was pressed for order {0}, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ഓർഡർ {0}-ന് റദ്ദാക്കൽ അമർത്തിയിരുന്നു, പക്ഷേ പോർട്ടലിന്റെ മറുപടി വായിക്കാൻ കഴിഞ്ഞില്ല. ഞങ്ങൾ ഓർഡർ ലിസ്റ്റ് പരിശോധിച്ച് നിങ്ങളെ അറിയിക്കും.',
+  "Cancel was pressed for your order, but the portal's answer could not be read. We will check the order list and tell you.":
+    'നിങ്ങളുടെ ഓർഡറിന് റദ്ദാക്കൽ അമർത്തിയിരുന്നു, പക്ഷേ പോർട്ടലിന്റെ മറുപടി വായിക്കാൻ കഴിഞ്ഞില്ല. ഞങ്ങൾ ഓർഡർ ലിസ്റ്റ് പരിശോധിച്ച് നിങ്ങളെ അറിയിക്കും.',
+  'Order {0} was not cancelled — the portal could not be reached within 30 minutes.':
+    'ഓർഡർ {0} റദ്ദാക്കിയില്ല — 30 മിനിറ്റിനുള്ളിൽ പോർട്ടലിൽ എത്താൻ കഴിഞ്ഞില്ല.',
+  'Your order was not cancelled — the portal could not be reached within 30 minutes.':
+    'നിങ്ങളുടെ ഓർഡർ റദ്ദാക്കിയില്ല — 30 മിനിറ്റിനുള്ളിൽ പോർട്ടലിൽ എത്താൻ കഴിഞ്ഞില്ല.',
+  "Order {0} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ഓർഡർ {0} ഇപ്പോൾ IndianOil ന്റെ ഓർഡർ ലിസ്റ്റിൽ ഇല്ല, അതിനാൽ റദ്ദാക്കാൻ ഒന്നുമില്ല. ഞങ്ങൾ ഒന്നും മാറ്റിയിട്ടില്ല.',
+  "Your order is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'നിങ്ങളുടെ ഓർഡർ ഇപ്പോൾ IndianOil ന്റെ ഓർഡർ ലിസ്റ്റിൽ ഇല്ല, അതിനാൽ റദ്ദാക്കാൻ ഒന്നുമില്ല. ഞങ്ങൾ ഒന്നും മാറ്റിയിട്ടില്ല.',
+  'Order {0} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ഓർഡർ {0} റദ്ദാക്കിയില്ല — പോർട്ടൽ റദ്ദാക്കാനുള്ള വഴി തന്നില്ല, അല്ലെങ്കിൽ ഞങ്ങൾക്ക് തിരഞ്ഞെടുക്കാവുന്ന കാരണം തന്നില്ല. ഒന്നും മാറിയിട്ടില്ല.',
+  'Your order was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'നിങ്ങളുടെ ഓർഡർ റദ്ദാക്കിയില്ല — പോർട്ടൽ റദ്ദാക്കാനുള്ള വഴി തന്നില്ല, അല്ലെങ്കിൽ ഞങ്ങൾക്ക് തിരഞ്ഞെടുക്കാവുന്ന കാരണം തന്നില്ല. ഒന്നും മാറിയിട്ടില്ല.',
+  'IndianOil has stopped your supply until it is submitted.':
+    'ഇത് സമർപ്പിക്കുന്നതുവരെ IndianOil നിങ്ങളുടെ സപ്ലൈ നിർത്തിവച്ചിരിക്കുന്നു.',
+  'It must be submitted soon, or IndianOil may stop your supply.':
+    'ഇത് ഉടൻ സമർപ്പിക്കണം, ഇല്ലെങ്കിൽ IndianOil നിങ്ങളുടെ വിതരണം നിർത്തിയേക്കാം.',
+  'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
+    'ഞങ്ങൾ ഇത് നിങ്ങൾക്കായി സമർപ്പിക്കാം. താഴെയുള്ള “Do it for me” അമർത്തി ചോദിക്കുന്നത് അയയ്ക്കൂ.',
 };
