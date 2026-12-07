@@ -4173,4 +4173,7 @@ export const words: Readonly<Record<string, string>> = {
   'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
     'आठवण — कॅलिब्रेशन क्लेमसाठी ({en}) तुमच्या सही केलेल्या पत्राची आम्ही अजूनही वाट पाहत आहोत.',
   'Your order': 'तुमची ऑर्डर',
+  '{0} thing left today': 'आज {0} काम बाकी आहे',
+  '{0} things left today': 'आज {0} कामे बाकी आहेत',
+  ' — {0} late': ' — {0} उशीर',
 };
