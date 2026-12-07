@@ -4139,4 +4139,14 @@ export const words: Readonly<Record<string, string>> = {
   '{0} things left today': 'આજે {0} વસ્તુઓ બાકી છે',
   ' — {0} late': ' — {0} મોડું',
   'Valid till {expiresOn}.': 'આની માન્યતા {expiresOn} સુધી છે.',
+  'The {amount} autopay did not go through. Please check your bank balance. It will be tried again in the next few days.':
+    '{amount} નું ઑટોપે થયું નહીં. મહેરબાની કરીને તમારું બેંક બેલેન્સ તપાસો. આવતા થોડા દિવસોમાં તે ફરીથી પ્રયાસ કરવામાં આવશે.',
+  'Short by: {rupees}': 'આટલી રકમ ખૂટે છે: {rupees}',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded.':
+    '{en} માટેનો પાણીની તપાસનો રિપોર્ટ તૈયાર છે. {totalSlots} માંથી {recordedSlots} સમયગાળા નોંધાયા હતા.',
+  '+{more} more': 'બીજા +{more} વધુ',
+  '…and {hidden} more.': '…અને બીજા {hidden} વધુ.',
+  '{no} is cancelled ({what})': '{no} રદ કરવામાં આવ્યું છે ({what})',
+  '{orderLabel} is not executed by IndianOil yet.':
+    '{orderLabel} ને IndianOil દ્વારા હજી સુધી અમલમાં મૂકવામાં આવ્યું નથી.',
 };
