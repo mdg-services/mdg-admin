@@ -4213,4 +4213,7 @@ export const words: Readonly<Record<string, string>> = {
   'Short by: {rupees}': 'کمی کی رقم: {rupees}',
   'All clear {fmtClock}': 'سب ٹھیک ہے {fmtClock}',
   'Next: {nextDate}': 'اگلی تاریخ: {nextDate}',
+  'Next check: {nextWords}': 'اگلی جانچ: {nextWords}',
+  'FY {financialYear}': 'مالی سال {financialYear}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} میں (متوقع {fmtSeconds2})',
 };
