@@ -4122,4 +4122,16 @@ export const words: Readonly<Record<string, string>> = {
   'Sell Servo mobil (1 item)': 'Servo મોબિલ વેચો (1 વસ્તુ)',
   'Sell Servo mobil': 'Servo મોબિલ વેચો',
   English: 'અંગ્રેજી',
+  'Tanker assigned — order {0}.': 'ટેન્કર સોંપાયું — ઓર્ડર {0}.',
+  'Tanker assigned — your order.': 'ટેન્કર સોંપાયું — તમારો ઓર્ડર.',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ટેન્કર સોંપાયું હતું — ઓર્ડર {0} (હમણાં જ પોર્ટલ પર જોયું).',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ટેન્કર સોંપાયું હતું — તમારો ઓર્ડર (હમણાં જ પોર્ટલ પર જોયું).',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} માટે તમારા કેલિબ્રેશન સબસિડી ક્લેમ માટે તમારા સહી કરેલા પત્રની જરૂર છે. અમે તમારા માટે પત્ર બનાવી દીધો છે, તે આ મેસેજ સાથે જોડેલો છે.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'યાદ અપાવીએ છીએ, કેલિબ્રેશન ક્લેમ ({en}) માટે અમે હજી તમારા સહી કરેલા પત્રની રાહ જોઈ રહ્યા છીએ.',
+  '{0} tanker': '{0} ટેન્કર',
+  '{0} tankers': '{0} ટેન્કર',
 };
