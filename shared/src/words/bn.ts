@@ -3473,4 +3473,106 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'আপনার নিজের লেটারহেডের ছবি',
   "MDG's letterhead": 'MDG-র লেটারহেড',
   'You choose only once': 'বেছে নিতে হয় শুধু একবার',
+  '1. Download the letter and print it.\n2. Sign it and put your stamp on it.\n3. Send a photo or a scan of the signed letter here, with the button below.\nNo printer? Reply here and our team will help.':
+    '1. চিঠিটি ডাউনলোড করে প্রিন্ট করুন।\n2. সই করুন আর আপনার স্ট্যাম্প লাগান।\n3. নিচের বোতাম চেপে সই করা চিঠির একটি ছবি বা স্ক্যান এখানে পাঠান।\nপ্রিন্টার নেই? এখানে উত্তর দিন, আমাদের টিম সাহায্য করবে।',
+  'the last check before pressing Submit did not allow it':
+    'জমা দেওয়ার আগের শেষ যাচাইয়ে এটি অনুমোদিত হয়নি',
+  'This outlet is not active any more.': 'এই পেট্রোল পাম্প আর চালু নেই।',
+  'This account is no longer active.': 'এই অ্যাকাউন্ট আর চালু নেই।',
+  'That report just changed. Try again.': 'ওই রিপোর্ট এইমাত্র বদলে গেছে। আবার চেষ্টা করুন।',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'এখন পূরণ করার কিছু নেই: মাস বদলে গেছে আর মোট হিসাবে পুরো মাস ধরা আছে।',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: মাসের 1 তারিখ থেকে {days} তারিখ পর্যন্ত বিক্রি হওয়া লিটার 0 থেকে {max}-এর মধ্যে একটি সংখ্যায় দিন।',
+  'The figure could not be saved to the DSR settings.': 'এই সংখ্যা DSR সেটিংসে সংরক্ষণ করা যায়নি।',
+  'That DU has nothing pending any more.': 'ওই DU-র আর কিছু বাকি নেই।',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'এখন IndianOil-এ জমা দেওয়া হচ্ছে। এক মিনিট অপেক্ষা করুন।',
+  'Press “Do it for me” first.': 'আগে “Do it for me” বোতামটি চাপুন।',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'এই পেট্রোল পাম্পের জন্য আমাদের কাছে এখনও ক্যালিব্রেশন সার্টিফিকেট নেই। সেটি আপলোড করুন, অথবা eMaaptaul থেকে নিয়ে আসুন।',
+  'Something is still missing. Fill every step first.':
+    'এখনও কিছু বাকি আছে। আগে প্রতিটি ধাপ পূরণ করুন।',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'ইভেন্ট {id}-এর OTP-র তারিখ পোর্টাল থেকে পড়া যায়নি, তাই ক্যালিব্রেশনের তারিখ জানা নেই। MDG-র টিম এটা দেখবে।',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'ওই ফাইল এই পেট্রোল পাম্পের জন্য আপলোড করা হয়নি। আবার আপলোড করুন।',
+  'The upload did not arrive. Upload the file again.': 'আপলোড পৌঁছায়নি। ফাইলটি আবার আপলোড করুন।',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP acknowledgement সার্ভিস এই পেট্রোল পাম্পে যুক্ত নেই।',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'DU OTP acknowledgement সার্ভিস এই পেট্রোল পাম্পের জন্য থামানো আছে।',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ড্রিল শুধু আজ বা গতকালের জন্য নথিভুক্ত করা যায়। দিনটি আবার বেছে নিন।',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'আজকের ড্রিল নথিভুক্ত করতে এখনও বেশ সকাল। গতকাল বেছে নিন, অথবা সকাল 10টার পরে আবার চেষ্টা করুন।',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'ওই ছবি 5 MB-এর চেয়ে বড়, যা IndianOil-এর পোর্টাল নেয় না। ছোট ছবি পাঠান।',
+  'That file is not a picture. Send a photo of the drill.':
+    'ওই ফাইল কোনো ছবি নয়। ড্রিলের একটি ছবি পাঠান।',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'ওই ফাইল JPEG, PNG বা WebP ছবি নয়। ড্রিলের একটি ছবি পাঠান।',
+  'A mock drill report is already open for this outlet.':
+    'এই পেট্রোল পাম্পের জন্য একটি মক ড্রিল রিপোর্ট আগে থেকেই খোলা আছে।',
+  'There is no mock drill report open. Start one first.':
+    'কোনো মক ড্রিল রিপোর্ট খোলা নেই। আগে একটি শুরু করুন।',
+  'There is no mock drill report open.': 'কোনো মক ড্রিল রিপোর্ট খোলা নেই।',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'এখন IndianOil-এর পোর্টালে জমা হচ্ছে। এক মিনিট অপেক্ষা করুন।',
+  'That report has already been sent. It cannot be changed now.':
+    'ওই রিপোর্ট আগেই পাঠানো হয়ে গেছে। এখন আর বদলানো যাবে না।',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil-এ ফিল্ড অফিসারের অনুমোদনের অপেক্ষায় একটি মক ড্রিল রিপোর্ট আগে থেকেই আছে, তাই আরেকটি এখন জমা দেওয়া যাচ্ছে না। আমরা আবার যাচাই করছি; কয়েক মিনিট পরে চেষ্টা করুন।',
+  'The mock drill service is not switched on for this outlet.':
+    'এই পেট্রোল পাম্পে মক ড্রিল সেবা চালু করা নেই।',
+  'The mock drill service is not attached to this outlet.':
+    'এই পেট্রোল পাম্পে মক ড্রিল সেবা যুক্ত করা নেই।',
+  'The mock drill service is paused for this outlet.':
+    'এই পেট্রোল পাম্পের মক ড্রিল সেবা থামানো আছে।',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'এই পেট্রোল পাম্পের জন্য এখনও কোনো মক ড্রিল অনুমোদিত হয়নি। নতুন একটি শুরু করুন।',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'এই রিপোর্টে আগের ড্রিলটিই ব্যবহার হচ্ছে। অন্য জরুরি অবস্থা বেছে নিতে “A new kind of drill” বেছে নিন।',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'এই রিপোর্টে আগের ড্রিলের ছবিগুলোই ব্যবহার হচ্ছে। নতুন ছবি পাঠাতে “A new kind of drill” বেছে নিন।',
+  'Pick which emergency you practised first.': 'আগে কোন জরুরি অবস্থার মহড়া দিয়েছেন তা বেছে নিন।',
+  'Send both photos of the drill first ({n} are needed).':
+    'আগে ড্রিলের দুটি ছবিই পাঠান ({n}টি দরকার)।',
+  'Say which day you did the drill first (today or yesterday).':
+    'আগে বলুন কোন দিন ড্রিল করেছেন (আজ বা গতকাল)।',
+  'The scenario and both photos are needed first.': 'আগে পরিস্থিতি আর দুটি ছবিই দরকার।',
+  'The approved drill is gone. Start a new one.': 'অনুমোদিত ড্রিলটি আর নেই। নতুন একটি শুরু করুন।',
+  'There is no step before this one.': 'এর আগে কোনো ধাপ নেই।',
+  'That work permit is not here': 'ওই ওয়ার্ক পারমিট এখানে নেই',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'MDG এখন এই পেট্রোল পাম্পের জন্য ওয়ার্ক পারমিট ইস্যু করতে পারছে না (সার্ভিস থামানো আছে বা SDMS লগইন কাজ করছে না)। দয়া করে SDMS-এ নিজেই ইস্যু করুন, অথবা এই চ্যাটে MDG-র টিমকে বলুন।',
+  'Finish the permit you are already filling in first.': 'আগে যে পারমিটটি ভরছেন সেটা শেষ করুন।',
+  'No such file': 'এমন কোনো ফাইল নেই',
+  'No such complaint': 'এমন কোনো অভিযোগ নেই',
+  'This one is not yours to answer': 'এটির উত্তর দেওয়া আপনার কাজ নয়',
+  'That is not one of the choices': 'এটি বিকল্পগুলোর মধ্যে নেই',
+  'Tell me what is still wrong': 'আমাদের বলুন কী এখনও ঠিক হয়নি',
+  'Pick one': 'একটি বেছে নিন',
+  'That does not fit the question': 'এটি প্রশ্নের সঙ্গে মেলে না',
+  'Pick one of the buttons': 'একটি বোতাম বেছে নিন',
+  'That is not in the summary': 'এটি সারাংশে নেই',
+  'It is not on the portal yet': 'এটি এখনও পোর্টালে নেই',
+  'I could not read that day': 'ওই দিনটি আমি পড়তে পারিনি',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" ফাঁকা রাখা যাবে না। একটি উত্তর বেছে নিন।',
+  '"{name}" — pick a state from the list.': '"{name}" — তালিকা থেকে একটি রাজ্য বেছে নিন।',
+  '"{name}" — pick one of the choices.': '"{name}" — বিকল্পগুলোর একটি বেছে নিন।',
+  '"{name}" — write an answer.': '"{name}" — একটি উত্তর লিখুন।',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — দয়া করে {max}টি অক্ষর বা তার কম রাখুন।',
+  '"{name}" — write a number.': '"{name}" — একটি সংখ্যা লিখুন।',
+  '"{name}" — the number cannot be less than {min}.':
+    '"{name}" — সংখ্যাটি {min}-এর কম হতে পারবে না।',
+  '"{name}" — the number cannot be more than {max}.':
+    '"{name}" — সংখ্যাটি {max}-এর বেশি হতে পারবে না।',
+  '"{name}" — answer yes or no.': '"{name}" — হ্যাঁ বা না বলুন।',
+  '"{name}" — pick a real date.': '"{name}" — একটি সঠিক তারিখ বেছে নিন।',
+  '"{name}" cannot be answered here.': '"{name}"-এর উত্তর এখানে দেওয়া যাবে না।',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'এই প্রশ্নগুলোর একটি আর ফর্মে নেই। দয়া করে ফর্মটি আবার খুলুন।',
 };
