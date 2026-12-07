@@ -3538,4 +3538,90 @@ export const words: Readonly<Record<string, string>> = {
   '"{name}" cannot be answered here.': '"{name}" కి ఇక్కడ సమాధానం ఇవ్వలేరు.',
   'One of these questions is not on the form any more. Please open the form again.':
     'ఈ ప్రశ్నలలో ఒకటి ఇప్పుడు ఫారమ్ లో లేదు. దయచేసి ఫారమ్ ను మళ్ళీ తెరవండి.',
+  '{0} tank gave no reading and is not counted':
+    '{0} ట్యాంక్ రీడింగ్ ఇవ్వలేదు, అందుకే లెక్కలోకి తీసుకోలేదు',
+  '{0} tanks gave no reading and are not counted':
+    '{0} ట్యాంక్‌లు రీడింగ్ ఇవ్వలేదు, అందుకే లెక్కలోకి తీసుకోలేదు',
+  'Complaint filed, number {0}.': 'ఫిర్యాదు నమోదు చేశాము, నంబర్ {0}.',
+  'Complaint filed.': 'ఫిర్యాదు నమోదు చేశాము.',
+  'Complaint filed again, new number {0}.': 'ఫిర్యాదు మళ్ళీ నమోదు చేశాము, కొత్త నంబర్ {0}.',
+  'Complaint filed again.': 'ఫిర్యాదు మళ్ళీ నమోదు చేశాము.',
+  'Complaint filed ({0})': 'ఫిర్యాదు నమోదు చేశాము ({0})',
+  'Engineer {0} ({1}) is on it.': 'ఇంజినీర్ {0} ({1}) దీని మీద ఉన్నారు.',
+  'Engineer {0} is on it.': 'ఇంజినీర్ {0} దీని మీద ఉన్నారు.',
+  'He is expected within {0} hours.': 'ఆయన {0} గంటల్లో వస్తారని అనుకుంటున్నాము.',
+  "Your Dealer's Kavach bill was due on {0}.":
+    'మీ Dealer Kavach బిల్లు {0} న చెల్లించాల్సి ఉండేది.',
+  'Tanker number now: {0} (was {1})': 'ట్యాంకర్ నంబర్ ఇప్పుడు: {0} (ముందు {1})',
+  'Tanker number now: {0}': 'ట్యాంకర్ నంబర్ ఇప్పుడు: {0}',
+  'We have entered the acknowledgement for tanker {0} on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ట్యాంకర్ {0} కి అక్నాలెడ్జ్‌మెంట్‌ను మేము మీ తరపున నమోదు చేశాము. వాహనం పరిస్థితి {1} గా నమోదు చేశాము; మేము వాహనాన్ని తనిఖీ చేయలేదు.',
+  'We have entered the acknowledgement for tanker {0} ({1} invoices) on your behalf. The vehicle condition is entered as {2}; we have not inspected the vehicle.':
+    'ట్యాంకర్ {0} ({1} ఇన్వాయిస్‌లు) కి అక్నాలెడ్జ్‌మెంట్‌ను మేము మీ తరపున నమోదు చేశాము. వాహనం పరిస్థితి {2} గా నమోదు చేశాము; మేము వాహనాన్ని తనిఖీ చేయలేదు.',
+  'We have entered the acknowledgement for tanker on your behalf. The vehicle condition is entered as {0}; we have not inspected the vehicle.':
+    'ట్యాంకర్ కి అక్నాలెడ్జ్‌మెంట్‌ను మేము మీ తరపున నమోదు చేశాము. వాహనం పరిస్థితి {0} గా నమోదు చేశాము; మేము వాహనాన్ని తనిఖీ చేయలేదు.',
+  'We have entered the acknowledgement for tanker ({0} invoices) on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ట్యాంకర్ ({0} ఇన్వాయిస్‌లు) కి అక్నాలెడ్జ్‌మెంట్‌ను మేము మీ తరపున నమోదు చేశాము. వాహనం పరిస్థితి {1} గా నమోదు చేశాము; మేము వాహనాన్ని తనిఖీ చేయలేదు.',
+  'Please note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    'దయచేసి గమనించండి: పోర్టల్ లో కొరత చూపిస్తోంది. మేము ఎలాంటి క్లెయిమ్ పెట్టలేదు; మార్పు కావాలంటే దయచేసి మీ IndianOil సేల్స్ ఆఫీసర్ తో మాట్లాడండి.',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil పోర్టల్ లో {0} DU OTP అక్నాలెడ్జ్‌మెంట్‌లు పెండింగ్ లో ఉన్నాయి:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil పోర్టల్ లో ఒక DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్ లో ఉంది:',
+  '• DU {0}, nozzle {1} — {2}': '• DU {0}, నాజిల్ {1} — {2}',
+  'Tank {0}': 'ట్యాంక్ {0}',
+  '{0} total ({1} tanks)': 'మొత్తం {0} ({1} ట్యాంక్‌లు)',
+  'Read at {0}': '{0} కి చదివింది',
+  '{0} of {1} windows recorded': '{1} విండోలకు గాను {0} నమోదయ్యాయి',
+  '{0} to {1}': '{0} నుండి {1}',
+  '{0}evaporation & handling on sales ({1} L)': '{0}ఆవిరి, హ్యాండ్లింగ్ అమ్మకాలపై ({1} L)',
+  'Stock at 6 AM, {0}': 'ఉదయం 6 గంటలకు స్టాక్, {0}',
+  'Tanker {0}': 'ట్యాంకర్ {0}',
+  'Order on {0}': '{0} న ఆర్డర్',
+  'Unload on {0}': '{0} న అన్‌లోడ్',
+  'Orders for the next {0} days': 'రాబోయే {0} రోజుల ఆర్డర్లు',
+  'Deposit {0} before ordering': 'ఆర్డర్ ఇవ్వడానికి ముందు {0} డిపాజిట్ చేయండి',
+  'Credit covers this tanker ({0} available)':
+    'ఈ ట్యాంకర్ కి క్రెడిట్ సరిపోతుంది ({0} అందుబాటులో ఉంది)',
+  '{0} of {1} · full list in the app': '{1} లో {0} · పూర్తి జాబితా యాప్‌లో',
+  'Showing the {0} most recent of {1} — the totals below cover all {1}':
+    '{1} లో ఇటీవలి {0} చూపిస్తున్నాము — కింద ఉన్న మొత్తాలు మొత్తం {1} కి వర్తిస్తాయి',
+  'Charged, of these {0}': 'ఛార్జ్ చేసినవి, వీటిలో {0}',
+  'Paid to you, of these {0}': 'మీకు చెల్లించినవి, వీటిలో {0}',
+  '{0} condition(s) could not be read from the portal — please check those directly.':
+    '{0} పరిస్థితి(లు) పోర్టల్ నుండి చదవలేకపోయాము — దయచేసి వాటిని నేరుగా పరిశీలించండి.',
+  'Short: {0} L': 'కొరత: {0} L',
+  '{0}: total short {1} L · claim short {2} L': '{0}: మొత్తం కొరత {1} L · క్లెయిమ్ కొరత {2} L',
+  'and {0} more — see the app': 'ఇంకా {0} ఉన్నాయి — యాప్‌లో చూడండి',
+  '{0} items': '{0} అంశాలు',
+  '{0} items pending': '{0} అంశాలు పెండింగ్‌లో ఉన్నాయి',
+  '{0} acknowledgements': '{0} అక్నాలెడ్జ్‌మెంట్‌లు',
+  'Order {0} is cancelled on the portal.': 'ఆర్డర్ {0} పోర్టల్ లో రద్దు అయింది.',
+  'Your order is cancelled on the portal.': 'మీ ఆర్డర్ పోర్టల్ లో రద్దు అయింది.',
+  'The portal did not cancel order {0}.': 'పోర్టల్ ఆర్డర్ {0} ని రద్దు చేయలేదు.',
+  'The portal did not cancel your order.': 'పోర్టల్ మీ ఆర్డర్ ని రద్దు చేయలేదు.',
+  "Cancel was pressed for order {0}, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ఆర్డర్ {0} కోసం రద్దు నొక్కాము, కానీ పోర్టల్ ఇచ్చిన సమాధానం చదవలేకపోయాము. మేము ఆర్డర్ జాబితాను చూసి మీకు చెబుతాము.',
+  "Cancel was pressed for your order, but the portal's answer could not be read. We will check the order list and tell you.":
+    'మీ ఆర్డర్ కోసం రద్దు నొక్కాము, కానీ పోర్టల్ ఇచ్చిన సమాధానం చదవలేకపోయాము. మేము ఆర్డర్ జాబితాను చూసి మీకు చెబుతాము.',
+  'Order {0} was not cancelled — the portal could not be reached within 30 minutes.':
+    'ఆర్డర్ {0} రద్దు కాలేదు — 30 నిమిషాల లోపల పోర్టల్ ని అందుకోలేకపోయాము.',
+  'Your order was not cancelled — the portal could not be reached within 30 minutes.':
+    'మీ ఆర్డర్ రద్దు కాలేదు — 30 నిమిషాల లోపల పోర్టల్ ని అందుకోలేకపోయాము.',
+  "Order {0} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ఆర్డర్ {0} ఇప్పుడు IndianOil ఆర్డర్ జాబితాలో లేదు, కాబట్టి రద్దు చేయడానికి ఏమీ లేదు. మేము ఏమీ మార్చలేదు.',
+  "Your order is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'మీ ఆర్డర్ ఇప్పుడు IndianOil ఆర్డర్ జాబితాలో లేదు, కాబట్టి రద్దు చేయడానికి ఏమీ లేదు. మేము ఏమీ మార్చలేదు.',
+  'Order {0} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ఆర్డర్ {0} రద్దు కాలేదు — పోర్టల్ దాన్ని రద్దు చేసే అవకాశం ఇవ్వలేదు, లేదా మేము ఎంచుకోగలిగే కారణం ఏదీ ఇవ్వలేదు. ఏమీ మారలేదు.',
+  'Your order was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'మీ ఆర్డర్ రద్దు కాలేదు — పోర్టల్ దాన్ని రద్దు చేసే అవకాశం ఇవ్వలేదు, లేదా మేము ఎంచుకోగలిగే కారణం ఏదీ ఇవ్వలేదు. ఏమీ మారలేదు.',
+  'IndianOil has stopped your supply until it is submitted.':
+    'ఇది సమర్పించే వరకు IndianOil మీ సరఫరాను ఆపేసింది.',
+  'It must be submitted soon, or IndianOil may stop your supply.':
+    'దీన్ని త్వరలో సమర్పించాలి, లేకపోతే IndianOil మీ సరఫరాను ఆపవచ్చు.',
+  'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
+    'మేము దీన్ని మీ కోసం సమర్పిస్తాము. కింద ఉన్న “Do it for me” నొక్కి, అది అడిగినది పంపండి.',
+  'We have submitted the DU OTP acknowledgement to IndianOil:':
+    'మేము IndianOil కి DU OTP అక్నాలెడ్జ్‌మెంట్‌ను సమర్పించాము:',
 };
