@@ -4318,4 +4318,16 @@ export const words: Readonly<Record<string, string>> = {
   "the day's tanker receipts acknowledged on IndianOil's portal for the owner, with the vehicle condition entered as excellent and not inspected by MDG, and the portal's confirmation told to you in the chat and listed on your Today page under Done for you":
     'IndianOil போர்ட்டலில் உரிமையாளருக்காக அன்றைய டேங்கர் ரசீதுகள் ஒப்புதல் அளிக்கப்பட்டு, வாகன நிலை சிறப்பாக உள்ளது என்று பதிவு செய்யப்பட்டு, MDG ஆய்வு செய்யவில்லை என்றும், போர்ட்டலின் உறுதிப்படுத்தல் சாட்டில் உங்களுக்குத் தெரிவிக்கப்பட்டு, இன்று பக்கத்தில் Done for you இன் கீழ் பட்டியலிடப்படுகிறது',
   'Xtra Power machine monthly rental': 'Xtra Power இயந்திர மாத வாடகை',
+  'Tanker assigned — order {0}.': 'டேங்கர் ஒதுக்கப்பட்டது — ஆர்டர் {0}.',
+  'Tanker assigned — your order.': 'டேங்கர் ஒதுக்கப்பட்டது — உங்கள் ஆர்டர்.',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ஒரு டேங்கர் ஒதுக்கப்பட்டிருந்தது — ஆர்டர் {0} (இப்போதுதான் போர்ட்டலில் பார்க்கப்பட்டது).',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ஒரு டேங்கர் ஒதுக்கப்பட்டிருந்தது — உங்கள் ஆர்டர் (இப்போதுதான் போர்ட்டலில் பார்க்கப்பட்டது).',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} க்கான உங்கள் அளவீட்டு மானிய கோரிக்கைக்கு, நீங்கள் கையொப்பமிட்ட கடிதம் தேவை. கடிதத்தை நாங்கள் உங்களுக்காகத் தயார் செய்துள்ளோம், இந்த மெசேஜுடன் இணைத்திருக்கிறோம்.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'நினைவூட்டல் — அளவீட்டு கோரிக்கைக்கான ({en}) நீங்கள் கையொப்பமிட்ட கடிதத்திற்காக நாங்கள் இன்னும் காத்திருக்கிறோம்.',
+  '{0} tanker': '{0} டேங்கர்',
+  '{0} tankers': '{0} டேங்கர்கள்',
 };
