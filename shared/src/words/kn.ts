@@ -4213,4 +4213,14 @@ export const words: Readonly<Record<string, string>> = {
   'Delivery asked for: {dateWords}': 'ಡೆಲಿವರಿ ಕೇಳಿದ ದಿನ: {dateWords}',
   'Short by: {rupees}': 'ಕಡಿಮೆ ಇರುವ ಮೊತ್ತ: {rupees}',
   '+{more} more': '+{more} ಇನ್ನೂ ಇವೆ',
+  'Next check: {nextWords}': 'ಮುಂದಿನ ಪರಿಶೀಲನೆ: {nextWords}',
+  'FY {financialYear}': 'ಆರ್ಥಿಕ ವರ್ಷ {financialYear}',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'ಕ್ಯಾಲಿಬ್ರೇಶನ್ ಸಬ್ಸಿಡಿ ಕ್ಲೇಮ್ {financialYear}: {fmtRs}',
+  'Next: {nextDate}': 'ಮುಂದಿನದು: {nextDate}',
+  '{no} is cancelled ({what})': '{no} ರದ್ದಾಗಿದೆ ({what})',
+  '{orderLabel} is not executed by IndianOil yet.':
+    '{orderLabel} ಅನ್ನು IndianOil ಇನ್ನೂ ಕಾರ್ಯಗತಗೊಳಿಸಿಲ್ಲ.',
+  'Your tanker plan is ready. {headlineSentences}':
+    'ನಿಮ್ಮ ಟ್ಯಾಂಕರ್ ಯೋಜನೆ ಸಿದ್ಧವಾಗಿದೆ. {headlineSentences}',
 };
