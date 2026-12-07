@@ -129,7 +129,7 @@ export const words: Readonly<Record<string, string>> = {
   "Got the density register page for {date} and it's on the record. We'll take a look.":
     '{date} کے کثافت رجسٹر کا صفحہ مل گیا اور ریکارڈ میں آ گیا ہے۔ ہم دیکھیں گے۔',
   "Got the photo. Several things are waiting — {items} — so we can't be sure which one it's for. Tap “Send photo” on our message for the one it's for. We'll look at it too.":
-    'تصویر مل گئی۔ کئی چیزیں باقی ہیں، {items}، اس لیے ہم یقین سے نہیں کہہ سکتے کہ یہ کس کی ہے۔ جس کی ہے اس کے لیے ہمارے میسج پر "Send photo" دبائیں۔ ہم اسے بھی دیکھیں گے۔',
+    'تصویر مل گئی۔ کئی چیزیں باقی ہیں، {items}، اس لیے ہم یقین سے نہیں کہہ سکتے کہ یہ کس کی ہے۔ جس کی ہے اس کے لیے ہمارے میسج پر "تصویر بھیجیں" دبائیں۔ ہم اسے بھی دیکھیں گے۔',
   "Got the photo, we have it. Nothing is pending from your side right now, but we'll still take a look at it.":
     'تصویر مل گئی، ہمارے پاس ہے۔ ابھی آپ کی طرف کچھ باقی نہیں ہے، لیکن ہم پھر بھی اسے دیکھیں گے۔',
   "Got the photo, we'll look at it. But your order isn't complete yet — please answer our question above, here.":
@@ -623,9 +623,9 @@ export const words: Readonly<Record<string, string>> = {
     '{en} کی DSR تیار ہے۔ اسٹاک variation حد سے زیادہ ہے، براہ کرم ایک نظر دیکھیں۔',
   'Here are the daily sales for {en}.': 'یہ {en} کی روزانہ فروخت ہے۔',
   'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP acknowledgement باقی ہے اور IndianOil نے آپ کی سپلائی روک دی ہے۔ نیچے “Do it for me” دبائیں، باقی ہم کر لیں گے۔',
+    'DU OTP acknowledgement باقی ہے اور IndianOil نے آپ کی سپلائی روک دی ہے۔ نیچے “میرے لیے کر دیں” دبائیں، باقی ہم کر لیں گے۔',
   'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP acknowledgement باقی ہے۔ نیچے “Do it for me” دبائیں، باقی ہم کر لیں گے۔',
+    'DU OTP acknowledgement باقی ہے۔ نیچے “میرے لیے کر دیں” دبائیں، باقی ہم کر لیں گے۔',
   'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
     'DU OTP acknowledgement باقی ہے اور سپلائی رکی ہوئی ہے۔ ہم اسے آپ کے لیے جمع کر سکتے ہیں۔',
   "A DU OTP acknowledgement is pending on IndianOil's portal. We can submit it for you.":
@@ -667,7 +667,7 @@ export const words: Readonly<Record<string, string>> = {
   'A PDF or a photo is fine. MDG fills in the calibration date.':
     'PDF یا تصویر ٹھیک ہے۔ MDG معائنے کی تاریخ خود بھر دیتی ہے۔',
   'Tap “Do it for me” below — MDG’s team will submit it on IndianOil’s portal for you.':
-    'نیچے “Do it for me” دبائیں — MDG کی ٹیم اسے آپ کے لیے IndianOil کے پورٹل پر جمع کرائے گی۔',
+    'نیچے “میرے لیے کر دیں” دبائیں — MDG کی ٹیم اسے آپ کے لیے IndianOil کے پورٹل پر جمع کرائے گی۔',
   'Read from the IndianOil portal': 'IndianOil پورٹل سے پڑھا گیا',
   'Diesel (HSD)': 'ڈیزل (HSD)',
   'Petrol (MS)': 'پیٹرول (MS)',
@@ -2227,7 +2227,7 @@ export const words: Readonly<Record<string, string>> = {
   'For your calibration subsidy claim ({en}), we need {en2}.':
     'آپ کے کیلیبریشن سبسڈی کلیم ({en}) کے لیے ہمیں {en2} چاہیے۔',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
-    '{en}\neMaaptaul سے PDF ڈاؤن لوڈ کریں، پھر نیچے "Choose file" دبائیں اور وہی PDF چنیں۔ کاغذ کی تصویر استعمال نہیں ہو سکتی۔',
+    '{en}\neMaaptaul سے PDF ڈاؤن لوڈ کریں، پھر نیچے "فائل منتخب کریں" دبائیں اور وہی PDF چنیں۔ کاغذ کی تصویر استعمال نہیں ہو سکتی۔',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'آپ کے سالانہ کیلیبریشن سبسڈی کلیم کے لیے، آپ کا کیلیبریشن سرٹیفکیٹ اور فیس کی رسید ڈاؤن لوڈ کرنے کے لیے ہمیں آپ کا eMaaptaul (بہار ناپ تول) لاگ ان چاہیے۔ اسے نیچے بھریں۔\nپاس ورڈ بھول گئے؟ "پاس ورڈ بھول گئے" دبائیں اور ہم آپ کے رجسٹرڈ موبائل پر آنے والے OTP سے اسے ری سیٹ کر دیں گے۔',
   'We need your eMaaptaul login': 'ہمیں آپ کا eMaaptaul لاگ ان چاہیے',
@@ -2284,7 +2284,7 @@ export const words: Readonly<Record<string, string>> = {
   'Please confirm that the photos were taken today of your own washroom, then send them.':
     'براہ کرم تصدیق کریں کہ تصویریں آج آپ کے اپنے واش روم کی لی گئی ہیں، پھر انہیں بھیجیں۔',
   'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
-    'ایک تصویر کسی پہلے دن کی ہے۔ براہ کرم آج دونوں تصویریں دوبارہ لیں، یا “Use the same photos” دبائیں۔',
+    'ایک تصویر کسی پہلے دن کی ہے۔ براہ کرم آج دونوں تصویریں دوبارہ لیں، یا “وہی تصویریں استعمال کریں” دبائیں۔',
   'There are no photos from last time to use. Please send new photos.':
     'پچھلی بار کی کوئی تصویر استعمال کے لیے موجود نہیں ہے۔ براہ کرم نئی تصویریں بھیجیں۔',
   'The photos from last time are gone. Please send new photos.':
@@ -2315,7 +2315,7 @@ export const words: Readonly<Record<string, string>> = {
   'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
     'الیکٹریکل آڈٹ کی تعمیل آج کئی بار چلائی جا چکی ہے۔ ہم اسے دیکھ رہے ہیں اور یہیں جواب دیں گے۔',
   'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
-    'الیکٹریکل آڈٹ کی تعمیل جمع ہو گئی ہے۔ IndianOil کے پورٹل پر {what} کے {n} پوائنٹ کو کارروائی کے طور پر “Done” کے ساتھ “Yes” (تعمیل ہوئی) نشان زد کر کے محفوظ اور جمع کر دیا گیا۔',
+    'الیکٹریکل آڈٹ کی تعمیل جمع ہو گئی ہے۔ IndianOil کے پورٹل پر {what} کے {n} پوائنٹ کو کارروائی کے طور پر “ہو گیا” کے ساتھ “جی ہاں” (تعمیل ہوئی) نشان زد کر کے محفوظ اور جمع کر دیا گیا۔',
   'audit no.': 'آڈٹ نمبر',
   'The portal still shows some points as open. We will check and tell you here.':
     'پورٹل پر ابھی بھی کچھ پوائنٹ کھلے دکھائی دے رہے ہیں۔ ہم جانچیں گے اور آپ کو یہیں بتائیں گے۔',
@@ -2571,7 +2571,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} اب IndianOil کی آرڈر لسٹ میں نہیں ہے، اس لیے منسوخ کرنے کو کچھ نہیں بچا۔ ہم نے کچھ نہیں بدلا۔',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'پورٹل بغیر پورے ہوئے آرڈر کو منسوخ یا واپس لیے جانے پر لسٹ سے ہٹا دیتا ہے — وہ اسے "Cancelled" نہیں دکھاتا۔ اگر آپ کو اس دن کے لیے اب بھی ایندھن چاہیے تو نیا آرڈر مانگیں۔',
+    'پورٹل بغیر پورے ہوئے آرڈر کو منسوخ یا واپس لیے جانے پر لسٹ سے ہٹا دیتا ہے — وہ اسے "منسوخ" نہیں دکھاتا۔ اگر آپ کو اس دن کے لیے اب بھی ایندھن چاہیے تو نیا آرڈر مانگیں۔',
   '{No} was not cancelled — {en}. Nothing changed.': '{No} منسوخ نہیں ہوا — {en}۔ کچھ نہیں بدلا۔',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
     '{No} منسوخ نہیں ہوا — پورٹل نے اسے منسوخ کرنے کی پیشکش نہیں کی، یا کوئی ایسی وجہ نہیں دی جو ہم چن سکیں۔ کچھ نہیں بدلا۔',
@@ -3494,7 +3494,7 @@ export const words: Readonly<Record<string, string>> = {
   'That DU has nothing pending any more.': 'اس DU میں اب کچھ بھی بقایا نہیں ہے۔',
   'It is being submitted to IndianOil right now. Wait a minute.':
     'یہ ابھی IndianOil کو جمع کیا جا رہا ہے۔ ایک منٹ رکیں۔',
-  'Press “Do it for me” first.': 'پہلے “Do it for me” دبائیں۔',
+  'Press “Do it for me” first.': 'پہلے “میرے لیے کر دیں” دبائیں۔',
   'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
     'اس پیٹرول پمپ کا کیلیبریشن سرٹیفکیٹ ہمارے پاس ابھی نہیں ہے۔ اسے اپ لوڈ کریں، یا eMaaptaul سے حاصل کریں۔',
   'Something is still missing. Fill every step first.': 'ابھی کچھ باقی ہے۔ پہلے ہر مرحلہ بھریں۔',
@@ -3538,9 +3538,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'اس پیٹرول پمپ کے لیے ابھی کوئی موک ڈرل منظور نہیں ہوئی۔ نئی شروع کریں۔',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'یہ رپورٹ پچھلی ڈرل کو ہی دوبارہ استعمال کرتی ہے۔ دوسری ایمرجنسی چننے کے لیے “A new kind of drill” منتخب کریں۔',
+    'یہ رپورٹ پچھلی ڈرل کو ہی دوبارہ استعمال کرتی ہے۔ دوسری ایمرجنسی چننے کے لیے “ایک نئی قسم کی ڈرل” منتخب کریں۔',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'یہ رپورٹ پچھلی ڈرل کی تصویریں ہی دوبارہ استعمال کرتی ہے۔ نئی تصویریں بھیجنے کے لیے “A new kind of drill” منتخب کریں۔',
+    'یہ رپورٹ پچھلی ڈرل کی تصویریں ہی دوبارہ استعمال کرتی ہے۔ نئی تصویریں بھیجنے کے لیے “ایک نئی قسم کی ڈرل” منتخب کریں۔',
   'Pick which emergency you practised first.': 'پہلے چنیں کہ آپ نے کون سی ایمرجنسی کی مشق کی۔',
   'Send both photos of the drill first ({n} are needed).':
     'پہلے ڈرل کی دونوں تصویریں بھیجیں ({n} درکار ہیں)۔',
@@ -3659,5 +3659,5 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'اسے جلد جمع کرانا ضروری ہے، ورنہ IndianOil آپ کی سپلائی روک سکتی ہے۔',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'ہم اسے آپ کے لیے جمع کرائیں گے۔ نیچے “Do it for me” دبائیں اور جو مانگا گیا ہے وہ بھیجیں۔',
+    'ہم اسے آپ کے لیے جمع کرائیں گے۔ نیچے “میرے لیے کر دیں” دبائیں اور جو مانگا گیا ہے وہ بھیجیں۔',
 };

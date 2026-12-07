@@ -137,7 +137,7 @@ export const words: Readonly<Record<string, string>> = {
   "Got the density register page for {date} and it's on the record. We'll take a look.":
     '{date} தேதிக்கான அடர்த்தி ரெஜிஸ்டர் பக்கம் கிடைத்தது, அது பதிவில் உள்ளது. நாங்கள் பார்க்கிறோம்.',
   "Got the photo. Several things are waiting — {items} — so we can't be sure which one it's for. Tap “Send photo” on our message for the one it's for. We'll look at it too.":
-    'போட்டோ கிடைத்தது. பல விஷயங்கள் காத்திருக்கின்றன — {items} — அதனால் இது எதற்கானது என்று எங்களுக்கு உறுதியாகத் தெரியவில்லை. இது எதற்கானதோ அதற்கு, எங்கள் மெசேஜில் உள்ள “Send photo” ஐ அழுத்துங்கள். நாங்களும் இதைப் பார்ப்போம்.',
+    'போட்டோ கிடைத்தது. பல விஷயங்கள் காத்திருக்கின்றன — {items} — அதனால் இது எதற்கானது என்று எங்களுக்கு உறுதியாகத் தெரியவில்லை. இது எதற்கானதோ அதற்கு, எங்கள் மெசேஜில் உள்ள “போட்டோ அனுப்புங்கள்” ஐ அழுத்துங்கள். நாங்களும் இதைப் பார்ப்போம்.',
   "Got the photo, we have it. Nothing is pending from your side right now, but we'll still take a look at it.":
     'போட்டோ கிடைத்தது, எங்களிடம் உள்ளது. இப்போது உங்கள் பக்கம் எதுவும் நிலுவையில் இல்லை, ஆனாலும் நாங்கள் இதைப் பார்ப்போம்.',
   "Got the photo, we'll look at it. But your order isn't complete yet — please answer our question above, here.":
@@ -166,9 +166,9 @@ export const words: Readonly<Record<string, string>> = {
   '🎬 Video': '🎬 வீடியோ',
   'Sorry, this is taking a little longer. We are on it and will tell you here soon.':
     'மன்னிக்கவும், இதற்குக் கொஞ்சம் அதிக நேரம் ஆகிறது. நாங்கள் பார்த்துக்கொண்டிருக்கிறோம், விரைவில் இங்கே சொல்வோம்.',
-  'Tap “Send photo” below.': 'கீழே உள்ள “Send photo” ஐ அழுத்துங்கள்.',
+  'Tap “Send photo” below.': 'கீழே உள்ள “போட்டோ அனுப்புங்கள்” ஐ அழுத்துங்கள்.',
   'Tap “Send photo” below, or choose a file.':
-    'கீழே உள்ள “Send photo” ஐ அழுத்துங்கள், அல்லது ஒரு ஃபைலைத் தேர்ந்தெடுங்கள்.',
+    'கீழே உள்ள “போட்டோ அனுப்புங்கள்” ஐ அழுத்துங்கள், அல்லது ஒரு ஃபைலைத் தேர்ந்தெடுங்கள்.',
   'We could not open that file. Please send a photo or PDF.':
     'அந்த ஃபைலை எங்களால் திறக்க முடியவில்லை. தயவுசெய்து போட்டோ அல்லது PDF அனுப்புங்கள்.',
   'We could not open that file. Please send a photo.':
@@ -1369,7 +1369,7 @@ export const words: Readonly<Record<string, string>> = {
   'For your calibration subsidy claim ({en}), we need {en2}.':
     'உங்கள் கேலிப்ரேஷன் மானிய கோரிக்கைக்காக ({en}) எங்களுக்கு {en2} தேவை.',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
-    '{en}\neMaaptaul இலிருந்து PDF ஐப் பதிவிறக்குங்கள், பிறகு கீழே உள்ள “Choose file” ஐ அழுத்தி அந்த PDF ஐத் தேர்ந்தெடுங்கள். தாளின் போட்டோவைப் பயன்படுத்த முடியாது.',
+    '{en}\neMaaptaul இலிருந்து PDF ஐப் பதிவிறக்குங்கள், பிறகு கீழே உள்ள “ஃபைலைத் தேர்ந்தெடுங்கள்” ஐ அழுத்தி அந்த PDF ஐத் தேர்ந்தெடுங்கள். தாளின் போட்டோவைப் பயன்படுத்த முடியாது.',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'உங்கள் ஆண்டு கேலிப்ரேஷன் மானிய கோரிக்கைக்கு, உங்கள் கேலிப்ரேஷன் சான்றிதழையும் கட்டண ரசீதையும் பதிவிறக்க, உங்கள் eMaaptaul (பிகார் எடை மற்றும் அளவுகள்) லாகின் எங்களுக்குத் தேவை. கீழே நிரப்புங்கள்.\nபாஸ்வேர்டு நினைவில் இல்லையா? “Forgot password” ஐ அழுத்துங்கள், உங்கள் பதிவு செய்த மொபைலுக்கு அனுப்பப்படும் OTP மூலம் நாங்கள் அதை மாற்றி அமைப்போம்.',
   'We need your eMaaptaul login': 'உங்கள் eMaaptaul லாகின் எங்களுக்குத் தேவை',
@@ -1737,7 +1737,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} இப்போது IndianOil இன் ஆர்டர் பட்டியலில் இல்லை, அதனால் ரத்து செய்ய எதுவும் இல்லை. நாங்கள் எதையும் மாற்றவில்லை.',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'செயல்படுத்தப்படாத ஆர்டர் ரத்து செய்யப்பட்டாலோ திரும்பப் பெறப்பட்டாலோ போர்ட்டல் அதைப் பட்டியலிலிருந்து நீக்கிவிடும் — அதை "Cancelled" என்று காட்டாது. அந்த நாளுக்கு இன்னும் எரிபொருள் தேவைப்பட்டால், புதிய ஆர்டர் கேளுங்கள்.',
+    'செயல்படுத்தப்படாத ஆர்டர் ரத்து செய்யப்பட்டாலோ திரும்பப் பெறப்பட்டாலோ போர்ட்டல் அதைப் பட்டியலிலிருந்து நீக்கிவிடும் — அதை "ரத்து செய்யப்பட்டது" என்று காட்டாது. அந்த நாளுக்கு இன்னும் எரிபொருள் தேவைப்பட்டால், புதிய ஆர்டர் கேளுங்கள்.',
   '{No} was not cancelled — {en}. Nothing changed.':
     '{No} ரத்து செய்யப்படவில்லை — {en}. எதுவும் மாறவில்லை.',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
@@ -3613,7 +3613,7 @@ export const words: Readonly<Record<string, string>> = {
   'That DU has nothing pending any more.': 'அந்த DU க்கு இனி நிலுவையில் எதுவும் இல்லை.',
   'It is being submitted to IndianOil right now. Wait a minute.':
     'இது இப்போது IndianOil இடம் சமர்ப்பிக்கப்படுகிறது. ஒரு நிமிடம் காத்திருங்கள்.',
-  'Press “Do it for me” first.': 'முதலில் “Do it for me” ஐ அழுத்துங்கள்.',
+  'Press “Do it for me” first.': 'முதலில் “எனக்காக செய்யுங்கள்” ஐ அழுத்துங்கள்.',
   'There is no DU OTP acknowledgement pending.': 'நிலுவையில் உள்ள DU OTP ஒப்புகை எதுவும் இல்லை.',
   'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
     'இந்த பெட்ரோல் பங்க்கிற்கான அளவுத்திருத்தச் சான்றிதழ் எங்களிடம் இன்னும் இல்லை. அதைப் பதிவேற்றுங்கள், அல்லது eMaaptaul இலிருந்து பெறுங்கள்.',
@@ -3659,9 +3659,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'இந்த பெட்ரோல் பங்க்கிற்கு எந்த மாக் டிரில்லும் இன்னும் அங்கீகரிக்கப்படவில்லை. புதியதைத் தொடங்குங்கள்.',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'இந்த ரிப்போர்ட் கடைசி டிரில்லையே மீண்டும் பயன்படுத்துகிறது. வேறு அவசரநிலையைத் தேர்ந்தெடுக்க “A new kind of drill” ஐத் தேர்ந்தெடுங்கள்.',
+    'இந்த ரிப்போர்ட் கடைசி டிரில்லையே மீண்டும் பயன்படுத்துகிறது. வேறு அவசரநிலையைத் தேர்ந்தெடுக்க “புதிய வகை டிரில்” ஐத் தேர்ந்தெடுங்கள்.',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'இந்த ரிப்போர்ட் கடைசி டிரில்லின் போட்டோக்களையே மீண்டும் பயன்படுத்துகிறது. புதியவற்றை அனுப்ப “A new kind of drill” ஐத் தேர்ந்தெடுங்கள்.',
+    'இந்த ரிப்போர்ட் கடைசி டிரில்லின் போட்டோக்களையே மீண்டும் பயன்படுத்துகிறது. புதியவற்றை அனுப்ப “புதிய வகை டிரில்” ஐத் தேர்ந்தெடுங்கள்.',
   'Pick which emergency you practised first.':
     'முதலில் நீங்கள் எந்த அவசரநிலையைப் பயிற்சி செய்தீர்கள் என்பதைத் தேர்ந்தெடுங்கள்.',
   'Send both photos of the drill first ({n} are needed).':
@@ -3796,7 +3796,7 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'இதை விரைவில் சமர்ப்பிக்க வேண்டும், இல்லையெனில் IndianOil உங்கள் சப்ளையை நிறுத்தக்கூடும்.',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'இதை நாங்கள் உங்களுக்காகச் சமர்ப்பிப்போம். கீழே உள்ள “Do it for me” ஐ அழுத்தி, அது கேட்பதை அனுப்புங்கள்.',
+    'இதை நாங்கள் உங்களுக்காகச் சமர்ப்பிப்போம். கீழே உள்ள “எனக்காக செய்யுங்கள்” ஐ அழுத்தி, அது கேட்பதை அனுப்புங்கள்.',
   'We have submitted the DU OTP acknowledgement to IndianOil:':
     'DU OTP ஒப்புகையை நாங்கள் IndianOil க்கு சமர்ப்பித்துள்ளோம்:',
 };

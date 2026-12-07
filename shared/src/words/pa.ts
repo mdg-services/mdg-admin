@@ -203,9 +203,9 @@ export const words: Readonly<Record<string, string>> = {
     'ਬੈਂਕ ਦੀਆਂ ਛੁੱਟੀਆਂ ਹਰ ਰਾਜ ਵਿੱਚ ਵੱਖਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਇਸ ਨਾਲ ਤੁਹਾਡੀਆਂ ਉਧਾਰ ਦੀਆਂ ਅੰਤਿਮ ਤਾਰੀਖ਼ਾਂ ਸਹੀ ਰਹਿੰਦੀਆਂ ਹਨ।',
   email: 'ਈ-ਮੇਲ',
   'We could not send your bill again just now. Ask again in a little while, or tap "Send again" on the bill strip at the top.':
-    'ਅਸੀਂ ਹੁਣੇ ਤੁਹਾਡਾ ਬਿੱਲ ਦੁਬਾਰਾ ਨਹੀਂ ਭੇਜ ਸਕੇ। ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਫਿਰ ਕਹੋ, ਜਾਂ ਉੱਪਰ ਬਿੱਲ ਵਾਲੀ ਪੱਟੀ ਉੱਤੇ "Send again" ਦਬਾਓ।',
+    'ਅਸੀਂ ਹੁਣੇ ਤੁਹਾਡਾ ਬਿੱਲ ਦੁਬਾਰਾ ਨਹੀਂ ਭੇਜ ਸਕੇ। ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਫਿਰ ਕਹੋ, ਜਾਂ ਉੱਪਰ ਬਿੱਲ ਵਾਲੀ ਪੱਟੀ ਉੱਤੇ "ਦੁਬਾਰਾ ਭੇਜੋ" ਦਬਾਓ।',
   ' To get the bill again, tap "Send again" on the bill strip at the top.':
-    ' ਬਿੱਲ ਦੁਬਾਰਾ ਲੈਣ ਲਈ, ਉੱਪਰ ਬਿੱਲ ਵਾਲੀ ਪੱਟੀ ਉੱਤੇ "Send again" ਦਬਾਓ।',
+    ' ਬਿੱਲ ਦੁਬਾਰਾ ਲੈਣ ਲਈ, ਉੱਪਰ ਬਿੱਲ ਵਾਲੀ ਪੱਟੀ ਉੱਤੇ "ਦੁਬਾਰਾ ਭੇਜੋ" ਦਬਾਓ।',
   'Complete payment': 'ਭੁਗਤਾਨ ਪੂਰਾ ਕਰੋ',
   "Welcome to Dealer Kavach! This is your direct chat with MDG's team — ask anything here. Below is a short video on how the app works. It also shows how to add your partner as another owner, so either of you can fill in what we ask for. To begin, tell us which company your petrol pump is with.":
     'Dealer Kavach ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ! ਇਹ MDG ਦੀ ਟੀਮ ਨਾਲ ਤੁਹਾਡੀ ਸਿੱਧੀ ਚੈਟ ਹੈ — ਇੱਥੇ ਕੁਝ ਵੀ ਪੁੱਛੋ। ਹੇਠਾਂ ਐਪ ਕਿਵੇਂ ਕੰਮ ਕਰਦੀ ਹੈ, ਇਸ ਬਾਰੇ ਇੱਕ ਛੋਟੀ ਵੀਡੀਓ ਹੈ। ਇਸ ਵਿੱਚ ਇਹ ਵੀ ਦਿਖਾਇਆ ਗਿਆ ਹੈ ਕਿ ਆਪਣੇ ਸਾਂਝੇਦਾਰ ਨੂੰ ਦੂਜੇ ਮਾਲਕ ਵਜੋਂ ਕਿਵੇਂ ਜੋੜਨਾ ਹੈ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਦੋਵੇਂ ਉਹ ਭਰ ਸਕੋ ਜੋ ਅਸੀਂ ਪੁੱਛਦੇ ਹਾਂ। ਸ਼ੁਰੂ ਕਰਨ ਲਈ, ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਤੁਹਾਡਾ ਪੈਟਰੋਲ ਪੰਪ ਕਿਸ ਕੰਪਨੀ ਨਾਲ ਹੈ।',
@@ -237,7 +237,7 @@ export const words: Readonly<Record<string, string>> = {
     'ਤੁਹਾਡੇ ਪੋਰਟਲ ਲੌਗਇਨ ਅਜੇ ਬਾਕੀ ਹਨ। ਇਸ ਚੈਟ ਵਿੱਚ ਲੌਗਇਨ ਵਾਲਾ ਡੱਬਾ ਖੋਲ੍ਹੋ ਅਤੇ ਉਹ ਪਾ ਦਿਓ। ਕੋਈ ਸਵਾਲ ਹੋਵੇ ਤਾਂ ਇੱਥੇ ਪੁੱਛੋ।',
   'Add your portal logins': 'ਆਪਣੇ ਪੋਰਟਲ ਲੌਗਇਨ ਪਾਓ',
   'Which password do you want to change? Choose it below — then type the new one there, or tap "Forgot password?".':
-    'ਤੁਸੀਂ ਕਿਹੜਾ ਪਾਸਵਰਡ ਬਦਲਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਹੇਠਾਂ ਚੁਣੋ — ਫਿਰ ਉੱਥੇ ਨਵਾਂ ਪਾਸਵਰਡ ਲਿਖੋ, ਜਾਂ "Forgot password?" ਦਬਾਓ।',
+    'ਤੁਸੀਂ ਕਿਹੜਾ ਪਾਸਵਰਡ ਬਦਲਣਾ ਚਾਹੁੰਦੇ ਹੋ? ਹੇਠਾਂ ਚੁਣੋ — ਫਿਰ ਉੱਥੇ ਨਵਾਂ ਪਾਸਵਰਡ ਲਿਖੋ, ਜਾਂ "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?" ਦਬਾਓ।',
   'Which password to change': 'ਕਿਹੜਾ ਪਾਸਵਰਡ ਬਦਲਣਾ ਹੈ',
   'Do you also own a tanker? If yes, we also need your IndianOil Partners login. Tap Yes or No below.':
     'ਕੀ ਤੁਹਾਡਾ ਆਪਣਾ ਟੈਂਕਰ ਵੀ ਹੈ? ਜੇ ਹਾਂ, ਤਾਂ ਸਾਨੂੰ ਤੁਹਾਡਾ IndianOil Partners ਲੌਗਇਨ ਵੀ ਚਾਹੀਦਾ ਹੈ। ਹੇਠਾਂ ਹਾਂ ਜਾਂ ਨਹੀਂ ਦਬਾਓ।',
@@ -245,9 +245,9 @@ export const words: Readonly<Record<string, string>> = {
   'The reset stopped part-way. Tap Forgot password again to start over.':
     'ਰੀਸੈੱਟ ਵਿਚਾਲੇ ਹੀ ਰੁਕ ਗਿਆ। ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ Forgot password ਦੁਬਾਰਾ ਦਬਾਓ।',
   'IndianOil has expired your SDMS password (it asks for a new one every few months). If you have already set a new one, enter it below. If not, tap "Forgot password?" — an OTP will come to the mobile registered with SDMS; type the OTP and your new password here, and we do the rest.':
-    'IndianOil ਨੇ ਤੁਹਾਡਾ SDMS ਪਾਸਵਰਡ ਮਿਆਦ ਪੁੱਗਿਆ ਕਰ ਦਿੱਤਾ ਹੈ (ਇਹ ਹਰ ਕੁਝ ਮਹੀਨਿਆਂ ਬਾਅਦ ਨਵਾਂ ਪਾਸਵਰਡ ਮੰਗਦਾ ਹੈ)। ਜੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਨਵਾਂ ਪਾਸਵਰਡ ਬਣਾ ਲਿਆ ਹੈ, ਤਾਂ ਉਹ ਹੇਠਾਂ ਲਿਖੋ। ਜੇ ਨਹੀਂ, ਤਾਂ "Forgot password?" ਦਬਾਓ — SDMS ਵਿੱਚ ਰਜਿਸਟਰ ਮੋਬਾਈਲ ਉੱਤੇ ਇੱਕ OTP ਆਵੇਗਾ; OTP ਅਤੇ ਆਪਣਾ ਨਵਾਂ ਪਾਸਵਰਡ ਇੱਥੇ ਲਿਖੋ, ਬਾਕੀ ਅਸੀਂ ਕਰ ਲਵਾਂਗੇ।',
+    'IndianOil ਨੇ ਤੁਹਾਡਾ SDMS ਪਾਸਵਰਡ ਮਿਆਦ ਪੁੱਗਿਆ ਕਰ ਦਿੱਤਾ ਹੈ (ਇਹ ਹਰ ਕੁਝ ਮਹੀਨਿਆਂ ਬਾਅਦ ਨਵਾਂ ਪਾਸਵਰਡ ਮੰਗਦਾ ਹੈ)। ਜੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਨਵਾਂ ਪਾਸਵਰਡ ਬਣਾ ਲਿਆ ਹੈ, ਤਾਂ ਉਹ ਹੇਠਾਂ ਲਿਖੋ। ਜੇ ਨਹੀਂ, ਤਾਂ "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?" ਦਬਾਓ — SDMS ਵਿੱਚ ਰਜਿਸਟਰ ਮੋਬਾਈਲ ਉੱਤੇ ਇੱਕ OTP ਆਵੇਗਾ; OTP ਅਤੇ ਆਪਣਾ ਨਵਾਂ ਪਾਸਵਰਡ ਇੱਥੇ ਲਿਖੋ, ਬਾਕੀ ਅਸੀਂ ਕਰ ਲਵਾਂਗੇ।',
   'Your SDMS password no longer works — it may have been changed. Enter the new one below, or tap "Forgot password?" to set a new one with an OTP.':
-    'ਤੁਹਾਡਾ SDMS ਪਾਸਵਰਡ ਹੁਣ ਨਹੀਂ ਚੱਲ ਰਿਹਾ — ਹੋ ਸਕਦਾ ਹੈ ਇਹ ਬਦਲਿਆ ਗਿਆ ਹੋਵੇ। ਨਵਾਂ ਪਾਸਵਰਡ ਹੇਠਾਂ ਲਿਖੋ, ਜਾਂ OTP ਨਾਲ ਨਵਾਂ ਬਣਾਉਣ ਲਈ "Forgot password?" ਦਬਾਓ।',
+    'ਤੁਹਾਡਾ SDMS ਪਾਸਵਰਡ ਹੁਣ ਨਹੀਂ ਚੱਲ ਰਿਹਾ — ਹੋ ਸਕਦਾ ਹੈ ਇਹ ਬਦਲਿਆ ਗਿਆ ਹੋਵੇ। ਨਵਾਂ ਪਾਸਵਰਡ ਹੇਠਾਂ ਲਿਖੋ, ਜਾਂ OTP ਨਾਲ ਨਵਾਂ ਬਣਾਉਣ ਲਈ "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?" ਦਬਾਓ।',
   'Your SDMS password has expired': 'ਤੁਹਾਡੇ SDMS ਪਾਸਵਰਡ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ',
   'Your SDMS password is not working': 'ਤੁਹਾਡਾ SDMS ਪਾਸਵਰਡ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ',
   'Your SDMS password has expired, we need a new one':
@@ -661,7 +661,7 @@ export const words: Readonly<Record<string, string>> = {
   'For your calibration subsidy claim ({en}), we need {en2}.':
     'ਤੁਹਾਡੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ({en}) ਲਈ ਸਾਨੂੰ {en2} ਚਾਹੀਦਾ ਹੈ।',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
-    '{en}\neMaaptaul ਤੋਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਫਿਰ ਹੇਠਾਂ “Choose file” ਦਬਾਓ ਅਤੇ ਉਹ PDF ਚੁਣੋ। ਕਾਗਜ਼ ਦੀ ਫੋਟੋ ਨਹੀਂ ਵਰਤੀ ਜਾ ਸਕਦੀ।',
+    '{en}\neMaaptaul ਤੋਂ PDF ਡਾਊਨਲੋਡ ਕਰੋ, ਫਿਰ ਹੇਠਾਂ “ਫ਼ਾਈਲ ਚੁਣੋ” ਦਬਾਓ ਅਤੇ ਉਹ PDF ਚੁਣੋ। ਕਾਗਜ਼ ਦੀ ਫੋਟੋ ਨਹੀਂ ਵਰਤੀ ਜਾ ਸਕਦੀ।',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'ਤੁਹਾਡੇ ਸਾਲਾਨਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ਲਈ, ਤੁਹਾਡਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫ਼ਿਕੇਟ ਅਤੇ ਫ਼ੀਸ ਦੀ ਰਸੀਦ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡੇ eMaaptaul (ਬਿਹਾਰ ਵਜ਼ਨ ਅਤੇ ਮਾਪ) ਦਾ ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ। ਹੇਠਾਂ ਭਰੋ।\nਪਾਸਵਰਡ ਭੁੱਲ ਗਏ? “Forgot password” ਦਬਾਓ ਅਤੇ ਅਸੀਂ ਤੁਹਾਡੇ ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਉੱਤੇ ਆਉਣ ਵਾਲੇ OTP ਨਾਲ ਇਸ ਨੂੰ ਰੀਸੈੱਟ ਕਰ ਦੇਵਾਂਗੇ।',
   'We need your eMaaptaul login': 'ਸਾਨੂੰ ਤੁਹਾਡਾ eMaaptaul ਲੌਗਇਨ ਚਾਹੀਦਾ ਹੈ',
@@ -788,7 +788,7 @@ export const words: Readonly<Record<string, string>> = {
   'Please confirm that the photos were taken today of your own washroom, then send them.':
     'ਕਿਰਪਾ ਕਰਕੇ ਪੱਕਾ ਕਰੋ ਕਿ ਫੋਟੋਆਂ ਅੱਜ ਤੁਹਾਡੇ ਆਪਣੇ ਵਾਸ਼ਰੂਮ ਦੀਆਂ ਖਿੱਚੀਆਂ ਗਈਆਂ ਹਨ, ਫਿਰ ਇਹ ਭੇਜੋ।',
   'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
-    'ਇੱਕ ਫੋਟੋ ਪਹਿਲਾਂ ਦੇ ਕਿਸੇ ਦਿਨ ਦੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਦੋਵੇਂ ਫੋਟੋਆਂ ਅੱਜ ਦੁਬਾਰਾ ਖਿੱਚੋ, ਜਾਂ “Use the same photos” ਦਬਾਓ।',
+    'ਇੱਕ ਫੋਟੋ ਪਹਿਲਾਂ ਦੇ ਕਿਸੇ ਦਿਨ ਦੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਦੋਵੇਂ ਫੋਟੋਆਂ ਅੱਜ ਦੁਬਾਰਾ ਖਿੱਚੋ, ਜਾਂ “ਇਹੀ ਫੋਟੋਆਂ ਵਰਤੋ” ਦਬਾਓ।',
   'There are no photos from last time to use. Please send new photos.':
     'ਵਰਤਣ ਲਈ ਪਿਛਲੀ ਵਾਰ ਦੀਆਂ ਕੋਈ ਫੋਟੋਆਂ ਨਹੀਂ ਹਨ। ਕਿਰਪਾ ਕਰਕੇ ਨਵੀਆਂ ਫੋਟੋਆਂ ਭੇਜੋ।',
   'The photos from last time are gone. Please send new photos.':
@@ -860,12 +860,12 @@ export const words: Readonly<Record<string, string>> = {
   'A PDF or a photo is fine. MDG fills in the calibration date.':
     'PDF ਜਾਂ ਫੋਟੋ ਠੀਕ ਹੈ। ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ MDG ਭਰ ਦੇਵੇਗੀ।',
   'Tap “Do it for me” below — MDG’s team will submit it on IndianOil’s portal for you.':
-    "ਹੇਠਾਂ “Do it for me” ਦਬਾਓ — MDG ਟੀਮ ਤੁਹਾਡੇ ਲਈ ਇਸ ਨੂੰ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕਰ ਦੇਵੇਗੀ।",
+    "ਹੇਠਾਂ “ਮੇਰੇ ਲਈ ਕਰ ਦਿਓ” ਦਬਾਓ — MDG ਟੀਮ ਤੁਹਾਡੇ ਲਈ ਇਸ ਨੂੰ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਜਮ੍ਹਾਂ ਕਰ ਦੇਵੇਗੀ।",
   'Read from the IndianOil portal': 'IndianOil ਪੋਰਟਲ ਤੋਂ ਪੜ੍ਹਿਆ ਗਿਆ',
   'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
-    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ ਅਤੇ IndianOil ਨੇ ਤੁਹਾਡੀ ਸਪਲਾਈ ਰੋਕ ਦਿੱਤੀ ਹੈ। ਹੇਠਾਂ “Do it for me” ਦਬਾਓ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਕਰ ਦੇਵਾਂਗੇ।',
+    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ ਅਤੇ IndianOil ਨੇ ਤੁਹਾਡੀ ਸਪਲਾਈ ਰੋਕ ਦਿੱਤੀ ਹੈ। ਹੇਠਾਂ “ਮੇਰੇ ਲਈ ਕਰ ਦਿਓ” ਦਬਾਓ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਕਰ ਦੇਵਾਂਗੇ।',
   'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
-    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਹੇਠਾਂ “Do it for me” ਦਬਾਓ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਕਰ ਦੇਵਾਂਗੇ।',
+    'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਹੇਠਾਂ “ਮੇਰੇ ਲਈ ਕਰ ਦਿਓ” ਦਬਾਓ ਅਤੇ ਬਾਕੀ ਅਸੀਂ ਕਰ ਦੇਵਾਂਗੇ।',
   'A DU OTP acknowledgement is pending': 'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ',
   'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
     'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ ਅਤੇ ਸਪਲਾਈ ਬੰਦ ਹੈ। ਅਸੀਂ ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਸਬਮਿਟ ਕਰ ਸਕਦੇ ਹਾਂ।',
@@ -1141,7 +1141,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} ਹੁਣ IndianOil ਦੀ ਆਰਡਰ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਰੱਦ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ ਬਚਿਆ। ਅਸੀਂ ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'ਪੋਰਟਲ ਕਿਸੇ ਨਾ ਪੂਰੇ ਹੋਏ ਆਰਡਰ ਨੂੰ ਰੱਦ ਜਾਂ ਵਾਪਸ ਲਏ ਜਾਣ ਤੋਂ ਬਾਅਦ ਸੂਚੀ ਵਿੱਚੋਂ ਹਟਾ ਦਿੰਦਾ ਹੈ — ਇਹ ਉਸ ਨੂੰ "Cancelled" ਨਹੀਂ ਵਿਖਾਉਂਦਾ। ਜੇ ਤੁਹਾਨੂੰ ਉਸ ਦਿਨ ਲਈ ਹਾਲੇ ਵੀ ਬਾਲਣ ਚਾਹੀਦਾ ਹੈ ਤਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਕਹੋ।',
+    'ਪੋਰਟਲ ਕਿਸੇ ਨਾ ਪੂਰੇ ਹੋਏ ਆਰਡਰ ਨੂੰ ਰੱਦ ਜਾਂ ਵਾਪਸ ਲਏ ਜਾਣ ਤੋਂ ਬਾਅਦ ਸੂਚੀ ਵਿੱਚੋਂ ਹਟਾ ਦਿੰਦਾ ਹੈ — ਇਹ ਉਸ ਨੂੰ "ਰੱਦ ਕੀਤਾ ਗਿਆ" ਨਹੀਂ ਵਿਖਾਉਂਦਾ। ਜੇ ਤੁਹਾਨੂੰ ਉਸ ਦਿਨ ਲਈ ਹਾਲੇ ਵੀ ਬਾਲਣ ਚਾਹੀਦਾ ਹੈ ਤਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਕਹੋ।',
   '{No} was not cancelled — {en}. Nothing changed.': '{No} ਰੱਦ ਨਹੀਂ ਹੋਇਆ — {en}। ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
     '{No} ਰੱਦ ਨਹੀਂ ਹੋਇਆ — ਪੋਰਟਲ ਨੇ ਇਸ ਨੂੰ ਰੱਦ ਕਰਨ ਦੀ ਪੇਸ਼ਕਸ਼ ਨਹੀਂ ਕੀਤੀ, ਜਾਂ ਕੋਈ ਅਜਿਹਾ ਕਾਰਨ ਨਹੀਂ ਦਿੱਤਾ ਜੋ ਅਸੀਂ ਚੁਣ ਸਕਦੇ। ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ।',
@@ -1713,7 +1713,7 @@ export const words: Readonly<Record<string, string>> = {
   "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
     '{en} ਆਪਣਾ {en2} ਲੌਗਇਨ (IndianOil ਦਾ ਬਿਜ਼ਨਸ ਲੌਗਇਨ) ਵੀ ਭਰੋ — ਸਾਨੂੰ ਇੱਕ ਕੰਮ ਲਈ ਇਸ ਦੀ ਲੋੜ ਹੈ।',
   'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
-    'ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਇੱਕ ਕੰਮ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡਾ {en} ਲੌਗਇਨ (IndianOil ਦਾ ਬਿਜ਼ਨਸ ਲੌਗਇਨ) ਚਾਹੀਦਾ ਹੈ। ਇਸ ਨੂੰ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਭਰੋ — ਇਹ ਚੈਟ ਵਿੱਚ ਕਦੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ। ਪਾਸਵਰਡ ਯਾਦ ਨਹੀਂ? "Forgot password?" ਦਬਾਓ — ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਉੱਤੇ OTP ਆਵੇਗਾ।',
+    'ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਇੱਕ ਕੰਮ ਲਈ ਸਾਨੂੰ ਤੁਹਾਡਾ {en} ਲੌਗਇਨ (IndianOil ਦਾ ਬਿਜ਼ਨਸ ਲੌਗਇਨ) ਚਾਹੀਦਾ ਹੈ। ਇਸ ਨੂੰ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਭਰੋ — ਇਹ ਚੈਟ ਵਿੱਚ ਕਦੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ। ਪਾਸਵਰਡ ਯਾਦ ਨਹੀਂ? "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?" ਦਬਾਓ — ਰਜਿਸਟਰਡ ਮੋਬਾਈਲ ਉੱਤੇ OTP ਆਵੇਗਾ।',
   'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
     'ਤੁਹਾਡਾ ਪੁਰਾਣਾ {en} ਪਾਸਵਰਡ ਹੁਣ ਕੰਮ ਨਹੀਂ ਕਰਦਾ — ਸ਼ਾਇਦ ਇਹ ਬਦਲ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਨਵਾਂ ਹੇਠਾਂ ਡੱਬੇ ਵਿੱਚ ਭਰੋ।',
   'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
@@ -3049,9 +3049,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਹਾਲੇ ਤੱਕ ਕੋਈ ਮੌਕ ਡ੍ਰਿਲ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੋਈ। ਨਵੀਂ ਸ਼ੁਰੂ ਕਰੋ।',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'ਇਹ ਰਿਪੋਰਟ ਪਿਛਲੀ ਡ੍ਰਿਲ ਨੂੰ ਹੀ ਵਰਤਦੀ ਹੈ। ਕੋਈ ਹੋਰ ਐਮਰਜੈਂਸੀ ਚੁਣਨ ਲਈ “A new kind of drill” ਚੁਣੋ।',
+    'ਇਹ ਰਿਪੋਰਟ ਪਿਛਲੀ ਡ੍ਰਿਲ ਨੂੰ ਹੀ ਵਰਤਦੀ ਹੈ। ਕੋਈ ਹੋਰ ਐਮਰਜੈਂਸੀ ਚੁਣਨ ਲਈ “ਨਵੀਂ ਕਿਸਮ ਦੀ ਡ੍ਰਿਲ” ਚੁਣੋ।',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'ਇਹ ਰਿਪੋਰਟ ਪਿਛਲੀ ਡ੍ਰਿਲ ਦੀਆਂ ਫੋਟੋਆਂ ਹੀ ਵਰਤਦੀ ਹੈ। ਨਵੀਆਂ ਭੇਜਣ ਲਈ “A new kind of drill” ਚੁਣੋ।',
+    'ਇਹ ਰਿਪੋਰਟ ਪਿਛਲੀ ਡ੍ਰਿਲ ਦੀਆਂ ਫੋਟੋਆਂ ਹੀ ਵਰਤਦੀ ਹੈ। ਨਵੀਆਂ ਭੇਜਣ ਲਈ “ਨਵੀਂ ਕਿਸਮ ਦੀ ਡ੍ਰਿਲ” ਚੁਣੋ।',
   'Pick which emergency you practised first.': 'ਪਹਿਲਾਂ ਚੁਣੋ ਕਿ ਤੁਸੀਂ ਕਿਹੜੀ ਐਮਰਜੈਂਸੀ ਦਾ ਅਭਿਆਸ ਕੀਤਾ।',
   'Send both photos of the drill first ({n} are needed).':
     'ਪਹਿਲਾਂ ਡ੍ਰਿਲ ਦੀਆਂ ਦੋਵੇਂ ਫੋਟੋਆਂ ਭੇਜੋ ({n} ਚਾਹੀਦੀਆਂ ਹਨ)।',
@@ -3690,7 +3690,7 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'ਇਹ ਜਲਦੀ ਜਮ੍ਹਾਂ ਕਰਨਾ ਪਵੇਗਾ, ਨਹੀਂ ਤਾਂ IndianOil ਤੁਹਾਡੀ ਸਪਲਾਈ ਰੋਕ ਸਕਦੀ ਹੈ।',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'ਅਸੀਂ ਇਹ ਤੁਹਾਡੇ ਲਈ ਜਮ੍ਹਾਂ ਕਰ ਦੇਵਾਂਗੇ। ਹੇਠਾਂ “Do it for me” ਦਬਾਓ ਅਤੇ ਜੋ ਮੰਗਿਆ ਜਾਵੇ ਉਹ ਭੇਜੋ।',
+    'ਅਸੀਂ ਇਹ ਤੁਹਾਡੇ ਲਈ ਜਮ੍ਹਾਂ ਕਰ ਦੇਵਾਂਗੇ। ਹੇਠਾਂ “ਮੇਰੇ ਲਈ ਕਰ ਦਿਓ” ਦਬਾਓ ਅਤੇ ਜੋ ਮੰਗਿਆ ਜਾਵੇ ਉਹ ਭੇਜੋ।',
   'We have submitted the DU OTP acknowledgement to IndianOil:':
     'ਅਸੀਂ DU OTP ਐਕਨੌਲੇਜਮੈਂਟ IndianOil ਨੂੰ ਜਮ੍ਹਾਂ ਕਰਵਾ ਦਿੱਤੀ ਹੈ:',
 };

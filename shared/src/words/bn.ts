@@ -243,7 +243,7 @@ export const words: Readonly<Record<string, string>> = {
     'আপনার পোর্টালের লগইনগুলো এখনও বাকি আছে। এই চ্যাটে লগইন বক্সটি খুলে সেগুলো যোগ করুন। কোনো প্রশ্ন থাকলে এখানেই জিজ্ঞেস করুন।',
   'Add your portal logins': 'আপনার পোর্টালের লগইনগুলো যোগ করুন',
   'Which password do you want to change? Choose it below — then type the new one there, or tap "Forgot password?".':
-    'কোন পাসওয়ার্ড বদলাতে চান? নিচ থেকে বেছে নিন — তারপর সেখানে নতুনটা লিখুন, অথবা "Forgot password?" চাপুন।',
+    'কোন পাসওয়ার্ড বদলাতে চান? নিচ থেকে বেছে নিন — তারপর সেখানে নতুনটা লিখুন, অথবা "পাসওয়ার্ড ভুলে গেছেন?" চাপুন।',
   'Which password to change': 'কোন পাসওয়ার্ড বদলাবেন',
   'Do you also own a tanker? If yes, we also need your IndianOil Partners login. Tap Yes or No below.':
     'আপনার কি ট্যাঙ্কারও আছে? থাকলে আমাদের আপনার IndianOil Partners লগইনও লাগবে। নিচে হ্যাঁ বা না চাপুন।',
@@ -251,9 +251,9 @@ export const words: Readonly<Record<string, string>> = {
   'The reset stopped part-way. Tap Forgot password again to start over.':
     'রিসেট মাঝপথে থেমে গেছে। আবার শুরু করতে Forgot password আবার চাপুন।',
   'IndianOil has expired your SDMS password (it asks for a new one every few months). If you have already set a new one, enter it below. If not, tap "Forgot password?" — an OTP will come to the mobile registered with SDMS; type the OTP and your new password here, and we do the rest.':
-    'IndianOil আপনার SDMS পাসওয়ার্ডের মেয়াদ শেষ করে দিয়েছে (তারা কয়েক মাস পরপর নতুন পাসওয়ার্ড চায়)। নতুন পাসওয়ার্ড আগেই বানিয়ে থাকলে নিচে লিখুন। না বানিয়ে থাকলে "Forgot password?" চাপুন — SDMS-এ নথিভুক্ত মোবাইলে একটা OTP আসবে; OTP আর আপনার নতুন পাসওয়ার্ড এখানে লিখুন, বাকিটা আমরা করে নেব।',
+    'IndianOil আপনার SDMS পাসওয়ার্ডের মেয়াদ শেষ করে দিয়েছে (তারা কয়েক মাস পরপর নতুন পাসওয়ার্ড চায়)। নতুন পাসওয়ার্ড আগেই বানিয়ে থাকলে নিচে লিখুন। না বানিয়ে থাকলে "পাসওয়ার্ড ভুলে গেছেন?" চাপুন — SDMS-এ নথিভুক্ত মোবাইলে একটা OTP আসবে; OTP আর আপনার নতুন পাসওয়ার্ড এখানে লিখুন, বাকিটা আমরা করে নেব।',
   'Your SDMS password no longer works — it may have been changed. Enter the new one below, or tap "Forgot password?" to set a new one with an OTP.':
-    'আপনার SDMS পাসওয়ার্ড আর কাজ করছে না — হয়তো বদলে গেছে। নতুনটা নিচে লিখুন, অথবা OTP দিয়ে নতুন পাসওয়ার্ড বানাতে "Forgot password?" চাপুন।',
+    'আপনার SDMS পাসওয়ার্ড আর কাজ করছে না — হয়তো বদলে গেছে। নতুনটা নিচে লিখুন, অথবা OTP দিয়ে নতুন পাসওয়ার্ড বানাতে "পাসওয়ার্ড ভুলে গেছেন?" চাপুন।',
   'Your SDMS password has expired': 'আপনার SDMS পাসওয়ার্ডের মেয়াদ শেষ হয়ে গেছে',
   'Your SDMS password is not working': 'আপনার SDMS পাসওয়ার্ড কাজ করছে না',
   'Your SDMS password has expired, we need a new one':
@@ -898,7 +898,7 @@ export const words: Readonly<Record<string, string>> = {
   'A PDF or a photo is fine. MDG fills in the calibration date.':
     'PDF বা ছবি হলেই চলবে। ক্যালিব্রেশনের তারিখ MDG ভরে দেবে।',
   'Tap “Do it for me” below — MDG’s team will submit it on IndianOil’s portal for you.':
-    'নিচের “Do it for me” চাপুন — MDG-র টিম আপনার হয়ে IndianOil-এর পোর্টালে জমা দেবে।',
+    'নিচের “আমার হয়ে করে দিন” চাপুন — MDG-র টিম আপনার হয়ে IndianOil-এর পোর্টালে জমা দেবে।',
   'Read from the IndianOil portal': 'IndianOil পোর্টাল থেকে নেওয়া',
   'Diesel (HSD)': 'ডিজেল (HSD)',
   'Petrol (MS)': 'পেট্রোল (MS)',
@@ -1084,9 +1084,9 @@ export const words: Readonly<Record<string, string>> = {
     '{en}-এর DSR তৈরি। স্টকের তারতম্য সীমার বেশি, দয়া করে একবার দেখুন।',
   'Here are the daily sales for {en}.': 'এই নিন {en}-এর দৈনিক বিক্রি।',
   'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
-    'একটি DU OTP স্বীকৃতি বাকি আছে আর IndianOil আপনার সরবরাহ বন্ধ করে দিয়েছে। নিচে “Do it for me” চাপুন, বাকিটা আমরা করে দেব।',
+    'একটি DU OTP স্বীকৃতি বাকি আছে আর IndianOil আপনার সরবরাহ বন্ধ করে দিয়েছে। নিচে “আমার হয়ে করে দিন” চাপুন, বাকিটা আমরা করে দেব।',
   'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
-    'একটি DU OTP স্বীকৃতি বাকি আছে। নিচে “Do it for me” চাপুন, বাকিটা আমরা করে দেব।',
+    'একটি DU OTP স্বীকৃতি বাকি আছে। নিচে “আমার হয়ে করে দিন” চাপুন, বাকিটা আমরা করে দেব।',
   'A DU OTP acknowledgement is pending': 'একটি DU OTP স্বীকৃতি বাকি আছে',
   'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
     'একটি DU OTP স্বীকৃতি বাকি আছে আর সরবরাহ বন্ধ। আমরা আপনার হয়ে সেটা জমা দিতে পারি।',
@@ -1236,17 +1236,17 @@ export const words: Readonly<Record<string, string>> = {
   'Your Kavach Shuruaat plan is paused because the payment did not come.':
     'পেমেন্ট না আসায় আপনার Kavach Shuruaat প্ল্যান থামিয়ে রাখা হয়েছে।',
   ' Whenever you want to start again, write anything here or tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS again.':
-    ' যখন আবার শুরু করতে চান, এখানে যেকোনো কিছু লিখুন বা অ্যাপে "Get the payment details again" চাপুন, তাহলে পেমেন্টের তথ্য আবার আপনার WhatsApp আর SMS-এ আসবে।',
+    ' যখন আবার শুরু করতে চান, এখানে যেকোনো কিছু লিখুন বা অ্যাপে "পেমেন্টের তথ্য আবার নিন" চাপুন, তাহলে পেমেন্টের তথ্য আবার আপনার WhatsApp আর SMS-এ আসবে।',
   ' To start again, tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS.':
-    ' আবার শুরু করতে অ্যাপে "Get the payment details again" চাপুন, তাহলে পেমেন্টের তথ্য আপনার WhatsApp আর SMS-এ আসবে।',
+    ' আবার শুরু করতে অ্যাপে "পেমেন্টের তথ্য আবার নিন" চাপুন, তাহলে পেমেন্টের তথ্য আপনার WhatsApp আর SMS-এ আসবে।',
   'Your Kavach Shuruaat plan has ended, so there are no answers here for now.':
     'আপনার Kavach Shuruaat প্ল্যান শেষ হয়ে গেছে, তাই এখন এখানে কোনো উত্তর পাওয়া যাবে না।',
   ' To start it again, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
-    ' আবার চালু করতে অ্যাপে "Start again" চাপুন, তাহলে পেমেন্টের তথ্য আপনার WhatsApp আর SMS-এ আসবে।',
+    ' আবার চালু করতে অ্যাপে "আবার শুরু করুন" চাপুন, তাহলে পেমেন্টের তথ্য আপনার WhatsApp আর SMS-এ আসবে।',
   'Your Kavach Shuruaat plan is not running, so there are no answers here for now.':
     'আপনার Kavach Shuruaat প্ল্যান চলছে না, তাই এখন এখানে কোনো উত্তর পাওয়া যাবে না।',
   ' To start it, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
-    ' চালু করতে অ্যাপে "Start again" চাপুন, তাহলে পেমেন্টের তথ্য আপনার WhatsApp আর SMS-এ আসবে।',
+    ' চালু করতে অ্যাপে "আবার শুরু করুন" চাপুন, তাহলে পেমেন্টের তথ্য আপনার WhatsApp আর SMS-এ আসবে।',
   "You have asked all {limit} of today's questions. You can ask again from tomorrow.":
     'আজকের {limit}টা প্রশ্নই আপনি করে ফেলেছেন। আগামীকাল থেকে আবার করতে পারবেন।',
   "I can't read photos or files. Please type your question.":
@@ -1319,7 +1319,7 @@ export const words: Readonly<Record<string, string>> = {
   'For your calibration subsidy claim ({en}), we need {en2}.':
     'আপনার ক্যালিব্রেশন ভর্তুকির দাবির ({en}) জন্য আমাদের {en2} লাগবে।',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
-    '{en}\neMaaptaul থেকে PDF ডাউনলোড করুন, তারপর নিচের “Choose file” চাপুন আর সেই PDF বেছে নিন। কাগজের ছবি দিয়ে হবে না।',
+    '{en}\neMaaptaul থেকে PDF ডাউনলোড করুন, তারপর নিচের “ফাইল বেছে নিন” চাপুন আর সেই PDF বেছে নিন। কাগজের ছবি দিয়ে হবে না।',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'আপনার বার্ষিক ক্যালিব্রেশন ভর্তুকির দাবির জন্য, ক্যালিব্রেশন সার্টিফিকেট আর ফির রসিদ ডাউনলোড করতে আমাদের আপনার eMaaptaul (বিহারের ওজন ও পরিমাপ বিভাগ) লগইন লাগবে। নিচে ভরে দিন।\nপাসওয়ার্ড ভুলে গেছেন? “Forgot password” চাপুন, আর আপনার নিবন্ধিত মোবাইলে পাঠানো OTP দিয়ে আমরা এটা রিসেট করে দেব।',
   'We need your eMaaptaul login': 'আমাদের আপনার eMaaptaul লগইন লাগবে',
@@ -1436,7 +1436,7 @@ export const words: Readonly<Record<string, string>> = {
   'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
     'ইলেকট্রিক্যাল অডিটের কমপ্লায়েন্স আজ ইতিমধ্যে কয়েকবার চালানো হয়েছে। আমরা দেখছি এবং এখানে উত্তর দেব।',
   'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
-    'ইলেকট্রিক্যাল অডিটের কমপ্লায়েন্স জমা হয়েছে। IndianOil-এর পোর্টালে {what}-এর {n}টি পয়েন্টে "Yes" (পালিত) দেওয়া হয়েছে, নেওয়া ব্যবস্থা হিসেবে "Done" দিয়ে সেভ করে জমা করা হয়েছে।',
+    'ইলেকট্রিক্যাল অডিটের কমপ্লায়েন্স জমা হয়েছে। IndianOil-এর পোর্টালে {what}-এর {n}টি পয়েন্টে "হ্যাঁ" (পালিত) দেওয়া হয়েছে, নেওয়া ব্যবস্থা হিসেবে "হয়ে গেছে" দিয়ে সেভ করে জমা করা হয়েছে।',
   'audit no.': 'অডিট নং',
   'The portal still shows some points as open. We will check and tell you here.':
     'পোর্টালে এখনও কিছু পয়েন্ট খোলা দেখাচ্ছে। আমরা যাচাই করে এখানে জানাব।',
@@ -1682,7 +1682,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} আর IndianOil-এর অর্ডার তালিকায় নেই, তাই বাতিল করার মতো কিছু নেই। আমরা কিছু বদলাইনি।',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'কোনো অর্ডার বাতিল বা তুলে নেওয়া হলে পোর্টাল সেই অসম্পন্ন অর্ডার তালিকা থেকে সরিয়ে দেয় — "Cancelled" বলে দেখায় না। ওই দিনের জন্য এখনও জ্বালানি লাগলে নতুন অর্ডার চান।',
+    'কোনো অর্ডার বাতিল বা তুলে নেওয়া হলে পোর্টাল সেই অসম্পন্ন অর্ডার তালিকা থেকে সরিয়ে দেয় — "বাতিল করা হয়েছে" বলে দেখায় না। ওই দিনের জন্য এখনও জ্বালানি লাগলে নতুন অর্ডার চান।',
   '{No} was not cancelled — {en}. Nothing changed.': '{No} বাতিল হয়নি — {en}। কিছু বদলায়নি।',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
     '{No} বাতিল হয়নি — পোর্টাল বাতিল করার সুযোগ দেয়নি, অথবা আমরা বেছে নিতে পারি এমন কোনো কারণ দেয়নি। কিছু বদলায়নি।',
@@ -2213,7 +2213,7 @@ export const words: Readonly<Record<string, string>> = {
   "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
     '{en} আপনার {en2} লগইনও (IndianOil-এর Business Login) ভরে দিন — একটা কাজের জন্য এটা আমাদের লাগবে।',
   'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
-    'আপনার পেট্রোল পাম্পের একটা কাজের জন্য আমাদের আপনার {en} লগইন (IndianOil-এর Business Login) লাগবে। নিচের বক্সে ভরে দিন — এটা চ্যাটে কখনও দেখানো হয় না। পাসওয়ার্ড মনে নেই? "Forgot password?" চাপুন — রেজিস্টার্ড মোবাইলে একটা OTP আসবে।',
+    'আপনার পেট্রোল পাম্পের একটা কাজের জন্য আমাদের আপনার {en} লগইন (IndianOil-এর Business Login) লাগবে। নিচের বক্সে ভরে দিন — এটা চ্যাটে কখনও দেখানো হয় না। পাসওয়ার্ড মনে নেই? "পাসওয়ার্ড ভুলে গেছেন?" চাপুন — রেজিস্টার্ড মোবাইলে একটা OTP আসবে।',
   'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
     'আপনার পুরনো {en} পাসওয়ার্ড আর কাজ করছে না — হয়তো বদলে গেছে। নতুনটা নিচের বক্সে লিখুন।',
   'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
@@ -3484,7 +3484,7 @@ export const words: Readonly<Record<string, string>> = {
   'That DU has nothing pending any more.': 'ওই DU-র আর কিছু বাকি নেই।',
   'It is being submitted to IndianOil right now. Wait a minute.':
     'এখন IndianOil-এ জমা দেওয়া হচ্ছে। এক মিনিট অপেক্ষা করুন।',
-  'Press “Do it for me” first.': 'আগে “Do it for me” বোতামটি চাপুন।',
+  'Press “Do it for me” first.': 'আগে “আমার হয়ে করে দিন” বোতামটি চাপুন।',
   'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
     'এই পেট্রোল পাম্পের জন্য আমাদের কাছে এখনও ক্যালিব্রেশন সার্টিফিকেট নেই। সেটি আপলোড করুন, অথবা eMaaptaul থেকে নিয়ে আসুন।',
   'Something is still missing. Fill every step first.':
@@ -3528,9 +3528,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'এই পেট্রোল পাম্পের জন্য এখনও কোনো মক ড্রিল অনুমোদিত হয়নি। নতুন একটি শুরু করুন।',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'এই রিপোর্টে আগের ড্রিলটিই ব্যবহার হচ্ছে। অন্য জরুরি অবস্থা বেছে নিতে “A new kind of drill” বেছে নিন।',
+    'এই রিপোর্টে আগের ড্রিলটিই ব্যবহার হচ্ছে। অন্য জরুরি অবস্থা বেছে নিতে “নতুন ধরনের ড্রিল” বেছে নিন।',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'এই রিপোর্টে আগের ড্রিলের ছবিগুলোই ব্যবহার হচ্ছে। নতুন ছবি পাঠাতে “A new kind of drill” বেছে নিন।',
+    'এই রিপোর্টে আগের ড্রিলের ছবিগুলোই ব্যবহার হচ্ছে। নতুন ছবি পাঠাতে “নতুন ধরনের ড্রিল” বেছে নিন।',
   'Pick which emergency you practised first.': 'আগে কোন জরুরি অবস্থার মহড়া দিয়েছেন তা বেছে নিন।',
   'Send both photos of the drill first ({n} are needed).':
     'আগে ড্রিলের দুটি ছবিই পাঠান ({n}টি দরকার)।',
@@ -3651,7 +3651,7 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'এটি শীঘ্রই জমা দিতে হবে, নইলে IndianOil আপনার সরবরাহ বন্ধ করে দিতে পারে।',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'আমরা আপনার হয়ে এটি জমা দেব। নিচে “Do it for me” চাপুন আর যা চাওয়া হয়েছে তা পাঠান।',
+    'আমরা আপনার হয়ে এটি জমা দেব। নিচে “আমার হয়ে করে দিন” চাপুন আর যা চাওয়া হয়েছে তা পাঠান।',
   'We have submitted the DU OTP acknowledgement to IndianOil:':
     'আমরা IndianOil-এ DU OTP অ্যাকনলেজমেন্ট জমা দিয়েছি:',
 };

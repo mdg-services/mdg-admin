@@ -204,9 +204,9 @@ export const words: Readonly<Record<string, string>> = {
     'ಬ್ಯಾಂಕ್ ರಜೆಗಳು ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ ಬೇರೆ ಬೇರೆ ಇರುತ್ತವೆ. ಇದರಿಂದ ನಿಮ್ಮ ಕ್ರೆಡಿಟ್ ಬಾಕಿ ದಿನಾಂಕಗಳು ಸರಿಯಾಗಿರುತ್ತವೆ.',
   email: 'ಇಮೇಲ್',
   'We could not send your bill again just now. Ask again in a little while, or tap "Send again" on the bill strip at the top.':
-    'ನಿಮ್ಮ ಬಿಲ್ ಅನ್ನು ಈಗ ಮತ್ತೆ ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ನಂತರ ಮತ್ತೆ ಕೇಳಿ, ಅಥವಾ ಮೇಲಿರುವ ಬಿಲ್ ಪಟ್ಟಿಯಲ್ಲಿ "Send again" ಒತ್ತಿ.',
+    'ನಿಮ್ಮ ಬಿಲ್ ಅನ್ನು ಈಗ ಮತ್ತೆ ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಹೊತ್ತಿನ ನಂತರ ಮತ್ತೆ ಕೇಳಿ, ಅಥವಾ ಮೇಲಿರುವ ಬಿಲ್ ಪಟ್ಟಿಯಲ್ಲಿ "ಮತ್ತೆ ಕಳುಹಿಸಿ" ಒತ್ತಿ.',
   ' To get the bill again, tap "Send again" on the bill strip at the top.':
-    ' ಬಿಲ್ ಮತ್ತೆ ಪಡೆಯಲು, ಮೇಲಿರುವ ಬಿಲ್ ಪಟ್ಟಿಯಲ್ಲಿ "Send again" ಒತ್ತಿ.',
+    ' ಬಿಲ್ ಮತ್ತೆ ಪಡೆಯಲು, ಮೇಲಿರುವ ಬಿಲ್ ಪಟ್ಟಿಯಲ್ಲಿ "ಮತ್ತೆ ಕಳುಹಿಸಿ" ಒತ್ತಿ.',
   'Complete payment': 'ಪಾವತಿ ಪೂರ್ಣಗೊಳಿಸಿ',
   "Welcome to Dealer Kavach! This is your direct chat with MDG's team — ask anything here. Below is a short video on how the app works. It also shows how to add your partner as another owner, so either of you can fill in what we ask for. To begin, tell us which company your petrol pump is with.":
     'Dealer Kavach ಗೆ ಸ್ವಾಗತ! ಇದು MDG ತಂಡದೊಂದಿಗೆ ನಿಮ್ಮ ನೇರ ಚಾಟ್ — ಏನು ಬೇಕಾದರೂ ಇಲ್ಲಿ ಕೇಳಿ. ಆ್ಯಪ್ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂಬುದರ ಬಗ್ಗೆ ಕೆಳಗೆ ಒಂದು ಚಿಕ್ಕ ವಿಡಿಯೋ ಇದೆ. ನಿಮ್ಮ ಪಾರ್ಟ್ನರ್ ಅನ್ನು ಇನ್ನೊಬ್ಬ ಮಾಲೀಕರನ್ನಾಗಿ ಹೇಗೆ ಸೇರಿಸಬೇಕು ಎಂಬುದನ್ನೂ ಅದು ತೋರಿಸುತ್ತದೆ, ಆಗ ನಾವು ಕೇಳುವುದನ್ನು ನೀವಿಬ್ಬರಲ್ಲಿ ಯಾರಾದರೂ ತುಂಬಬಹುದು. ಶುರುಮಾಡಲು, ನಿಮ್ಮ ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಯಾವ ಕಂಪನಿಯದು ಎಂದು ನಮಗೆ ತಿಳಿಸಿ.',
@@ -238,7 +238,7 @@ export const words: Readonly<Record<string, string>> = {
     'ನಿಮ್ಮ ಪೋರ್ಟಲ್ ಲಾಗಿನ್‌ಗಳು ಇನ್ನೂ ಬಾಕಿ ಇವೆ. ಈ ಚಾಟ್‌ನಲ್ಲಿರುವ ಲಾಗಿನ್ ಬಾಕ್ಸ್ ತೆರೆದು ಸೇರಿಸಿ. ಏನಾದರೂ ಪ್ರಶ್ನೆ ಇದ್ದರೆ ಇಲ್ಲೇ ಕೇಳಿ.',
   'Add your portal logins': 'ನಿಮ್ಮ ಪೋರ್ಟಲ್ ಲಾಗಿನ್‌ಗಳನ್ನು ಸೇರಿಸಿ',
   'Which password do you want to change? Choose it below — then type the new one there, or tap "Forgot password?".':
-    'ಯಾವ ಪಾಸ್ವರ್ಡ್ ಬದಲಾಯಿಸಬೇಕು? ಕೆಳಗೆ ಆಯ್ಕೆಮಾಡಿ — ನಂತರ ಅಲ್ಲಿ ಹೊಸದನ್ನು ಟೈಪ್ ಮಾಡಿ, ಅಥವಾ "Forgot password?" ಒತ್ತಿ.',
+    'ಯಾವ ಪಾಸ್ವರ್ಡ್ ಬದಲಾಯಿಸಬೇಕು? ಕೆಳಗೆ ಆಯ್ಕೆಮಾಡಿ — ನಂತರ ಅಲ್ಲಿ ಹೊಸದನ್ನು ಟೈಪ್ ಮಾಡಿ, ಅಥವಾ "ಪಾಸ್ವರ್ಡ್ ಮರೆತಿರಾ?" ಒತ್ತಿ.',
   'Which password to change': 'ಯಾವ ಪಾಸ್ವರ್ಡ್ ಬದಲಾಯಿಸಬೇಕು',
   'Do you also own a tanker? If yes, we also need your IndianOil Partners login. Tap Yes or No below.':
     'ನಿಮ್ಮ ಬಳಿ ಟ್ಯಾಂಕರ್ ಕೂಡ ಇದೆಯೇ? ಇದ್ದರೆ, ನಮಗೆ ನಿಮ್ಮ IndianOil Partners ಲಾಗಿನ್ ಕೂಡ ಬೇಕು. ಕೆಳಗೆ ಹೌದು ಅಥವಾ ಇಲ್ಲ ಒತ್ತಿ.',
@@ -246,7 +246,7 @@ export const words: Readonly<Record<string, string>> = {
   'The reset stopped part-way. Tap Forgot password again to start over.':
     'ರೀಸೆಟ್ ಅರ್ಧಕ್ಕೇ ನಿಂತುಹೋಯಿತು. ಮತ್ತೆ ಮೊದಲಿನಿಂದ ಶುರು ಮಾಡಲು Forgot password ಒತ್ತಿ.',
   'Your SDMS password no longer works — it may have been changed. Enter the new one below, or tap "Forgot password?" to set a new one with an OTP.':
-    'ನಿಮ್ಮ SDMS ಪಾಸ್ವರ್ಡ್ ಇನ್ನು ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ — ಅದು ಬದಲಾಗಿರಬಹುದು. ಹೊಸದನ್ನು ಕೆಳಗೆ ಬರೆಯಿರಿ, ಅಥವಾ OTP ಮೂಲಕ ಹೊಸದನ್ನು ಹೊಂದಿಸಲು "Forgot password?" ಒತ್ತಿ.',
+    'ನಿಮ್ಮ SDMS ಪಾಸ್ವರ್ಡ್ ಇನ್ನು ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ — ಅದು ಬದಲಾಗಿರಬಹುದು. ಹೊಸದನ್ನು ಕೆಳಗೆ ಬರೆಯಿರಿ, ಅಥವಾ OTP ಮೂಲಕ ಹೊಸದನ್ನು ಹೊಂದಿಸಲು "ಪಾಸ್ವರ್ಡ್ ಮರೆತಿರಾ?" ಒತ್ತಿ.',
   'Your SDMS password has expired': 'ನಿಮ್ಮ SDMS ಪಾಸ್ವರ್ಡ್ ಅವಧಿ ಮುಗಿದಿದೆ',
   'Your SDMS password is not working': 'ನಿಮ್ಮ SDMS ಪಾಸ್ವರ್ಡ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ',
   'Your SDMS password has expired, we need a new one':
@@ -661,7 +661,7 @@ export const words: Readonly<Record<string, string>> = {
   'For your calibration subsidy claim ({en}), we need {en2}.':
     'ನಿಮ್ಮ ಕ್ಯಾಲಿಬ್ರೇಷನ್ ಸಬ್ಸಿಡಿ ಕ್ಲೈಮ್‌ಗಾಗಿ ({en}) ನಮಗೆ {en2} ಬೇಕು.',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
-    '{en}\neMaaptaul ನಿಂದ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ಕೆಳಗಿನ “Choose file” ಒತ್ತಿ ಆ PDF ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ. ದಾಖಲೆಯ ಫೋಟೋ ಬಳಸಲು ಆಗುವುದಿಲ್ಲ.',
+    '{en}\neMaaptaul ನಿಂದ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ಕೆಳಗಿನ “ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ” ಒತ್ತಿ ಆ PDF ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ. ದಾಖಲೆಯ ಫೋಟೋ ಬಳಸಲು ಆಗುವುದಿಲ್ಲ.',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'ನಿಮ್ಮ ವಾರ್ಷಿಕ ಕ್ಯಾಲಿಬ್ರೇಷನ್ ಸಬ್ಸಿಡಿ ಕ್ಲೈಮ್‌ಗಾಗಿ, ಕ್ಯಾಲಿಬ್ರೇಷನ್ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಶುಲ್ಕದ ರಸೀದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ನಮಗೆ ನಿಮ್ಮ eMaaptaul (ಬಿಹಾರ ತೂಕ ಮತ್ತು ಅಳತೆ) ಲಾಗಿನ್ ಬೇಕು. ಕೆಳಗೆ ತುಂಬಿ.\nಪಾಸ್ವರ್ಡ್ ಮರೆತಿರಾ? “Forgot password” ಒತ್ತಿ, ನಿಮ್ಮ ನೋಂದಾಯಿತ ಮೊಬೈಲ್‌ಗೆ ಬರುವ OTP ಮೂಲಕ ನಾವು ರೀಸೆಟ್ ಮಾಡುತ್ತೇವೆ.',
   'We need your eMaaptaul login': 'ನಮಗೆ ನಿಮ್ಮ eMaaptaul ಲಾಗಿನ್ ಬೇಕು',
@@ -782,7 +782,7 @@ export const words: Readonly<Record<string, string>> = {
   'Please confirm that the photos were taken today of your own washroom, then send them.':
     'ಫೋಟೋಗಳನ್ನು ಇಂದು ನಿಮ್ಮದೇ ವಾಶ್‌ರೂಮ್‌ನಿಂದ ತೆಗೆದಿರುವುದು ಎಂದು ದಯವಿಟ್ಟು ಖಚಿತಪಡಿಸಿ, ನಂತರ ಕಳುಹಿಸಿ.',
   'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
-    'ಒಂದು ಫೋಟೋ ಹಿಂದಿನ ದಿನದ್ದು. ದಯವಿಟ್ಟು ಇಂದು ಎರಡೂ ಫೋಟೋಗಳನ್ನು ಮತ್ತೆ ತೆಗೆಯಿರಿ, ಅಥವಾ “Use the same photos” ಒತ್ತಿ.',
+    'ಒಂದು ಫೋಟೋ ಹಿಂದಿನ ದಿನದ್ದು. ದಯವಿಟ್ಟು ಇಂದು ಎರಡೂ ಫೋಟೋಗಳನ್ನು ಮತ್ತೆ ತೆಗೆಯಿರಿ, ಅಥವಾ “ಅದೇ ಫೋಟೋಗಳನ್ನು ಬಳಸಿ” ಒತ್ತಿ.',
   'There are no photos from last time to use. Please send new photos.':
     'ಬಳಸಲು ಕಳೆದ ಬಾರಿಯ ಫೋಟೋಗಳಿಲ್ಲ. ದಯವಿಟ್ಟು ಹೊಸ ಫೋಟೋಗಳನ್ನು ಕಳುಹಿಸಿ.',
   'The photos from last time are gone. Please send new photos.':
@@ -854,12 +854,12 @@ export const words: Readonly<Record<string, string>> = {
   'A PDF or a photo is fine. MDG fills in the calibration date.':
     'PDF ಅಥವಾ ಫೋಟೋ ಸಾಕು. ಕ್ಯಾಲಿಬ್ರೇಶನ್ ದಿನಾಂಕವನ್ನು MDG ತುಂಬುತ್ತದೆ.',
   'Tap “Do it for me” below — MDG’s team will submit it on IndianOil’s portal for you.':
-    'ಕೆಳಗೆ “Do it for me” ಒತ್ತಿ — MDG ತಂಡ ನಿಮಗಾಗಿ ಅದನ್ನು IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸುತ್ತದೆ.',
+    'ಕೆಳಗೆ “ನನ್ನ ಬದಲು ನೀವು ಮಾಡಿ” ಒತ್ತಿ — MDG ತಂಡ ನಿಮಗಾಗಿ ಅದನ್ನು IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸುತ್ತದೆ.',
   'Read from the IndianOil portal': 'IndianOil ಪೋರ್ಟಲ್‌ನಿಂದ ಓದಲಾಗಿದೆ',
   'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ ಮತ್ತು IndianOil ನಿಮ್ಮ ಸರಬರಾಜನ್ನು ನಿಲ್ಲಿಸಿದೆ. ಕೆಳಗಿನ “Do it for me” ಒತ್ತಿ, ಉಳಿದದ್ದನ್ನು ನಾವು ಮಾಡುತ್ತೇವೆ.',
+    'DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ ಮತ್ತು IndianOil ನಿಮ್ಮ ಸರಬರಾಜನ್ನು ನಿಲ್ಲಿಸಿದೆ. ಕೆಳಗಿನ “ನನ್ನ ಬದಲು ನೀವು ಮಾಡಿ” ಒತ್ತಿ, ಉಳಿದದ್ದನ್ನು ನಾವು ಮಾಡುತ್ತೇವೆ.',
   'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ. ಕೆಳಗಿನ “Do it for me” ಒತ್ತಿ, ಉಳಿದದ್ದನ್ನು ನಾವು ಮಾಡುತ್ತೇವೆ.',
+    'DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ. ಕೆಳಗಿನ “ನನ್ನ ಬದಲು ನೀವು ಮಾಡಿ” ಒತ್ತಿ, ಉಳಿದದ್ದನ್ನು ನಾವು ಮಾಡುತ್ತೇವೆ.',
   'A DU OTP acknowledgement is pending': 'DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ',
   'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
     'DU OTP ಸ್ವೀಕೃತಿ ಬಾಕಿ ಇದೆ ಮತ್ತು ಸರಬರಾಜು ನಿಂತಿದೆ. ನಾವು ಅದನ್ನು ನಿಮಗಾಗಿ ಸಲ್ಲಿಸಬಹುದು.',
@@ -881,7 +881,7 @@ export const words: Readonly<Record<string, string>> = {
   'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
     'ಎಲೆಕ್ಟ್ರಿಕಲ್ ಆಡಿಟ್ ಕಂಪ್ಲೈಯನ್ಸ್ ಇಂದು ಈಗಾಗಲೇ ಹಲವು ಬಾರಿ ನಡೆದಿದೆ. ನಾವು ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿದ್ದೇವೆ ಮತ್ತು ಇಲ್ಲೇ ಉತ್ತರಿಸುತ್ತೇವೆ.',
   'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
-    'ಎಲೆಕ್ಟ್ರಿಕಲ್ ಆಡಿಟ್ ಕಂಪ್ಲೈಯನ್ಸ್ ಸಲ್ಲಿಸಲಾಗಿದೆ. IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ {what} ನ {n} ಪಾಯಿಂಟ್(ಗಳನ್ನು) "Yes" (ಅನುಸರಿಸಲಾಗಿದೆ) ಎಂದು, ಕೈಗೊಂಡ ಕ್ರಮ "Done" ಎಂದು ಗುರುತಿಸಿ, ಸೇವ್ ಮಾಡಿ ಸಲ್ಲಿಸಲಾಗಿದೆ.',
+    'ಎಲೆಕ್ಟ್ರಿಕಲ್ ಆಡಿಟ್ ಕಂಪ್ಲೈಯನ್ಸ್ ಸಲ್ಲಿಸಲಾಗಿದೆ. IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ {what} ನ {n} ಪಾಯಿಂಟ್(ಗಳನ್ನು) "ಹೌದು" (ಅನುಸರಿಸಲಾಗಿದೆ) ಎಂದು, ಕೈಗೊಂಡ ಕ್ರಮ "Done" ಎಂದು ಗುರುತಿಸಿ, ಸೇವ್ ಮಾಡಿ ಸಲ್ಲಿಸಲಾಗಿದೆ.',
   'audit no.': 'ಆಡಿಟ್ ನಂ.',
   'The portal still shows some points as open. We will check and tell you here.':
     'ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಇನ್ನೂ ಕೆಲವು ಪಾಯಿಂಟ್‌ಗಳು ತೆರೆದಿರುವಂತೆ ತೋರಿಸುತ್ತಿದೆ. ನಾವು ಪರಿಶೀಲಿಸಿ ಇಲ್ಲೇ ತಿಳಿಸುತ್ತೇವೆ.',
@@ -1138,7 +1138,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} ಈಗ IndianOil ಆರ್ಡರ್ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ರದ್ದುಮಾಡಲು ಏನೂ ಉಳಿದಿಲ್ಲ. ನಾವು ಏನನ್ನೂ ಬದಲಾಯಿಸಿಲ್ಲ.',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'ರದ್ದುಮಾಡಿದ ಅಥವಾ ಹಿಂಪಡೆದ, ಇನ್ನೂ ನಡೆಯದ ಆರ್ಡರ್ ಅನ್ನು ಪೋರ್ಟಲ್ ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕುತ್ತದೆ — ಅದನ್ನು "Cancelled" ಎಂದು ತೋರಿಸುವುದಿಲ್ಲ. ಆ ದಿನಕ್ಕೆ ನಿಮಗೆ ಇನ್ನೂ ಇಂಧನ ಬೇಕಿದ್ದರೆ, ಹೊಸ ಆರ್ಡರ್ ಕೇಳಿ.',
+    'ರದ್ದುಮಾಡಿದ ಅಥವಾ ಹಿಂಪಡೆದ, ಇನ್ನೂ ನಡೆಯದ ಆರ್ಡರ್ ಅನ್ನು ಪೋರ್ಟಲ್ ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕುತ್ತದೆ — ಅದನ್ನು "ರದ್ದಾಗಿದೆ" ಎಂದು ತೋರಿಸುವುದಿಲ್ಲ. ಆ ದಿನಕ್ಕೆ ನಿಮಗೆ ಇನ್ನೂ ಇಂಧನ ಬೇಕಿದ್ದರೆ, ಹೊಸ ಆರ್ಡರ್ ಕೇಳಿ.',
   '{No} was not cancelled — {en}. Nothing changed.': '{No} ರದ್ದಾಗಲಿಲ್ಲ — {en}. ಏನೂ ಬದಲಾಗಿಲ್ಲ.',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
     '{No} ರದ್ದಾಗಲಿಲ್ಲ — ಪೋರ್ಟಲ್ ಅದನ್ನು ರದ್ದುಮಾಡಲು ಅವಕಾಶ ನೀಡಲಿಲ್ಲ, ಅಥವಾ ನಾವು ಆರಿಸಬಹುದಾದ ಯಾವುದೇ ಕಾರಣವನ್ನು ನೀಡಲಿಲ್ಲ. ಏನೂ ಬದಲಾಗಿಲ್ಲ.',
@@ -1698,7 +1698,7 @@ export const words: Readonly<Record<string, string>> = {
   "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
     '{en} ಅದರ ಜೊತೆಗೆ ನಿಮ್ಮ {en2} ಲಾಗಿನ್ ಅನ್ನೂ ತುಂಬಿ (IndianOil ನ ಬಿಸಿನೆಸ್ ಲಾಗಿನ್) — ಒಂದು ಕೆಲಸಕ್ಕಾಗಿ ಅದು ನಮಗೆ ಬೇಕು.',
   'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
-    'ನಿಮ್ಮ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ನ ಒಂದು ಕೆಲಸಕ್ಕಾಗಿ ನಮಗೆ ನಿಮ್ಮ {en} ಲಾಗಿನ್ (IndianOil ನ ಬಿಸಿನೆಸ್ ಲಾಗಿನ್) ಬೇಕು. ಕೆಳಗಿನ ಬಾಕ್ಸ್‌ನಲ್ಲಿ ತುಂಬಿ — ಅದನ್ನು ಚಾಟ್‌ನಲ್ಲಿ ಎಂದಿಗೂ ತೋರಿಸುವುದಿಲ್ಲ. ಪಾಸ್ವರ್ಡ್ ನೆನಪಿಲ್ಲವೇ? "Forgot password?" ಒತ್ತಿ — ನೋಂದಾಯಿತ ಮೊಬೈಲ್‌ಗೆ OTP ಬರುತ್ತದೆ.',
+    'ನಿಮ್ಮ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ನ ಒಂದು ಕೆಲಸಕ್ಕಾಗಿ ನಮಗೆ ನಿಮ್ಮ {en} ಲಾಗಿನ್ (IndianOil ನ ಬಿಸಿನೆಸ್ ಲಾಗಿನ್) ಬೇಕು. ಕೆಳಗಿನ ಬಾಕ್ಸ್‌ನಲ್ಲಿ ತುಂಬಿ — ಅದನ್ನು ಚಾಟ್‌ನಲ್ಲಿ ಎಂದಿಗೂ ತೋರಿಸುವುದಿಲ್ಲ. ಪಾಸ್ವರ್ಡ್ ನೆನಪಿಲ್ಲವೇ? "ಪಾಸ್ವರ್ಡ್ ಮರೆತಿರಾ?" ಒತ್ತಿ — ನೋಂದಾಯಿತ ಮೊಬೈಲ್‌ಗೆ OTP ಬರುತ್ತದೆ.',
   'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
     'ನಿಮ್ಮ ಹಳೆಯ {en} ಪಾಸ್ವರ್ಡ್ ಈಗ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ — ಅದನ್ನು ಬದಲಾಯಿಸಿರಬಹುದು. ಹೊಸದನ್ನು ಕೆಳಗಿನ ಬಾಕ್ಸ್‌ನಲ್ಲಿ ನಮೂದಿಸಿ.',
   'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
@@ -3039,9 +3039,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಇನ್ನೂ ಯಾವುದೇ ಮಾಕ್ ಡ್ರಿಲ್ ಅನುಮೋದನೆ ಆಗಿಲ್ಲ. ಹೊಸದನ್ನು ಶುರು ಮಾಡಿ.',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'ಈ ರಿಪೋರ್ಟ್ ಕೊನೆಯ ಡ್ರಿಲ್ ಅನ್ನೇ ಮತ್ತೆ ಬಳಸುತ್ತದೆ. ಬೇರೆ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯನ್ನು ಆರಿಸಲು “A new kind of drill” ಆಯ್ಕೆಮಾಡಿ.',
+    'ಈ ರಿಪೋರ್ಟ್ ಕೊನೆಯ ಡ್ರಿಲ್ ಅನ್ನೇ ಮತ್ತೆ ಬಳಸುತ್ತದೆ. ಬೇರೆ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯನ್ನು ಆರಿಸಲು “ಹೊಸ ರೀತಿಯ ಡ್ರಿಲ್” ಆಯ್ಕೆಮಾಡಿ.',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'ಈ ರಿಪೋರ್ಟ್ ಕೊನೆಯ ಡ್ರಿಲ್‌ನ ಫೋಟೋಗಳನ್ನೇ ಮತ್ತೆ ಬಳಸುತ್ತದೆ. ಹೊಸವನ್ನು ಕಳುಹಿಸಲು “A new kind of drill” ಆಯ್ಕೆಮಾಡಿ.',
+    'ಈ ರಿಪೋರ್ಟ್ ಕೊನೆಯ ಡ್ರಿಲ್‌ನ ಫೋಟೋಗಳನ್ನೇ ಮತ್ತೆ ಬಳಸುತ್ತದೆ. ಹೊಸವನ್ನು ಕಳುಹಿಸಲು “ಹೊಸ ರೀತಿಯ ಡ್ರಿಲ್” ಆಯ್ಕೆಮಾಡಿ.',
   'Pick which emergency you practised first.':
     'ಮೊದಲು ನೀವು ಯಾವ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯ ಅಭ್ಯಾಸ ಮಾಡಿದ್ದೀರಿ ಎಂದು ಆರಿಸಿ.',
   'Send both photos of the drill first ({n} are needed).':
@@ -3686,7 +3686,7 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'ಇದನ್ನು ಬೇಗ ಸಲ್ಲಿಸಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ IndianOil ನಿಮ್ಮ ಪೂರೈಕೆಯನ್ನು ನಿಲ್ಲಿಸಬಹುದು.',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'ನಾವು ಇದನ್ನು ನಿಮ್ಮ ಪರವಾಗಿ ಸಲ್ಲಿಸುತ್ತೇವೆ. ಕೆಳಗಿನ “Do it for me” ಒತ್ತಿ, ಅದು ಕೇಳುವುದನ್ನು ಕಳುಹಿಸಿ.',
+    'ನಾವು ಇದನ್ನು ನಿಮ್ಮ ಪರವಾಗಿ ಸಲ್ಲಿಸುತ್ತೇವೆ. ಕೆಳಗಿನ “ನನ್ನ ಬದಲು ನೀವು ಮಾಡಿ” ಒತ್ತಿ, ಅದು ಕೇಳುವುದನ್ನು ಕಳುಹಿಸಿ.',
   'We have submitted the DU OTP acknowledgement to IndianOil:':
     'ನಾವು DU OTP ಸ್ವೀಕೃತಿಯನ್ನು IndianOil ಗೆ ಸಲ್ಲಿಸಿದ್ದೇವೆ:',
 };

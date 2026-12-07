@@ -119,7 +119,7 @@ export const words: Readonly<Record<string, string>> = {
   "Got the density register page for {date} and it's on the record. We'll take a look.":
     '{date} సాంద్రత రిజిస్టర్ పేజీ అందింది, అది రికార్డులో ఉంది. మేము చూస్తాము.',
   "Got the photo. Several things are waiting — {items} — so we can't be sure which one it's for. Tap “Send photo” on our message for the one it's for. We'll look at it too.":
-    'ఫోటో అందింది. చాలా వాటి కోసం ఎదురుచూస్తున్నాము — {items} — కాబట్టి ఇది దేనికో మాకు ఖచ్చితంగా తెలియదు. ఇది ఏ దాని కోసమో దానికి సంబంధించి మా మెసేజ్ లో “Send photo” నొక్కండి. మేము దీన్ని కూడా చూస్తాము.',
+    'ఫోటో అందింది. చాలా వాటి కోసం ఎదురుచూస్తున్నాము — {items} — కాబట్టి ఇది దేనికో మాకు ఖచ్చితంగా తెలియదు. ఇది ఏ దాని కోసమో దానికి సంబంధించి మా మెసేజ్ లో “ఫోటో పంపండి” నొక్కండి. మేము దీన్ని కూడా చూస్తాము.',
   "Got the photo, we have it. Nothing is pending from your side right now, but we'll still take a look at it.":
     'ఫోటో అందింది, మా దగ్గర ఉంది. ప్రస్తుతం మీ వైపు ఏదీ బాకీ లేదు, అయినా మేము దీన్ని చూస్తాము.',
   "Got the photo, we'll look at it. But your order isn't complete yet — please answer our question above, here.":
@@ -1043,7 +1043,7 @@ export const words: Readonly<Record<string, string>> = {
     'ఖాతాను మళ్లీ తెరిపించడానికి మీ సేల్స్ ఆఫీసర్ ను సంప్రదించండి.',
   ' (position on {en})': ' ({en} నాటి స్థితి)',
   '{amt} was due by {en}. Already paid? The portal can take 1–2 days.':
-    '{amt} ను {en} లోపు చెల్లించాలి. ఇప్పటికే చెల్లించారా? పోర్టల్‌లో కనిపించడానికి 1–2 రోజులు పట్టవచ్చు.',
+    '{amt} ను {en} లోపు చెల్లించాల్సి ఉండింది. ఇప్పటికే చెల్లించారా? పోర్టల్‌లో కనిపించడానికి 1–2 రోజులు పట్టవచ్చు.',
   'The IndianOil portal shows {amt} overdue, the deadline was {en}. Please deposit it now.':
     'IndianOil పోర్టల్‌లో {amt} బాకీ గడువు దాటినట్లు కనిపిస్తోంది, చివరి తేదీ {en}. దయచేసి ఇప్పుడే డిపాజిట్ చేయండి.',
   'Your credit is locked, the review date {en} has passed. Please talk to your sales officer.':
@@ -1076,9 +1076,9 @@ export const words: Readonly<Record<string, string>> = {
     '{en} DSR సిద్ధంగా ఉంది. స్టాక్ వ్యత్యాసం పరిమితి దాటింది, దయచేసి ఒకసారి చూడండి.',
   'Here are the daily sales for {en}.': '{en} రోజువారీ అమ్మకాలు ఇవిగో.',
   'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్‌లో ఉంది, IndianOil మీ సరఫరాను ఆపేసింది. కింద “Do it for me” నొక్కండి, మిగతాది మేము చూసుకుంటాము.',
+    'DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్‌లో ఉంది, IndianOil మీ సరఫరాను ఆపేసింది. కింద “నా కోసం చేయండి” నొక్కండి, మిగతాది మేము చూసుకుంటాము.',
   'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్‌లో ఉంది. కింద “Do it for me” నొక్కండి, మిగతాది మేము చూసుకుంటాము.',
+    'DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్‌లో ఉంది. కింద “నా కోసం చేయండి” నొక్కండి, మిగతాది మేము చూసుకుంటాము.',
   'A DU OTP acknowledgement is pending': 'DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్‌లో ఉంది',
   'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
     'DU OTP అక్నాలెడ్జ్‌మెంట్ పెండింగ్‌లో ఉంది, సరఫరా ఆగిపోయింది. దాన్ని మేము మీ కోసం సమర్పించగలము.',
@@ -1384,7 +1384,7 @@ export const words: Readonly<Record<string, string>> = {
   'Please confirm that the photos were taken today of your own washroom, then send them.':
     'దయచేసి ఫోటోలు ఈ రోజు మీ సొంత వాష్‌రూమ్‌వే తీసినవని నిర్ధారించి, ఆ తర్వాత పంపండి.',
   'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
-    'ఫోటోలలో ఒకటి ఇంతకు ముందు రోజుది. దయచేసి రెండు ఫోటోలను ఈ రోజు మళ్లీ తీయండి, లేదా “Use the same photos” నొక్కండి.',
+    'ఫోటోలలో ఒకటి ఇంతకు ముందు రోజుది. దయచేసి రెండు ఫోటోలను ఈ రోజు మళ్లీ తీయండి, లేదా “అవే ఫోటోలు వాడండి” నొక్కండి.',
   'There are no photos from last time to use. Please send new photos.':
     'వాడడానికి గత సారి ఫోటోలు లేవు. దయచేసి కొత్త ఫోటోలు పంపండి.',
   'The photos from last time are gone. Please send new photos.':
@@ -2187,7 +2187,7 @@ export const words: Readonly<Record<string, string>> = {
   "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
     '{en} తో పాటు మీ {en2} లాగిన్ (IndianOil Business Login) కూడా నింపండి — ఒక పని కోసం మాకు అది కావాలి.',
   'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
-    'మీ పెట్రోల్ బంక్ లో ఒక పని కోసం మాకు మీ {en} లాగిన్ (IndianOil Business Login) కావాలి. కింది బాక్స్ లో నింపండి — అది చాట్ లో ఎప్పుడూ కనిపించదు. పాస్వర్డ్ గుర్తు లేదా? "Forgot password?" నొక్కండి — రిజిస్టర్ అయిన మొబైల్ కి OTP వస్తుంది.',
+    'మీ పెట్రోల్ బంక్ లో ఒక పని కోసం మాకు మీ {en} లాగిన్ (IndianOil Business Login) కావాలి. కింది బాక్స్ లో నింపండి — అది చాట్ లో ఎప్పుడూ కనిపించదు. పాస్వర్డ్ గుర్తు లేదా? "పాస్వర్డ్ మర్చిపోయారా?" నొక్కండి — రిజిస్టర్ అయిన మొబైల్ కి OTP వస్తుంది.',
   'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
     'మీ పాత {en} పాస్వర్డ్ ఇక పని చేయడం లేదు — అది మారి ఉండవచ్చు. కొత్తది కింది బాక్స్ లో రాయండి.',
   'Please add your {slash} login': 'దయచేసి మీ {slash} లాగిన్ ను చేర్చండి',
@@ -3487,9 +3487,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'ఈ పెట్రోల్ బంక్ కి ఇంకా ఏ మాక్ డ్రిల్ కూ ఆమోదం రాలేదు. కొత్తది మొదలుపెట్టండి.',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'ఈ రిపోర్ట్ చివరి డ్రిల్ నే మళ్ళీ వాడుతోంది. వేరే అత్యవసర పరిస్థితిని ఎంచుకోవడానికి “A new kind of drill” ఎంచుకోండి.',
+    'ఈ రిపోర్ట్ చివరి డ్రిల్ నే మళ్ళీ వాడుతోంది. వేరే అత్యవసర పరిస్థితిని ఎంచుకోవడానికి “కొత్త రకం డ్రిల్” ఎంచుకోండి.',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'ఈ రిపోర్ట్ చివరి డ్రిల్ ఫోటోలనే మళ్ళీ వాడుతోంది. కొత్తవి పంపడానికి “A new kind of drill” ఎంచుకోండి.',
+    'ఈ రిపోర్ట్ చివరి డ్రిల్ ఫోటోలనే మళ్ళీ వాడుతోంది. కొత్తవి పంపడానికి “కొత్త రకం డ్రిల్” ఎంచుకోండి.',
   'Pick which emergency you practised first.':
     'ముందు మీరు ఏ అత్యవసర పరిస్థితి సాధన చేశారో ఎంచుకోండి.',
   'Send both photos of the drill first ({n} are needed).':
@@ -3617,7 +3617,7 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'దీన్ని త్వరలో సమర్పించాలి, లేకపోతే IndianOil మీ సరఫరాను ఆపవచ్చు.',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'మేము దీన్ని మీ కోసం సమర్పిస్తాము. కింద ఉన్న “Do it for me” నొక్కి, అది అడిగినది పంపండి.',
+    'మేము దీన్ని మీ కోసం సమర్పిస్తాము. కింద ఉన్న “నా కోసం చేయండి” నొక్కి, అది అడిగినది పంపండి.',
   'We have submitted the DU OTP acknowledgement to IndianOil:':
     'మేము IndianOil కి DU OTP అక్నాలెడ్జ్‌మెంట్‌ను సమర్పించాము:',
 };

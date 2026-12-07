@@ -665,7 +665,7 @@ export const words: Readonly<Record<string, string>> = {
   'For your calibration subsidy claim ({en}), we need {en2}.':
     'നിങ്ങളുടെ കാലിബ്രേഷൻ സബ്സിഡി ക്ലെയിമിന് ({en}) ഞങ്ങൾക്ക് {en2} വേണം.',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
-    '{en}\neMaaptaul ൽ നിന്ന് PDF ഡൗൺലോഡ് ചെയ്യൂ, എന്നിട്ട് താഴെയുള്ള “Choose file” അമർത്തി ആ PDF തിരഞ്ഞെടുക്കൂ. കടലാസിന്റെ ഫോട്ടോ ഉപയോഗിക്കാൻ കഴിയുന്നത് ഇല്ല.',
+    '{en}\neMaaptaul ൽ നിന്ന് PDF ഡൗൺലോഡ് ചെയ്യൂ, എന്നിട്ട് താഴെയുള്ള “ഫയൽ തിരഞ്ഞെടുക്കൂ” അമർത്തി ആ PDF തിരഞ്ഞെടുക്കൂ. കടലാസിന്റെ ഫോട്ടോ ഉപയോഗിക്കാൻ കഴിയുന്നത് ഇല്ല.',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'നിങ്ങളുടെ വാർഷിക കാലിബ്രേഷൻ സബ്സിഡി ക്ലെയിമിന്, നിങ്ങളുടെ കാലിബ്രേഷൻ സർട്ടിഫിക്കറ്റും ഫീസ് രസീതും ഡൗൺലോഡ് ചെയ്യാൻ ഞങ്ങൾക്ക് നിങ്ങളുടെ eMaaptaul (ബിഹാർ തൂക്കവും അളവും) ലോഗിൻ വേണം. താഴെ പൂരിപ്പിക്കൂ.\nപാസ്വേഡ് മറന്നോ? “പാസ്വേഡ് മറന്നോ?” അമർത്തൂ, നിങ്ങളുടെ രജിസ്റ്റർ ചെയ്ത മൊബൈലിലേക്ക് വരുന്ന OTP ഉപയോഗിച്ച് ഞങ്ങൾ അത് റീസെറ്റ് ചെയ്യാം.',
   'We need your eMaaptaul login': 'ഞങ്ങൾക്ക് നിങ്ങളുടെ eMaaptaul ലോഗിൻ വേണം',
@@ -791,7 +791,7 @@ export const words: Readonly<Record<string, string>> = {
   'Please confirm that the photos were taken today of your own washroom, then send them.':
     'ഫോട്ടോകൾ ഇന്ന് നിങ്ങളുടെ സ്വന്തം വാഷ്റൂമിന്റേതാണ് എടുത്തത് എന്ന് ദയവായി സ്ഥിരീകരിക്കൂ, എന്നിട്ട് അയയ്ക്കൂ.',
   'One of the photos is from an earlier day. Please take both photos again today, or tap “Use the same photos”.':
-    'ഒരു ഫോട്ടോ മുൻപത്തെ ദിവസത്തേതാണ്. ദയവായി ഇന്ന് രണ്ട് ഫോട്ടോയും വീണ്ടും എടുക്കൂ, അല്ലെങ്കിൽ “Use the same photos” അമർത്തൂ.',
+    'ഒരു ഫോട്ടോ മുൻപത്തെ ദിവസത്തേതാണ്. ദയവായി ഇന്ന് രണ്ട് ഫോട്ടോയും വീണ്ടും എടുക്കൂ, അല്ലെങ്കിൽ “അതേ ഫോട്ടോകൾ ഉപയോഗിക്കൂ” അമർത്തൂ.',
   'There are no photos from last time to use. Please send new photos.':
     'കഴിഞ്ഞ തവണത്തെ ഫോട്ടോകൾ ഉപയോഗിക്കാൻ ഇല്ല. ദയവായി പുതിയ ഫോട്ടോകൾ അയയ്ക്കൂ.',
   'The photos from last time are gone. Please send new photos.':
@@ -869,9 +869,9 @@ export const words: Readonly<Record<string, string>> = {
     'താഴെയുള്ള “എനിക്കായി ചെയ്യൂ” അമർത്തൂ — MDG ടീം അത് നിങ്ങൾക്കായി IndianOil പോർട്ടലിൽ സമർപ്പിക്കും.',
   'Read from the IndianOil portal': 'IndianOil പോർട്ടലിൽ നിന്ന് എടുത്തത്',
   'A DU OTP acknowledgement is pending and IndianOil has stopped your supply. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്, IndianOil നിങ്ങളുടെ സപ്ലൈ നിർത്തിയിരിക്കുന്നു. താഴെയുള്ള “Do it for me” അമർത്തൂ, ബാക്കി ഞങ്ങൾ ചെയ്യാം.',
+    'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്, IndianOil നിങ്ങളുടെ സപ്ലൈ നിർത്തിയിരിക്കുന്നു. താഴെയുള്ള “എനിക്ക് വേണ്ടി ചെയ്യൂ” അമർത്തൂ, ബാക്കി ഞങ്ങൾ ചെയ്യാം.',
   'A DU OTP acknowledgement is pending. Tap “Do it for me” below and we will do the rest.':
-    'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്. താഴെയുള്ള “Do it for me” അമർത്തൂ, ബാക്കി ഞങ്ങൾ ചെയ്യാം.',
+    'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്. താഴെയുള്ള “എനിക്ക് വേണ്ടി ചെയ്യൂ” അമർത്തൂ, ബാക്കി ഞങ്ങൾ ചെയ്യാം.',
   'A DU OTP acknowledgement is pending': 'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്',
   'A DU OTP acknowledgement is pending and supply is stopped. We can submit it for you.':
     'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്, സപ്ലൈ നിർത്തിയിരിക്കുന്നു. ഞങ്ങൾക്ക് അത് നിങ്ങൾക്കായി സബ്മിറ്റ് ചെയ്യാൻ കഴിയും.',
@@ -893,7 +893,7 @@ export const words: Readonly<Record<string, string>> = {
   'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
     'ഇലക്ട്രിക്കൽ ഓഡിറ്റ് കംപ്ലയൻസ് ഇന്ന് ഇതിനകം പലതവണ ചെയ്തു. ഞങ്ങൾ ഇത് അന്വേഷിക്കുകയാണ്, ഇവിടെ മറുപടി തരാം.',
   'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
-    'ഇലക്ട്രിക്കൽ ഓഡിറ്റ് കംപ്ലയൻസ് സബ്മിറ്റ് ചെയ്തു. IndianOil പോർട്ടലിൽ {what} സംബന്ധിച്ച {n} പോയിന്റ് "Yes" (പാലിച്ചു) എന്നും നടപടി "Done" എന്നും രേഖപ്പെടുത്തി, സേവ് ചെയ്ത് സബ്മിറ്റ് ചെയ്തു.',
+    'ഇലക്ട്രിക്കൽ ഓഡിറ്റ് കംപ്ലയൻസ് സബ്മിറ്റ് ചെയ്തു. IndianOil പോർട്ടലിൽ {what} സംബന്ധിച്ച {n} പോയിന്റ് "അതെ" (പാലിച്ചു) എന്നും നടപടി "Done" എന്നും രേഖപ്പെടുത്തി, സേവ് ചെയ്ത് സബ്മിറ്റ് ചെയ്തു.',
   'audit no.': 'ഓഡിറ്റ് നമ്പർ',
   'The portal still shows some points as open. We will check and tell you here.':
     'ചില പോയിന്റുകൾ ഇപ്പോഴും തുറന്നതായി പോർട്ടൽ കാണിക്കുന്നു. ഞങ്ങൾ പരിശോധിച്ച് ഇവിടെ അറിയിക്കും.',
@@ -1150,7 +1150,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} ഇപ്പോൾ IndianOil ന്റെ ഓർഡർ ലിസ്റ്റിൽ ഇല്ല, അതിനാൽ റദ്ദാക്കാൻ ഒന്നും ബാക്കി ഇല്ല. ഞങ്ങൾ ഒന്നും മാറ്റിയത് ഇല്ല.',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'റദ്ദാക്കുകയോ പിൻവലിക്കുകയോ ചെയ്താൽ പോർട്ടൽ നടപ്പാക്കിയിട്ട് ഇല്ലാത്ത ഓർഡർ ലിസ്റ്റിൽ നിന്ന് നീക്കം ചെയ്യും — "Cancelled" എന്ന് കാണിക്കുന്നത് ഇല്ല. ആ ദിവസത്തേക്ക് ഇനിയും ഇന്ധനം വേണമെങ്കിൽ പുതിയ ഓർഡർ ചോദിക്കൂ.',
+    'റദ്ദാക്കുകയോ പിൻവലിക്കുകയോ ചെയ്താൽ പോർട്ടൽ നടപ്പാക്കിയിട്ട് ഇല്ലാത്ത ഓർഡർ ലിസ്റ്റിൽ നിന്ന് നീക്കം ചെയ്യും — "റദ്ദാക്കി" എന്ന് കാണിക്കുന്നത് ഇല്ല. ആ ദിവസത്തേക്ക് ഇനിയും ഇന്ധനം വേണമെങ്കിൽ പുതിയ ഓർഡർ ചോദിക്കൂ.',
   '{No} was not cancelled — {en}. Nothing changed.':
     '{No} റദ്ദാക്കിയത് ഇല്ല — {en}. ഒന്നും മാറിയത് ഇല്ല.',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
@@ -3760,5 +3760,5 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'ഇത് ഉടൻ സമർപ്പിക്കണം, ഇല്ലെങ്കിൽ IndianOil നിങ്ങളുടെ വിതരണം നിർത്തിയേക്കാം.',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'ഞങ്ങൾ ഇത് നിങ്ങൾക്കായി സമർപ്പിക്കാം. താഴെയുള്ള “Do it for me” അമർത്തി ചോദിക്കുന്നത് അയയ്ക്കൂ.',
+    'ഞങ്ങൾ ഇത് നിങ്ങൾക്കായി സമർപ്പിക്കാം. താഴെയുള്ള “എനിക്ക് വേണ്ടി ചെയ്യൂ” അമർത്തി ചോദിക്കുന്നത് അയയ്ക്കൂ.',
 };

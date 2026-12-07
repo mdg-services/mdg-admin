@@ -122,7 +122,7 @@ export const words: Readonly<Record<string, string>> = {
   "Got the density register page for {date} and it's on the record. We'll take a look.":
     '{date} નું ઘનતા રજીસ્ટર પાનું મળી ગયું છે અને તે રેકોર્ડમાં છે. અમે જોઈશું.',
   "Got the photo. Several things are waiting — {items} — so we can't be sure which one it's for. Tap “Send photo” on our message for the one it's for. We'll look at it too.":
-    'ફોટો મળી ગયો. ઘણી વસ્તુઓ બાકી છે — {items} — તેથી તે કઈ માટે છે તેની અમને ખાતરી નથી. જેના માટે છે તેના માટે અમારા મેસેજ પર “Send photo” દબાવો. અમે તે પણ જોઈશું.',
+    'ફોટો મળી ગયો. ઘણી વસ્તુઓ બાકી છે — {items} — તેથી તે કઈ માટે છે તેની અમને ખાતરી નથી. જેના માટે છે તેના માટે અમારા મેસેજ પર “ફોટો મોકલો” દબાવો. અમે તે પણ જોઈશું.',
   "Got the photo, we have it. Nothing is pending from your side right now, but we'll still take a look at it.":
     'ફોટો મળી ગયો, અમારી પાસે છે. હમણાં તમારી બાજુએ કંઈ બાકી નથી, પણ અમે તે છતાં તેને જોઈશું.',
   "Got the photo, we'll look at it. But your order isn't complete yet — please answer our question above, here.":
@@ -1117,7 +1117,7 @@ export const words: Readonly<Record<string, string>> = {
   "{No} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
     '{No} હવે IndianOil ની ઓર્ડર યાદીમાં નથી, એટલે રદ કરવા જેવું કંઈ બાકી નથી. અમે કંઈ બદલ્યું નથી.',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'પોર્ટલ રદ થયેલો કે પાછો ખેંચાયેલો બિનઅમલી ઓર્ડર યાદીમાંથી કાઢી નાખે છે — તેને "Cancelled" તરીકે બતાવતું નથી. જો તમને એ દિવસ માટે હજી ફ્યુઅલ જોઈએ, તો નવો ઓર્ડર માંગો.',
+    'પોર્ટલ રદ થયેલો કે પાછો ખેંચાયેલો બિનઅમલી ઓર્ડર યાદીમાંથી કાઢી નાખે છે — તેને "રદ થયું" તરીકે બતાવતું નથી. જો તમને એ દિવસ માટે હજી ફ્યુઅલ જોઈએ, તો નવો ઓર્ડર માંગો.',
   '{No} was not cancelled — {en}. Nothing changed.': '{No} રદ થયો નથી — {en}. કંઈ બદલાયું નથી.',
   '{No} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
     '{No} રદ થયો નથી — પોર્ટલે રદ કરવાનો વિકલ્પ આપ્યો નહીં, અથવા અમે પસંદ કરી શકીએ એવું કોઈ કારણ આપ્યું નહીં. કંઈ બદલાયું નથી.',
@@ -3018,9 +3018,9 @@ export const words: Readonly<Record<string, string>> = {
   'No mock drill has been approved for this outlet yet. Start a new one.':
     'આ પેટ્રોલ પંપ માટે હજી કોઈ મોક ડ્રિલ મંજૂર થઈ નથી. નવી શરૂ કરો.',
   'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
-    'આ રિપોર્ટ છેલ્લી ડ્રિલનો ફરી ઉપયોગ કરે છે. બીજી કટોકટી પસંદ કરવા માટે “A new kind of drill” પસંદ કરો.',
+    'આ રિપોર્ટ છેલ્લી ડ્રિલનો ફરી ઉપયોગ કરે છે. બીજી કટોકટી પસંદ કરવા માટે “નવા પ્રકારની ડ્રિલ” પસંદ કરો.',
   'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
-    'આ રિપોર્ટ છેલ્લી ડ્રિલના ફોટાનો ફરી ઉપયોગ કરે છે. નવા ફોટા મોકલવા માટે “A new kind of drill” પસંદ કરો.',
+    'આ રિપોર્ટ છેલ્લી ડ્રિલના ફોટાનો ફરી ઉપયોગ કરે છે. નવા ફોટા મોકલવા માટે “નવા પ્રકારની ડ્રિલ” પસંદ કરો.',
   'Pick which emergency you practised first.': 'પહેલા તમે કઈ કટોકટીનો અભ્યાસ કર્યો તે પસંદ કરો.',
   'Send both photos of the drill first ({n} are needed).':
     'પહેલા ડ્રિલના બંને ફોટા મોકલો ({n} જોઈએ છે).',

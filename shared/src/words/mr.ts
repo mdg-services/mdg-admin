@@ -393,7 +393,7 @@ export const words: Readonly<Record<string, string>> = {
   'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
     'इलेक्ट्रिकल ऑडिट कंप्लायन्स आज आधीच अनेकदा चालवला गेला आहे. आम्ही तपासत आहोत आणि इथेच उत्तर देऊ.',
   'The electrical audit compliance is submitted. On IndianOil\'s portal, {n} point(s) of {what} were marked "Yes" (complied) with "Done" as the action taken, saved and submitted.':
-    'इलेक्ट्रिकल ऑडिट कंप्लायन्स सबमिट झाला आहे. IndianOil च्या पोर्टलवर {what} चे {n} पॉइंट "Yes" (पूर्तता झाली) असे चिन्हांकित करून, केलेली कारवाई "Done" भरून, सेव्ह आणि सबमिट केले.',
+    'इलेक्ट्रिकल ऑडिट कंप्लायन्स सबमिट झाला आहे. IndianOil च्या पोर्टलवर {what} चे {n} पॉइंट "हो" (पूर्तता झाली) असे चिन्हांकित करून, केलेली कारवाई "झाले" भरून, सेव्ह आणि सबमिट केले.',
   'audit no.': 'ऑडिट क्र.',
   'The portal still shows some points as open. We will check and tell you here.':
     'पोर्टलवर अजूनही काही पॉइंट खुले दिसत आहेत. आम्ही तपासून तुम्हाला इथेच कळवू.',
@@ -516,7 +516,7 @@ export const words: Readonly<Record<string, string>> = {
     'आणखी एक लोड हवा असेल तर पुन्हा सांगा — आधीपासून असलेली ऑर्डर आधी दाखवली जाईल.',
   'Ask again if you still need it.': 'अजूनही हवे असेल तर पुन्हा सांगा.',
   'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
-    'पोर्टल पूर्ण न झालेली ऑर्डर रद्द किंवा मागे घेतली की यादीतून काढून टाकते — ती "Cancelled" म्हणून दाखवत नाही. त्या दिवसासाठी अजूनही इंधन हवे असेल तर नवीन ऑर्डर सांगा.',
+    'पोर्टल पूर्ण न झालेली ऑर्डर रद्द किंवा मागे घेतली की यादीतून काढून टाकते — ती "रद्द" म्हणून दाखवत नाही. त्या दिवसासाठी अजूनही इंधन हवे असेल तर नवीन ऑर्डर सांगा.',
   'If needed, you can cancel it on the portal yourself.':
     'गरज असल्यास तुम्ही ती पोर्टलवर स्वतः रद्द करू शकता.',
   'a tanker is already on it, and it is not certain a cancel would stop the tanker':
@@ -2335,7 +2335,7 @@ export const words: Readonly<Record<string, string>> = {
   "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
     '{en} तुमचे {en2} लॉगिन (IndianOil चे Business Login) सुद्धा भरा — एका कामासाठी ते आम्हाला हवे आहे.',
   'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
-    'तुमच्या पेट्रोल पंपावरील एका कामासाठी आम्हाला तुमचे {en} लॉगिन (IndianOil चे Business Login) हवे आहे. ते खालील box मध्ये भरा — ते चॅटमध्ये कधीही दिसत नाही. पासवर्ड आठवत नाही? "Forgot password?" दाबा — नोंदणीकृत मोबाइलवर OTP येईल.',
+    'तुमच्या पेट्रोल पंपावरील एका कामासाठी आम्हाला तुमचे {en} लॉगिन (IndianOil चे Business Login) हवे आहे. ते खालील box मध्ये भरा — ते चॅटमध्ये कधीही दिसत नाही. पासवर्ड आठवत नाही? "पासवर्ड विसरलात?" दाबा — नोंदणीकृत मोबाइलवर OTP येईल.',
   'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
     'तुमचा जुना {en} पासवर्ड आता चालत नाही — तो बदलला गेला असू शकतो. नवीन पासवर्ड खालील box मध्ये लिहा.',
   'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
@@ -3805,7 +3805,7 @@ export const words: Readonly<Record<string, string>> = {
   'It must be submitted soon, or IndianOil may stop your supply.':
     'ते लवकर सादर करावे लागेल, नाहीतर IndianOil तुमचा पुरवठा थांबवू शकते.',
   'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
-    'आम्ही ते तुमच्यासाठी सादर करू. खाली “Do it for me” दाबा आणि ते जे मागते ते पाठवा.',
+    'आम्ही ते तुमच्यासाठी सादर करू. खाली “माझ्यासाठी करून द्या” दाबा आणि ते जे मागते ते पाठवा.',
   'We have submitted the DU OTP acknowledgement to IndianOil:':
     'आम्ही IndianOil कडे DU OTP पोच सादर केली आहे:',
 };
