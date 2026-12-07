@@ -4194,4 +4194,16 @@ export const words: Readonly<Record<string, string>> = {
   'Do a transaction on Extra Power': 'Extra Power ਉੱਤੇ ਇੱਕ ਲੈਣ-ਦੇਣ ਕਰੋ',
   'Acknowledge my TT': 'ਮੇਰੀ TT ਦੀ ਪ੍ਰਾਪਤੀ-ਪੁਸ਼ਟੀ ਕਰੋ',
   'TT acknowledgement': 'TT ਦੀ ਪ੍ਰਾਪਤੀ-ਪੁਸ਼ਟੀ',
+  'Tanker assigned — order {0}.': 'ਟੈਂਕਰ ਲੱਗ ਗਿਆ — ਆਰਡਰ {0}।',
+  'Tanker assigned — your order.': 'ਟੈਂਕਰ ਲੱਗ ਗਿਆ — ਤੁਹਾਡਾ ਆਰਡਰ।',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ਇੱਕ ਟੈਂਕਰ ਲਾਇਆ ਗਿਆ ਸੀ — ਆਰਡਰ {0} (ਹੁਣੇ ਪੋਰਟਲ ਉੱਤੇ ਵੇਖਿਆ)।',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ਇੱਕ ਟੈਂਕਰ ਲਾਇਆ ਗਿਆ ਸੀ — ਤੁਹਾਡਾ ਆਰਡਰ (ਹੁਣੇ ਪੋਰਟਲ ਉੱਤੇ ਵੇਖਿਆ)।',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} ਲਈ ਤੁਹਾਡੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦੇ ਦਾਅਵੇ ਨੂੰ ਤੁਹਾਡੇ ਵੱਲੋਂ ਦਸਤਖ਼ਤ ਕੀਤੀ ਹੋਈ ਚਿੱਠੀ ਦੀ ਲੋੜ ਹੈ। ਅਸੀਂ ਤੁਹਾਡੇ ਲਈ ਚਿੱਠੀ ਬਣਾ ਦਿੱਤੀ ਹੈ — ਇਹ ਇਸ ਮੈਸੇਜ ਨਾਲ ਜੁੜੀ ਹੋਈ ਹੈ।',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'ਯਾਦ-ਦਹਾਨੀ — ਅਸੀਂ ਹਾਲੇ ਵੀ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵੇ ({en}) ਲਈ ਤੁਹਾਡੀ ਦਸਤਖ਼ਤ ਕੀਤੀ ਹੋਈ ਚਿੱਠੀ ਦੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ।',
+  '{0} tanker': '{0} ਟੈਂਕਰ',
+  '{0} tankers': '{0} ਟੈਂਕਰ',
 };
