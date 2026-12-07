@@ -4116,4 +4116,12 @@ export const words: Readonly<Record<string, string>> = {
   'Clean the CCTV cameras': 'CCTV ক্যামেরা পরিষ্কার করুন',
   'Clean CCTV cameras': 'CCTV ক্যামেরা পরিষ্কার করুন',
   English: 'ইংরেজি',
+  'Tanker assigned — order {0}.': 'ট্যাঙ্কার ঠিক করা হয়েছে — অর্ডার {0}।',
+  'Tanker assigned — your order.': 'ট্যাঙ্কার ঠিক করা হয়েছে — আপনার অর্ডার।',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'একটি ট্যাঙ্কার ঠিক করা হয়েছিল — অর্ডার {0} (এই মাত্র পোর্টালে দেখা গেছে)।',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'একটি ট্যাঙ্কার ঠিক করা হয়েছিল — আপনার অর্ডার (এই মাত্র পোর্টালে দেখা গেছে)।',
+  '{0} tanker': '{0}টি ট্যাঙ্কার',
+  '{0} tankers': '{0}টি ট্যাঙ্কার',
 };
