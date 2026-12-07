@@ -310,7 +310,24 @@ export interface KavachDealerItem {
   /** For data points: why it is not done yet, both languages. */
   dataEn: string | null;
   dataHi: string | null;
+  /**
+   * The same line as a named template with its values, for a reader in another language (additive: a row made before this
+   * has none and reads `dataEn` / `dataHi` exactly as before). `t` is the English template as the words tables write it;
+   * `v` the values; `days` names the holes whose value is an ISO day printed short ("24 Nov", no year, as English prints it),
+   * `fullDays` those whose value is an ISO day printed WITH its year (an expiry, a filing date: "15 Mar 2025"), each written in
+   * the reader's own month names, and `words` the holes whose value is an English name that needs its own line in the reader's language.
+   */
+  dataTpl?: KavachDataTpl | null;
   thumbUrl: string | null;
+}
+
+/** A data point's line as a named template (see `KavachDealerItem.dataTpl`). */
+export interface KavachDataTpl {
+  t: string;
+  v: Record<string, string | number>;
+  days?: string[];
+  fullDays?: string[];
+  words?: string[];
 }
 
 export interface KavachDealerView {
