@@ -2984,4 +2984,109 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'ನಿಮ್ಮದೇ ಲೆಟರ್‌ಹೆಡ್‌ನ ಫೋಟೋ',
   "MDG's letterhead": 'MDG ಯ ಲೆಟರ್‌ಹೆಡ್',
   'You choose only once': 'ನೀವು ಒಮ್ಮೆ ಮಾತ್ರ ಆರಿಸುತ್ತೀರಿ',
+  'The fee for Kavach Shuruaat has been removed':
+    'Kavach Shuruaat ಗಾಗಿ ಇದ್ದ ಶುಲ್ಕವನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ',
+  'This outlet is not active any more.': 'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಈಗ ಸಕ್ರಿಯವಾಗಿಲ್ಲ.',
+  'This account is no longer active.': 'ಈ ಖಾತೆ ಇನ್ನು ಸಕ್ರಿಯವಾಗಿಲ್ಲ.',
+  'That report just changed. Try again.': 'ಆ ರಿಪೋರ್ಟ್ ಈಗಷ್ಟೇ ಬದಲಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'ಈಗ ತುಂಬಲು ಏನೂ ಇಲ್ಲ: ತಿಂಗಳು ಬದಲಾಗಿದೆ ಮತ್ತು ಒಟ್ಟು ಮೊತ್ತ ಇಡೀ ತಿಂಗಳನ್ನು ಒಳಗೊಂಡಿದೆ.',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1ನೇ ತಾರೀಖಿನಿಂದ {days}ನೇ ತಾರೀಖಿನವರೆಗೆ ಮಾರಾಟವಾದ ಲೀಟರ್‌ಗಳನ್ನು 0 ರಿಂದ {max} ರೊಳಗಿನ ಸಂಖ್ಯೆಯಾಗಿ ಕೊಡಿ.',
+  'The figure could not be saved to the DSR settings.':
+    'ಈ ಅಂಕಿಯನ್ನು DSR ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಉಳಿಸಲು ಆಗಲಿಲ್ಲ.',
+  'That DU has nothing pending any more.': 'ಆ DU ಗೆ ಇನ್ನು ಯಾವುದೂ ಬಾಕಿ ಇಲ್ಲ.',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'ಅದನ್ನು ಈಗ IndianOil ಗೆ ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ. ಒಂದು ನಿಮಿಷ ಕಾಯಿರಿ.',
+  'There is no DU OTP acknowledgement pending.': 'DU OTP ಸ್ವೀಕೃತಿ ಯಾವುದೂ ಬಾಕಿ ಇಲ್ಲ.',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ನಮ್ಮ ಬಳಿ ಇನ್ನೂ ಕ್ಯಾಲಿಬ್ರೇಶನ್ ಪ್ರಮಾಣಪತ್ರ ಇಲ್ಲ. ಅದನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ಅಥವಾ eMaaptaul ನಿಂದ ತೆಗೆದುಕೊಳ್ಳಿ.',
+  'Something is still missing. Fill every step first.':
+    'ಇನ್ನೂ ಏನೋ ಬಾಕಿ ಇದೆ. ಮೊದಲು ಎಲ್ಲಾ ಹಂತಗಳನ್ನು ತುಂಬಿ.',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'ಈವೆಂಟ್ {id} ರ OTP ದಿನಾಂಕವನ್ನು ಪೋರ್ಟಲ್‌ನಿಂದ ಓದಲು ಆಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಕ್ಯಾಲಿಬ್ರೇಶನ್ ದಿನಾಂಕ ಗೊತ್ತಿಲ್ಲ. MDG ತಂಡ ಇದನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'ಆ ಫೈಲ್ ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಆಗಿಲ್ಲ. ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.',
+  'The upload did not arrive. Upload the file again.':
+    'ಅಪ್‌ಲೋಡ್ ತಲುಪಲಿಲ್ಲ. ಫೈಲ್ ಅನ್ನು ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ DU OTP ಸ್ವೀಕೃತಿ ಸೇವೆ ಜೋಡಿಸಿಲ್ಲ.',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ DU OTP ಸ್ವೀಕೃತಿ ಸೇವೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ.',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ಡ್ರಿಲ್ ಅನ್ನು ಇಂದು ಅಥವಾ ನಿನ್ನೆಗೆ ಮಾತ್ರ ದಾಖಲಿಸಬಹುದು. ದಿನವನ್ನು ಮತ್ತೆ ಆಯ್ಕೆಮಾಡಿ.',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'ಇಂದಿನ ಡ್ರಿಲ್ ಅನ್ನು ದಾಖಲಿಸಲು ಇನ್ನೂ ಬೇಗ. ನಿನ್ನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಬೆಳಗ್ಗೆ 10 ಗಂಟೆಯ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'ಆ ಫೋಟೋ 5 MB ಗಿಂತ ದೊಡ್ಡದಾಗಿದೆ, IndianOil ನ ಪೇಜ್ ಅದನ್ನು ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ. ಚಿಕ್ಕದನ್ನು ಕಳುಹಿಸಿ.',
+  'That file is not a picture. Send a photo of the drill.':
+    'ಆ ಫೈಲ್ ಚಿತ್ರ ಅಲ್ಲ. ಡ್ರಿಲ್‌ನ ಫೋಟೋ ಕಳುಹಿಸಿ.',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'ಆ ಫೈಲ್ JPEG, PNG ಅಥವಾ WebP ಚಿತ್ರ ಅಲ್ಲ. ಡ್ರಿಲ್‌ನ ಫೋಟೋ ಕಳುಹಿಸಿ.',
+  'A mock drill report is already open for this outlet.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಮಾಕ್ ಡ್ರಿಲ್ ರಿಪೋರ್ಟ್ ಈಗಾಗಲೇ ತೆರೆದಿದೆ.',
+  'There is no mock drill report open. Start one first.':
+    'ಯಾವುದೇ ಮಾಕ್ ಡ್ರಿಲ್ ರಿಪೋರ್ಟ್ ತೆರೆದಿಲ್ಲ. ಮೊದಲು ಒಂದನ್ನು ಶುರು ಮಾಡಿ.',
+  'There is no mock drill report open.': 'ಯಾವುದೇ ಮಾಕ್ ಡ್ರಿಲ್ ರಿಪೋರ್ಟ್ ತೆರೆದಿಲ್ಲ.',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'ಅದನ್ನು ಈಗ IndianOil ನ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ. ಒಂದು ನಿಮಿಷ ಕಾಯಿರಿ.',
+  'That report has already been sent. It cannot be changed now.':
+    'ಆ ರಿಪೋರ್ಟ್ ಈಗಾಗಲೇ ಕಳುಹಿಸಲಾಗಿದೆ. ಅದನ್ನು ಈಗ ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil ನಲ್ಲಿ ಫೀಲ್ಡ್ ಆಫೀಸರ್ ಅವರ ಅನುಮೋದನೆಗಾಗಿ ಒಂದು ಮಾಕ್ ಡ್ರಿಲ್ ರಿಪೋರ್ಟ್ ಈಗಾಗಲೇ ಕಾಯುತ್ತಿದೆ, ಆದ್ದರಿಂದ ಇನ್ನೊಂದನ್ನು ಈಗ ಸಲ್ಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಾವು ಮತ್ತೆ ಪರಿಶೀಲಿಸುತ್ತಿದ್ದೇವೆ; ಕೆಲವು ನಿಮಿಷಗಳ ನಂತರ ಪ್ರಯತ್ನಿಸಿ.',
+  'The mock drill service is not switched on for this outlet.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಮಾಕ್ ಡ್ರಿಲ್ ಸೇವೆ ಆನ್ ಆಗಿಲ್ಲ.',
+  'The mock drill service is not attached to this outlet.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಮಾಕ್ ಡ್ರಿಲ್ ಸೇವೆ ಜೋಡಿಸಿಲ್ಲ.',
+  'The mock drill service is paused for this outlet.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಮಾಕ್ ಡ್ರಿಲ್ ಸೇವೆ ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ.',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ಇನ್ನೂ ಯಾವುದೇ ಮಾಕ್ ಡ್ರಿಲ್ ಅನುಮೋದನೆ ಆಗಿಲ್ಲ. ಹೊಸದನ್ನು ಶುರು ಮಾಡಿ.',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'ಈ ರಿಪೋರ್ಟ್ ಕೊನೆಯ ಡ್ರಿಲ್ ಅನ್ನೇ ಮತ್ತೆ ಬಳಸುತ್ತದೆ. ಬೇರೆ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯನ್ನು ಆರಿಸಲು “A new kind of drill” ಆಯ್ಕೆಮಾಡಿ.',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'ಈ ರಿಪೋರ್ಟ್ ಕೊನೆಯ ಡ್ರಿಲ್‌ನ ಫೋಟೋಗಳನ್ನೇ ಮತ್ತೆ ಬಳಸುತ್ತದೆ. ಹೊಸವನ್ನು ಕಳುಹಿಸಲು “A new kind of drill” ಆಯ್ಕೆಮಾಡಿ.',
+  'Pick which emergency you practised first.':
+    'ಮೊದಲು ನೀವು ಯಾವ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯ ಅಭ್ಯಾಸ ಮಾಡಿದ್ದೀರಿ ಎಂದು ಆರಿಸಿ.',
+  'Send both photos of the drill first ({n} are needed).':
+    'ಮೊದಲು ಡ್ರಿಲ್‌ನ ಎರಡೂ ಫೋಟೋಗಳನ್ನು ಕಳುಹಿಸಿ ({n} ಬೇಕು).',
+  'Say which day you did the drill first (today or yesterday).':
+    'ಮೊದಲು ಯಾವ ದಿನ ಡ್ರಿಲ್ ಮಾಡಿದ್ದೀರಿ ಎಂದು ಹೇಳಿ (ಇಂದು ಅಥವಾ ನಿನ್ನೆ).',
+  'The scenario and both photos are needed first.': 'ಮೊದಲು ಸನ್ನಿವೇಶ ಮತ್ತು ಎರಡೂ ಫೋಟೋಗಳು ಬೇಕು.',
+  'The approved drill is gone. Start a new one.':
+    'ಅನುಮೋದನೆ ಆದ ಡ್ರಿಲ್ ಇಲ್ಲವಾಗಿದೆ. ಹೊಸದನ್ನು ಶುರು ಮಾಡಿ.',
+  'There is no step before this one.': 'ಇದಕ್ಕಿಂತ ಮೊದಲಿನ ಹಂತ ಇಲ್ಲ.',
+  'That work permit is not here': 'ಆ ವರ್ಕ್ ಪರ್ಮಿಟ್ ಇಲ್ಲಿ ಇಲ್ಲ',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'MDG ಈಗ ಈ ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ಗೆ ವರ್ಕ್ ಪರ್ಮಿಟ್‌ಗಳನ್ನು ನೀಡಲು ಸಾಧ್ಯವಿಲ್ಲ (ಸೇವೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ ಅಥವಾ SDMS ಲಾಗಿನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ). ದಯವಿಟ್ಟು SDMS ನಲ್ಲಿ ನೀವೇ ನೀಡಿ, ಅಥವಾ ಈ ಚಾಟ್‌ನಲ್ಲಿ MDG ತಂಡವನ್ನು ಕೇಳಿ.',
+  'Finish the permit you are already filling in first.':
+    'ಮೊದಲು ನೀವು ಈಗಾಗಲೇ ತುಂಬುತ್ತಿರುವ ಪರ್ಮಿಟ್ ಅನ್ನು ಮುಗಿಸಿ.',
+  'That answer did not work. Please try again.':
+    'ಆ ಉತ್ತರ ಕೆಲಸ ಮಾಡಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
+  'No such file': 'ಅಂತಹ ಫೈಲ್ ಇಲ್ಲ',
+  'No such complaint': 'ಅಂತಹ ದೂರು ಇಲ್ಲ',
+  'Tell me what is still wrong': 'ಇನ್ನೂ ಏನು ತಪ್ಪಾಗಿದೆ ಎಂದು ನನಗೆ ಹೇಳಿ',
+  'Pick one': 'ಒಂದನ್ನು ಆರಿಸಿ',
+  'That does not fit the question': 'ಅದು ಪ್ರಶ್ನೆಗೆ ಹೊಂದುವುದಿಲ್ಲ',
+  'Pick one of the buttons': 'ಬಟನ್‌ಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸಿ',
+  'That is not in the summary': 'ಅದು ಸಾರಾಂಶದಲ್ಲಿ ಇಲ್ಲ',
+  'It is not on the portal yet': 'ಅದು ಇನ್ನೂ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಇಲ್ಲ',
+  'I could not read that day': 'ಆ ದಿನವನ್ನು ನನಗೆ ಓದಲು ಆಗಲಿಲ್ಲ',
+  'That day has not come yet': 'ಆ ದಿನ ಇನ್ನೂ ಬಂದಿಲ್ಲ',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" ಅನ್ನು ಖಾಲಿ ಬಿಡುವಂತಿಲ್ಲ. ಒಂದು ಉತ್ತರ ಆಯ್ಕೆಮಾಡಿ.',
+  '"{name}" — pick a state from the list.': '"{name}" — ಪಟ್ಟಿಯಿಂದ ಒಂದು ರಾಜ್ಯವನ್ನು ಆರಿಸಿ.',
+  '"{name}" — pick one of the choices.': '"{name}" — ಆಯ್ಕೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸಿ.',
+  '"{name}" — write an answer.': '"{name}" — ಒಂದು ಉತ್ತರ ಬರೆಯಿರಿ.',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — ದಯವಿಟ್ಟು {max} ಅಕ್ಷರಗಳು ಅಥವಾ ಕಡಿಮೆ ಇರಲಿ.',
+  '"{name}" — write a number.': '"{name}" — ಒಂದು ಸಂಖ್ಯೆ ಬರೆಯಿರಿ.',
+  '"{name}" — the number cannot be less than {min}.': '"{name}" — ಸಂಖ್ಯೆ {min} ಗಿಂತ ಕಡಿಮೆ ಇರಬಾರದು.',
+  '"{name}" — the number cannot be more than {max}.':
+    '"{name}" — ಸಂಖ್ಯೆ {max} ಗಿಂತ ಹೆಚ್ಚು ಇರಬಾರದು.',
+  '"{name}" — answer yes or no.': '"{name}" — ಹೌದು ಅಥವಾ ಇಲ್ಲ ಎಂದು ಉತ್ತರಿಸಿ.',
+  '"{name}" — pick a real date.': '"{name}" — ಸರಿಯಾದ ದಿನಾಂಕ ಆರಿಸಿ.',
+  '"{name}" cannot be answered here.': '"{name}" ಗೆ ಇಲ್ಲಿ ಉತ್ತರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'ಈ ಪ್ರಶ್ನೆಗಳಲ್ಲಿ ಒಂದು ಇನ್ನು ಫಾರ್ಮ್‌ನಲ್ಲಿ ಇಲ್ಲ. ದಯವಿಟ್ಟು ಫಾರ್ಮ್ ಅನ್ನು ಮತ್ತೆ ತೆರೆಯಿರಿ.',
 };
