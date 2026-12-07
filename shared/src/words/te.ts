@@ -4108,4 +4108,16 @@ export const words: Readonly<Record<string, string>> = {
   'Add a customer to Extra Rewards': 'Extra Rewards లో ఒక కస్టమర్‌ను చేర్చండి',
   'Help with Automation price change': 'ఆటోమేషన్ లో ధర మార్పు విషయంలో సహాయం',
   'IndianOil declarations': 'IndianOil వారి డిక్లరేషన్లు',
+  'Tanker assigned — order {0}.': 'ట్యాంకర్ కేటాయించాము — ఆర్డర్ {0}.',
+  'Tanker assigned — your order.': 'ట్యాంకర్ కేటాయించాము — మీ ఆర్డర్.',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ట్యాంకర్ కేటాయించారు — ఆర్డర్ {0} (ఇప్పుడే పోర్టల్ లో కనిపించింది).',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ట్యాంకర్ కేటాయించారు — మీ ఆర్డర్ (ఇప్పుడే పోర్టల్ లో కనిపించింది).',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} కోసం మీ కాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్‌కు మీరు సంతకం చేసిన లేఖ కావాలి. ఆ లేఖను మేమే మీ కోసం తయారు చేశాము — అది ఈ మెసేజ్‌తో జతచేశాము.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'గుర్తు చేస్తున్నాము — కాలిబ్రేషన్ క్లెయిమ్ ({en}) కోసం మీరు సంతకం చేసిన లేఖ కోసం మేము ఇంకా ఎదురుచూస్తున్నాము.',
+  '{0} tanker': '{0} ట్యాంకర్',
+  '{0} tankers': '{0} ట్యాంకర్లు',
 };
