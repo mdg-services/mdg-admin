@@ -4335,4 +4335,9 @@ export const words: Readonly<Record<string, string>> = {
   '{0} things left today': 'இன்று {0} வேலைகள் மீதம்',
   ' — {0} late': ' — {0} தாமதம்',
   'Valid till {expiresOn}.': '{expiresOn} வரை செல்லுபடியாகும்.',
+  'Short by: {rupees}': 'உங்களுக்குக் குறைவாக உள்ள தொகை: {rupees}',
+  'All clear {fmtClock}': 'எல்லாம் சரியாக உள்ளது {fmtClock}',
+  '+{more} more': 'இன்னும் +{more} உள்ளன',
+  'We received {amount} for {title}. Thank you.':
+    '{title} க்காக {amount} எங்களுக்குக் கிடைத்தது. நன்றி.',
 };
