@@ -4207,4 +4207,7 @@ export const words: Readonly<Record<string, string>> = {
   '{0} tanker': '{0} ਟੈਂਕਰ',
   '{0} tankers': '{0} ਟੈਂਕਰ',
   'Your order': 'ਤੁਹਾਡਾ ਆਰਡਰ',
+  '{0} thing left today': 'ਅੱਜ {0} ਕੰਮ ਬਾਕੀ',
+  '{0} things left today': 'ਅੱਜ {0} ਕੰਮ ਬਾਕੀ',
+  ' — {0} late': ' — {0} ਦੇਰੀ ਨਾਲ',
 };
