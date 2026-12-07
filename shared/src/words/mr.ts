@@ -4159,4 +4159,13 @@ export const words: Readonly<Record<string, string>> = {
   'Send WhatsApp photos as required by MDG Services':
     'MDG Services च्या सांगण्यानुसार WhatsApp वर फोटो पाठवा',
   'Send WhatsApp photo to MDG': 'MDG ला WhatsApp वर फोटो पाठवा',
+  'Tanker assigned — order {0}.': 'टँकर नेमला आहे — ऑर्डर {0}.',
+  'Tanker assigned — your order.': 'टँकर नेमला आहे — तुमची ऑर्डर.',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'टँकर नेमला गेला होता — ऑर्डर {0} (आत्ताच पोर्टलवर दिसले).',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'टँकर नेमला गेला होता — तुमची ऑर्डर (आत्ताच पोर्टलवर दिसले).',
+  '{0} tanker': '{0} टँकर',
+  '{0} tankers': '{0} टँकर',
+  'Filed {filed}.': '{filed} रोजी भरले.',
 };
