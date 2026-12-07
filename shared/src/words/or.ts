@@ -1250,4 +1250,48 @@ export const words: Readonly<Record<string, string>> = {
     'ଆଜି କୌଣସି ଅର୍ଡର ଦରକାର ନାହିଁ — ପରବର୍ତ୍ତୀ ଅର୍ଡର {shortDate} ରେ',
   'No order needed in the next {horizonDays} days':
     'ପରବର୍ତ୍ତୀ {horizonDays} ଦିନରେ କୌଣସି ଅର୍ଡର ଦରକାର ନାହିଁ',
+  'FY {financialYear}': 'ଆର୍ଥିକ ବର୍ଷ {financialYear}',
+  '{0} thing left today': 'ଆଜି {0} ଟି କାମ ବାକି',
+  '{0} things left today': 'ଆଜି {0} ଟି କାମ ବାକି',
+  ' — {0} late': ' — {0} ଡେରି',
+  'Reminder — for your calibration subsidy claim ({en}) we are still waiting for {en2}.':
+    'ମନେ ପକାଇଦେଉଛୁ — ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ ସବସିଡି ଦାବି ({en}) ପାଇଁ ଆମେ ଏବେ ବି {en2} ଅପେକ୍ଷା କରିଛୁ ।',
+  'For your calibration subsidy claim ({en}), we need {en2}.':
+    'ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ ସବସିଡି ଦାବି ({en}) ପାଇଁ ଆମକୁ {en2} ଦରକାର ।',
+  '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
+    "{en}\neMaaptaul ରୁ PDF ଡାଉନଲୋଡ୍ କରନ୍ତୁ, ତା'ପରେ ତଳେ “Choose file” ଦବାନ୍ତୁ ଏବଂ ସେହି PDF ବାଛନ୍ତୁ । କାଗଜର ଫଟୋ ବ୍ୟବହାର କରିହେବ ନାହିଁ ।",
+  "We have submitted your calibration subsidy claim for {en} on IndianOil's portal: {nozzleCount} nozzles, {total}.{n4}":
+    'ଆମେ IndianOil ର ପୋର୍ଟାଲରେ {en} ପାଇଁ ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ ସବସିଡି ଦାବି ଦାଖଲ କରିଛୁ: {nozzleCount} ନଜଲ୍, {total} ।{n4}',
+  'Dispenser {label}': 'ଡିସ୍ପେନ୍ସର {label}',
+  'Tank {no}': 'ଟାଙ୍କ {no}',
+  'Card machine {s}': 'କାର୍ଡ ମେସିନ୍ {s}',
+  'We sent it on {en}': 'ଆମେ ଏହାକୁ {en} ରେ ପଠାଇଥିଲୁ',
+  'Sent by you on {en}': 'ଆପଣ {en} ରେ ପଠାଇଥିଲେ',
+  'Tap “Send photo” below.': 'ତଳେ “Send photo” ଦବାନ୍ତୁ ।',
+  'Tap “Send photo” below, or choose a file.':
+    'ତଳେ “Send photo” ଦବାନ୍ତୁ, କିମ୍ବା ଏକ ଫାଇଲ୍ ବାଛନ୍ତୁ ।',
+  'Please send {what} again. {reason}': 'ଦୟାକରି {what} ପୁଣି ପଠାନ୍ତୁ । {reason}',
+  'Waiting for the DSR of {label}.': '{label} ର DSR ପାଇଁ ଅପେକ୍ଷା କରୁଛୁ ।',
+  'The DSR of {label} is being made again.': '{label} ର DSR ପୁଣି ତିଆରି ହେଉଛି ।',
+  'The DSR of {label} is being checked.': '{label} ର DSR ଯାଞ୍ଚ ହେଉଛି ।',
+  'The DSR of {label} has no figures yet.': '{label} ର DSR ରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ହିସାବ ନାହିଁ ।',
+  'All products within the limit on {label}.': '{label} ରେ ସମସ୍ତ ପ୍ରୋଡକ୍ଟ ଲିମିଟ୍ ଭିତରେ ଅଛି ।',
+  'Register page of {label} received.': '{label} ର ରେଜିଷ୍ଟର ପୃଷ୍ଠା ପାଇଲୁ ।',
+  'Waiting for the register page photo of {label}.':
+    '{label} ର ରେଜିଷ୍ଟର ପୃଷ୍ଠାର ଫଟୋ ପାଇଁ ଅପେକ୍ଷା କରୁଛୁ ।',
+  'Your {en} expiry date is not filled in yet.':
+    'ଆପଣଙ୍କ {en} ର ମିଆଦ ତାରିଖ ଏପର୍ଯ୍ୟନ୍ତ ଭରାଯାଇ ନାହିଁ ।',
+  'Your {en} expiry date could not be read.': 'ଆପଣଙ୍କ {en} ର ଶେଷ ତାରିଖ ପଢ଼ି ହେଲା ନାହିଁ ।',
+  'Your {en} ran out on {expiresOn}. Renew it.':
+    'ଆପଣଙ୍କ {en} {expiresOn} ରେ ଶେଷ ହୋଇଗଲା । ଏହାକୁ ନବୀକରଣ କରନ୍ତୁ ।',
+  'Valid till {expiresOn}.': '{expiresOn} ପର୍ଯ୍ୟନ୍ତ ବୈଧ ।',
+  'No mock drill has been filed yet.': 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମକ୍ ଡ୍ରିଲ୍ ଦାଖଲ ହୋଇନାହିଁ ।',
+  'The last mock drill is too old. A new one is due.':
+    'ଶେଷ ମକ୍ ଡ୍ରିଲ୍ ବହୁତ ପୁରୁଣା ହୋଇଯାଇଛି । ନୂଆ ଗୋଟିଏ ଦେବାର ସମୟ ହୋଇଛି ।',
+  'Mock drill filed on {istDateKey}.': 'ମକ୍ ଡ୍ରିଲ୍ {istDateKey} ରେ ଦାଖଲ ହୋଇଛି ।',
+  'The safety declaration of {label} is not filed yet.':
+    '{label} ର ସୁରକ୍ଷା ଘୋଷଣାପତ୍ର ଏପର୍ଯ୍ୟନ୍ତ ଦାଖଲ ହୋଇ ନାହିଁ ।',
+  'Safety declaration of {label} filed.': '{label} ର ସୁରକ୍ଷା ଘୋଷଣାପତ୍ର ଦାଖଲ ହୋଇଛି ।',
+  'The safety declaration of {label} did not go through. MDG is looking at it.':
+    '{label} ର ସୁରକ୍ଷା ଘୋଷଣାପତ୍ର ଦାଖଲ ହୋଇପାରିଲା ନାହିଁ । MDG ଏହାକୁ ଯାଞ୍ଚ କରୁଛି ।',
 };
