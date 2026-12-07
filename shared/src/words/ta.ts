@@ -3302,7 +3302,6 @@ export const words: Readonly<Record<string, string>> = {
   'The manager chat': 'மேனேஜர் சாட்',
   'More than one manager': 'ஒன்றுக்கு மேற்பட்ட மேனேஜர்கள்',
   'Any question': 'எந்தக் கேள்வியும்',
-  'How Dealer Kavach works': 'Dealer Kavach எப்படி வேலை செய்கிறது',
   'A tour of the everyday app: the Today page, the three buttons, your chat with our team and the setup strip, asking questions, the Send photo button, the report button, the Reports button, Settings, and adding a partner.':
     'தினசரி ஆப்பின் சுற்றுப்பயணம்: இன்றைய பக்கம், மூன்று பட்டன்கள், எங்கள் டீமுடன் உங்கள் சாட் மற்றும் செட்அப் பட்டை, கேள்விகள் கேட்பது, போட்டோ அனுப்பும் பட்டன், ரிப்போர்ட் பட்டன், ரிப்போர்ட்கள் பட்டன், செட்டிங்ஸ், மற்றும் பார்ட்னரைச் சேர்ப்பது.',
   Welcome: 'வரவேற்கிறோம்',
@@ -3338,7 +3337,6 @@ export const words: Readonly<Record<string, string>> = {
   'Where your question stands: the line under the name':
     'உங்கள் கேள்வி எந்த நிலையில் உள்ளது: பெயருக்குக் கீழே உள்ள வரி',
   'If you get stuck, write in the chat': 'சிக்கிக் கொண்டால், சாட்டில் எழுதுங்கள்',
-  'Getting started with Dealer Kavach': 'Dealer Kavach ஐத் தொடங்குவது',
   'Install from the Play Store, register your pump in the app (name, mobile, password, site type, SAP code, terms), what you see if the account does not open at once, signing in, a code if you forget the password, and allowing notifications.':
     'Play Store இலிருந்து இன்ஸ்டால் செய்தல், ஆப்பில் உங்கள் பெட்ரோல் பங்கைப் பதிவு செய்தல் (பெயர், மொபைல், பாஸ்வேர்டு, தள வகை, SAP கோடு, விதிமுறைகள்), கணக்கு உடனே திறக்கவில்லை என்றால் என்ன தெரியும், சைன்-இன் செய்தல், பாஸ்வேர்டை மறந்துவிட்டால் வரும் கோடு, மற்றும் அறிவிப்புகளை அனுமதித்தல்.',
   'Just three steps': 'வெறும் மூன்று படிகள்',
@@ -3364,8 +3362,6 @@ export const words: Readonly<Record<string, string>> = {
   'The whole page, a clear photo; + for more pages':
     'முழுப் பக்கமும், தெளிவான போட்டோ; கூடுதல் பக்கங்களுக்கு +',
   'Sent, MDG is checking': 'அனுப்பப்பட்டது, MDG சரிபார்க்கிறது',
-  'Not clear? Send it again, then Received':
-    'தெளிவாக இல்லையா? மீண்டும் அனுப்புங்கள், பிறகு கிடைத்தது',
   'The services start only after the report': 'ரிப்போர்ட்டுக்குப் பிறகுதான் சேவைகள் தொடங்கும்',
   'We remind you; ask anything in the chat':
     'நாங்கள் நினைவூட்டுவோம்; சாட்டில் எதை வேண்டுமானாலும் கேளுங்கள்',
@@ -3392,7 +3388,6 @@ export const words: Readonly<Record<string, string>> = {
   'Answers based on the rule books': 'விதிமுறை புத்தகங்களின் அடிப்படையில் பதில்கள்',
   'Hindi or English, any time': 'இந்தி அல்லது ஆங்கிலம், எப்போது வேண்டுமானாலும்',
   'Your plan page': 'உங்கள் திட்டப் பக்கம்',
-  'When the pump opens: Dealer Kavach': 'பங்க் திறக்கும்போது: Dealer Kavach',
   "Planning a petrol pump? Choosing 'I want to open a petrol pump', the short form, the ₹199 + GST monthly plan (payment details on WhatsApp and SMS), asking anything in the chat, the plan page, and moving to Dealer Kavach.":
     "பெட்ரோல் பங்க் தொடங்கத் திட்டமிடுகிறீர்களா? 'நான் ஒரு பெட்ரோல் பங்க் தொடங்க விரும்புகிறேன்' என்பதைத் தேர்ந்தெடுத்தல், சிறிய படிவம், மாதம் ₹199 + GST திட்டம் (பேமெண்ட் விவரங்கள் WhatsApp மற்றும் SMS இல்), சாட்டில் எதை வேண்டுமானாலும் கேட்பது, திட்டப் பக்கம், மற்றும் Dealer Kavach க்கு மாறுதல்.",
   "The manager's first day": 'மேனேஜரின் முதல் நாள்',
@@ -3412,7 +3407,6 @@ export const words: Readonly<Record<string, string>> = {
   'We ask for a paper in the chat': 'சாட்டில் ஆவணம் கேட்கிறோம்',
   'Tap Send photo, take a clear photo': 'போட்டோ அனுப்பு பட்டனை அழுத்தி, தெளிவான போட்டோ எடுங்கள்',
   'Sent, then received': 'அனுப்பப்பட்டது, பிறகு பெறப்பட்டது',
-  'Photo not clear? Send it again': 'போட்டோ தெளிவாக இல்லையா? மீண்டும் அனுப்புங்கள்',
   'We remind you before the date runs out': 'தேதி முடியும் முன் நினைவூட்டுகிறோம்',
   'Any question, ask in chat': 'எந்தக் கேள்வியையும் சாட்டில் கேளுங்கள்',
   'Payments & receipts: your bills, receipts and GST invoices':
@@ -3429,8 +3423,6 @@ export const words: Readonly<Record<string, string>> = {
   'Add the people who work at your pump (warriors) to the app: type a name, a phone and role if you like, then save':
     'உங்கள் பெட்ரோல் பங்கில் வேலை செய்பவர்களை (வாரியர்கள்) ஆப்பில் சேர்க்கலாம்: பெயரை எழுதுங்கள், விருப்பமிருந்தால் போன் மற்றும் பணியை எழுதி, சேமியுங்கள்',
   'Who the warriors are': 'வாரியர்கள் யார்',
-  'Open Warriors & points': 'Warriors & points ஐத் திறங்கள்',
-  'Tap Add warrior': 'Add warrior ஐ அழுத்துங்கள்',
   "Type the warrior's name": 'வாரியரின் பெயரை எழுதுங்கள்',
   'Phone and role (optional)': 'போன் மற்றும் பணி (விருப்பம்)',
   'Save the warrior': 'வாரியரைச் சேமியுங்கள்',
@@ -3440,7 +3432,6 @@ export const words: Readonly<Record<string, string>> = {
     'ஊழியர்களுக்குப் புள்ளிகள் கொடுப்பதும் சமர்ப்பிப்பதும்',
   'In Warriors & points: pick who did the work and what they did (the points are on every row), add it to the list, then submit it with a photo of the paper record. Points join the board once submitted; a submitted list cannot be changed in the app.':
     'Warriors & points இல்: யார் வேலை செய்தார்கள், என்ன செய்தார்கள் என்பதைத் தேர்ந்தெடுங்கள் (ஒவ்வொரு வரியிலும் புள்ளிகள் உள்ளன), அதைப் பட்டியலில் சேருங்கள், பிறகு காகிதப் பதிவின் போட்டோவுடன் சமர்ப்பியுங்கள். சமர்ப்பித்த பிறகே புள்ளிகள் பலகையில் சேரும்; சமர்ப்பித்த பட்டியலை ஆப்பில் மாற்ற முடியாது.',
-  'Open Warriors & points in Settings': 'செட்டிங்ஸில் Warriors & points ஐத் திறங்கள்',
   'Give points: who did the work': 'புள்ளிகள் கொடுங்கள்: யார் வேலை செய்தார்கள்',
   'Pick what they did, the points beside each':
     'அவர்கள் செய்ததைத் தேர்ந்தெடுங்கள், ஒவ்வொன்றின் அருகிலும் புள்ளிகள்',
@@ -3533,7 +3524,6 @@ export const words: Readonly<Record<string, string>> = {
   'When to order the next tanker': 'அடுத்த டேங்கரை எப்போது ஆர்டர் செய்வது',
   'It goes with the daily sales report': 'இது தினசரி விற்பனை ரிப்போர்ட்டுடன் வரும்',
   'The Next tanker button in the chat': 'சாட்டில் உள்ள அடுத்த டேங்கர் பட்டன்',
-  'Order today or not': 'இன்று ஆர்டர் செய்யவா வேண்டாமா',
   'Which fuel in each compartment': 'ஒவ்வொரு அறையிலும் எந்த எரிபொருள்',
   'The plan for the coming days': 'வரும் நாட்களுக்கான திட்டம்',
   'Order by it': 'இதன்படி ஆர்டர் செய்யுங்கள்',
@@ -3548,7 +3538,6 @@ export const words: Readonly<Record<string, string>> = {
   'RO supply status': 'RO சப்ளை நிலை',
   'Whether supply to your pump is open: the Needs a look card on Today, the report with the state and the gate, what is pending and what to do, ticks on what is fine, and asking in the chat.':
     'உங்கள் பெட்ரோல் பங்குக்கு சப்ளை திறந்திருக்கிறதா என்பது: இன்று பக்கத்தில் கவனிக்க வேண்டியவை கார்டு, நிலை மற்றும் கேட்டுடன் ரிப்போர்ட், நிலுவையில் உள்ளவை மற்றும் செய்ய வேண்டியவை, சரியாக உள்ளவற்றுக்கு டிக், சாட்டில் கேட்கும் வசதி.',
-  'Is supply open or not': 'சப்ளை திறந்திருக்கிறதா இல்லையா',
   'It goes with the tank water checks': 'இது டேங்க் தண்ணீர் சரிபார்ப்புகளுடன் வரும்',
   'The report: the state at the top': 'ரிப்போர்ட்: மேலே நிலை',
   'What is pending and what to do': 'நிலுவையில் உள்ளவை மற்றும் செய்ய வேண்டியவை',
