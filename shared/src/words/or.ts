@@ -489,4 +489,416 @@ export const words: Readonly<Record<string, string>> = {
   'Enter your eMaaptaul login': 'ଆପଣଙ୍କ eMaaptaul ଲଗଇନ୍ ଦିଅନ୍ତୁ',
   'What it was': "ଏହା କ'ଣ ଥିଲା",
   Amount: 'ଟଙ୍କାର ପରିମାଣ',
+  'simple English': 'ସରଳ ଇଂରାଜୀ',
+  'We have our own tanker': 'ଆମର ନିଜର ଟ୍ୟାଙ୍କର ଅଛି',
+  'Hired tanker': 'ଭଡ଼ା ଟ୍ୟାଙ୍କର',
+  'Our own tanker': 'ଆମର ନିଜ ଟ୍ୟାଙ୍କର',
+  Yes: 'ହଁ',
+  'Yes, one more': 'ହଁ, ଆଉ ଗୋଟିଏ',
+  'No, that is enough': 'ନା, ଏତିକି ଯଥେଷ୍ଟ',
+  'One more': 'ଆଉ ଗୋଟିଏ',
+  'Cancel one, place new': 'ଗୋଟିଏ ବାତିଲ୍ କରି ନୂଆ ଦିଅନ୍ତୁ',
+  'That is enough': 'ଏତିକି ଯଥେଷ୍ଟ',
+  'Sorry, I did not quite get that. Please pick one below:':
+    'କ୍ଷମା କରନ୍ତୁ, ମୁଁ ଠିକ୍ ବୁଝିପାରିଲି ନାହିଁ । ଦୟାକରି ତଳୁ ଗୋଟିଏ ବାଛନ୍ତୁ:',
+  "Okay — we're placing your order on IndianOil's portal now. We'll tell you here what the portal says. To stop it, write \"stop\" now.":
+    'ଠିକ୍ ଅଛି — ଆମେ ଏବେ IndianOil ର ପୋର୍ଟାଲରେ ଆପଣଙ୍କ ଅର୍ଡର ଦେଉଛୁ । ପୋର୍ଟାଲ କ\'ଣ କହୁଛି ତାହା ଆମେ ଏଠାରେ ଜଣାଇବୁ । ଏହାକୁ ବନ୍ଦ କରିବାକୁ ଏବେ "stop" ଲେଖନ୍ତୁ ।',
+  "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
+    "ଠିକ୍ ଅଛି — ଆମେ ଏବେ IndianOil ର ପୋର୍ଟାଲରେ ଅର୍ଡର ବାତିଲ୍ କରୁଛୁ । ପୋର୍ଟାଲ କ'ଣ କହୁଛି ତାହା ଆମେ ଏଠାରେ ଜଣାଇବୁ ।",
+  'To place this as one more load, reply "yes, one more". If not, reply "no".':
+    'ଏହାକୁ ଆଉ ଗୋଟିଏ ଲୋଡ୍ ଭାବେ ଦେବାକୁ, "yes, one more" ଲେଖନ୍ତୁ । ନହେଲେ "no" ଲେଖନ୍ତୁ ।',
+  "We'll check this and reply right here.": 'ଆମେ ଏହା ଯାଞ୍ଚ କରିବୁ ଏବଂ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "We're a little busy right now. Everything you've asked has reached us — we'll reply right here.":
+    'ଆମେ ଏବେ ଟିକେ ବ୍ୟସ୍ତ ଅଛୁ । ଆପଣ ଯାହା ପଚାରିଛନ୍ତି ସବୁ ଆମ ପାଖରେ ପହଞ୍ଚିଛି — ଆମେ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "We've sent the Daily Sales Report for {date}. The button on our message opens it.":
+    'ଆମେ {date} ର Daily Sales Report ପଠାଇଛୁ । ଆମ ମେସେଜ୍ ର ବଟନ୍ ଏହାକୁ ଖୋଲେ ।',
+  'The report for {date} is ready and we are checking it. We will send it here once that is done.':
+    '{date} ର ରିପୋର୍ଟ ପ୍ରସ୍ତୁତ ହୋଇଛି ଏବଂ ଆମେ ଏହାକୁ ଯାଞ୍ଚ କରୁଛୁ । ଏହା ଶେଷ ହେଲେ ଆମେ ଏଠାରେ ପଠାଇବୁ ।',
+  "The report for {date} isn't ready yet. We're looking into it.":
+    '{date} ର ରିପୋର୍ଟ ଏପର୍ଯ୍ୟନ୍ତ ପ୍ରସ୍ତୁତ ହୋଇନାହିଁ । ଆମେ ଏହାକୁ ଦେଖୁଛୁ ।',
+  'The report for {date} is being corrected. We will send the corrected one here as soon as it is done.':
+    '{date} ର ରିପୋର୍ଟକୁ ସଂଶୋଧନ କରାଯାଉଛି । ଏହା ଶେଷ ହେବା ମାତ୍ରେ ଆମେ ସଂଶୋଧିତ ରିପୋର୍ଟ ଏଠାରେ ପଠାଇବୁ ।',
+  "The report for {date} isn't ready yet. The newest one we have is for {have}, and we've already sent it — the button on our message opens it.":
+    '{date} ର ରିପୋର୍ଟ ଏପର୍ଯ୍ୟନ୍ତ ପ୍ରସ୍ତୁତ ହୋଇନାହିଁ । ଆମ ପାଖରେ ଥିବା ସବୁଠାରୁ ନୂଆ ରିପୋର୍ଟ {have} ର, ଏବଂ ତାହା ଆମେ ପୂର୍ବରୁ ପଠାଇସାରିଛୁ — ଆମ ମେସେଜ୍ ର ବଟନ୍ ଏହାକୁ ଖୋଲେ ।',
+  "The report for {date} isn't ready yet. The most recent one we have is for {have}, and we are checking that one.":
+    '{date} ର ରିପୋର୍ଟ ଏପର୍ଯ୍ୟନ୍ତ ପ୍ରସ୍ତୁତ ହୋଇନାହିଁ । ଆମ ପାଖରେ ଥିବା ସବୁଠାରୁ ନୂଆ ରିପୋର୍ଟ {have} ର, ଏବଂ ଆମେ ସେହିଟିକୁ ଯାଞ୍ଚ କରୁଛୁ ।',
+  "We don't have anything recorded for {date} yet. We're looking into it.":
+    '{date} ପାଇଁ ଆମ ପାଖରେ ଏପର୍ଯ୍ୟନ୍ତ କିଛି ରେକର୍ଡ ହୋଇନାହିଁ । ଆମେ ଏହାକୁ ଯାଞ୍ଚ କରୁଛୁ ।',
+  "Your {field} is not on our file yet. Tell us and we'll add it.":
+    'ଆପଣଙ୍କ {field} ଆମ ଫାଇଲରେ ଏପର୍ଯ୍ୟନ୍ତ ନାହିଁ । ଆମକୁ କହନ୍ତୁ, ଆମେ ଯୋଡ଼ିଦେବୁ ।',
+  'These outlet details are on our file: {items}. Tell us which one you need.':
+    'ଏହି ପେଟ୍ରୋଲ ପମ୍ପ ବିବରଣୀ ଆମ ଫାଇଲରେ ଅଛି: {items} । ଆପଣଙ୍କୁ କେଉଁଟି ଦରକାର ତାହା ଆମକୁ କହନ୍ତୁ ।',
+  'No outlet details are recorded with us yet.':
+    'ଆମ ପାଖରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ପେଟ୍ରୋଲ ପମ୍ପ ବିବରଣୀ ରେକର୍ଡ ହୋଇନାହିଁ ।',
+  'These are still left: {items}. The full list, and where to send the photos, is under the Kavach button at the bottom.':
+    'ଏଗୁଡ଼ିକ ଏପର୍ଯ୍ୟନ୍ତ ବାକି ଅଛି: {items} । ପୂରା ତାଲିକା, ଏବଂ ଫଟୋ କେଉଁଠି ପଠାଇବେ, ତାହା ତଳେ ଥିବା Kavach ବଟନ୍ ତଳେ ଅଛି ।',
+  "There's nothing left on your side right now. What MDG is still checking shows under the Kavach button at the bottom.":
+    'ଏବେ ଆପଣଙ୍କ ପକ୍ଷରୁ କିଛି ବାକି ନାହିଁ । MDG ଏପର୍ଯ୍ୟନ୍ତ ଯାହା ଯାଞ୍ଚ କରୁଛି ତାହା ତଳେ ଥିବା Kavach ବଟନ୍ ତଳେ ଦେଖାଯାଏ ।',
+  'We need these papers from you: {items}': 'ଆମକୁ ଆପଣଙ୍କଠାରୁ ଏହି କାଗଜପତ୍ର ଦରକାର: {items}',
+  'These papers of yours are on our file: {items}': 'ଆପଣଙ୍କର ଏହି କାଗଜପତ୍ର ଆମ ଫାଇଲରେ ଅଛି: {items}',
+  'None of your papers are on our file yet.': 'ଆପଣଙ୍କର କୌଣସି କାଗଜପତ୍ର ଏପର୍ଯ୍ୟନ୍ତ ଆମ ଫାଇଲରେ ନାହିଁ ।',
+  'Your {paper} is on our file. No validity date is recorded against it.':
+    'ଆପଣଙ୍କ {paper} ଆମ ଫାଇଲରେ ଅଛି । ଏହାର କୌଣସି ବୈଧତା ତାରିଖ ରେକର୍ଡ ହୋଇନାହିଁ ।',
+  "We'll check the rest and reply right here.": 'ଆମେ ବାକି ଯାଞ୍ଚ କରିବୁ ଏବଂ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "Nothing is waiting on you right now — what's left is on our side.":
+    'ଏବେ ଆପଣଙ୍କ ପାଇଁ କିଛି ଅପେକ୍ଷା କରି ନାହିଁ — ଯାହା ବାକି ଅଛି ତାହା ଆମ ପକ୍ଷରେ ଅଛି ।',
+  'We need these from you: {items}': 'ଆମକୁ ଆପଣଙ୍କଠାରୁ ଏଗୁଡ଼ିକ ଦରକାର: {items}',
+  'Nothing is pending from your side. These are with us and we are looking at them: {items}':
+    'ଆପଣଙ୍କ ପକ୍ଷରୁ କିଛି ବାକି ନାହିଁ । ଏଗୁଡ଼ିକ ଆମ ପାଖରେ ଅଛି ଏବଂ ଆମେ ଦେଖୁଛୁ: {items}',
+  "That figure isn't one we can give out over chat. We'll look into it and reply right here.":
+    'ସେହି ଅଙ୍କ ଆମେ ଚାଟ୍ ରେ ଦେଇପାରିବୁ ନାହିଁ । ଆମେ ଏହାକୁ ଦେଖିବୁ ଏବଂ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "Right — we'll take this up and reply right here.":
+    'ଠିକ୍ ଅଛି — ଆମେ ଏହାକୁ ହାତକୁ ନେବୁ ଏବଂ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "Got what you sent. We'll take a look and reply right here.":
+    'ଆପଣ ଯାହା ପଠାଇଲେ ତାହା ପାଇଲୁ । ଆମେ ଦେଖିବୁ ଏବଂ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "We couldn't make out this voice note. Please record it again, or type your question here.":
+    'ଆମେ ଏହି ଭଏସ୍ ନୋଟ୍ ବୁଝିପାରିଲୁ ନାହିଁ । ଦୟାକରି ଏହାକୁ ପୁଣି ରେକର୍ଡ କରନ୍ତୁ, ନହେଲେ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ ।',
+  'This voice note is too long for us. Please send a shorter one, or type your question here.':
+    'ଏହି ଭଏସ୍ ନୋଟ୍ ଆମ ପାଇଁ ବହୁତ ଲମ୍ବା । ଦୟାକରି ଛୋଟ ଗୋଟିଏ ପଠାନ୍ତୁ, ନହେଲେ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ ।',
+  "We couldn't make out this voice note. We'll look into it — or you can type it here.":
+    'ଆମେ ଏହି ଭଏସ୍ ନୋଟ୍ ବୁଝିପାରିଲୁ ନାହିଁ । ଆମେ ଏହାକୁ ଦେଖିବୁ — ନହେଲେ ଆପଣ ଏଠାରେ ଲେଖିପାରିବେ ।',
+  "This one needs a proper look from us — we'll reply right here.":
+    'ଏହାକୁ ଆମକୁ ଭଲ ଭାବେ ଦେଖିବାକୁ ପଡ଼ିବ — ଆମେ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "We want to be sure before we answer this — we'll check and reply right here.":
+    'ଏହାର ଉତ୍ତର ଦେବା ପୂର୍ବରୁ ଆମେ ନିଶ୍ଚିତ ହେବାକୁ ଚାହୁଁଛୁ — ଆମେ ଯାଞ୍ଚ କରି ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  'We will see this in the morning and reply right here.':
+    'ଆମେ ଏହାକୁ ସକାଳେ ଦେଖିବୁ ଏବଂ ଏଠାରେ ହିଁ ଉତ୍ତର ଦେବୁ ।',
+  "We couldn't make this out, so we're taking a look at your messages. We'll reply here.":
+    'ଆମେ ଏହା ବୁଝିପାରିଲୁ ନାହିଁ, ତେଣୁ ଆପଣଙ୍କ ମେସେଜ୍ ଗୁଡ଼ିକୁ ଦେଖୁଛୁ । ଆମେ ଏଠାରେ ଉତ୍ତର ଦେବୁ ।',
+  "We can only look at your own pump's records. If this is about another outlet, tell us right here.":
+    'ଆମେ କେବଳ ଆପଣଙ୍କ ନିଜ ପେଟ୍ରୋଲ ପମ୍ପର ରେକର୍ଡ ଦେଖିପାରିବୁ । ଏହା ଅନ୍ୟ ପେଟ୍ରୋଲ ପମ୍ପ ବିଷୟରେ ହେଲେ, ଆମକୁ ଏଠାରେ ହିଁ କହନ୍ତୁ ।',
+  "Tell us the name and we'll check it for you.": 'ଆମକୁ ନାମ କହନ୍ତୁ, ଆମେ ଆପଣଙ୍କ ପାଇଁ ଯାଞ୍ଚ କରିବୁ ।',
+  "Got the density register page for {date} and it's on the record. We'll take a look.":
+    '{date} ର ଘନତା ରେଜିଷ୍ଟର ପୃଷ୍ଠା ପାଇଲୁ ଏବଂ ଏହା ରେକର୍ଡରେ ଅଛି । ଆମେ ଦେଖିବୁ ।',
+  "Got the photo, we have it. Nothing is pending from your side right now, but we'll still take a look at it.":
+    'ଫଟୋ ପାଇଲୁ, ଆମ ପାଖରେ ଅଛି । ଏବେ ଆପଣଙ୍କ ପକ୍ଷରୁ କିଛି ବାକି ନାହିଁ, ତଥାପି ଆମେ ଏହାକୁ ଦେଖିବୁ ।',
+  "Got the photo, we'll look at it. But your order isn't complete yet — please answer our question above, here.":
+    'ଫଟୋ ପାଇଲୁ, ଆମେ ଦେଖିବୁ । କିନ୍ତୁ ଆପଣଙ୍କ ଅର୍ଡର ଏପର୍ଯ୍ୟନ୍ତ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନାହିଁ — ଦୟାକରି ଆମର ଉପରେ ଥିବା ପ୍ରଶ୍ନର ଉତ୍ତର ଏଠାରେ ଦିଅନ୍ତୁ ।',
+  "Got the photo, we'll look at it. But your order isn't complete yet — pick your answer to our question below, or type it here.":
+    'ଫଟୋ ପାଇଲୁ, ଆମେ ଦେଖିବୁ । କିନ୍ତୁ ଆପଣଙ୍କ ଅର୍ଡର ଏପର୍ଯ୍ୟନ୍ତ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇନାହିଁ — ଆମର ତଳେ ଥିବା ପ୍ରଶ୍ନର ଉତ୍ତର ବାଛନ୍ତୁ, ନହେଲେ ଏଠାରେ ଲେଖନ୍ତୁ ।',
+  "Got the photo, we have it, but we couldn't add it to the register for that day. We'll sort it out.":
+    'ଫଟୋ ପାଇଲୁ, ଆମ ପାଖରେ ଅଛି, କିନ୍ତୁ ଆମେ ଏହାକୁ ସେହି ଦିନର ରେଜିଷ୍ଟରରେ ଯୋଡ଼ିପାରିଲୁ ନାହିଁ । ଆମେ ଏହାକୁ ଠିକ୍ କରିବୁ ।',
+  and: 'ଏବଂ',
+  'Your Kavach Shuruaat plan is not active yet. It starts as soon as the payment is done, and until then there are no answers here. The payment details were sent to your WhatsApp and SMS.':
+    'ଆପଣଙ୍କ Kavach Shuruaat ପ୍ଲାନ୍ ଏପର୍ଯ୍ୟନ୍ତ ଚାଲୁ ହୋଇନାହିଁ । ପେମେଣ୍ଟ ହେବା ମାତ୍ରେ ଏହା ଆରମ୍ଭ ହେବ, ଏବଂ ସେ ପର୍ଯ୍ୟନ୍ତ ଏଠାରେ କୌଣସି ଉତ୍ତର ମିଳିବ ନାହିଁ । ପେମେଣ୍ଟ ବିବରଣୀ ଆପଣଙ୍କ WhatsApp ଓ SMS କୁ ପଠାଯାଇଛି ।',
+  'Your Kavach Shuruaat plan is not active right now. Sorry, we could not send the payment details just now.':
+    'ଆପଣଙ୍କ Kavach Shuruaat ପ୍ଲାନ୍ ଏବେ ଚାଲୁ ନାହିଁ । କ୍ଷମା କରନ୍ତୁ, ଆମେ ଏବେ ପେମେଣ୍ଟ ବିବରଣୀ ପଠାଇ ପାରିଲୁ ନାହିଁ ।',
+  ' In a little while, tap the button in the app that sends the payment details again.':
+    ' କିଛି ସମୟ ପରେ, ଆପ୍ ରେ ଥିବା ପେମେଣ୍ଟ ବିବରଣୀ ପୁଣି ପଠାଇବା ବଟନ୍ ଦବାନ୍ତୁ ।',
+  ' Whenever you want to start again, write anything here or tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS again.':
+    ' ଆପଣ ଯେତେବେଳେ ପୁଣି ଆରମ୍ଭ କରିବାକୁ ଚାହିଁବେ, ଏଠାରେ କିଛି ଲେଖନ୍ତୁ କିମ୍ବା ଆପ୍ ରେ "ପେମେଣ୍ଟ ବିବରଣୀ ପୁଣି ପାଆନ୍ତୁ" ଦବାନ୍ତୁ, ପେମେଣ୍ଟ ବିବରଣୀ ଆପଣଙ୍କ WhatsApp ଓ SMS କୁ ପୁଣି ଆସିବ ।',
+  ' To start again, tap "Get the payment details again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' ପୁଣି ଆରମ୍ଭ କରିବାକୁ, ଆପ୍ ରେ "ପେମେଣ୍ଟ ବିବରଣୀ ପୁଣି ପାଆନ୍ତୁ" ଦବାନ୍ତୁ, ପେମେଣ୍ଟ ବିବରଣୀ ଆପଣଙ୍କ WhatsApp ଓ SMS କୁ ଆସିବ ।',
+  'Your Kavach Shuruaat plan has ended, so there are no answers here for now.':
+    'ଆପଣଙ୍କ Kavach Shuruaat ପ୍ଲାନ୍ ଶେଷ ହୋଇଯାଇଛି, ତେଣୁ ଏବେ ଏଠାରେ କୌଣସି ଉତ୍ତର ମିଳିବ ନାହିଁ ।',
+  ' To start it again, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' ଏହାକୁ ପୁଣି ଆରମ୍ଭ କରିବାକୁ, ଆପ୍ ରେ "ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ" ଦବାନ୍ତୁ, ପେମେଣ୍ଟ ବିବରଣୀ ଆପଣଙ୍କ WhatsApp ଓ SMS କୁ ଆସିବ ।',
+  'Your Kavach Shuruaat plan is not running, so there are no answers here for now.':
+    'ଆପଣଙ୍କ Kavach Shuruaat ପ୍ଲାନ୍ ଚାଲୁ ନାହିଁ, ତେଣୁ ଏବେ ଏଠାରେ କୌଣସି ଉତ୍ତର ମିଳିବ ନାହିଁ ।',
+  ' To start it, tap "Start again" in the app, and the payment details will come to your WhatsApp and SMS.':
+    ' ଏହାକୁ ଆରମ୍ଭ କରିବାକୁ, ଆପ୍ ରେ "ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ" ଦବାନ୍ତୁ, ପେମେଣ୍ଟ ବିବରଣୀ ଆପଣଙ୍କ WhatsApp ଓ SMS କୁ ଆସିବ ।',
+  "I can't read photos or files. Please type your question.":
+    'ମୁଁ ଫଟୋ କିମ୍ବା ଫାଇଲ୍ ପଢ଼ିପାରେ ନାହିଁ । ଦୟାକରି ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ ।',
+  "I couldn't make out the voice note. Please type the question or record it again.":
+    'ମୁଁ ଭଏସ୍ ନୋଟ୍ ବୁଝିପାରିଲି ନାହିଁ । ଦୟାକରି ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ, ନହେଲେ ପୁଣି ରେକର୍ଡ କରନ୍ତୁ ।',
+  'I answer questions about opening and running a petrol pump. Please ask yours.':
+    'ମୁଁ ପେଟ୍ରୋଲ ପମ୍ପ ଖୋଲିବା ଏବଂ ଚଲାଇବା ବିଷୟରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଏ । ଦୟାକରି ଆପଣଙ୍କ ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ ।',
+  "Sorry, I couldn't put the answer together just now. Please ask again in a little while.":
+    'କ୍ଷମା କରନ୍ତୁ, ମୁଁ ଏବେ ଉତ୍ତର ପ୍ରସ୍ତୁତ କରିପାରିଲି ନାହିଁ । ଦୟାକରି କିଛି ସମୟ ପରେ ପୁଣି ପଚାରନ୍ତୁ ।',
+  'We have finished this.': 'ଆମେ ଏହା ଶେଷ କରିଛୁ ।',
+  'Sorry, this is taking a little longer. We are on it and will tell you here soon.':
+    'କ୍ଷମା କରନ୍ତୁ, ଏଥିରେ ଟିକେ ଅଧିକ ସମୟ ଲାଗୁଛି । ଆମେ ଏଥିରେ ଲାଗିଛୁ ଏବଂ ଶୀଘ୍ର ଏଠାରେ ଜଣାଇବୁ ।',
+  'We could not start this just now and will look into it. Please try again later, or tell us here.':
+    'ଆମେ ଏବେ ଏହାକୁ ଆରମ୍ଭ କରିପାରିଲୁ ନାହିଁ ଏବଂ ଏହାକୁ ଦେଖିବୁ । ଦୟାକରି ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, ନହେଲେ ଆମକୁ ଏଠାରେ କହନ୍ତୁ ।',
+  'The website has locked this login. We will help you open it.':
+    'ୱେବସାଇଟ୍ ଏହି ଲଗଇନ୍ ଲକ୍ କରିଦେଇଛି । ଆମେ ଏହାକୁ ଖୋଲିବାରେ ଆପଣଙ୍କୁ ସାହାଯ୍ୟ କରିବୁ ।',
+  'The password could not be reset this time. Please try again, or tell us here.':
+    'ଏଥର ପାସୱାର୍ଡ ରିସେଟ୍ ହୋଇପାରିଲା ନାହିଁ । ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ଏଠାରେ ଆମକୁ କୁହନ୍ତୁ ।',
+  'We need your eMaaptaul login': 'ଆମକୁ ଆପଣଙ୍କ eMaaptaul ଲଗଇନ୍ ଦରକାର',
+  'We need your eMaaptaul login for the calibration claim':
+    'ଆମକୁ କ୍ୟାଲିବ୍ରେସନ୍ ଦାବି ପାଇଁ ଆପଣଙ୍କ eMaaptaul ଲଗଇନ୍ ଦରକାର',
+  'We already have one for this and are checking it.':
+    'ଏଥିପାଇଁ ଆମ ପାଖରେ ପୂର୍ବରୁ ଗୋଟିଏ ଅଛି ଏବଂ ଆମେ ଏହାକୁ ଯାଞ୍ଚ କରୁଛୁ ।',
+  'We could not record this photo. We will look at it.':
+    'ଆମେ ଏହି ଫଟୋ ରେକର୍ଡ କରିପାରିଲୁ ନାହିଁ । ଆମେ ଏହାକୁ ଦେଖିବୁ ।',
+  'Your credit and DOD report is ready. We are checking it once and will send it here shortly.':
+    'ଆପଣଙ୍କ କ୍ରେଡିଟ୍ ଓ DOD ରିପୋର୍ଟ ତିଆରି ହୋଇଛି । ଆମେ ଏହାକୁ ଥରେ ଯାଞ୍ଚ କରୁଛୁ ଏବଂ ଶୀଘ୍ର ଏଠାରେ ପଠାଇବୁ ।',
+  "We couldn't make your credit and DOD report just now. We're looking into it.":
+    'ଆମେ ଏବେ ଆପଣଙ୍କ କ୍ରେଡିଟ୍ ଓ DOD ରିପୋର୍ଟ ତିଆରି କରିପାରିଲୁ ନାହିଁ । ଆମେ ଏହାକୁ ଯାଞ୍ଚ କରୁଛୁ ।',
+  'The IndianOil portal shows no dues for you.':
+    'IndianOil ପୋର୍ଟାଲ ଆପଣଙ୍କ ପାଇଁ କିଛି ବାକି ଦେଖାଉନାହିଁ ।',
+  'We filed the safety declaration.': 'ଆମେ ସୁରକ୍ଷା ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରିଛୁ ।',
+  "We filed today's safety declaration.": 'ଆମେ ଆଜିର ସୁରକ୍ଷା ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରିଛୁ ।',
+  "We filed this week's washroom declaration.": 'ଆମେ ଏହି ସପ୍ତାହର ୱାଶରୁମ୍ ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରିଛୁ ।',
+  'We filed the washroom declaration.': 'ଆମେ ୱାଶରୁମ୍ ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରିଛୁ ।',
+  "The washroom declaration is already on IndianOil's portal.":
+    'ୱାଶରୁମ୍ ଡିକ୍ଲାରେସନ୍ ପୂର୍ବରୁ IndianOil ର ପୋର୍ଟାଲରେ ଅଛି ।',
+  'We filed your washroom declaration': 'ଆମେ ଆପଣଙ୍କ ୱାଶରୁମ୍ ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରିଛୁ',
+  'Please send the 2 washroom photos': 'ଦୟାକରି 2 ଟି ୱାଶରୁମ୍ ଫଟୋ ପଠାନ୍ତୁ',
+  'We need 2 washroom photos': 'ଆମକୁ 2 ଟି ୱାଶରୁମ୍ ଫଟୋ ଦରକାର',
+  'The photos have already been sent. We are filing the declaration.':
+    'ଫଟୋଗୁଡ଼ିକ ପୂର୍ବରୁ ପଠାଯାଇସାରିଛି । ଆମେ ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରୁଛୁ ।',
+  'We could not file the last declaration and we are looking into it. Nothing is needed from you yet.':
+    'ଆମେ ଶେଷ ଡିକ୍ଲାରେସନ୍ ଦାଖଲ କରିପାରିଲୁ ନାହିଁ ଏବଂ ଏହାକୁ ଯାଞ୍ଚ କରୁଛୁ । ଏବେ ଆପଣଙ୍କଠାରୁ କିଛି ଦରକାର ନାହିଁ ।',
+  "We could not file it on IndianOil's portal. We are looking into it.":
+    'ଆମେ ଏହାକୁ IndianOil ର ପୋର୍ଟାଲରେ ଫାଇଲ୍ କରିପାରିଲୁ ନାହିଁ । ଆମେ ଏହାକୁ ଦେଖୁଛୁ ।',
+  'We have sent the document you asked for in your chat.':
+    'ଆପଣ ମାଗିଥିବା ଡକ୍ୟୁମେଣ୍ଟ ଆମେ ଆପଣଙ୍କ ଚାଟ୍ ରେ ପଠାଇଛୁ ।',
+  "This month's earlier sales": 'ଏହି ମାସର ଆଗରୁ ହୋଇଥିବା ବିକ୍ରି',
+  'The month has changed — the total now covers the whole month, so there is nothing to fill here.':
+    'ମାସ ବଦଳିଛି — ମୋଟ ରାଶି ଏବେ ପୂରା ମାସକୁ ଧରୁଛି, ତେଣୁ ଏଠାରେ ଭରିବାକୁ କିଛି ନାହିଁ ।',
+  'Yes, this is right': 'ହଁ, ଏହା ଠିକ୍',
+  "This month's total does not include the days before our first report. Please fill in that figure from your register below.":
+    'ଏହି ମାସର ମୋଟ ରାଶିରେ ଆମ ପ୍ରଥମ ରିପୋର୍ଟ ପୂର୍ବର ଦିନଗୁଡ଼ିକ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ । ଦୟାକରି ତଳେ ଆପଣଙ୍କ ରେଜିଷ୍ଟରରୁ ସେହି ଅଙ୍କ ଭରନ୍ତୁ ।',
+  "Fill in this month's earlier sales": 'ଏହି ମାସର ଆଗରୁ ହୋଇଥିବା ବିକ୍ରି ଭରନ୍ତୁ',
+  'The SDMS portal did not accept your login, so the electrical audit compliance could not be done. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'SDMS ପୋର୍ଟାଲ ଆପଣଙ୍କ ଲଗଇନ୍ ଗ୍ରହଣ କରିନାହିଁ, ତେଣୁ ଇଲେକ୍ଟ୍ରିକାଲ୍ ଅଡିଟ୍ କମ୍ପ୍ଲାଏନ୍ସ ହୋଇପାରିଲା ନାହିଁ । ପୋର୍ଟାଲରେ କିଛି ଦାଖଲ ହୋଇନାହିଁ । ଆମେ ଏହାକୁ ଯାଞ୍ଚ କରୁଛୁ ଏବଂ ଏଠାରେ ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  'The electrical audit compliance could not be done just now. Nothing was submitted on the portal. We are looking into it and will tell you here.':
+    'ବିଦ୍ୟୁତ୍ ଅଡିଟ୍ ଅନୁପାଳନ ଏବେ କରାଯାଇପାରିଲା ନାହିଁ । ପୋର୍ଟାଲରେ କିଛି ଦାଖଲ ହୋଇନାହିଁ । ଆମେ ଏହାକୁ ଦେଖୁଛୁ ଏବଂ ଏଠାରେ ଜଣାଇବୁ ।',
+  'The electrical audit compliance stopped part-way: some points were saved, but the submit is not confirmed. We will check the portal and tell you here.':
+    'ବିଦ୍ୟୁତ୍ ଅଡିଟ୍ ଅନୁପାଳନ ମଝିରେ ବନ୍ଦ ହୋଇଗଲା: କିଛି ବିନ୍ଦୁ ସେଭ୍ ହୋଇଛି, କିନ୍ତୁ ଦାଖଲ ନିଶ୍ଚିତ ହୋଇନାହିଁ । ଆମେ ପୋର୍ଟାଲ ଯାଞ୍ଚ କରି ଏଠାରେ ଜଣାଇବୁ ।',
+  'The electrical audit compliance has been run several times today already. We are looking into it and will reply here.':
+    'ଆଜି ଇଲେକ୍ଟ୍ରିକାଲ୍ ଅଡିଟ୍ ଅନୁପାଳନ ଅନେକ ଥର ଚାଲିସାରିଛି । ଆମେ ଏହାକୁ ଦେଖୁଛୁ ଏବଂ ଏଠାରେ ଉତ୍ତର ଦେବୁ ।',
+  'The portal still shows some points as open. We will check and tell you here.':
+    'ପୋର୍ଟାଲ୍ ରେ ଏବେ ବି କିଛି ପଏଣ୍ଟ ଖୋଲା ଦେଖାଉଛି । ଆମେ ଯାଞ୍ଚ କରି ଏଠାରେ ଆପଣଙ୍କୁ କହିବୁ ।',
+  'Tanker changed': 'ଟ୍ୟାଙ୍କର ବଦଳିଛି',
+  'Tanker details': 'ଟ୍ୟାଙ୍କର ବିବରଣୀ',
+  'Tanker was assigned': 'ଟ୍ୟାଙ୍କର ଦିଆଯାଇଛି',
+  'Tanker assigned': 'ଟ୍ୟାଙ୍କର ଦିଆଗଲା',
+  'Order number': 'ଅର୍ଡର ନମ୍ବର',
+  Shipment: 'ଚାଲାଣ',
+  Delivery: 'ଡେଲିଭରି',
+  'Seen on the portal just now.': 'ଏବେ ପୋର୍ଟାଲ୍ ରେ ଦେଖାଗଲା ।',
+  "we do not have the pump's SDMS login": 'ପେଟ୍ରୋଲ ପମ୍ପର SDMS ଲଗଇନ୍ ଆମ ପାଖରେ ନାହିଁ',
+  'fuel ordering is paused for this pump on our side':
+    'ଆମ ପକ୍ଷରୁ ଏହି ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ ଇନ୍ଧନ ଅର୍ଡର ଅସ୍ଥାୟୀ ଭାବରେ ବନ୍ଦ ଅଛି',
+  'placing orders through us is not switched on for this pump yet':
+    'ଆମ ମାଧ୍ୟମରେ ଅର୍ଡର ଦେବା ଏହି ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ ଚାଲୁ କରାଯାଇ ନାହିଁ',
+  'ordering through us is not set up for this pump':
+    'ଆମ ମାଧ୍ୟମରେ ଅର୍ଡର ଦେବା ଏହି ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ ସେଟ୍ ଅପ୍ ହୋଇ ନାହିଁ',
+  'we have paused placing orders for now': 'ଆମେ ଏବେ ପାଇଁ ଅର୍ଡର ଦେବା ଅସ୍ଥାୟୀ ଭାବରେ ବନ୍ଦ କରିଛୁ',
+  'You can place it on the portal yourself, or tell us here.':
+    'ଆପଣ ନିଜେ ପୋର୍ଟାଲ୍ ରେ ଏହାକୁ ଦେଇପାରିବେ, ଅଥବା ଏଠାରେ ଆମକୁ କହନ୍ତୁ ।',
+  'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
+    'ଏକ ନ ଚାଲିଥିବା ଅର୍ଡର ବାତିଲ୍ କିମ୍ବା ଫେରାଇ ନିଆଗଲେ ପୋର୍ଟାଲ୍ ତାକୁ ତାଲିକାରୁ ହଟାଇ ଦିଏ — ସେଠାରେ ତାହା "ବାତିଲ୍" ଭାବରେ ଦେଖାଯାଏ ନାହିଁ । ସେହି ଦିନ ପାଇଁ ଆପଣଙ୍କୁ ଏବେ ବି ଇନ୍ଧନ ଦରକାର ହେଲେ, ନୂଆ ଅର୍ଡର ମାଗନ୍ତୁ ।',
+  "the portal's list of cancel reasons had none that we could pick on your behalf":
+    'ପୋର୍ଟାଲ୍ ର ବାତିଲ୍ କାରଣ ତାଲିକାରେ ଆପଣଙ୍କ ପକ୍ଷରୁ ଆମେ ବାଛିପାରିବା ଭଳି କିଛି ନଥିଲା',
+  "We'll look into it and tell you here. If you need to, you can also cancel it on the portal yourself.":
+    'ଆମେ ଏହାକୁ ଦେଖିବୁ ଏବଂ ଏଠାରେ ଆପଣଙ୍କୁ କହିବୁ । ଦରକାର ହେଲେ, ଆପଣ ନିଜେ ମଧ୍ୟ ପୋର୍ଟାଲ୍ ରେ ଏହାକୁ ବାତିଲ୍ କରିପାରିବେ ।',
+  "this order is no longer on the portal's list — it may already be gone":
+    'ଏହି ଅର୍ଡର ଆଉ ପୋର୍ଟାଲ୍ ର ତାଲିକାରେ ନାହିଁ — ଏହା ଆଗରୁ ଚାଲିଯାଇଥାଇପାରେ',
+  "We'll check the portal and tell you here.": 'ଆମେ ପୋର୍ଟାଲ୍ ଯାଞ୍ଚ କରି ଏଠାରେ ଆପଣଙ୍କୁ କହିବୁ ।',
+  'If you want both, nothing to do. If one is a mistake, tell us — we never cancel anything by ourselves.':
+    'ଯଦି ଆପଣ ଦୁଇଟିଯାକ ଚାହୁଁଛନ୍ତି, କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ । ଯଦି ଗୋଟିଏ ଭୁଲ ହୋଇଛି, ଆମକୁ କୁହନ୍ତୁ — ଆମେ ନିଜେ କେବେ କିଛି ବାତିଲ୍ କରୁ ନାହୁଁ ।',
+  "The pump's SDMS password is not working, so we cannot look at your open orders on the portal — you will not hear about tankers for now.":
+    'ପେଟ୍ରୋଲ ପମ୍ପର SDMS ପାସୱାର୍ଡ କାମ କରୁନାହିଁ, ତେଣୁ ଆମେ ପୋର୍ଟାଲରେ ଆପଣଙ୍କ ଚାଲିଥିବା ଅର୍ଡର ଦେଖିପାରୁନାହୁଁ — ଏବେ ଟ୍ୟାଙ୍କର ବିଷୟରେ ଆପଣଙ୍କୁ ଖବର ମିଳିବ ନାହିଁ ।',
+  'Checking the fuel orders is paused for this pump on our side, so you will not hear about tankers for now.':
+    'ଆମ ପକ୍ଷରୁ ଏହି ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ ଇନ୍ଧନ ଅର୍ଡର ଯାଞ୍ଚ ସାମୟିକ ଭାବେ ବନ୍ଦ ଅଛି, ତେଣୁ ଏବେ ଟ୍ୟାଙ୍କର ବିଷୟରେ ଆପଣଙ୍କୁ ଖବର ମିଳିବ ନାହିଁ ।',
+  'Meanwhile you can check the portal yourself, or tell us here.':
+    'ଏହି ମଧ୍ୟରେ ଆପଣ ନିଜେ ପୋର୍ଟାଲ୍ ଯାଞ୍ଚ କରିପାରିବେ, ଅଥବା ଏଠାରେ ଆମକୁ କହନ୍ତୁ ।',
+  'The photo is not clear': 'ଫଟୋ ସ୍ପଷ୍ଟ ନୁହେଁ',
+  'It is the wrong page': 'ଏହା ଭୁଲ ପୃଷ୍ଠା',
+  "The numbers don't match": 'ଅଙ୍କଗୁଡ଼ିକ ମେଳ ଖାଉନାହିଁ',
+  'It is not updated for today': 'ଏହା ଆଜି ପାଇଁ ଅପଡେଟ୍ ହୋଇ ନାହିଁ',
+  'Kavach: please send again': 'Kavach: ଦୟାକରି ପୁଣି ପଠାନ୍ତୁ',
+  'Kavach: a note from MDG': 'Kavach: MDG ଟିମ୍ ର ଏକ ଟିପ୍ପଣୀ',
+  'That complaint is already being filed again. Check the summary above and say yes there.':
+    'ସେହି ଅଭିଯୋଗ ଆଗରୁ ପୁଣି ଦାଖଲ ହେଉଛି । ଉପରେ ଥିବା ସାରାଂଶ ଦେଖନ୍ତୁ ଏବଂ ସେଠାରେ ହଁ କହନ୍ତୁ ।',
+  'That question is closed now. Please look at the box above.':
+    'ସେହି ପ୍ରଶ୍ନ ଏବେ ବନ୍ଦ ହୋଇଯାଇଛି । ଦୟାକରି ଉପରେ ଥିବା ବାକ୍ସ ଦେଖନ୍ତୁ ।',
+  'Your yes came too late, so nothing was filed. Tell me again if you still want it.':
+    'ଆପଣଙ୍କ ହଁ ସମୟ ପାର ହେବା ପରେ ଆସିଲା, ତେଣୁ କିଛି ଦାଖଲ ହୋଇ ନାହିଁ । ଆପଣ ଏବେ ବି ଚାହିଁଲେ ମତେ ପୁଣି କହନ୍ତୁ ।',
+  'There was no answer in 30 minutes, so nothing was filed. Tell me again if you still want it.':
+    '30 ମିନିଟ୍ ମଧ୍ୟରେ କୌଣସି ଉତ୍ତର ଆସିଲା ନାହିଁ, ତେଣୁ କିଛି ଦାଖଲ ହୋଇ ନାହିଁ । ଆପଣ ଏବେ ବି ଚାହିଁଲେ ମତେ ପୁଣି କହନ୍ତୁ ।',
+  Petrol: 'ପେଟ୍ରୋଲ',
+  Diesel: 'ଡିଜେଲ୍',
+  'XP petrol': 'XP ପେଟ୍ରୋଲ',
+  Dispenser: 'ଡିସ୍ପେନ୍ସର',
+  Complaint: 'ଅଭିଯୋଗ',
+  'Goes to': 'ଯାଏ',
+  'Which machine': 'କେଉଁ ମେସିନ୍',
+  'E-mail to the card machine company': 'କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀକୁ ଇ-ମେଲ୍',
+  'Nozzles not working': 'ନଜଲ୍ ଚାଲୁନାହିଁ',
+  'Product dip': 'ପ୍ରୋଡକ୍ଟ ଡିପ୍',
+  'Sales stopped': 'ବିକ୍ରି ବନ୍ଦ ହୋଇଛି',
+  Fuels: 'ଇନ୍ଧନ',
+  'Dispensers closed': 'ଡିସ୍ପେନ୍ସର ବନ୍ଦ',
+  'Nozzles closed': 'ନଜଲ୍ ବନ୍ଦ',
+  'You said': 'ଆପଣ କହିଲେ',
+  'If there is a leak or fire risk right now, stop sales first.':
+    'ଏବେ ଯଦି ଲିକ୍ କିମ୍ବା ନିଆଁ ଲାଗିବାର ଭୟ ଅଛି, ପ୍ରଥମେ ବିକ୍ରି ବନ୍ଦ କରନ୍ତୁ ।',
+  'Is this right? Shall I file it? Write "yes" or tap the button.':
+    'ଏହା ଠିକ୍ ଅଛି କି? ମୁଁ ଦାଖଲ କରିବି କି? "ହଁ" ଲେଖନ୍ତୁ କିମ୍ବା ବଟନ୍ ଦବାନ୍ତୁ ।',
+  'I will tell you as soon as an engineer is on it.':
+    'ଜଣେ ଇଞ୍ଜିନିୟର ଏହା ଉପରେ କାମ ଆରମ୍ଭ କରିବା ମାତ୍ରେ ମୁଁ ଆପଣଙ୍କୁ କହିବି ।',
+  'This complaint is already filed': 'ଏହି ଅଭିଯୋଗ ଆଗରୁ ଦାଖଲ ହୋଇସାରିଛି',
+  'Our team is looking into it.': 'ଆମ ଟିମ୍ ଏହାକୁ ଦେଖୁଛି ।',
+  'The complaint could not be filed': 'ଅଭିଯୋଗ ଦାଖଲ କରାଯାଇପାରିଲା ନାହିଁ',
+  'An engineer is on it.': 'ଜଣେ ଇଞ୍ଜିନିୟର ଏହା ଉପରେ କାମ କରୁଛନ୍ତି ।',
+  'An engineer is on it': 'ଜଣେ ଇଞ୍ଜିନିୟର ଏହା ଉପରେ କାମ କରୁଛନ୍ତି',
+  'Is it working now? If it is still not working, tap "No, still not working" and I will reopen it.':
+    'ଏବେ ଏହା ଚାଲୁଛି କି? ଯଦି ଏବେ ବି ଚାଲୁନାହିଁ, ତେବେ "ନା, ଏବେ ବି ଚାଲୁନାହିଁ" ଦବାନ୍ତୁ, ମୁଁ ଏହାକୁ ପୁଣି ଖୋଲିବି ।',
+  'Is it working now?': 'ଏବେ ଏହା ଚାଲୁଛି କି?',
+  'If there is no answer IndianOil may close it by itself.':
+    'ଯଦି କୌଣସି ଉତ୍ତର ଆସେ ନାହିଁ, ତେବେ IndianOil ନିଜେ ଏହାକୁ ବନ୍ଦ କରିଦେଇପାରେ ।',
+  'Complaint closed': 'ଅଭିଯୋଗ ବନ୍ଦ ହୋଇଛି',
+  'The complaint has been re-opened.': 'ଅଭିଯୋଗ ପୁଣି ଖୋଲାଯାଇଛି ।',
+  'The engineer will come again.': 'ଇଞ୍ଜିନିୟର ପୁଣି ଆସିବେ ।',
+  'Complaint re-opened': 'ଅଭିଯୋଗ ପୁଣି ଖୋଲାଗଲା',
+  'Complaint sent back': 'ଅଭିଯୋଗ ଫେରାଇ ପଠାଗଲା',
+  'IndianOil will do this work itself.': 'IndianOil ନିଜେ ଏହି କାମ କରିବ ।',
+  'I will keep you posted.': 'ମୁଁ ଆପଣଙ୍କୁ ଖବର ଦେଉଥିବି ।',
+  'IndianOil will do it itself': 'IndianOil ନିଜେ କରିବ',
+  "IndianOil's system closed this complaint.": 'IndianOil ର ସିଷ୍ଟମ୍ ଏହି ଅଭିଯୋଗ ବନ୍ଦ କରିଦେଲା ।',
+  'Tell me if the problem is still there.': 'ସମସ୍ୟା ଏବେ ବି ଥିଲେ ମତେ କହନ୍ତୁ ।',
+  'Complaint closed by the system': 'ସିଷ୍ଟମ୍ ଅଭିଯୋଗ ବନ୍ଦ କରିଦେଲା',
+  'Done, we are taking it up now.': 'ହୋଇଗଲା, ଆମେ ଏବେ ଏହାକୁ ହାତକୁ ନେଉଛୁ ।',
+  'We already know about this one.': 'ଏହି ବିଷୟରେ ଆମେ ଆଗରୁ ଜାଣିଛୁ ।',
+  'That did not go through just now. Please try again in a little while.':
+    'ତାହା ଏବେ ହୋଇପାରିଲା ନାହିଁ । ଦୟାକରି କିଛି ସମୟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ।',
+  'I have e-mailed the card machine company a reminder. You are in copy.':
+    'ମୁଁ କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀକୁ ଏକ ରିମାଇଣ୍ଡର ଇ-ମେଲ୍ କରିଛି । ଆପଣ କପିରେ ଅଛନ୍ତି ।',
+  "I do not have the card machine company's address right now.":
+    'ମୋ ପାଖରେ ଏବେ କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀର ଠିକଣା ନାହିଁ ।',
+  'I cannot send this e-mail right now. You can send it yourself.':
+    'ମୁଁ ଏବେ ଏହି ଇମେଲ୍ ପଠାଇପାରୁନାହିଁ । ଆପଣ ନିଜେ ପଠାଇପାରିବେ ।',
+  'Noted that you reminded the card machine company. I will keep following it.':
+    'ଆପଣ କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀକୁ ମନେ ପକାଇଲେ ବୋଲି ଲେଖି ରଖିଲି । ମୁଁ ଏହାକୁ ଅନୁସରଣ କରୁଥିବି ।',
+  'Test run: the form was filled and checked, all correct, but not sent to IndianOil yet':
+    'ଟେଷ୍ଟ ରନ୍: ଫର୍ମ ଭରାଗଲା ଏବଂ ଯାଞ୍ଚ ହେଲା, ସବୁ ଠିକ୍ ଅଛି, କିନ୍ତୁ ଏପର୍ଯ୍ୟନ୍ତ IndianOil କୁ ପଠାଯାଇ ନାହିଁ',
+  'What is the problem with?': 'ସମସ୍ୟା କେଉଁ ବିଷୟରେ?',
+  'Which card machine?': 'କେଉଁ କାର୍ଡ ମେସିନ୍?',
+  'Which dispenser?': 'କେଉଁ ଡିସ୍ପେନ୍ସର?',
+  'Which tank?': 'କେଉଁ ଟାଙ୍କ?',
+  'What is the product dip in the tank? Measure with the dip rod and tell me (in mm).':
+    'ଟାଙ୍କରେ ପ୍ରଡକ୍ଟ ଡିପ୍ କେତେ ଅଛି? ଡିପ୍ ରଡ୍ ଦ୍ୱାରା ମାପି ମୋତେ କହନ୍ତୁ (mm ରେ)।',
+  'And the water dip? (in mm, 0 if there is no water)': 'ଆଉ ପାଣି ଡିପ୍? (mm ରେ, ପାଣି ନଥିଲେ 0)',
+  'How many nozzles does that dispenser have in all? (write the number)':
+    'ସେହି ଡିସ୍ପେନ୍ସରରେ ମୋଟ କେତୋଟି ନଜଲ୍ ଅଛି? (ସଂଖ୍ୟା ଲେଖନ୍ତୁ)',
+  'How many nozzles are not working?': 'କେତୋଟି ନଜଲ୍ କାମ କରୁନାହିଁ?',
+  'Has this stopped sales?': 'ଏହା ଦ୍ୱାରା ବିକ୍ରି ବନ୍ଦ ହୋଇଯାଇଛି କି?',
+  'Which fuel is not being sold? (pick one or more)':
+    'କେଉଁ ଇନ୍ଧନ ବିକ୍ରି ହେଉନାହିଁ? (ଗୋଟିଏ କିମ୍ବା ଅଧିକ ବାଛନ୍ତୁ)',
+  'How many dispensers are closed?': 'କେତୋଟି ଡିସ୍ପେନ୍ସର ବନ୍ଦ ଅଛି?',
+  'Send it for me': 'ମୋ ପାଇଁ ପଠାଇ ଦିଅନ୍ତୁ',
+  'Your e-mail is copied in': 'ଆପଣଙ୍କ ଇ-ମେଲ୍ କପିରେ ଅଛି',
+  "I'll send it myself": 'ମୁଁ ନିଜେ ପଠାଇବି',
+  'I write the mail, you just send it': 'ମେଲ୍ ମୁଁ ଲେଖିବି, ଆପଣ କେବଳ ପଠାନ୍ତୁ',
+  'Our e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'ଆମ ଇ-ମେଲ୍ ବୋଧହୁଏ ଚାଲିଯାଇଥାଇପାରେ: ମେଲ୍ ସର୍ଭର ଉତ୍ତର ଦେଲା ନାହିଁ । ଆପଣ କପିରେ ଅଛନ୍ତି, ତେଣୁ ପ୍ରଥମେ ଆପଣଙ୍କ ଇନବକ୍ସ ଦେଖନ୍ତୁ । ସେଠାରେ ନଥିଲେ, ନିଜେ ପଠାନ୍ତୁ; ମୁଁ ଆପଣଙ୍କ ପାଇଁ ଲେଖି ଦେବି ।',
+  'We could not send the e-mail just now. You can send it yourself; I will write it for you.':
+    'ଆମେ ଏବେ ଇ-ମେଲ୍ ପଠାଇ ପାରିଲୁ ନାହିଁ । ଆପଣ ନିଜେ ପଠାଇ ପାରିବେ; ମୁଁ ଆପଣଙ୍କ ପାଇଁ ଲେଖି ଦେବି ।',
+  'IndianOil asks that the card machine company gets an e-mail about this first. How should it be sent?':
+    'IndianOil କହୁଛି ଯେ ଏ ବିଷୟରେ ପ୍ରଥମେ କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀକୁ ଇ-ମେଲ୍ ଯିବା ଦରକାର । ଏହାକୁ କିପରି ପଠାଯିବ?',
+  'The full e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'ପୂରା ଇ-ମେଲ୍ ତଳେ ଅଛି । ପଠାଇ ସାରିବା ପରେ ମୋତେ କହନ୍ତୁ: ଆପଣ ପଠାଇ ଦେଇଛନ୍ତି କି?',
+  'Yes, sent today': 'ହଁ, ଆଜି ପଠାଇଛି',
+  'Yes, on another day': 'ହଁ, ଅନ୍ୟ ଦିନ ପଠାଇଛି',
+  'Which day did you send it?': 'ଆପଣ କେଉଁ ଦିନ ପଠାଇଥିଲେ?',
+  Yesterday: 'ଗତକାଲି',
+  'How many nozzles are closed in all?': 'ମୋଟ କେତୋଟି ନଜଲ୍ ବନ୍ଦ ଅଛି?',
+  'What should change?': "କ'ଣ ବଦଳାଇବାକୁ ହେବ?",
+  'Add something': 'କିଛି ଯୋଡ଼ନ୍ତୁ',
+  'What should I add? Write it here.': "ମୁଁ କ'ଣ ଯୋଡ଼ିବି? ଏଠାରେ ଲେଖନ୍ତୁ ।",
+  'What is still wrong?': "ଏବେ ବି କ'ଣ ଠିକ୍ ନାହିଁ?",
+  'Same problem again': 'ସେହି ସମସ୍ୟା ପୁଣି ହେଉଛି',
+  'Better, but not fully fixed': 'ଭଲ ହୋଇଛି, କିନ୍ତୁ ପୂରା ଠିକ୍ ହୋଇନାହିଁ',
+  'No engineer came': 'କୌଣସି ଇଞ୍ଜିନିୟର ଆସିଲେ ନାହିଁ',
+  'File a new one anyway': 'ତଥାପି ନୂଆ ଫାଇଲ୍ କରନ୍ତୁ',
+  'Leave it': 'ଛାଡ଼ି ଦିଅନ୍ତୁ',
+  'Yes, reopen it': 'ହଁ, ପୁଣି ଖୋଲନ୍ତୁ',
+  'I will file the same complaint again, with the same details':
+    'ମୁଁ ସମାନ ବିବରଣୀ ସହ ସେହି ଅଭିଯୋଗ ପୁଣି ଫାଇଲ୍ କରିବି',
+  'IndianOil will be told it is not fixed': 'IndianOil କୁ ଜଣାଇ ଦିଆଯିବ ଯେ ଏହା ଠିକ୍ ହୋଇନାହିଁ',
+  'No, leave it': 'ନା, ଛାଡ଼ି ଦିଅନ୍ତୁ',
+  'Remind the card-machine company': 'କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀକୁ ମନେ ପକାଇ ଦିଅନ୍ତୁ',
+  'Tell us': 'ଆମକୁ କହନ୍ତୁ',
+  "I'll wait": 'ମୁଁ ଅପେକ୍ଷା କରିବି',
+  'Our reminder e-mail may already have gone: the mail server did not answer. You are in copy, so check your inbox first. If it is not there, send it yourself; I will write it for you.':
+    'ଆମର ମନେ ପକାଇବା ଇ-ମେଲ୍ ବୋଧହୁଏ ଚାଲିଯାଇଥାଇପାରେ: ମେଲ୍ ସର୍ଭର ଉତ୍ତର ଦେଲା ନାହିଁ । ଆପଣ କପିରେ ଅଛନ୍ତି, ତେଣୁ ପ୍ରଥମେ ଆପଣଙ୍କ ଇନବକ୍ସ ଦେଖନ୍ତୁ । ସେଠାରେ ନଥିଲେ, ନିଜେ ପଠାନ୍ତୁ; ମୁଁ ଆପଣଙ୍କ ପାଇଁ ଲେଖି ଦେବି ।',
+  'We could not send the reminder e-mail just now. You can send it yourself; I will write it for you.':
+    'ଆମେ ଏବେ ମନେ ପକାଇବା ଇ-ମେଲ୍ ପଠାଇ ପାରିଲୁ ନାହିଁ । ଆପଣ ନିଜେ ପଠାଇ ପାରିବେ; ମୁଁ ଆପଣଙ୍କ ପାଇଁ ଲେଖି ଦେବି ।',
+  'How should the reminder e-mail to the card machine company be sent?':
+    'କାର୍ଡ ମେସିନ୍ କମ୍ପାନୀକୁ ମନେ ପକାଇବା ଇ-ମେଲ୍ କିପରି ପଠାଯିବ?',
+  'The reminder e-mail is below. Once you have sent it, tell me: have you sent it?':
+    'ମନେ ପକାଇବା ଇ-ମେଲ୍ ତଳେ ଅଛି । ପଠାଇ ସାରିବା ପରେ ମୋତେ କହନ୍ତୁ: ଆପଣ ପଠାଇ ଦେଇଛନ୍ତି କି?',
+  'Yes, I sent it': 'ହଁ, ମୁଁ ପଠାଇଛି',
+  'Not now': 'ଏବେ ନୁହେଁ',
+  'Checking your machines…': 'ଆପଣଙ୍କ ମେସିନ୍ ଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରୁଛୁ…',
+  'What is wrong?': "କ'ଣ ସମସ୍ୟା ଅଛି?",
+  'Something else': 'ଅନ୍ୟ କିଛି',
+  'Attach a photo of a cancelled cheque': 'ବାତିଲ୍ ଚେକ୍ ର ଫଟୋ ଯୋଡ଼ନ୍ତୁ',
+  'Attach a screenshot or photo of the missing transaction':
+    'ଛୁଟି ଯାଇଥିବା ଟ୍ରାଞ୍ଜାକସନ୍ ର ସ୍କ୍ରିନସଟ୍ କିମ୍ବା ଫଟୋ ଯୋଡ଼ନ୍ତୁ',
+  ' To get the bill again, tap "Send again" on the bill strip at the top.':
+    ' ବିଲ୍ ପୁଣି ପାଇବାକୁ, ଉପରେ ଥିବା ବିଲ୍ ପଟିରେ "ପୁଣି ପଠାନ୍ତୁ" ଦବାନ୍ତୁ ।',
+  'Good news: the fee for Kavach Shuruaat has been removed, and you can use our services. It is a special sale for a limited time, so ask your questions here as you like. There is nothing to pay.':
+    'ଖୁସି ଖବର: Kavach Shuruaat ର ଫି ହଟାଯାଇଛି, ଏବଂ ଆପଣ ଆମର ସେବା ବ୍ୟବହାର କରିପାରିବେ । ଏହା ସୀମିତ ସମୟ ପାଇଁ ଏକ ବିଶେଷ ସେଲ୍, ତେଣୁ ଏଠାରେ ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଯେତେ ଇଚ୍ଛା ପଚାରନ୍ତୁ । ଦେବାକୁ କିଛି ନାହିଁ ।',
+  'The fee for Kavach Shuruaat has been removed': 'Kavach Shuruaat ର ଫି ହଟାଯାଇଛି',
+  ' If it has not reached you, you can ask for it again from the app.':
+    ' ଯଦି ଏହା ଆପଣଙ୍କ ପାଖରେ ପହଞ୍ଚି ନାହିଁ, ଆପଣ ଆପ୍ ରୁ ପୁଣି ମାଗି ପାରିବେ ।',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat କୁ ସ୍ୱାଗତ',
+  "Your new IRAS password is set on IndianOil's website and we have saved it. Your reports will start coming in again shortly.":
+    'ଆପଣଙ୍କ ନୂଆ IRAS ପାସୱାର୍ଡ IndianOil ର ୱେବସାଇଟରେ ସେଟ୍ ହୋଇଯାଇଛି ଏବଂ ଆମେ ଏହାକୁ ସେଭ୍ କରିଛୁ । ଆପଣଙ୍କ ରିପୋର୍ଟ ଶୀଘ୍ର ପୁଣି ଆସିବା ଆରମ୍ଭ ହେବ ।',
+  "We have saved your new IRAS password. IndianOil's website did not clearly confirm the change — it will be checked the next time your reports run, and if it doesn't work, tap Forgot password again.":
+    'ଆମେ ଆପଣଙ୍କ ନୂଆ IRAS ପାସୱାର୍ଡ ସେଭ୍ କରିଛୁ । IndianOil ର ୱେବସାଇଟ ଏହି ବଦଳକୁ ସ୍ପଷ୍ଟ ଭାବେ ନିଶ୍ଚିତ କଲା ନାହିଁ — ଆପଣଙ୍କ ରିପୋର୍ଟ ଆସନ୍ତା ଥର ଚାଲିଲେ ଏହା ଯାଞ୍ଚ ହେବ, ଆଉ ଯଦି ଏହା କାମ ନକରେ, ପୁଣି ପାସୱାର୍ଡ ଭୁଲିଗଲେ ଦବାନ୍ତୁ ।',
+  "Your new Old SDMS password is set on IndianOil's website and we have saved it.":
+    'ଆପଣଙ୍କ ନୂଆ Old SDMS ପାସୱାର୍ଡ IndianOil ର ୱେବସାଇଟରେ ସେଟ୍ ହୋଇଯାଇଛି ଏବଂ ଆମେ ଏହାକୁ ସେଭ୍ କରିଛୁ ।',
+  "We have saved your new Old SDMS password. IndianOil's website did not clearly confirm the change — if it doesn't work, tap Forgot password again.":
+    'ଆମେ ଆପଣଙ୍କ ନୂଆ Old SDMS ପାସୱାର୍ଡ ସେଭ୍ କରିଛୁ । IndianOil ର ୱେବସାଇଟ ଏହି ବଦଳକୁ ସ୍ପଷ୍ଟ ଭାବେ ନିଶ୍ଚିତ କଲା ନାହିଁ — ଯଦି ଏହା କାମ ନକରେ, ପୁଣି ପାସୱାର୍ଡ ଭୁଲିଗଲେ ଦବାନ୍ତୁ ।',
+  "Your new SDMS password is set on IndianOil's website and we have saved it. Your services will run again shortly.":
+    'ଆପଣଙ୍କ ନୂଆ SDMS ପାସୱାର୍ଡ IndianOil ର ୱେବସାଇଟରେ ସେଟ୍ ହୋଇଯାଇଛି ଏବଂ ଆମେ ଏହାକୁ ସେଭ୍ କରିଛୁ । ଆପଣଙ୍କ ସେବାଗୁଡ଼ିକ ଶୀଘ୍ର ପୁଣି ଚାଲିବ ।',
+  "We have saved your new SDMS password. IndianOil's website did not confirm the change, so it will be checked the next time your services run.":
+    'ଆମେ ଆପଣଙ୍କ ନୂଆ SDMS ପାସୱାର୍ଡ ସେଭ୍ କରିଛୁ । IndianOil ର ୱେବସାଇଟ ଏହି ବଦଳକୁ ନିଶ୍ଚିତ କଲା ନାହିଁ, ତେଣୁ ଆପଣଙ୍କ ସେବାଗୁଡ଼ିକ ଆସନ୍ତା ଥର ଚାଲିଲେ ଏହା ଯାଞ୍ଚ ହେବ ।',
+  'We saved your new IRAS password': 'ଆମେ ଆପଣଙ୍କ ନୂଆ IRAS ପାସୱାର୍ଡ ସେଭ୍ କରିଛୁ',
+  "IndianOil's website did not accept that user ID for a reset. Type your IRAS user ID in the box, then tap Forgot password again.":
+    'IndianOil ର ୱେବସାଇଟ ରିସେଟ୍ ପାଇଁ ସେହି ୟୁଜର୍ ID ଗ୍ରହଣ କଲା ନାହିଁ । ବକ୍ସରେ ଆପଣଙ୍କ IRAS ୟୁଜର୍ ID ଲେଖନ୍ତୁ, ତାପରେ ପୁଣି ପାସୱାର୍ଡ ଭୁଲିଗଲେ ଦବାନ୍ତୁ ।',
+  'IndianOil has no mobile number on record for this IRAS login, so no OTP could be sent. Ask your IndianOil sales officer to add it, then try again. We have been told too.':
+    'IndianOil ପାଖରେ ଏହି IRAS ଲଗଇନ୍ ପାଇଁ କୌଣସି ମୋବାଇଲ୍ ନମ୍ବର ରେକର୍ଡରେ ନାହିଁ, ତେଣୁ OTP ପଠାଯାଇପାରିଲା ନାହିଁ । ଆପଣଙ୍କ IndianOil ସେଲ୍ସ ଅଫିସରଙ୍କୁ ଏହା ଯୋଡ଼ିବାକୁ କୁହନ୍ତୁ, ତାପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ । ଆମକୁ ମଧ୍ୟ ଜଣାଯାଇଛି ।',
+  'IndianOil has no mobile number on record for this login, so no OTP could be sent. Ask your IndianOil sales officer to add it, then try again. We have been told too.':
+    'IndianOil ପାଖରେ ଏହି ଲଗଇନ୍ ପାଇଁ କୌଣସି ମୋବାଇଲ୍ ନମ୍ବର ରେକର୍ଡରେ ନାହିଁ, ତେଣୁ OTP ପଠାଯାଇପାରିଲା ନାହିଁ । ଆପଣଙ୍କ IndianOil ସେଲ୍ସ ଅଫିସରଙ୍କୁ ଏହା ଯୋଡ଼ିବାକୁ କୁହନ୍ତୁ, ତାପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ । ଆମକୁ ମଧ୍ୟ ଜଣାଯାଇଛି ।',
+  "IndianOil has no mobile number on record for this outlet's SDMS login, so no OTP could be sent. Ask your IndianOil sales officer to add it, then try again. We have been told too.":
+    'IndianOil ପାଖରେ ଏହି ପେଟ୍ରୋଲ ପମ୍ପର SDMS ଲଗଇନ୍ ପାଇଁ କୌଣସି ମୋବାଇଲ୍ ନମ୍ବର ରେକର୍ଡରେ ନାହିଁ, ତେଣୁ OTP ପଠାଯାଇପାରିଲା ନାହିଁ । ଆପଣଙ୍କ IndianOil ସେଲ୍ସ ଅଫିସରଙ୍କୁ ଏହା ଯୋଡ଼ିବାକୁ କୁହନ୍ତୁ, ତାପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ । ଆମକୁ ମଧ୍ୟ ଜଣାଯାଇଛି ।',
+  "IndianOil's website did not accept this outlet's SAP code for a reset. We have been told and will sort it out.":
+    'IndianOil ର ୱେବସାଇଟ୍ ରିସେଟ୍ ପାଇଁ ଏହି ପେଟ୍ରୋଲ ପମ୍ପର SAP କୋଡ୍ ଗ୍ରହଣ କଲା ନାହିଁ । ଆମକୁ ଜଣାଇ ଦିଆଯାଇଛି ଏବଂ ଆମେ ଏହାକୁ ଠିକ୍ କରିବୁ ।',
+  "IRAS isn't opening properly right now, so we couldn't see your stock. We're looking into it. Please ask again in 10-15 minutes.":
+    'IRAS ଏବେ ଠିକ୍ ଭାବରେ ଖୋଲୁନାହିଁ, ତେଣୁ ଆମେ ଆପଣଙ୍କ ଷ୍ଟକ୍ ଦେଖି ପାରିଲୁ ନାହିଁ । ଆମେ ଏହାର ତଦନ୍ତ କରୁଛୁ । ଦୟାକରି 10-15 ମିନିଟ୍ ପରେ ପୁଣି ପଚାରନ୍ତୁ ।',
+  "IRAS didn't accept your login, so we couldn't see your stock. We'll look into it and tell you here.":
+    'IRAS ଆପଣଙ୍କ ଲଗଇନ୍ ଗ୍ରହଣ କଲା ନାହିଁ, ତେଣୁ ଆମେ ଆପଣଙ୍କ ଷ୍ଟକ୍ ଦେଖିପାରିଲୁ ନାହିଁ । ଆମେ ଏହାକୁ ଯାଞ୍ଚ କରିବୁ ଏବଂ ଏଠାରେ ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  'IRAS has no reading of your tanks in the last 24 hours. It looks like the pump’s automation (FCC) is not sending data to IRAS. We are looking into it.':
+    'ଗତ 24 ଘଣ୍ଟାରେ IRAS ରେ ଆପଣଙ୍କ ଟାଙ୍କର କୌଣସି ରିଡିଂ ନାହିଁ । ଲାଗୁଛି ପମ୍ପର ଅଟୋମେସନ୍ (FCC) IRAS କୁ ଡାଟା ପଠାଉନାହିଁ । ଆମେ ଏହାର ତଦନ୍ତ କରୁଛୁ ।',
+  "We've already checked your stock on the portal many times today, so we can't check again today. Please ask again tomorrow.":
+    'ଆଜି ଆମେ ପୋର୍ଟାଲରେ ଆପଣଙ୍କ ଷ୍ଟକ୍ ଅନେକ ଥର ଯାଞ୍ଚ କରିସାରିଛୁ, ତେଣୁ ଆଜି ଆଉ ଯାଞ୍ଚ କରିପାରିବୁ ନାହିଁ । ଦୟାକରି ଆସନ୍ତାକାଲି ପୁଣି ପଚାରନ୍ତୁ ।',
+  'Here is the stock in your tanks, as IRAS showed it at {t}:':
+    'ଆପଣଙ୍କ ଟାଙ୍କରେ ଥିବା ଷ୍ଟକ୍ ଏହିପରି, IRAS {t} ରେ ଯେପରି ଦେଖାଇଥିଲା:',
+  'Tanker paper expired': 'ଟ୍ୟାଙ୍କର କାଗଜ ମିଆଦ ପୂରିଛି',
+  'Tanker papers running out': 'ଟ୍ୟାଙ୍କର କାଗଜପତ୍ର ଶେଷ ହେବାକୁ ଯାଉଛି',
+  'Please get it renewed soon. Once the new date is on IndianOil Partners, we see it the next day.':
+    'ଦୟାକରି ଶୀଘ୍ର ନବୀକରଣ କରାନ୍ତୁ । IndianOil Partners ରେ ନୂଆ ତାରିଖ ଆସିଗଲେ, ଆମେ ପରଦିନ ଦେଖିପାରୁ ।',
+  'Please renew in time. Once the new date is on IndianOil Partners, we see it the next day.':
+    'ଦୟାକରି ସମୟ ଥାଉଁଥାଉଁ ନବୀକରଣ କରାନ୍ତୁ । IndianOil Partners ରେ ନୂଆ ତାରିଖ ଆସିଗଲେ, ଆମେ ପରଦିନ ଦେଖିପାରୁ ।',
+  'A DU OTP acknowledgement is waiting': 'ଏକ DU OTP ସ୍ୱୀକୃତି ଅପେକ୍ଷାରେ ଅଛି',
+  'Send the mock drill report': 'ମକ୍ ଡ୍ରିଲ୍ ରିପୋର୍ଟ ପଠାନ୍ତୁ',
+  'Send 2 washroom photos': '2ଟି ୱାଶ୍ରୁମ୍ ଫଟୋ ପଠାନ୍ତୁ',
+  'Fill in your pump details': 'ଆପଣଙ୍କ ପେଟ୍ରୋଲ ପମ୍ପର ବିବରଣୀ ଭରନ୍ତୁ',
+  'Confirm your fuel order': 'ଆପଣଙ୍କ ଫ୍ୟୁଏଲ୍ ଅର୍ଡର ନିଶ୍ଚିତ କରନ୍ତୁ',
+  'Reply “yes” in the chat': 'ଚାଟ୍ ରେ “ହଁ” ଲେଖି ଉତ୍ତର ଦିଅନ୍ତୁ',
+  'MDG needs a photo from you': 'MDG କୁ ଆପଣଙ୍କଠାରୁ ଏକ ଫଟୋ ଦରକାର',
+  'Sign the letter and send it back': 'ଚିଠିରେ ସହି କରି ଫେରାଇ ପଠାନ୍ତୁ',
+  'Choose your oil company': 'ଆପଣଙ୍କ ତେଲ କମ୍ପାନୀ ବାଛନ୍ତୁ',
+  'Fill in your billing details': 'ଆପଣଙ୍କ ବିଲିଂ ବିବରଣୀ ଭରନ୍ତୁ',
+  'See your bill': 'ଆପଣଙ୍କ ବିଲ୍ ଦେଖନ୍ତୁ',
+  'One step of your setup is waiting for you': 'ଆପଣଙ୍କ ସେଟଅପ୍ ର ଗୋଟିଏ ସ୍ଟେପ୍ ଆପଣଙ୍କ ଅପେକ୍ଷାରେ ଅଛି',
+  'We could not fill the challan (TT Acknowledgement) on the IndianOil portal just now. We are looking into it and will tell you here.':
+    'ଆମେ ଏବେ IndianOil ପୋର୍ଟାଲରେ ଚାଲାନ (TT Acknowledgement) ଭରି ପାରିଲୁ ନାହିଁ । ଆମେ ଏହାର ତଦନ୍ତ କରୁଛୁ ଏବଂ ଏଠାରେ ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  '{v} — we have filled the challan (TT Acknowledgement), with the vehicle condition entered as Excellent. The receipt for each tanker is coming here in the chat.':
+    '{v} — ଆମେ ଚାଲାନ (TT Acknowledgement) ଭରି ଦେଇଛୁ, ଗାଡ଼ିର ଅବସ୍ଥା Excellent ଭାବେ ଲେଖା ହୋଇଛି । ପ୍ରତ୍ୟେକ ଟ୍ୟାଙ୍କରର ରସିଦ ଏହି ଚାଟ୍ ରେ ଆସୁଛି ।',
+  '{v} — we could not fill this challan yet. We are looking into it and will tell you here.':
+    '{v} — ଆମେ ଏହି ଚାଲାନ ଏପର୍ଯ୍ୟନ୍ତ ଭରି ପାରିଲୁ ନାହିଁ । ଆମେ ଏହାର ତଦନ୍ତ କରୁଛୁ ଏବଂ ଏଠାରେ ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  'We could not fill the other challans yet. We are looking into it and will tell you here.':
+    'ଆମେ ଅନ୍ୟ ଚାଲାନ ଗୁଡ଼ିକ ଏପର୍ଯ୍ୟନ୍ତ ଭରି ପାରିଲୁ ନାହିଁ । ଆମେ ଏହାର ତଦନ୍ତ କରୁଛୁ ଏବଂ ଏଠାରେ ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  'Work permit': 'ୱାର୍କ ପର୍ମିଟ୍',
+  'Here is a short video for each of your services, and sentences you can use to ask in this chat. Watch one to get a ✓.':
+    'ଆପଣଙ୍କ ପ୍ରତ୍ୟେକ ସେବା ପାଇଁ ଏଠାରେ ଗୋଟିଏ ଛୋଟ ଭିଡିଓ ଅଛି, ଏବଂ ଏହି ଚାଟ୍ ରେ ପଚାରିବା ପାଇଁ ବ୍ୟବହାର କରିପାରିବା ଭଳି ବାକ୍ୟ ଅଛି । ଗୋଟିଏ ଦେଖନ୍ତୁ, ✓ ପାଇବେ ।',
+  'Your videos': 'ଆପଣଙ୍କ ଭିଡିଓ',
 };
