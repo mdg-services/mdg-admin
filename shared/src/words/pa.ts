@@ -4211,4 +4211,21 @@ export const words: Readonly<Record<string, string>> = {
   '{0} things left today': 'ਅੱਜ {0} ਕੰਮ ਬਾਕੀ',
   ' — {0} late': ' — {0} ਦੇਰੀ ਨਾਲ',
   'Delivery asked for: {dateWords}': 'ਮੰਗੀ ਗਈ ਡਿਲੀਵਰੀ ਦਾ ਸਮਾਂ: {dateWords}',
+  'Short by: {rupees}': 'ਘਾਟ: {rupees}',
+  'Next check: {nextWords}': 'ਅਗਲੀ ਜਾਂਚ: {nextWords}',
+  'FY {financialYear}': 'ਵਿੱਤੀ ਸਾਲ FY {financialYear}',
+  'Filed {filed}. Next {next}.': 'ਦਾਖ਼ਲ ਕੀਤਾ {filed}। ਅਗਲਾ {next}।',
+  'Filed, {fmtDay}': 'ਦਾਖ਼ਲ ਕੀਤਾ, {fmtDay}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} ਵਿੱਚ (ਉਮੀਦ ਹੈ {fmtSeconds2})',
+  'All clear {fmtClock}': 'ਸਭ ਕੁਝ ਠੀਕ ਹੈ {fmtClock}',
+  '+{more} more': '+{more} ਹੋਰ',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦਾ ਦਾਅਵਾ {financialYear}: {fmtRs}',
+  'Filed {fmtDay}': 'ਦਾਖ਼ਲ ਕੀਤਾ {fmtDay}',
+  'Next: {nextDate}': 'ਅਗਲਾ: {nextDate}',
+  '…and {hidden} more.': '…ਅਤੇ {hidden} ਹੋਰ।',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} ਪੋਰਟਲ ਉੱਤੇ ਹੈ ({what}){status}; ਹਾਲੇ ਕੋਈ ਟੈਂਕਰ ਨਹੀਂ ਹੈ{checked}',
+  '{orderLabel} is not executed by IndianOil yet.':
+    '{orderLabel} ਨੂੰ IndianOil ਨੇ ਹਾਲੇ ਪੂਰਾ ਨਹੀਂ ਕੀਤਾ ਹੈ।',
 };
