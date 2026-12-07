@@ -4128,4 +4128,10 @@ export const words: Readonly<Record<string, string>> = {
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
     '{en}\neMaaptaul నుండి PDF డౌన్‌లోడ్ చేసుకోండి, తర్వాత కింద ఉన్న “Choose file” నొక్కి ఆ PDF ని ఎంచుకోండి. పత్రం ఫోటోను ఉపయోగించలేము.',
   'Valid till {expiresOn}.': '{expiresOn} వరకు చెల్లుబాటు అవుతుంది.',
+  'We corrected the DSR for {en}. Please use this one, not the earlier copy.':
+    'మేము {en} కి DSR ను సరిదిద్దాము. దయచేసి ఇదే వాడండి, ఇంతకు ముందటి కాపీ వాడకండి.',
+  'We received {amount} for {title}. Thank you.': '{title} కోసం మాకు {amount} అందింది. ధన్యవాదాలు.',
+  'Your payment date for {title} is now {shortDay}.':
+    '{title} కోసం మీ పేమెంట్ తేదీ ఇప్పుడు {shortDay} గా ఉంది.',
+  '{no} is cancelled ({what})': '{no} రద్దు అయింది ({what})',
 };
