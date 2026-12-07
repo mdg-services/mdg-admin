@@ -164,8 +164,8 @@ export const words: Readonly<Record<string, string>> = {
     'અમે આ ફોટો નોંધી શક્યા નથી. અમે તેને જોઈશું.',
   'Your credit and DOD report is ready. We are checking it once and will send it here shortly.':
     'તમારો ક્રેડિટ અને DOD રિપોર્ટ તૈયાર છે. અમે તેને એક વાર તપાસી રહ્યા છીએ અને થોડી વારમાં અહીં મોકલીશું.',
-  "We couldn't make your credit and DOD report just now. We're looking into it. Please ask again in 10-15 minutes.":
-    'અમે હમણાં તમારો ક્રેડિટ અને DOD રિપોર્ટ બનાવી શક્યા નથી. અમે તેની તપાસ કરી રહ્યા છીએ. મહેરબાની કરીને 10-15 મિનિટ પછી ફરી પૂછો.',
+  "We couldn't make your credit and DOD report just now. We're looking into it.":
+    'અમે હમણાં તમારો ક્રેડિટ અને DOD રિપોર્ટ બનાવી શક્યા નથી. અમે તેની તપાસ કરી રહ્યા છીએ.',
   'The IndianOil portal shows no dues for you.': 'IndianOil પોર્ટલ પર તમારું કોઈ બાકી દેખાતું નથી.',
   "This month's earlier sales": 'આ મહિનાનું અગાઉનું વેચાણ',
   'The month has changed — the total now covers the whole month, so there is nothing to fill here.':

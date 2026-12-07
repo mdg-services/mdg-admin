@@ -303,8 +303,8 @@ export const words: Readonly<Record<string, string>> = {
     'हा फोटो आम्हाला नोंदवता आला नाही. आम्ही तो पाहू.',
   'Your credit and DOD report is ready. We are checking it once and will send it here shortly.':
     'तुमचा क्रेडिट आणि DOD रिपोर्ट तयार आहे. आम्ही तो एकदा तपासत आहोत आणि थोड्याच वेळात इथे पाठवू.',
-  "We couldn't make your credit and DOD report just now. We're looking into it. Please ask again in 10-15 minutes.":
-    'आम्हाला तुमचा क्रेडिट आणि DOD रिपोर्ट आत्ताच तयार करता आला नाही. आम्ही ते पाहत आहोत. कृपया 10-15 मिनिटांनी पुन्हा विचारा.',
+  "We couldn't make your credit and DOD report just now. We're looking into it.":
+    'आम्हाला तुमचा क्रेडिट आणि DOD रिपोर्ट आत्ताच तयार करता आला नाही. आम्ही ते पाहत आहोत.',
   'The IndianOil portal shows no dues for you.':
     'IndianOil पोर्टलवर तुमची कोणतीही बाकी रक्कम दिसत नाही.',
   'The safety declaration is filed': 'सेफ्टी डिक्लेरेशन भरले आहे',
@@ -1055,11 +1055,11 @@ export const words: Readonly<Record<string, string>> = {
     'तिकीट डेस्क: डीलरचे तिकीट हाती घेणे, उत्तर देणे आणि बंद करणे',
   "How a dealer's question becomes a ticket, what the Inbox's Tickets tab shows, On it until, what happens when the time runs out, replying and closing. What the dealer sees under the chat name at every step":
     'डीलरचा प्रश्न तिकीट कसा बनतो, इनबॉक्सच्या Tickets टॅबमध्ये काय दिसते, On it until, वेळ संपल्यावर काय होते, उत्तर देणे आणि बंद करणे. प्रत्येक टप्प्यावर डीलरला चॅटच्या नावाखाली काय दिसते',
-  "A short tour of the everyday app: the chat list it opens on, your chat with MDG's team, the setup strip, your reports, asking questions, the line under the chat name that shows where your question stands, Settings, and adding a partner as another owner.":
-    'रोजच्या ॲपची छोटीशी ओळख: उघडताच दिसणारी चॅटची यादी, MDG टीमसोबतचे तुमचे चॅट, सेटअपची पट्टी, तुमचे रिपोर्ट, प्रश्न विचारणे, चॅटच्या नावाखालील ओळ, जी तुमचा प्रश्न कुठवर पोहोचला ते दाखवते, सेटिंग्ज, आणि भागीदाराला दुसरा मालक म्हणून जोडणे.',
+  'A tour of the everyday app: the Today page, the three buttons, your chat with our team and the setup strip, asking questions, the Send photo button, the report button, the Reports button, Settings, and adding a partner.':
+    'रोजच्या ॲपची ओळख: आजचे पान, खालची तीन बटणे, आमच्या टीमसोबतचे तुमचे चॅट आणि सेटअपची पट्टी, प्रश्न विचारणे, “फोटो पाठवा” बटण, रिपोर्टचे बटण, “रिपोर्ट” बटण, सेटिंग्ज, आणि पार्टनरला जोडणे.',
   'Reports and chat basics': 'रिपोर्ट आणि चॅटची मूलभूत माहिती',
-  'How to open, zoom and save a report picture in the chat; find an old picture or a word; send a voice note; send photos or a paper with a caption; and read the line under the chat name that shows where your question stands.':
-    'चॅटमधील रिपोर्टचे चित्र कसे उघडायचे, मोठे करायचे आणि सेव्ह करायचे; जुने चित्र किंवा शब्द कसा शोधायचा; व्हॉइस नोट कशी पाठवायची; कॅप्शनसह फोटो किंवा कागदपत्र कसे पाठवायचे; आणि तुमचा प्रश्न कुठवर पोहोचला ते दाखवणारी चॅटच्या नावाखालील ओळ कशी वाचायची.',
+  'Everyday chat basics: the report button, Share, older reports, photos you sent, search, voice notes, a photo or paper with a caption, and the line under the chat name.':
+    'चॅटच्या रोजच्या मूलभूत गोष्टी: रिपोर्टचे बटण, शेअर, जुने रिपोर्ट, तुम्ही पाठवलेले फोटो, शोध घेणे, व्हॉइस मेसेज, कॅप्शनसह फोटो किंवा कागद, आणि चॅटच्या नावाखालील ओळ.',
   'Install from the Play Store, register your pump in the app (name, mobile, password, site type, SAP code, terms), what you see if the account does not open at once, signing in, a code if you forget the password, and allowing notifications.':
     'Play Store वरून इन्स्टॉल करा, ॲपमध्ये तुमचा पंप रजिस्टर करा (नाव, मोबाइल, पासवर्ड, साइटचा प्रकार, SAP कोड, अटी), खाते लगेच उघडले नाही तर काय दिसते, साइन इन करणे, पासवर्ड विसरल्यास कोड, आणि सूचनांना परवानगी देणे.',
   'Send your last inspection report': 'तुमच्या मागील निरीक्षणाचा रिपोर्ट पाठवा',
@@ -1158,8 +1158,8 @@ export const words: Readonly<Record<string, string>> = {
   'For the transporter: getting in the first time from the pump’s link, sending requests each morning, "reached the pump" and "filled", the pump’s bill and account, and adding trucks.':
     'ट्रान्सपोर्टरसाठी: पंपाच्या लिंकवरून पहिल्यांदा आत येणे, रोज सकाळी रिक्वेस्ट पाठवणे, “पंपावर पोहोचला” आणि “भरले”, पंपाचे बिल आणि हिशेब, आणि ट्रक जोडणे.',
   "The manager's first day": 'मॅनेजरचा पहिला दिवस',
-  "A new manager's first day in Dealer Kavach: sign in with what the owner gave you and choose your own password, the one Manager chat, the reports and photo requests that arrive in it, and Settings.":
-    'Dealer Kavach मधील नवीन मॅनेजरचा पहिला दिवस: मालकाने दिलेल्या माहितीसह लॉगिन करा आणि स्वतःचा पासवर्ड निवडा, एकच मॅनेजर चॅट, त्यात येणारे रिपोर्ट आणि फोटोच्या रिक्वेस्ट, आणि सेटिंग्ज.',
+  'For a new manager: sign in (do not register), your own password, the Today page, the Manager chat, the report button, sending a photo or paper, and Settings.':
+    'नवीन मॅनेजरसाठी: साइन इन (रजिस्टर करू नका), तुमचा स्वतःचा पासवर्ड, आजचे पान, मॅनेजर चॅट, रिपोर्टचे बटण, फोटो किंवा कागद पाठवणे, आणि सेटिंग्ज.',
   'How to send MDG your papers and licences': 'MDG ला तुमची कागदपत्रे आणि लायसन्स कसे पाठवायचे',
   'MDG asks for a paper in the chat: send a photo or PDF, and MDG reminds you before one runs out':
     'MDG चॅटमध्ये कागदपत्र मागते: फोटो किंवा PDF पाठवा, आणि कागदपत्राची मुदत संपण्यापूर्वी MDG तुम्हाला आठवण करून देते',
@@ -1254,32 +1254,32 @@ export const words: Readonly<Record<string, string>> = {
   'Your setup, step by step': 'तुमचे सेटअप, टप्प्याटप्प्याने',
   'Credit & DOD: how much to deposit, and by when':
     'क्रेडिट आणि DOD: किती जमा करायचे, आणि कधीपर्यंत',
-  'How much to deposit with IndianOil and by when, and how to read the card.':
-    'IndianOil कडे किती जमा करायचे आणि कधीपर्यंत, आणि कार्ड कसे वाचायचे.',
+  'The amount to deposit and by when: the dues tile on Today, then the report with the amount, the date, the days left and the credit-limit ring.':
+    'जमा करायची रक्कम आणि कधीपर्यंत: आजच्या पानावरील बाकी रकमेचा बॉक्स, मग रक्कम, तारीख, उरलेले दिवस आणि क्रेडिट मर्यादेचे वर्तुळ दाखवणारा रिपोर्ट.',
   'Daily Sales Report (DSR)': 'रोजचा विक्री रिपोर्ट (DSR)',
-  'The two daily sheets (sales, and the stock check), and what comes with them.':
-    'रोजच्या दोन शीट (विक्री आणि स्टॉकची तपासणी), आणि त्यांच्यासोबत काय येते.',
+  "The daily sales report (DSR): the sales tile on Today, the report that opens in the app (sales, stock, receipts, the register's own table), the report button in the chat, and what you can ask in the chat.":
+    'रोजचा विक्री रिपोर्ट (DSR): आजच्या पानावरील विक्रीचा बॉक्स, ॲपमध्ये उघडणारा रिपोर्ट (विक्री, स्टॉक, आवक, रजिस्टरचाच तक्ता), चॅटमधील रिपोर्टचे बटण, आणि चॅटमध्ये तुम्ही काय विचारू शकता.',
   'Fuel orders from the chat': 'चॅटमधून इंधन ऑर्डर',
-  'Order and cancel a tanker load in the chat itself — and nothing is placed until you say yes.':
-    'चॅटमध्येच टँकर लोड ऑर्डर करा आणि रद्द करा — आणि तुम्ही हो म्हणेपर्यंत कोणतीही ऑर्डर दिली जात नाही.',
+  'Order and cancel a tanker load in the chat: we ask only what is missing, write the whole order back to you, and place nothing before your yes.':
+    'चॅटमध्ये टँकर लोड ऑर्डर करा आणि रद्द करा: फक्त जी माहिती कमी आहे तीच आम्ही विचारतो, पूर्ण ऑर्डर तुम्हाला परत लिहून दाखवतो, आणि तुम्ही हो म्हणण्याआधी कोणतीही ऑर्डर देत नाही.',
   'Load planner': 'लोड प्लॅनर',
-  'When to order the next tanker, planned a few days ahead: the card that comes in your chat and how to read it.':
-    'पुढचा टँकर कधी मागवायचा, काही दिवस आधी आखलेले: तुमच्या चॅटमध्ये येणारे कार्ड आणि ते कसे वाचायचे.',
+  'When to order the next tanker: the Next tanker report from Today and the chat button, whether to order today, which fuel and how much goes in each compartment, the plan for the coming days, and asking in the chat.':
+    'पुढचा टँकर कधी मागवायचा: आजच्या पानावरून आणि चॅटच्या बटणावरून उघडणारा “पुढचा टँकर” रिपोर्ट, आज मागवायचा की नाही, प्रत्येक चेंबरमध्ये कोणते इंधन आणि किती, येणाऱ्या दिवसांचा प्लॅन, आणि चॅटमध्ये विचारणे.',
   'Stock in your tanks': 'तुमच्या टाक्यांमधील स्टॉक',
-  "Ask in the chat how much stock there is: each tank's fuel, the water under it, a fuel's total and the time of the reading, on one card.":
-    'चॅटमध्ये विचारा, स्टॉक किती आहे: प्रत्येक टाकीतील इंधन, त्याखालील पाणी, एका इंधनाचा एकूण स्टॉक आणि रीडिंगची वेळ, एका कार्डवर.',
+  "A new service: ask how much fuel is in your tanks. The tank stock button in the chat, the report with each tank's fuel and water, the time of the reading, and both owner and manager can ask.":
+    'नवीन सेवा: तुमच्या टाक्यांमध्ये किती इंधन आहे ते विचारा. चॅटमधील “टाकीचा स्टॉक पहा” बटण, प्रत्येक टाकीतील इंधन आणि पाणी दाखवणारा रिपोर्ट, रीडिंगची वेळ, आणि मालक व मॅनेजर दोघेही विचारू शकतात.',
   'RO supply status': 'RO सप्लायची स्थिती',
-  'Whether supply to the pump is open, and what to do if it stops: the card that comes in your chat and how to read it.':
-    'पेट्रोल पंपाला सप्लाय सुरू आहे की नाही, आणि थांबला तर काय करायचे: तुमच्या चॅटमध्ये येणारे कार्ड आणि ते कसे वाचायचे.',
+  'Whether supply to your pump is open: the Needs a look card on Today, the report with the state and the gate, what is pending and what to do, ticks on what is fine, and asking in the chat.':
+    'तुमच्या पंपाला सप्लाय सुरू आहे की नाही: आजच्या पानावरील “लक्ष द्या” कार्ड, सप्लायची स्थिती आणि गेट दाखवणारा रिपोर्ट, काय बाकी आहे आणि काय करायचे, जे ठीक आहे त्यावर बरोबरच्या खुणा, आणि चॅटमध्ये विचारणे.',
   'Tank water checks': 'टाकीतील पाण्याची तपासणी',
-  "MDG's team keeps your tank water checks up on time, and you can ask in the chat how many are recorded":
-    'MDG टीम तुमच्या टाकीतील पाण्याच्या तपासण्या वेळेवर अपडेट ठेवते, आणि किती नोंदवल्या गेल्या हे तुम्ही चॅटमध्ये विचारू शकता',
+  'Tank water checks: each check has its own time and our team files it on time; the water tile on Today, the report with the whole day (recorded or missed), the portal login, and asking in the chat.':
+    'टाकीतील पाण्याच्या तपासण्या: प्रत्येक तपासणीची स्वतःची वेळ असते आणि आमची टीम ती वेळेवर भरते; आजच्या पानावरील पाण्याचा बॉक्स, पूर्ण दिवसाची स्थिती दाखवणारा रिपोर्ट (नोंदवलेली किंवा चुकलेली), पोर्टलचे लॉगिन, आणि चॅटमध्ये विचारणे.',
   'Reading your stock variation sheet': 'तुमची स्टॉक व्हेरिएशन शीट वाचणे',
-  'How to read the stock variation sheet in your chat: each product\'s colour, the variation, the permitted band and the "what to do" block, and what to do when it says over the limit.':
-    'तुमच्या चॅटमधील स्टॉक व्हेरिएशन शीट कशी वाचायची: प्रत्येक प्रॉडक्टचा रंग, व्हेरिएशन, परवानगी असलेली मर्यादा आणि "काय करायचे" हा भाग, आणि मर्यादेबाहेर असे आले तर काय करायचे.',
+  'Reading the stock difference report that comes with the daily report: which fuel is short or fine, the permitted-band bar and where you are, minus and plus, and what to do when you are outside the limit.':
+    'रोजच्या रिपोर्टसोबत येणारा स्टॉकमधील फरकाचा रिपोर्ट वाचणे: कोणते इंधन कमी आहे आणि कोणते ठीक, परवानगी असलेल्या मर्यादेची पट्टी आणि तुम्ही त्यात कुठे आहात, मायनस आणि प्लस, आणि मर्यादेबाहेर असाल तर काय करायचे.',
   'What MDG does for your pump': 'MDG तुमच्या पेट्रोल पंपासाठी काय करते',
-  "In one chat, MDG's team does the pump's daily work: the sales report and stock check, what to deposit and by when, water checks, density, tanker planning, supply, inspections, papers and Kavach, shown with sample work":
-    'एका चॅटमध्ये MDG टीम पेट्रोल पंपाचे रोजचे काम करते: विक्री रिपोर्ट आणि स्टॉक तपासणी, किती जमा करायचे आणि कधीपर्यंत, पाण्याची तपासणी, घनता, टँकरचे नियोजन, सप्लाय, निरीक्षणे, कागदपत्रे आणि Kavach, नमुना कामासह दाखवलेले',
+  "What MDG's team does for the pump every day, at a glance: the sales report and stock difference, credit and DOD, water checks, tankers, supply, paper and licence reminders, Kavach checks. All on Today, the Reports button and the chat.":
+    'MDG ची टीम पेट्रोल पंपासाठी रोज काय करते, एका नजरेत: विक्री रिपोर्ट आणि स्टॉकमधील फरक, क्रेडिट आणि DOD, पाण्याच्या तपासण्या, टँकर, सप्लाय, कागदपत्रे आणि लायसन्सच्या आठवणी, Kavach च्या तपासण्या. हे सर्व आजच्या पानावर, “रिपोर्ट” बटणात आणि चॅटमध्ये.',
   "What's new in the app": 'ॲपमध्ये नवीन काय आहे',
   'The app now opens on Today: your work, needs a look, your pump today. A report button in the chat that opens the report inside the app, Share and Close, and the three tabs at the bottom: Today, Chats, Reports.':
     'ॲप आता आजच्या पानावर उघडते: तुमचे काम, लक्ष द्यायचे, आज तुमचा पेट्रोल पंप. चॅटमध्ये रिपोर्टचे बटण जे रिपोर्ट ॲपमध्येच उघडते, शेअर आणि बंद, आणि खाली तीन टॅब: आज, चॅट, रिपोर्ट.',
