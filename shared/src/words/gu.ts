@@ -4138,4 +4138,5 @@ export const words: Readonly<Record<string, string>> = {
   '{0} thing left today': 'આજે {0} વસ્તુ બાકી છે',
   '{0} things left today': 'આજે {0} વસ્તુઓ બાકી છે',
   ' — {0} late': ' — {0} મોડું',
+  'Valid till {expiresOn}.': 'આની માન્યતા {expiresOn} સુધી છે.',
 };
