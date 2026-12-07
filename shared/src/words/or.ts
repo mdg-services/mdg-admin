@@ -1294,4 +1294,5 @@ export const words: Readonly<Record<string, string>> = {
   'Safety declaration of {label} filed.': '{label} ର ସୁରକ୍ଷା ଘୋଷଣାପତ୍ର ଦାଖଲ ହୋଇଛି ।',
   'The safety declaration of {label} did not go through. MDG is looking at it.':
     '{label} ର ସୁରକ୍ଷା ଘୋଷଣାପତ୍ର ଦାଖଲ ହୋଇପାରିଲା ନାହିଁ । MDG ଏହାକୁ ଯାଞ୍ଚ କରୁଛି ।',
+  ' — IndianOil: "{reason}"': ' — IndianOil ର ଉତ୍ତର: "{reason}"',
 };
