@@ -4178,4 +4178,10 @@ export const words: Readonly<Record<string, string>> = {
   ' — {0} late': ' — {0} उशीर',
   'Valid till {expiresOn}.': '{expiresOn} पर्यंत वैध राहील.',
   'Please send {what} again. {reason}': 'कृपया {what} पुन्हा एकदा पाठवा. {reason}',
+  'Short by: {rupees}': 'कमी रक्कम: {rupees}',
+  'Filed {filed}. Next {next}.': '{filed} रोजी भरले आहे. पुढचे {next} रोजी.',
+  'Started {start}': '{start} पासून सुरू झाले',
+  'Filed {fmtDay}': '{fmtDay} रोजी भरले आहे',
+  '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
+    '{en}\neMaaptaul वरून PDF डाउनलोड करा, मग खाली “फाइल निवडा” दाबा आणि तीच PDF निवडा. कागदाचा फोटो वापरता येत नाही.',
 };
