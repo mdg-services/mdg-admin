@@ -2969,4 +2969,103 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'તમારા પોતાના લેટરહેડનો ફોટો',
   "MDG's letterhead": 'MDG નું લેટરહેડ',
   'You choose only once': 'તમારે ફક્ત એક જ વાર પસંદ કરવાનું છે',
+  'This outlet is not active any more.': 'આ પેટ્રોલ પંપ હવે ચાલુ નથી.',
+  'This account is no longer active.': 'આ એકાઉન્ટ હવે ચાલુ નથી.',
+  'That report just changed. Try again.': 'તે રિપોર્ટ હમણાં જ બદલાયો છે. ફરી પ્રયત્ન કરો.',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'હવે ભરવા માટે કંઈ નથી: મહિનો બદલાઈ ગયો છે અને કુલ આંકડો આખા મહિનાનો છે.',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1 તારીખથી {days} તારીખ સુધી વેચાયેલા લિટર, 0 થી {max} વચ્ચેની સંખ્યા તરીકે આપો.',
+  'The figure could not be saved to the DSR settings.': 'આ આંકડો DSR સેટિંગમાં સાચવી શકાયો નહીં.',
+  'That DU has nothing pending any more.': 'તે DU માં હવે કંઈ બાકી નથી.',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'તે હમણાં IndianOil ને સબમિટ થઈ રહ્યું છે. એક મિનિટ રાહ જુઓ.',
+  'Press “Do it for me” first.': 'પહેલા “મારા માટે કરો” દબાવો.',
+  'There is no DU OTP acknowledgement pending.': 'DU OTP સ્વીકૃતિ માટે કંઈ બાકી નથી.',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'આ પેટ્રોલ પંપ માટે અમારી પાસે હજી કેલિબ્રેશન સર્ટિફિકેટ નથી. તે અપલોડ કરો, અથવા eMaaptaul પરથી મેળવો.',
+  'Something is still missing. Fill every step first.': 'હજી કંઈક બાકી છે. પહેલા દરેક સ્ટેપ ભરો.',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'ઇવેન્ટ {id} ની OTP તારીખ પોર્ટલ પરથી વાંચી શકાઈ નથી, તેથી કેલિબ્રેશનની તારીખ ખબર નથી. MDG ટીમ તે જોશે.',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'તે ફાઇલ આ પેટ્રોલ પંપ માટે અપલોડ થઈ ન હતી. ફરી અપલોડ કરો.',
+  'The upload did not arrive. Upload the file again.': 'અપલોડ પહોંચ્યું નથી. ફાઇલ ફરી અપલોડ કરો.',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP સ્વીકૃતિની સેવા આ પેટ્રોલ પંપ સાથે જોડાયેલી નથી.',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'DU OTP સ્વીકૃતિની સેવા આ પેટ્રોલ પંપ માટે થોડા સમય માટે અટકાવી છે.',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ડ્રિલ ફક્ત આજે અથવા ગઈકાલે માટે નોંધી શકાય છે. દિવસ ફરી પસંદ કરો.',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'આજ માટે ડ્રિલ નોંધવાનું હજી વહેલું છે. ગઈકાલ પસંદ કરો, અથવા સવારે 10 વાગ્યા પછી ફરી પ્રયત્ન કરો.',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'તે ફોટો 5 MB થી મોટો છે, જે IndianOil નું પેજ સ્વીકારતું નથી. નાનો ફોટો મોકલો.',
+  'That file is not a picture. Send a photo of the drill.':
+    'તે ફાઇલ ચિત્ર નથી. ડ્રિલનો ફોટો મોકલો.',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'તે ફાઇલ JPEG, PNG કે WebP ચિત્ર નથી. ડ્રિલનો ફોટો મોકલો.',
+  'A mock drill report is already open for this outlet.':
+    'આ પેટ્રોલ પંપ માટે મોક ડ્રિલનો રિપોર્ટ પહેલેથી ખુલ્લો છે.',
+  'There is no mock drill report open. Start one first.':
+    'મોક ડ્રિલનો કોઈ રિપોર્ટ ખુલ્લો નથી. પહેલા એક શરૂ કરો.',
+  'There is no mock drill report open.': 'મોક ડ્રિલનો કોઈ રિપોર્ટ ખુલ્લો નથી.',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'તે હમણાં IndianOil ના પોર્ટલ પર ફાઇલ થઈ રહ્યું છે. એક મિનિટ રાહ જુઓ.',
+  'That report has already been sent. It cannot be changed now.':
+    'તે રિપોર્ટ પહેલેથી મોકલાઈ ગયો છે. હવે તેમાં ફેરફાર થઈ શકતો નથી.',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil પાસે મૉક ડ્રિલનો એક રિપોર્ટ ફિલ્ડ ઓફિસરની મંજૂરી માટે પહેલેથી પડ્યો છે, તેથી હજી બીજો ભરી શકાતો નથી. અમે ફરીથી તપાસ કરી રહ્યા છીએ; થોડી મિનિટ પછી પ્રયત્ન કરો.',
+  'The mock drill service is not switched on for this outlet.':
+    'આ પેટ્રોલ પંપ માટે મોક ડ્રિલ સેવા ચાલુ કરેલી નથી.',
+  'The mock drill service is not attached to this outlet.':
+    'આ પેટ્રોલ પંપ સાથે મોક ડ્રિલ સેવા જોડાયેલી નથી.',
+  'The mock drill service is paused for this outlet.':
+    'આ પેટ્રોલ પંપ માટે મોક ડ્રિલ સેવા થોભાવેલી છે.',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'આ પેટ્રોલ પંપ માટે હજી કોઈ મોક ડ્રિલ મંજૂર થઈ નથી. નવી શરૂ કરો.',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'આ રિપોર્ટ છેલ્લી ડ્રિલનો ફરી ઉપયોગ કરે છે. બીજી કટોકટી પસંદ કરવા માટે “A new kind of drill” પસંદ કરો.',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'આ રિપોર્ટ છેલ્લી ડ્રિલના ફોટાનો ફરી ઉપયોગ કરે છે. નવા ફોટા મોકલવા માટે “A new kind of drill” પસંદ કરો.',
+  'Pick which emergency you practised first.': 'પહેલા તમે કઈ કટોકટીનો અભ્યાસ કર્યો તે પસંદ કરો.',
+  'Send both photos of the drill first ({n} are needed).':
+    'પહેલા ડ્રિલના બંને ફોટા મોકલો ({n} જોઈએ છે).',
+  'Say which day you did the drill first (today or yesterday).':
+    'પહેલા કહો કે તમે ડ્રિલ કયા દિવસે કરી હતી (આજે કે ગઈકાલે).',
+  'The scenario and both photos are needed first.': 'પહેલા પરિસ્થિતિ અને બંને ફોટા જોઈએ છે.',
+  'The approved drill is gone. Start a new one.': 'મંજૂર થયેલી ડ્રિલ હવે નથી. નવી શરૂ કરો.',
+  'There is no step before this one.': 'આ પહેલાનું કોઈ સ્ટેપ નથી.',
+  'That work permit is not here': 'તે વર્ક પરમિટ અહીં નથી',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'MDG અત્યારે આ પંપ માટે વર્ક પરમિટ આપી શકતું નથી (સેવા થોડા સમય માટે અટકાવી છે અથવા SDMS લૉગિન ચાલતું નથી). મહેરબાની કરીને SDMS પર જાતે પરમિટ આપો, અથવા આ ચેટમાં MDG ટીમને પૂછો.',
+  'Finish the permit you are already filling in first.':
+    'પહેલાં જે પરમિટ તમે ભરી રહ્યા છો તે પૂરી કરો.',
+  'That answer did not work. Please try again.':
+    'તે જવાબ ચાલ્યો નહીં. મહેરબાની કરીને ફરી પ્રયત્ન કરો.',
+  'No such file': 'એવી કોઈ ફાઇલ નથી',
+  'No such complaint': 'એવી કોઈ ફરિયાદ નથી',
+  'This one is not yours to answer': 'આનો જવાબ આપવાનું તમારું કામ નથી',
+  'That is not one of the choices': 'તે વિકલ્પોમાંથી એક નથી',
+  'Tell me what is still wrong': 'હજી શું ખોટું છે તે અમને કહો',
+  'Pick one': 'એક પસંદ કરો',
+  'That does not fit the question': 'તે પ્રશ્નને બંધ બેસતું નથી',
+  'Pick one of the buttons': 'બટનોમાંથી એક પસંદ કરો',
+  'That is not in the summary': 'તે સારાંશમાં નથી',
+  'It is not on the portal yet': 'તે હજી પોર્ટલ પર નથી',
+  'I could not read that day': 'હું તે દિવસ વાંચી શક્યો નથી',
+  'That day has not come yet': 'તે દિવસ હજી આવ્યો નથી',
+  '"{name}" cannot be left empty. Pick an answer.': '"{name}" ખાલી છોડી શકાતું નથી. જવાબ પસંદ કરો.',
+  '"{name}" — pick a state from the list.': '"{name}" — યાદીમાંથી એક રાજ્ય પસંદ કરો.',
+  '"{name}" — pick one of the choices.': '"{name}" — વિકલ્પોમાંથી એક પસંદ કરો.',
+  '"{name}" — write an answer.': '"{name}" — જવાબ લખો.',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — મહેરબાની કરીને તેને {max} અક્ષર કે તેથી ઓછા રાખો.',
+  '"{name}" — write a number.': '"{name}" — સંખ્યા લખો.',
+  '"{name}" — the number cannot be less than {min}.': '"{name}" — નંબર {min} થી ઓછો હોઈ શકતો નથી.',
+  '"{name}" — the number cannot be more than {max}.': '"{name}" — નંબર {max} થી વધુ હોઈ શકતો નથી.',
+  '"{name}" — answer yes or no.': '"{name}" — હા કે ના માં જવાબ આપો.',
+  '"{name}" — pick a real date.': '"{name}" — સાચી તારીખ પસંદ કરો.',
+  '"{name}" cannot be answered here.': '"{name}" નો જવાબ અહીં આપી શકાતો નથી.',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'આમાંનો એક પ્રશ્ન હવે ફોર્મમાં નથી. મહેરબાની કરીને ફોર્મ ફરી ખોલો.',
 };
