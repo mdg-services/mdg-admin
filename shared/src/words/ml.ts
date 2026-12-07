@@ -4289,4 +4289,6 @@ export const words: Readonly<Record<string, string>> = {
   '{0} things left today': 'ഇന്ന് {0} കാര്യങ്ങൾ ബാക്കി',
   ' — {0} late': ' — {0} വൈകി',
   'Valid till {expiresOn}.': 'ഇതിന്റെ സാധുത {expiresOn} വരെയാണ്.',
+  '+{more} more': '+{more} എണ്ണം കൂടി',
+  '{no} is cancelled ({what})': '{no} റദ്ദാക്കിയിരിക്കുന്നു ({what})',
 };
