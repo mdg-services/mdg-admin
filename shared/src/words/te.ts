@@ -4134,4 +4134,23 @@ export const words: Readonly<Record<string, string>> = {
   'Your payment date for {title} is now {shortDay}.':
     '{title} కోసం మీ పేమెంట్ తేదీ ఇప్పుడు {shortDay} గా ఉంది.',
   '{no} is cancelled ({what})': '{no} రద్దు అయింది ({what})',
+  'Delivery asked for: {dateWords}': 'అడిగిన డెలివరీ: {dateWords}',
+  'FY {financialYear}': 'ఆర్థిక సంవత్సరం {financialYear}',
+  'Before this: {fmtDay}': 'దీనికి ముందు: {fmtDay}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} లో (అనుకున్నది {fmtSeconds2})',
+  'Started {start}': 'మొదలైంది {start}',
+  'All clear {fmtClock}': 'అంతా సరిగా ఉంది {fmtClock}',
+  "Filed {day}. The approval is IndianOil's.": '{day} న ఫైల్ చేశాము. ఆమోదం IndianOil దే.',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'క్యాలిబ్రేషన్ సబ్సిడీ క్లెయిమ్ {financialYear}: {fmtRs}',
+  'Filed {fmtDay}': 'ఫైల్ చేసింది {fmtDay}',
+  'Sent {when}': 'పంపింది {when}',
+  'Next: {nextDate}': 'తర్వాత: {nextDate}',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} పోర్టల్ లో ఉంది ({what}){status}; ఇంకా ట్యాంకర్ లేదు{checked}',
+  '{orderLabel} is not executed by IndianOil yet.':
+    '{orderLabel} ను IndianOil వారు ఇంకా అమలు చేయలేదు.',
+  'The tanker on {orderLabel} has changed.': '{orderLabel} లోని ట్యాంకర్ మారింది.',
+  'Your tanker plan is ready. {headlineSentences}':
+    'మీ ట్యాంకర్ ప్లాన్ సిద్ధంగా ఉంది. {headlineSentences}',
 };
