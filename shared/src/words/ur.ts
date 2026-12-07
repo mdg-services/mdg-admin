@@ -4203,4 +4203,5 @@ export const words: Readonly<Record<string, string>> = {
   '{0} thing left today': 'آج {0} کام باقی ہے',
   '{0} things left today': 'آج {0} کام باقی ہیں',
   ' — {0} late': ' — {0} دیر سے',
+  'Valid till {expiresOn}.': 'یہ {expiresOn} تک درست رہے گا۔',
 };
