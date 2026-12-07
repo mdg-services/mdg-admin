@@ -4149,4 +4149,17 @@ export const words: Readonly<Record<string, string>> = {
   '{no} is cancelled ({what})': '{no} રદ કરવામાં આવ્યું છે ({what})',
   '{orderLabel} is not executed by IndianOil yet.':
     '{orderLabel} ને IndianOil દ્વારા હજી સુધી અમલમાં મૂકવામાં આવ્યું નથી.',
+  'Next check: {nextWords}': 'આગામી તપાસ: {nextWords}',
+  'FY {financialYear}': 'નાણાકીય વર્ષ FY {financialYear}',
+  'Before this: {fmtDay}': 'આ પહેલાં: {fmtDay}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} માં (અપેક્ષિત {fmtSeconds2})',
+  'Started {start}': 'શરૂ થયું {start}',
+  'All clear {fmtClock}': 'બધું બરાબર છે {fmtClock}',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    '{financialYear} માટે કેલિબ્રેશન સબસિડીનો દાવો: {fmtRs}',
+  'Next: {nextDate}': 'આગળ: {nextDate}',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} પોર્ટલ પર છે ({what}){status}; હજી ટેન્કર નથી{checked}',
+  'Your tanker plan is ready. {headlineSentences}':
+    'તમારો ટેન્કર પ્લાન તૈયાર છે. {headlineSentences}',
 };
