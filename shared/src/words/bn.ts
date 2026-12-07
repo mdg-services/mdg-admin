@@ -4124,4 +4124,5 @@ export const words: Readonly<Record<string, string>> = {
     'একটি ট্যাঙ্কার ঠিক করা হয়েছিল — আপনার অর্ডার (এই মাত্র পোর্টালে দেখা গেছে)।',
   '{0} tanker': '{0}টি ট্যাঙ্কার',
   '{0} tankers': '{0}টি ট্যাঙ্কার',
+  '{fuel}: *{kl} KL*': '{fuel}: *{kl} KL*',
 };
