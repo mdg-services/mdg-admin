@@ -4195,4 +4195,9 @@ export const words: Readonly<Record<string, string>> = {
   '{0} tanker': '{0} ٹینکر',
   '{0} tankers': '{0} ٹینکر',
   'Started {start}': 'شروع ہوا {start}',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} کے لیے آپ کے کیلیبریشن سبسڈی کلیم کے واسطے آپ کے دستخط والا ایک خط درکار ہے۔ ہم نے آپ کے لیے خط بنا دیا ہے، وہ اس میسج کے ساتھ لگا ہوا ہے۔',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'یاد دہانی: ہم کیلیبریشن کلیم ({en}) کے لیے آپ کے دستخط شدہ خط کا اب بھی انتظار کر رہے ہیں۔',
+  'Your order': 'آپ کا آرڈر',
 };
