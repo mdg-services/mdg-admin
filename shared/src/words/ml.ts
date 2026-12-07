@@ -4291,4 +4291,9 @@ export const words: Readonly<Record<string, string>> = {
   'Valid till {expiresOn}.': 'ഇതിന്റെ സാധുത {expiresOn} വരെയാണ്.',
   '+{more} more': '+{more} എണ്ണം കൂടി',
   '{no} is cancelled ({what})': '{no} റദ്ദാക്കിയിരിക്കുന്നു ({what})',
+  'FY {financialYear}': 'സാമ്പത്തിക വർഷം {financialYear}',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'കാലിബ്രേഷൻ സബ്സിഡി ക്ലെയിം {financialYear}: {fmtRs}',
+  'Next: {nextDate}': 'അടുത്തത്: {nextDate}',
+  'The tanker on {orderLabel} has changed.': '{orderLabel}-ലെ ടാങ്കർ മാറി.',
 };
