@@ -3160,4 +3160,532 @@ export const words: Readonly<Record<string, string>> = {
   '"{name}" cannot be answered here.': '"{name}" ഇവിടെ ഉത്തരം നൽകാൻ കഴിയില്ല.',
   'One of these questions is not on the form any more. Please open the form again.':
     'ഈ ചോദ്യങ്ങളിൽ ഒന്ന് ഇനി ഫോമിൽ ഇല്ല. ദയവായി ഫോം വീണ്ടും തുറക്കൂ.',
+  'DTO trade licence': 'DTO ട്രേഡ് ലൈസൻസ്',
+  'Electrical audit compliance': 'ഇലക്ട്രിക്കൽ ഓഡിറ്റ് പാലനം',
+  'Density register page': 'സാന്ദ്രത രജിസ്റ്റർ പേജ്',
+  'One flat photo of that day’s density register page, with the date and every line readable.':
+    'ആ ദിവസത്തെ സാന്ദ്രത രജിസ്റ്റർ പേജിന്റെ നിരപ്പായ ഒരു ഫോട്ടോ, തീയതിയും എല്ലാ വരികളും വായിക്കാവുന്ന രീതിയിൽ.',
+  'Send this register page?': 'ഈ രജിസ്റ്റർ പേജ് അയയ്ക്കണോ?',
+  'Fire NOC': 'ഫയർ NOC',
+  'Every page of the fire NOC, with the date it is valid until clearly readable.':
+    'ഫയർ NOC-യുടെ എല്ലാ പേജും, കാലാവധി തീരുന്ന തീയതി വ്യക്തമായി വായിക്കാവുന്ന രീതിയിൽ.',
+  'Send your fire NOC?': 'നിങ്ങളുടെ ഫയർ NOC അയയ്ക്കണോ?',
+  'A document MDG asked for': 'MDG ആവശ്യപ്പെട്ട ഒരു രേഖ',
+  'Photograph the whole paper MDG named, flat and in good light.':
+    'MDG പറഞ്ഞ മുഴുവൻ പേപ്പറും നിരപ്പായി, നല്ല വെളിച്ചത്തിൽ ഫോട്ടോ എടുക്കൂ.',
+  'Send this document?': 'ഈ രേഖ അയയ്ക്കണോ?',
+  'Explosive (PESO) licence': 'എക്സ്പ്ലോസീവ് (PESO) ലൈസൻസ്',
+  'Every page of the PESO licence, with the date it runs to clearly readable.':
+    'PESO ലൈസൻസിന്റെ എല്ലാ പേജും, കാലാവധി തീരുന്ന തീയതി വ്യക്തമായി വായിക്കാവുന്ന രീതിയിൽ.',
+  'Send your explosive licence?': 'നിങ്ങളുടെ എക്സ്പ്ലോസീവ് ലൈസൻസ് അയയ്ക്കണോ?',
+  'The whole trade licence, with the date it runs to clearly readable.':
+    'ട്രേഡ് ലൈസൻസ് മുഴുവനായും, കാലാവധി തീരുന്ന തീയതി വ്യക്തമായി വായിക്കാവുന്ന രീതിയിൽ.',
+  'Send your trade licence?': 'നിങ്ങളുടെ ട്രേഡ് ലൈസൻസ് അയയ്ക്കണോ?',
+  'Weights & Measures licence': 'വെയ്റ്റ്സ് & മെഷേഴ്സ് ലൈസൻസ്',
+  'The whole W&M licence, with the date it is valid till clearly readable.':
+    'W&M ലൈസൻസ് മുഴുവനായും, കാലാവധി തീരുന്ന തീയതി വ്യക്തമായി വായിക്കാവുന്ന രീതിയിൽ.',
+  'Send your Weights & Measures licence?': 'നിങ്ങളുടെ വെയ്റ്റ്സ് & മെഷേഴ്സ് ലൈസൻസ് അയയ്ക്കണോ?',
+  'Signed calibration claim letter': 'ഒപ്പിട്ട കാലിബ്രേഷൻ ക്ലെയിം കത്ത്',
+  'The letter MDG sent, printed, signed and stamped by the owner — the whole page, clearly readable.':
+    'MDG അയച്ച കത്ത്, പ്രിന്റ് ചെയ്ത് ഉടമ ഒപ്പിട്ട് സീൽ വച്ചത് — മുഴുവൻ പേജും വ്യക്തമായി വായിക്കാവുന്ന രീതിയിൽ.',
+  'Send the signed letter?': 'ഒപ്പിട്ട കത്ത് അയയ്ക്കണോ?',
+  'Happy Independence Day': 'സ്വാതന്ത്ര്യദിനാശംസകൾ',
+  'Happy Republic Day': 'റിപ്പബ്ലിക് ദിനാശംസകൾ',
+  'Happy Diwali': 'ദീപാവലി ആശംസകൾ',
+  'Happy Holi': 'ഹോളി ആശംസകൾ',
+  'Happy New Year': 'പുതുവത്സരാശംസകൾ',
+  "Update today's DSR (before 10 am)": 'ഇന്നത്തെ DSR പുതുക്കൂ (രാവിലെ 10-ന് മുൻപ്)',
+  "Copy yesterday's figures into the DSR book before 10 am. Send a photo of the full page.":
+    'ഇന്നലത്തെ കണക്കുകൾ രാവിലെ 10-ന് മുൻപ് DSR ബുക്കിലേക്ക് പകർത്തൂ. മുഴുവൻ പേജിന്റെയും ഫോട്ടോ അയയ്ക്കൂ.',
+  'Update density book (before 10 am)': 'സാന്ദ്രത ബുക്ക് പുതുക്കൂ (രാവിലെ 10-ന് മുൻപ്)',
+  'We read this from the density register page you send each morning. Nothing more to send.':
+    'നിങ്ങൾ എല്ലാ രാവിലെയും അയയ്ക്കുന്ന സാന്ദ്രത രജിസ്റ്റർ പേജിൽ നിന്ന് ഞങ്ങൾ ഇത് വായിക്കുന്നു. കൂടുതലായി ഒന്നും അയയ്ക്കേണ്ടതില്ല.',
+  'Update stock board (by 10 am)': 'സ്റ്റോക്ക് ബോർഡ് പുതുക്കൂ (രാവിലെ 10-നകം)',
+  "Write the morning stock on the board. The photo must show the whole board and today's date.":
+    'രാവിലത്തെ സ്റ്റോക്ക് ബോർഡിൽ എഴുതൂ. ഫോട്ടോയിൽ ബോർഡ് മുഴുവനായും ഇന്നത്തെ തീയതിയും കാണണം.',
+  'Fill toilet inspection sheet': 'ടോയ്ലറ്റ് ഇൻസ്പെക്ഷൻ ഷീറ്റ് പൂരിപ്പിക്കൂ',
+  'Print the sheet, fill every time slot, sign it. Send a photo showing all rows and the signature.':
+    'ഷീറ്റ് പ്രിന്റ് ചെയ്യൂ, എല്ലാ സമയ കോളവും പൂരിപ്പിച്ച് ഒപ്പിടൂ. എല്ലാ വരികളും ഒപ്പും കാണുന്ന ഒരു ഫോട്ടോ അയയ്ക്കൂ.',
+  'Fill bathroom display sheet outside': 'പുറത്ത് ബാത്ത്റൂം ഡിസ്പ്ലേ ഷീറ്റ് പൂരിപ്പിക്കൂ',
+  'Print the sheet, put it on the bathroom door and fill it. Send a photo with the door in view.':
+    'ഷീറ്റ് പ്രിന്റ് ചെയ്ത് ബാത്ത്റൂം വാതിലിൽ ഒട്ടിച്ച് പൂരിപ്പിക്കൂ. വാതിൽ കാണുന്ന ഒരു ഫോട്ടോ അയയ്ക്കൂ.',
+  'Display PESO licence number': 'PESO ലൈസൻസ് നമ്പർ പ്രദർശിപ്പിക്കൂ',
+  'The PESO licence number must be displayed where customers can see it. Photo must show the number clearly.':
+    'PESO ലൈസൻസ് നമ്പർ ഉപഭോക്താക്കൾക്ക് കാണാവുന്ന സ്ഥലത്ത് പ്രദർശിപ്പിക്കണം. ഫോട്ടോയിൽ നമ്പർ വ്യക്തമായി കാണണം.',
+  'Display emergency number outside': 'പുറത്ത് എമർജൻസി നമ്പർ പ്രദർശിപ്പിക്കൂ',
+  'Print the emergency numbers poster and put it up outside. Send a photo of it on the wall.':
+    'എമർജൻസി നമ്പറുകളുടെ പോസ്റ്റർ പ്രിന്റ് ചെയ്ത് പുറത്ത് ഒട്ടിക്കൂ. ചുവരിൽ ഒട്ടിച്ചതിന്റെ ഫോട്ടോ അയയ്ക്കൂ.',
+  'Keep first-aid box stocked': 'ഫസ്റ്റ്-എയ്ഡ് ബോക്സ് നിറച്ചു വയ്ക്കൂ',
+  'Open the box and photograph everything inside. Medicines must be in date.':
+    'ബോക്സ് തുറന്ന് അകത്തുള്ളതെല്ലാം ഫോട്ടോ എടുക്കൂ. മരുന്നുകൾ കാലാവധിക്കുള്ളിൽ ആയിരിക്കണം.',
+  'Keep complaint book ready': 'പരാതി പുസ്തകം തയ്യാറായി വയ്ക്കൂ',
+  'The complaint book must be at the counter. Photo shows the book open at the first page with the outlet name.':
+    'പരാതി പുസ്തകം കൗണ്ടറിൽ ഉണ്ടായിരിക്കണം. ഫോട്ടോയിൽ പുസ്തകം ആദ്യ പേജിൽ തുറന്നതും പെട്രോൾ പമ്പിന്റെ പേരും കാണണം.',
+  'Keep stock variation within limit': 'സ്റ്റോക്ക് വ്യത്യാസം പരിധിക്കുള്ളിൽ നിലനിർത്തൂ',
+  "We read this from the day's DSR. Every product must be within the permitted variation.":
+    'ഞങ്ങൾ ഇത് അന്നത്തെ DSR-ൽ നിന്ന് വായിക്കുന്നു. ഓരോ ഉൽപ്പന്നവും അനുവദനീയമായ വ്യത്യാസത്തിനുള്ളിൽ ആയിരിക്കണം.',
+  'Keep DTO trade licence valid': 'DTO ട്രേഡ് ലൈസൻസ് കാലാവധിക്കുള്ളിൽ നിലനിർത്തൂ',
+  'We read the expiry date from your pump papers. Keep it renewed and the date filled in.':
+    'നിങ്ങളുടെ പമ്പ് രേഖകളിൽ നിന്ന് ഞങ്ങൾ കാലാവധി തീരുന്ന തീയതി വായിക്കുന്നു. പുതുക്കി വയ്ക്കൂ, തീയതി പൂരിപ്പിക്കൂ.',
+  'Keep weights & measures certificate valid':
+    'വെയ്റ്റ്സ് & മെഷേഴ്സ് സർട്ടിഫിക്കറ്റ് കാലാവധിക്കുള്ളിൽ നിലനിർത്തൂ',
+  'We read the valid-till date from your pump papers. Keep it renewed and the date filled in.':
+    'നിങ്ങളുടെ പമ്പ് രേഖകളിൽ നിന്ന് ഞങ്ങൾ കാലാവധി തീരുന്ന തീയതി വായിക്കുന്നു. പുതുക്കി വയ്ക്കൂ, തീയതി പൂരിപ്പിക്കൂ.',
+  'Upload TDS certificate to IOCL portal': 'TDS സർട്ടിഫിക്കറ്റ് IOCL പോർട്ടലിൽ അപ്ലോഡ് ചെയ്യൂ',
+  'Upload the TDS certificate on the IOCL portal. Send the portal page that shows it was uploaded.':
+    'TDS സർട്ടിഫിക്കറ്റ് IOCL പോർട്ടലിൽ അപ്ലോഡ് ചെയ്യൂ. അപ്ലോഡ് ചെയ്തെന്ന് കാണിക്കുന്ന പോർട്ടൽ പേജ് അയയ്ക്കൂ.',
+  'File subsidy & claim in SDMS': 'SDMS ൽ സബ്സിഡിയും ക്ലെയിമും ഫയൽ ചെയ്യൂ',
+  'When you file a subsidy or claim in SDMS, send the page showing it was filed.':
+    'SDMS ൽ സബ്സിഡിയോ ക്ലെയിമോ ഫയൽ ചെയ്യുമ്പോൾ, ഫയൽ ചെയ്തെന്ന് കാണിക്കുന്ന പേജ് അയയ്ക്കൂ.',
+  'Service the air compressor': 'എയർ കംപ്രസ്സർ സർവീസ് ചെയ്യൂ',
+  'Send a photo of the service slip or the compressor with the service sticker. The date must be readable.':
+    'സർവീസ് സ്ലിപ്പിന്റെയോ സർവീസ് സ്റ്റിക്കർ ഉള്ള കംപ്രസ്സറിന്റെയോ ഫോട്ടോ അയയ്ക്കൂ. തീയതി വായിക്കാവുന്നതായിരിക്കണം.',
+  'Clean the underground tank chamber': 'ഭൂഗർഭ ടാങ്ക് ചേമ്പർ വൃത്തിയാക്കൂ',
+  'Open the tank chamber lid and photograph the inside. It must be clean and dry.':
+    'ടാങ്ക് ചേമ്പറിന്റെ അടപ്പ് തുറന്ന് അകത്തിന്റെ ഫോട്ടോ എടുക്കൂ. അത് വൃത്തിയുള്ളതും ഉണങ്ങിയതുമായിരിക്കണം.',
+  'Clean the water cooler area': 'വാട്ടർ കൂളർ ഭാഗം വൃത്തിയാക്കൂ',
+  'Photograph the water cooler and the floor around it after cleaning.':
+    'വൃത്തിയാക്കിയ ശേഷം വാട്ടർ കൂളറിന്റെയും ചുറ്റുമുള്ള തറയുടെയും ഫോട്ടോ എടുക്കൂ.',
+  'Clean the solar panels': 'സോളാർ പാനലുകൾ വൃത്തിയാക്കൂ',
+  'Photograph the solar panels after cleaning. No dust or bird droppings on them.':
+    'വൃത്തിയാക്കിയ ശേഷം സോളാർ പാനലുകളുടെ ഫോട്ടോ എടുക്കൂ. അവയിൽ പൊടിയോ പക്ഷിക്കാഷ്ഠമോ ഉണ്ടാകരുത്.',
+  'Display Servo neatly on island': 'ഐലൻഡിൽ Servo വൃത്തിയായി ഡിസ്പ്ലേ ചെയ്യൂ',
+  'Arrange the Servo oils neatly on the island. Photo shows the whole display.':
+    'Servo ഓയിലുകൾ ഐലൻഡിൽ വൃത്തിയായി അടുക്കി വയ്ക്കൂ. ഫോട്ടോയിൽ ഡിസ്പ്ലേ മുഴുവൻ കാണണം.',
+  'Register equipment complaint': 'ഉപകരണ പരാതി രജിസ്റ്റർ ചെയ്യൂ',
+  'When a machine, dispenser or pipeline has a problem, send a photo of the complaint you registered.':
+    'മെഷീൻ, ഡിസ്പെൻസർ, പൈപ്പ്ലൈൻ എന്നിവയ്ക്ക് പ്രശ്നം ഉണ്ടാകുമ്പോൾ, നിങ്ങൾ രജിസ്റ്റർ ചെയ്ത പരാതിയുടെ ഫോട്ടോ അയയ്ക്കൂ.',
+  'Store product samples correctly': 'ഉൽപ്പന്ന സാമ്പിളുകൾ ശരിയായി സൂക്ഷിക്കൂ',
+  'After taking a product sample, send a photo of the sample box stored in its place.':
+    'ഉൽപ്പന്ന സാമ്പിൾ എടുത്ത ശേഷം, സാമ്പിൾ ബോക്സ് അതിന്റെ സ്ഥാനത്ത് സൂക്ഷിച്ചതിന്റെ ഫോട്ടോ അയയ്ക്കൂ.',
+  'Do tanker decantation & paperwork': 'ടാങ്കർ ഡീകാന്റേഷനും പേപ്പർ ജോലികളും ചെയ്യൂ',
+  'After each tanker is emptied, send a photo of the decantation papers, signed.':
+    'ഓരോ ടാങ്കറും ഒഴിച്ചു കഴിഞ്ഞ ശേഷം, ഒപ്പിട്ട ഡീകാന്റേഷൻ രേഖകളുടെ ഫോട്ടോ അയയ്ക്കൂ.',
+  'Fill mock drill on web portal': 'വെബ് പോർട്ടലിൽ മോക്ക് ഡ്രിൽ പൂരിപ്പിക്കൂ',
+  'We read this from the mock drill MDG filed for you. Nothing to send.':
+    'നിങ്ങൾക്കായി MDG ഫയൽ ചെയ്ത മോക്ക് ഡ്രില്ലിൽ നിന്ന് ഞങ്ങൾ ഇത് വായിക്കുന്നു. അയയ്ക്കാൻ ഒന്നുമില്ല.',
+  'Complete safety declaration in SDMS': 'SDMS-ൽ സുരക്ഷാ ഡിക്ലറേഷൻ പൂർത്തിയാക്കൂ',
+  'We read this from the safety declaration MDG files each day. Nothing to send.':
+    'MDG ഓരോ ദിവസവും ഫയൽ ചെയ്യുന്ന സുരക്ഷാ ഡിക്ലറേഷനിൽ നിന്ന് ഞങ്ങൾ ഇത് വായിക്കുന്നു. അയയ്ക്കാൻ ഒന്നുമില്ല.',
+  'Declare minimum wages in SDMS': 'SDMS ൽ മിനിമം വേതനം പ്രഖ്യാപിക്കൂ',
+  'Fill the minimum wages declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS-ൽ മിനിമം വേതന ഡിക്ലറേഷൻ പൂരിപ്പിക്കൂ. സമർപ്പിച്ചു എന്ന് കാണിക്കുന്ന പേജ് അയയ്ക്കൂ.',
+  'Declare cleanliness in SDMS': 'SDMS ൽ ശുചിത്വം പ്രഖ്യാപിക്കൂ',
+  'Fill the cleanliness declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS-ൽ ശുചിത്വ ഡിക്ലറേഷൻ പൂരിപ്പിക്കൂ. സമർപ്പിച്ചു എന്ന് കാണിക്കുന്ന പേജ് അയയ്ക്കൂ.',
+  'Fill staff evaluation in SDMS': 'SDMS ൽ ജീവനക്കാരുടെ വിലയിരുത്തൽ പൂരിപ്പിക്കൂ',
+  'Fill the staff evaluation in SDMS. Send the page showing it was submitted.':
+    'SDMS-ൽ ജീവനക്കാരുടെ വിലയിരുത്തൽ പൂരിപ്പിക്കൂ. സമർപ്പിച്ചതായി കാണിക്കുന്ന പേജ് അയയ്ക്കൂ.',
+  'Keep RO matching PESO map': 'RO PESO മാപ്പുമായി ഒത്തുപോകണം',
+  'Keep the PESO approved map at the outlet. Send a photo of the map; it must match the layout.':
+    'PESO അംഗീകരിച്ച മാപ്പ് പെട്രോൾ പമ്പിൽ സൂക്ഷിക്കൂ. മാപ്പിന്റെ ഫോട്ടോ അയയ്ക്കൂ; അത് ലേഔട്ടുമായി ഒത്തുപോകണം.',
+  'Renew NH/SH road NOC': 'NH/SH റോഡ് NOC പുതുക്കൂ',
+  'Send a photo or PDF of the current road NOC. The validity date must be readable.':
+    'ഇപ്പോഴത്തെ റോഡ് NOC-യുടെ ഫോട്ടോയോ PDF-ഓ അയയ്ക്കൂ. കാലാവധി തീയതി വായിക്കാൻ പറ്റണം.',
+  'Keep hydrometer/thermometer calibrated':
+    'ഹൈഡ്രോമീറ്ററും തെർമോമീറ്ററും കാലിബ്രേറ്റ് ചെയ്തു സൂക്ഷിക്കൂ',
+  'Send a photo or PDF of the calibration certificate for the hydrometer and thermometer.':
+    'ഹൈഡ്രോമീറ്ററിന്റെയും തെർമോമീറ്ററിന്റെയും കാലിബ്രേഷൻ സർട്ടിഫിക്കറ്റിന്റെ ഫോട്ടോയോ PDF-ഓ അയയ്ക്കൂ.',
+  'Keep insurance renewed': 'ഇൻഷുറൻസ് പുതുക്കി സൂക്ഷിക്കൂ',
+  'Send a photo or PDF of the current insurance paper. The end date must be readable.':
+    'ഇപ്പോഴത്തെ ഇൻഷുറൻസ് രേഖയുടെ ഫോട്ടോയോ PDF-ഓ അയയ്ക്കൂ. അവസാന തീയതി വായിക്കാൻ പറ്റണം.',
+  'Keep MDG copy at the RO': 'MDG കോപ്പി RO-യിൽ സൂക്ഷിക്കൂ',
+  'Keep the MDG copy at the outlet. Photo shows the copy on the counter or file.':
+    'MDG കോപ്പി പെട്രോൾ പമ്പിൽ സൂക്ഷിക്കൂ. കൗണ്ടറിലോ ഫയലിലോ ഉള്ള കോപ്പി ഫോട്ടോയിൽ കാണണം.',
+  'Number the earthing pits': 'എർത്തിങ് പിറ്റുകൾക്ക് നമ്പർ ഇടൂ',
+  'Every earthing pit has a painted number. Send a photo of each pit with its number.':
+    'ഓരോ എർത്തിങ് പിറ്റിനും പെയിന്റ് ചെയ്ത നമ്പർ വേണം. ഓരോ പിറ്റിന്റെയും ഫോട്ടോ അതിന്റെ നമ്പർ സഹിതം അയയ്ക്കൂ.',
+  'Give all staff ID cards': 'എല്ലാ ജീവനക്കാർക്കും ID കാർഡ് നൽകൂ',
+  'Every staff member wears an ID card. Send a group photo with the cards visible.':
+    'എല്ലാ ജീവനക്കാരും ID കാർഡ് ധരിക്കണം. കാർഡുകൾ കാണുന്ന ഗ്രൂപ്പ് ഫോട്ടോ അയയ്ക്കൂ.',
+  'Keep staff photos on file': 'ജീവനക്കാരുടെ ഫോട്ടോകൾ ഫയലിൽ സൂക്ഷിക്കൂ',
+  'Keep a recent photo of every staff member on file. Send a photo of the file page.':
+    'ഓരോ ജീവനക്കാരന്റെയും പുതിയ ഫോട്ടോ ഫയലിൽ സൂക്ഷിക്കൂ. ഫയൽ പേജിന്റെ ഫോട്ടോ അയയ്ക്കൂ.',
+  'File DAR in SDMS': 'SDMS-ൽ DAR ഫയൽ ചെയ്യൂ',
+  'File the yearly DAR in SDMS. Send the page showing it was submitted.':
+    'SDMS-ൽ വാർഷിക DAR ഫയൽ ചെയ്യൂ. സമർപ്പിച്ചതായി കാണിക്കുന്ന പേജ് അയയ്ക്കൂ.',
+  'Display trade licence copy': 'ട്രേഡ് ലൈസൻസിന്റെ കോപ്പി പ്രദർശിപ്പിക്കൂ',
+  'Display a copy of the trade licence. Photo shows the copy on the wall, readable.':
+    'ട്രേഡ് ലൈസൻസിന്റെ കോപ്പി പ്രദർശിപ്പിക്കൂ. ഫോട്ടോയിൽ ചുമരിലെ കോപ്പി വായിക്കാൻ പറ്റണം.',
+  'Display GST certificate copy': 'GST സർട്ടിഫിക്കറ്റിന്റെ പകർപ്പ് പ്രദർശിപ്പിക്കൂ',
+  'Display a copy of the GST certificate. Photo shows the copy on the wall, readable.':
+    'GST സർട്ടിഫിക്കറ്റിന്റെ ഒരു പകർപ്പ് പ്രദർശിപ്പിക്കൂ. ചുമരിലെ പകർപ്പ് വായിക്കാൻ പറ്റുന്ന വിധത്തിൽ ഫോട്ടോയിൽ കാണണം.',
+  'Display weights & measures copy': 'അളവുതൂക്ക വകുപ്പിന്റെ കോപ്പി പ്രദർശിപ്പിക്കൂ',
+  'Display a copy of the weights and measures certificate. Photo shows it on the wall, readable.':
+    'അളവുതൂക്ക സർട്ടിഫിക്കറ്റിന്റെ കോപ്പി പ്രദർശിപ്പിക്കൂ. ഫോട്ടോയിൽ ചുമരിലെ കോപ്പി വായിക്കാൻ പറ്റണം.',
+  'Make work permit in SDMS': 'SDMS-ൽ വർക്ക് പെർമിറ്റ് എടുക്കൂ',
+  'Before any repair or digging work, make the work permit in SDMS and send the permit page.':
+    'ഏതെങ്കിലും അറ്റകുറ്റപ്പണിയോ കുഴിക്കൽ പണിയോ തുടങ്ങുന്നതിന് മുൻപ് SDMS-ൽ വർക്ക് പെർമിറ്റ് എടുത്ത് പെർമിറ്റ് പേജ് അയയ്ക്കൂ.',
+  'Keep quality & quantity kit ready': 'ഗുണനിലവാര, അളവ് പരിശോധന കിറ്റ് തയ്യാറാക്കി വയ്ക്കൂ',
+  'Lay out the 5-litre measure, filter paper and density kit. One photo with all of it.':
+    '5 ലിറ്റർ അളവുപാത്രം, ഫിൽട്ടർ പേപ്പർ, സാന്ദ്രത കിറ്റ് എന്നിവ നിരത്തി വയ്ക്കൂ. എല്ലാം ഒരൊറ്റ ഫോട്ടോയിൽ വേണം.',
+  'Display safety signage': 'സുരക്ഷാ അടയാളങ്ങൾ പ്രദർശിപ്പിക്കൂ',
+  'Safety posters (no smoking, switch off engine, no mobile) are up. Photo shows them on the forecourt.':
+    'സുരക്ഷാ പോസ്റ്ററുകൾ (പുകവലി പാടില്ല, എൻജിൻ ഓഫ് ചെയ്യൂ, മൊബൈൽ പാടില്ല) വച്ചിട്ടുണ്ട്. ഫോട്ടോയിൽ ഫോർകോർട്ടിലെ പോസ്റ്ററുകൾ കാണണം.',
+  'Keep crocodile clips & bucket ready': 'ക്രോക്കഡൈൽ ക്ലിപ്പും ബക്കറ്റും തയ്യാറാക്കി വയ്ക്കൂ',
+  'Keep the crocodile clip wires and the aluminium bucket ready. One photo with both.':
+    'ക്രോക്കഡൈൽ ക്ലിപ്പ് വയറുകളും അലുമിനിയം ബക്കറ്റും തയ്യാറാക്കി വയ്ക്കൂ. രണ്ടും ഒരൊറ്റ ഫോട്ടോയിൽ വേണം.',
+  'Keep tanker crocodile clips ready': 'ടാങ്കർ ക്രോക്കഡൈൽ ക്ലിപ്പുകൾ തയ്യാറാക്കി വയ്ക്കൂ',
+  'The tanker earthing clip wires are in place at the unloading point. Photo shows them.':
+    'ടാങ്കർ എർത്തിങ് ക്ലിപ്പ് വയറുകൾ അൺലോഡിങ് സ്ഥലത്ത് വച്ചിട്ടുണ്ട്. ഫോട്ടോയിൽ അവ കാണണം.',
+  'Get the automation link at the pump working again — your vendor fixes this.':
+    'പെട്രോൾ പമ്പിലെ ഓട്ടോമേഷൻ ലിങ്ക് വീണ്ടും പ്രവർത്തിപ്പിക്കൂ — ഇത് നിങ്ങളുടെ വെണ്ടർ ശരിയാക്കും.',
+  'Approve the pending OTP on the portal.': 'പോർട്ടലിൽ തീർപ്പാകാത്ത OTP അംഗീകരിക്കൂ.',
+  'Take this up with your Sales Officer — the block is set on their side.':
+    'ഇക്കാര്യം നിങ്ങളുടെ സെയിൽസ് ഓഫീസറോട് സംസാരിക്കൂ — ബ്ലോക്ക് അവരുടെ ഭാഗത്താണ് ഇട്ടിരിക്കുന്നത്.',
+  'Check that every dispensing unit and tank is reporting again.':
+    'എല്ലാ ഡിസ്പെൻസിങ് യൂണിറ്റും ടാങ്കും വീണ്ടും റിപ്പോർട്ട് ചെയ്യുന്നുണ്ടെന്ന് പരിശോധിക്കൂ.',
+  'Conduct the quarterly mock drill and file the declaration on the portal.':
+    'ത്രൈമാസ മോക്ക് ഡ്രിൽ നടത്തി പോർട്ടലിൽ ഡിക്ലറേഷൻ സമർപ്പിക്കൂ.',
+  'Close the electrical audit points and upload the proof.':
+    'ഇലക്ട്രിക്കൽ ഓഡിറ്റ് പോയിന്റുകൾ പരിഹരിച്ച് തെളിവ് അപ്‌ലോഡ് ചെയ്യൂ.',
+  'Put the outlet back on automation.': 'പെട്രോൾ പമ്പ് വീണ്ടും ഓട്ടോമേഷനിൽ ആക്കൂ.',
+  'Counts only if completed before 10 AM.':
+    'രാവിലെ 10 മണിക്ക് മുൻപ് പൂർത്തിയാക്കിയാൽ മാത്രമേ കണക്കാക്കൂ.',
+  'per vehicle': 'ഓരോ വാഹനത്തിനും',
+  'per ₹1000': 'ഓരോ ₹1000-നും',
+  'per guest': 'ഓരോ അതിഥിക്കും',
+  'per customer': 'ഓരോ ഉപഭോക്താവിനും',
+  'per transaction': 'ഓരോ ഇടപാടിനും',
+  'per item': 'ഓരോ ഇനത്തിനും',
+  'per tank': 'ഓരോ ടാങ്കിനും',
+  'per photo': 'ഓരോ ഫോട്ടോയ്ക്കും',
+  'Clean the sales building and driveway': 'സെയിൽസ് ബിൽഡിങ്ങും ഡ്രൈവ്‌വേയും വൃത്തിയാക്കൂ',
+  'Clean sales building & driveway': 'സെയിൽസ് ബിൽഡിങ്ങും ഡ്രൈവ്‌വേയും വൃത്തിയാക്കൂ',
+  'Clean the DU island': 'DU ഐലൻഡ് വൃത്തിയാക്കൂ',
+  'Clean DU island': 'DU ഐലൻഡ് വൃത്തിയാക്കൂ',
+  'Maintain the air machine': 'എയർ മെഷീൻ പരിപാലിക്കൂ',
+  'Maintain air machine': 'എയർ മെഷീൻ പരിപാലിക്കൂ',
+  'Give air service to a customer': 'ഉപഭോക്താവിന് എയർ സർവീസ് നൽകൂ',
+  'Give air to a vehicle': 'വാഹനത്തിന് എയർ നൽകൂ',
+  'Clean the men’s and women’s toilets':
+    'പുരുഷന്മാരുടെയും സ്ത്രീകളുടെയും ടോയ്‌ലറ്റുകൾ വൃത്തിയാക്കൂ',
+  'Clean the toilets': 'ടോയ്‌ലറ്റുകൾ വൃത്തിയാക്കൂ',
+  'Clean underground tank chamber': 'അണ്ടർഗ്രൗണ്ട് ടാങ്ക് ചേംബർ വൃത്തിയാക്കൂ',
+  'Clean the water cooler outside and its surroundings':
+    'പുറത്തെ വാട്ടർ കൂളറും അതിന്റെ പരിസരവും വൃത്തിയാക്കൂ',
+  'Clean water cooler (outside)': 'വാട്ടർ കൂളർ (പുറം) വൃത്തിയാക്കൂ',
+  'Clean the water cooler from inside': 'വാട്ടർ കൂളറിന്റെ ഉൾവശം വൃത്തിയാക്കൂ',
+  'Clean water cooler (inside)': 'വാട്ടർ കൂളർ (ഉൾവശം) വൃത്തിയാക്കൂ',
+  'Clean solar panels': 'സോളാർ പാനലുകൾ വൃത്തിയാക്കൂ',
+  'Stay in proper uniform on the premises during duty hours':
+    'ഡ്യൂട്ടി സമയത്ത് പരിസരത്ത് ശരിയായ യൂണിഫോമിൽ ഇരിക്കൂ',
+  'Proper uniform on duty': 'ഡ്യൂട്ടിയിൽ ശരിയായ യൂണിഫോം',
+  'Clean uniform, shoes, I-card and cap.': 'വൃത്തിയുള്ള യൂണിഫോം, ഷൂസ്, ID കാർഡ്, തൊപ്പി.',
+  'Clean the CCTV cameras': 'CCTV ക്യാമറകൾ വൃത്തിയാക്കൂ',
+  'Clean CCTV cameras': 'CCTV ക്യാമറകൾ വൃത്തിയാക്കൂ',
+  'Clean the electric panel': 'ഇലക്ട്രിക് പാനൽ വൃത്തിയാക്കൂ',
+  'Clean electric panel': 'ഇലക്ട്രിക് പാനൽ വൃത്തിയാക്കൂ',
+  'Clean and maintain all automation-related equipment':
+    'ഓട്ടോമേഷനുമായി ബന്ധപ്പെട്ട എല്ലാ ഉപകരണങ്ങളും വൃത്തിയാക്കി പരിപാലിക്കൂ',
+  'Clean & maintain automation equipment': 'ഓട്ടോമേഷൻ ഉപകരണങ്ങൾ വൃത്തിയാക്കി പരിപാലിക്കൂ',
+  'Clean the inverter': 'ഇൻവെർട്ടർ വൃത്തിയാക്കൂ',
+  'Clean inverter': 'ഇൻവെർട്ടർ വൃത്തിയാക്കൂ',
+  'Clean and maintain the DU': 'DU വൃത്തിയാക്കി പരിപാലിക്കൂ',
+  'Clean & maintain DU': 'DU വൃത്തിയാക്കി പരിപാലിക്കൂ',
+  'Maintain the green area — watering, weeding, trimming plants':
+    'പച്ചപ്പുള്ള സ്ഥലം പരിപാലിക്കൂ — നനയ്ക്കൽ, കള പറിക്കൽ, ചെടികൾ വെട്ടിയൊതുക്കൽ',
+  'Maintain green area': 'പച്ചപ്പുള്ള സ്ഥലം പരിപാലിക്കൂ',
+  'Fix a technical problem in a tap, motor or flush':
+    'ടാപ്പ്, മോട്ടോർ അല്ലെങ്കിൽ ഫ്ലഷിലെ സാങ്കേതിക പ്രശ്നം ശരിയാക്കൂ',
+  'Fix tap / motor / flush issue': 'ടാപ്പ് / മോട്ടോർ / ഫ്ലഷ് പ്രശ്നം ശരിയാക്കൂ',
+  'Any other cleaning-related work beyond the above':
+    'മുകളിലുള്ളതിന് പുറമെ വൃത്തിയാക്കലുമായി ബന്ധപ്പെട്ട മറ്റ് ഏത് ജോലിയും',
+  'Other cleaning work': 'മറ്റ് വൃത്തിയാക്കൽ ജോലികൾ',
+  'Check the seals of all DUs': 'എല്ലാ DU കളുടെയും സീലുകൾ പരിശോധിക്കൂ',
+  'Check all DU seals': 'എല്ലാ DU സീലുകളും പരിശോധിക്കൂ',
+  'Handle DU problems/upkeep — rain protection, change nozzle/hose, fix oil leaks, clean filters, etc.':
+    'DU പ്രശ്നങ്ങൾ/പരിപാലനം കൈകാര്യം ചെയ്യൂ — മഴയിൽ നിന്നുള്ള സംരക്ഷണം, നോസിൽ/ഹോസ് മാറ്റൽ, ഓയിൽ ചോർച്ച ശരിയാക്കൽ, ഫിൽറ്റർ വൃത്തിയാക്കൽ തുടങ്ങിയവ',
+  'DU upkeep (nozzle / hose / leak / filter)': 'DU പരിപാലനം (നോസിൽ / ഹോസ് / ചോർച്ച / ഫിൽറ്റർ)',
+  'Sell ₹1000 of HSD & XTRA GREEN from the nozzle':
+    'നോസിലിൽ നിന്ന് ₹1000-ന്റെ HSD & XTRA GREEN വിൽക്കൂ',
+  'Sell HSD / XTRA GREEN': 'HSD / XTRA GREEN വിൽക്കൂ',
+  'Sell ₹1000 of MS & XP-95 from the nozzle': 'നോസിലിൽ നിന്ന് ₹1000-ന്റെ MS & XP-95 വിൽക്കൂ',
+  'Sell MS / XP-95': 'MS / XP-95 വിൽക്കൂ',
+  'Clean the generator inside and out and add diesel':
+    'ജനറേറ്റർ അകത്തും പുറത്തും വൃത്തിയാക്കി ഡീസൽ നിറയ്ക്കൂ',
+  'Clean generator & add diesel': 'ജനറേറ്റർ വൃത്തിയാക്കി ഡീസൽ നിറയ്ക്കൂ',
+  'With an entry in the generator log book.': 'ജനറേറ്റർ ലോഗ് ബുക്കിൽ എൻട്രി ചേർത്ത്.',
+  'Turn electric switches off and on daily':
+    'ഇലക്ട്രിക് സ്വിച്ചുകൾ ദിവസവും ഓഫ് ചെയ്യുകയും ഓൺ ചെയ്യുകയും ചെയ്യൂ',
+  'Daily electric switch on/off': 'ദിവസവും ഇലക്ട്രിക് സ്വിച്ച് ഓൺ/ഓഫ്',
+  'Promptly, morning and evening.': 'കൃത്യസമയത്ത്, രാവിലെയും വൈകുന്നേരവും.',
+  'Check and fill the battery water': 'ബാറ്ററി വെള്ളം പരിശോധിച്ച് നിറയ്ക്കൂ',
+  'Check & fill battery water': 'ബാറ്ററി വെള്ളം പരിശോധിച്ച് നിറയ്ക്കൂ',
+  'Do proper marshaling': 'ശരിയായ രീതിയിൽ വാഹനങ്ങൾ നിർത്താൻ നിർദേശിക്കൂ',
+  'Proper marshaling': 'ശരിയായ വാഹന നിർദേശം',
+  'Send customer vehicles to the right nozzle so they don’t wait.':
+    'ഉപഭോക്താക്കളുടെ വാഹനങ്ങൾ ശരിയായ നോസിലിലേക്ക് അയയ്ക്കൂ, അവർക്ക് കാത്തുനിൽക്കേണ്ടി വരില്ല.',
+  'Display Servo mobil on island': 'Servo mobil ഐലൻഡിൽ പ്രദർശിപ്പിക്കൂ',
+  'Remove Servo mobil from the island': 'Servo mobil ഐലൻഡിൽ നിന്ന് മാറ്റൂ',
+  'Store Servo mobil at night': 'രാത്രി Servo mobil സൂക്ഷിച്ചു വയ്ക്കൂ',
+  'Welcome a guest properly': 'അതിഥിയെ ശരിയായി സ്വീകരിക്കൂ',
+  'Welcome a guest': 'അതിഥിയെ സ്വീകരിക്കൂ',
+  'Inform the dealer and MDG Services in an emergency':
+    'അടിയന്തര സാഹചര്യത്തിൽ ഡീലറെയും MDG Services-നെയും അറിയിക്കൂ',
+  'Report an emergency': 'അടിയന്തര സാഹചര്യം അറിയിക്കൂ',
+  'Draw oil directly from the tanker lorry into the drum':
+    'ടാങ്കർ ലോറിയിൽ നിന്ന് ഓയിൽ നേരിട്ട് ഡ്രമ്മിലേക്ക് എടുക്കൂ',
+  'Tanker → drum oil transfer': 'ടാങ്കറിൽ നിന്ന് ഡ്രമ്മിലേക്ക് ഓയിൽ മാറ്റൽ',
+  'Accompany the freight oil with the tanker': 'ഫ്രൈറ്റ് ഓയിലിനൊപ്പം ടാങ്കറിനെ അനുഗമിക്കൂ',
+  'Accompany freight oil tanker': 'ഫ്രൈറ്റ് ഓയിൽ ടാങ്കറിനെ അനുഗമിക്കൂ',
+  'Add a customer to Extra Rewards': 'ഒരു ഉപഭോക്താവിനെ Extra Rewards-ൽ ചേർക്കൂ',
+  'Add customer to Extra Rewards': 'ഉപഭോക്താവിനെ Extra Rewards-ൽ ചേർക്കൂ',
+  'Do a transaction on Extra Power': 'Extra Power-ൽ ഒരു ഇടപാട് നടത്തൂ',
+  'Do a transaction on the swiping machine': 'സ്വൈപ്പിങ് മെഷീനിൽ ഒരു ഇടപാട് നടത്തൂ',
+  'Swiping-machine transaction': 'സ്വൈപ്പിങ് മെഷീൻ ഇടപാട്',
+  'Per item — litres do not matter.': 'ഓരോ എണ്ണത്തിനും ആണ് — ലിറ്റർ പ്രശ്നമല്ല.',
+  'Any other DU-related work beyond the above':
+    'മുകളിലുള്ളതിന് പുറമെ DU-വുമായി ബന്ധപ്പെട്ട മറ്റ് ഏത് ജോലിയും',
+  'Other DU work': 'മറ്റ് DU ജോലികൾ',
+  'Fill the DSR book': 'DSR ബുക്ക് പൂരിപ്പിക്കൂ',
+  'Fill DSR book': 'DSR ബുക്ക് പൂരിപ്പിക്കൂ',
+  'Fill the density book': 'സാന്ദ്രത ബുക്ക് പൂരിപ്പിക്കൂ',
+  'Fill density book': 'സാന്ദ്രത ബുക്ക് പൂരിപ്പിക്കൂ',
+  'Fill the toilet inspection sheet': 'ടോയ്‌ലറ്റ് ഇൻസ്പെക്ഷൻ ഷീറ്റ് പൂരിപ്പിക്കൂ',
+  'Write the account book (Credit & Debit, Lubricant, Digital payment, etc.)':
+    'കണക്ക് പുസ്തകം എഴുതൂ (ക്രെഡിറ്റ് & ഡെബിറ്റ്, ലൂബ്രിക്കന്റ്, ഡിജിറ്റൽ പേയ്മെന്റ് തുടങ്ങിയവ)',
+  'Write account book': 'അക്കൗണ്ട് ബുക്ക് എഴുതൂ',
+  'Keep the stock board updated': 'സ്റ്റോക്ക് ബോർഡ് പുതുക്കി സൂക്ഷിക്കൂ',
+  'Update stock board': 'സ്റ്റോക്ക് ബോർഡ് പുതുക്കൂ',
+  'Send WhatsApp photos as required by MDG Services':
+    'MDG Services ആവശ്യപ്പെടുന്ന പ്രകാരം WhatsApp ഫോട്ടോകൾ അയയ്ക്കൂ',
+  'Send WhatsApp photo to MDG': 'MDG-ക്ക് WhatsApp ഫോട്ടോ അയയ്ക്കൂ',
+  'Deposit cash in the bank': 'പണം ബാങ്കിൽ നിക്ഷേപിക്കൂ',
+  'Deposit cash in bank': 'പണം ബാങ്കിൽ നിക്ഷേപിക്കൂ',
+  'For the whole day.': 'ദിവസം മുഴുവൻ.',
+  'Fill the sampling box (complete task)': 'സാമ്പിൾ ബോക്സ് നിറയ്ക്കൂ (മുഴുവൻ ജോലി)',
+  'Fill sampling box': 'സാമ്പിൾ ബോക്സ് നിറയ്ക്കൂ',
+  'Empty and refill the tanker lorry in Automation':
+    'Automation-ൽ ടാങ്കർ ലോറി ഒഴിച്ച് വീണ്ടും നിറയ്ക്കൂ',
+  'Automation: empty & refill tanker': 'Automation: ടാങ്കർ ഒഴിച്ച് വീണ്ടും നിറയ്ക്കൂ',
+  'Do testing in Automation': 'Automation-ൽ ടെസ്റ്റിങ് നടത്തൂ',
+  'Help with any problem in Automation (after dealer approval)':
+    'Automation-ലെ ഏത് പ്രശ്നത്തിലും സഹായിക്കൂ (ഡീലറുടെ അനുമതിക്ക് ശേഷം)',
+  'Help with an Automation issue': 'Automation പ്രശ്നത്തിൽ സഹായിക്കൂ',
+  'Take a manual dip of the underground tank along with the water dip':
+    'വെള്ളത്തിന്റെ ഡിപ്പിനൊപ്പം ഭൂഗർഭ ടാങ്കിന്റെ മാനുവൽ ഡിപ്പും എടുക്കൂ',
+  'Manual dip + water dip of tank': 'ടാങ്കിന്റെ മാനുവൽ ഡിപ്പ് + വെള്ളത്തിന്റെ ഡിപ്പ്',
+  '2 points for each tank.': 'ഓരോ ടാങ്കിനും 2 പോയിന്റ്.',
+  'Report an emergency (major)': 'അടിയന്തര സാഹചര്യം അറിയിക്കൂ (ഗുരുതരം)',
+  'Do all the paperwork for the tanker lorry': 'ടാങ്കർ ലോറിയുടെ എല്ലാ രേഖകളും ശരിയാക്കൂ',
+  'Tanker paperwork': 'ടാങ്കർ രേഖകൾ',
+  'Take the density of the tanker lorry': 'ടാങ്കർ ലോറിയുടെ സാന്ദ്രത എടുക്കൂ',
+  'Take tanker density': 'ടാങ്കർ സാന്ദ്രത എടുക്കൂ',
+  'Any other office-related work beyond the above':
+    'മുകളിലുള്ളതിന് പുറമെ ഓഫീസുമായി ബന്ധപ്പെട്ട മറ്റ് ഏത് ജോലിയും',
+  'Other office work': 'മറ്റ് ഓഫീസ് ജോലികൾ',
+  'Do the customer-attendant accounting (24-hour point)':
+    'ഉപഭോക്താവിനെ സേവിക്കുന്ന ജീവനക്കാരുടെ കണക്ക് ചെയ്യൂ (24 മണിക്കൂർ പോയിന്റ്)',
+  'Customer-attendant accounting': 'ഉപഭോക്താവിനെ സേവിക്കുന്ന ജീവനക്കാരുടെ കണക്ക്',
+  'Shake out the tanker lorry when empty': 'ഒഴിഞ്ഞ ടാങ്കർ ലോറി കുടഞ്ഞ് ഒഴിക്കൂ',
+  'Shake out empty tanker': 'ഒഴിഞ്ഞ ടാങ്കർ കുടഞ്ഞ് ഒഴിക്കൂ',
+  'Take the tanker lorry dip (checking water dip too)':
+    'ടാങ്കർ ലോറിയുടെ ഡിപ് എടുക്കൂ (വെള്ളത്തിന്റെ ഡിപ്പും നോക്കണം)',
+  'Take tanker dip (water + product)': 'ടാങ്കർ ഡിപ് എടുക്കൂ (വെള്ളം + ഉൽപ്പന്നം)',
+  'Get water & product dip recorded by the manager and ensure the office record.':
+    'വെള്ളത്തിന്റെയും ഉൽപ്പന്നത്തിന്റെയും ഡിപ് മാനേജർ രേഖപ്പെടുത്തിക്കൂ, ഓഫീസ് രേഖയും ഉറപ്പാക്കൂ.',
+  'Do the safety check of the tanker lorry': 'ടാങ്കർ ലോറിയുടെ സുരക്ഷാ പരിശോധന നടത്തൂ',
+  'Tanker safety check': 'ടാങ്കർ സുരക്ഷാ പരിശോധന',
+  'Attach and stow the crocodile clip while emptying the tanker lorry':
+    'ടാങ്കർ ലോറി ഒഴിക്കുമ്പോൾ ക്രോക്കഡൈൽ ക്ലിപ്പ് ഘടിപ്പിക്കൂ, പിന്നെ എടുത്തുവയ്ക്കൂ',
+  'Crocodile clip on/off (tanker)': 'ക്രോക്കഡൈൽ ക്ലിപ്പ് ഇടൂ/മാറ്റൂ (ടാങ്കർ)',
+  'Attach and stow the fencing chain while emptying the tanker lorry':
+    'ടാങ്കർ ലോറി ഒഴിക്കുമ്പോൾ ഫെൻസിങ് ചെയിൻ ഘടിപ്പിക്കൂ, പിന്നെ എടുത്തുവയ്ക്കൂ',
+  'Fencing chain on/off (tanker)': 'ഫെൻസിങ് ചെയിൻ ഇടൂ/മാറ്റൂ (ടാങ്കർ)',
+  'Help when there is a problem opening the tanker lorry’s e-lock':
+    'ടാങ്കർ ലോറിയുടെ ഇ-ലോക്ക് തുറക്കാൻ പ്രശ്നമുള്ളപ്പോൾ സഹായിക്കൂ',
+  'Help open tanker e-lock': 'ടാങ്കർ ഇ-ലോക്ക് തുറക്കാൻ സഹായിക്കൂ',
+  'Do any paint-related work inside the petrol pump': 'പെട്രോൾ പമ്പിനുള്ളിലെ പെയിന്റ് പണികൾ ചെയ്യൂ',
+  'Paint work in the pump': 'പമ്പിലെ പെയിന്റ് പണി',
+  'Park vehicles properly inside the petrol pump':
+    'പെട്രോൾ പമ്പിനുള്ളിൽ വാഹനങ്ങൾ ശരിയായി പാർക്ക് ചെയ്യിക്കൂ',
+  'Park vehicles properly': 'വാഹനങ്ങൾ ശരിയായി പാർക്ക് ചെയ്യിക്കൂ',
+  'Do electric work': 'ഇലക്ട്രിക് പണി ചെയ്യൂ',
+  'Electric work': 'ഇലക്ട്രിക് പണി',
+  'Inform all credit customers of their credit status (via SMS, WhatsApp or call)':
+    'എല്ലാ ക്രെഡിറ്റ് ഉപഭോക്താക്കളെയും അവരുടെ ക്രെഡിറ്റ് നില അറിയിക്കൂ (SMS, WhatsApp അല്ലെങ്കിൽ ഫോൺ വഴി)',
+  'Inform credit customer of balance': 'ക്രെഡിറ്റ് ഉപഭോക്താവിനെ ബാലൻസ് അറിയിക്കൂ',
+  'Add a new customer': 'പുതിയ ഉപഭോക്താവിനെ ചേർക്കൂ',
+  'Make the morning breakfast': 'രാവിലത്തെ പ്രഭാതഭക്ഷണം ഉണ്ടാക്കൂ',
+  'Make morning breakfast': 'രാവിലെ പ്രഭാതഭക്ഷണം ഉണ്ടാക്കൂ',
+  'Help make the roti for breakfast': 'പ്രഭാതഭക്ഷണത്തിനുള്ള റൊട്ടി ഉണ്ടാക്കാൻ സഹായിക്കൂ',
+  'Help make breakfast roti': 'പ്രഭാതഭക്ഷണ റൊട്ടി ഉണ്ടാക്കാൻ സഹായിക്കൂ',
+  'Make the afternoon meal (lunch)': 'ഉച്ചഭക്ഷണം (ലഞ്ച്) ഉണ്ടാക്കൂ',
+  'Make lunch': 'ലഞ്ച് ഉണ്ടാക്കൂ',
+  'Make the night meal (dinner)': 'രാത്രിഭക്ഷണം (ഡിന്നർ) ഉണ്ടാക്കൂ',
+  'Make dinner': 'ഡിന്നർ ഉണ്ടാക്കൂ',
+  'Help make the roti at night': 'രാത്രി റൊട്ടി ഉണ്ടാക്കാൻ സഹായിക്കൂ',
+  'Help make dinner roti': 'ഡിന്നർ റൊട്ടി ഉണ്ടാക്കാൻ സഹായിക്കൂ',
+  'Wash the kitchen utensils': 'അടുക്കളയിലെ പാത്രങ്ങൾ കഴുകൂ',
+  'Wash kitchen utensils': 'അടുക്കള പാത്രങ്ങൾ കഴുകൂ',
+  'Wash the guest utensils': 'അതിഥികളുടെ പാത്രങ്ങൾ കഴുകൂ',
+  'Wash guest utensils': 'അതിഥി പാത്രങ്ങൾ കഴുകൂ',
+  'Bring the kitchen supplies from the market':
+    'അടുക്കളയ്ക്കുള്ള സാധനങ്ങൾ മാർക്കറ്റിൽ നിന്ന് കൊണ്ടുവരൂ',
+  'Bring kitchen supplies': 'അടുക്കള സാധനങ്ങൾ കൊണ്ടുവരൂ',
+  'Drive the vehicle to the refinery, bring the load and return':
+    'വാഹനം റിഫൈനറിയിലേക്ക് ഓടിച്ച് ലോഡ് കൊണ്ടുവന്ന് തിരിച്ചെത്തൂ',
+  'Drive to refinery for load': 'ലോഡിനായി റിഫൈനറിയിലേക്ക് ഓടിക്കൂ',
+  'Accompany the tanker to the refinery for the load and return':
+    'ലോഡിനായി ടാങ്കറിനൊപ്പം റിഫൈനറിയിൽ പോയി തിരിച്ചെത്തൂ',
+  'Accompany tanker for refinery load': 'റിഫൈനറി ലോഡിന് ടാങ്കറിനൊപ്പം പോകൂ',
+  'Help when the vehicle breaks down': 'വാഹനം കേടാകുമ്പോൾ സഹായിക്കൂ',
+  'Help with a vehicle breakdown': 'വാഹനം കേടാകുമ്പോൾ സഹായിക്കൂ',
+  'Do some work on the vehicle to keep it from breaking down':
+    'വാഹനം കേടാകാതിരിക്കാൻ ചില പണികൾ ചെയ്യൂ',
+  'Preventive work on the vehicle': 'വാഹനത്തിന്റെ മുൻകരുതൽ പണി',
+  'Sell oil at the petrol pump from the mobile dispenser':
+    'മൊബൈൽ ഡിസ്പെൻസറിൽ നിന്ന് പെട്രോൾ പമ്പിൽ എണ്ണ വിൽക്കൂ',
+  'Sell oil from mobile dispenser': 'മൊബൈൽ ഡിസ്പെൻസറിൽ നിന്ന് എണ്ണ വിൽക്കൂ',
+  'Help when the mobile dispenser has any kind of fault':
+    'മൊബൈൽ ഡിസ്പെൻസറിന് ഏതെങ്കിലും തകരാർ വന്നാൽ സഹായിക്കൂ',
+  'Help with a mobile dispenser fault': 'മൊബൈൽ ഡിസ്പെൻസർ തകരാറിൽ സഹായിക്കൂ',
+  'Load oil into the mobile dispenser': 'മൊബൈൽ ഡിസ്പെൻസറിൽ എണ്ണ നിറയ്ക്കൂ',
+  'Load oil into mobile dispenser': 'മൊബൈൽ ഡിസ്പെൻസറിൽ എണ്ണ നിറയ്ക്കൂ',
+  'Update the mobile dispenser accounts': 'മൊബൈൽ ഡിസ്പെൻസറിന്റെ കണക്കുകൾ പുതുക്കൂ',
+  'Update mobile dispenser accounts': 'മൊബൈൽ ഡിസ്പെൻസർ കണക്കുകൾ പുതുക്കൂ',
+  "Share the mobile dispenser's totalizer reading on WhatsApp":
+    'മൊബൈൽ ഡിസ്പെൻസറിന്റെ ടോട്ടലൈസർ റീഡിങ് WhatsApp-ൽ പങ്കിടൂ',
+  'Share totalizer reading on WhatsApp': 'ടോട്ടലൈസർ റീഡിങ് WhatsApp-ൽ പങ്കിടൂ',
+  "Clean the mobile dispenser's filter": 'മൊബൈൽ ഡിസ്പെൻസറിന്റെ ഫിൽട്ടർ വൃത്തിയാക്കൂ',
+  'Clean mobile dispenser filter': 'മൊബൈൽ ഡിസ്പെൻസർ ഫിൽട്ടർ വൃത്തിയാക്കൂ',
+  'Go to another place and deliver oil from the mobile dispenser':
+    'മറ്റൊരിടത്ത് പോയി മൊബൈൽ ഡിസ്പെൻസറിൽ നിന്ന് എണ്ണ എത്തിച്ചു കൊടുക്കൂ',
+  'Deliver oil off-site by mobile dispenser': 'മൊബൈൽ ഡിസ്പെൻസറിൽ പുറത്ത് എണ്ണ എത്തിക്കൂ',
+  'A positive variation beyond the limit: samples are drawn for lab testing and sales & supplies of all products are suspended immediately.':
+    'പരിധിക്ക് മുകളിലുള്ള പോസിറ്റീവ് വ്യത്യാസം: ലാബ് പരിശോധനയ്ക്കായി സാമ്പിളുകൾ എടുക്കും, എല്ലാ ഉൽപ്പന്നങ്ങളുടെയും വിൽപ്പനയും വിതരണവും ഉടൻ നിർത്തിവയ്ക്കും.',
+  English: 'ഇംഗ്ലീഷ്',
+  'What do I need to do now?': 'ഞാൻ ഇപ്പോൾ എന്താണ് ചെയ്യേണ്ടത്?',
+  'Where has my setup reached?': 'എന്റെ സെറ്റപ്പ് എവിടെ എത്തി?',
+  'When will my services start?': 'എന്റെ സേവനങ്ങൾ എപ്പോൾ തുടങ്ങും?',
+  'When will I get my first report?': 'എനിക്ക് ആദ്യത്തെ റിപ്പോർട്ട് എപ്പോൾ കിട്ടും?',
+  'Where do I enter my login?': 'എന്റെ ലോഗിൻ എവിടെയാണ് നൽകേണ്ടത്?',
+  'Where do I fill in the bill name and address?':
+    'ബില്ലിലെ പേരും വിലാസവും എവിടെയാണ് പൂരിപ്പിക്കേണ്ടത്?',
+  'What is the current stock?': 'ഇപ്പോഴത്തെ സ്റ്റോക്ക് എത്രയാണ്?',
+  'Acknowledge my TT': 'എന്റെ TT അക്നോളജ് ചെയ്യൂ',
+  'Create indent': 'ഇൻഡെന്റ് ഉണ്ടാക്കൂ',
+  'Which of my services are running?': 'എന്റെ ഏതൊക്കെ സേവനങ്ങൾ പ്രവർത്തിക്കുന്നുണ്ട്?',
+  'How far from a highway junction must a pump be?':
+    'ഒരു പെട്രോൾ പമ്പ് ഹൈവേ ജംഗ്ഷനിൽ നിന്ന് എത്ര ദൂരത്തിൽ വേണം?',
+  'How much land does a pump need?': 'ഒരു പെട്രോൾ പമ്പിന് എത്ര സ്ഥലം വേണം?',
+  'Which licences are needed?': 'ഏതൊക്കെ ലൈസൻസുകൾ വേണം?',
+  'How does dealer selection work?': 'ഡീലറെ തിരഞ്ഞെടുക്കുന്നത് എങ്ങനെയാണ്?',
+  'What does it cost to build a pump?': 'ഒരു പെട്രോൾ പമ്പ് പണിയാൻ എത്ര ചെലവ് വരും?',
+  'What does PESO approve?': 'PESO എന്തിനാണ് അനുമതി നൽകുന്നത്?',
+  'Credit & DOD Monitoring': 'ക്രെഡിറ്റ് & DOD നിരീക്ഷണം',
+  'Custom request': 'പ്രത്യേക അഭ്യർത്ഥന',
+  'Daily Sales Report': 'ദിവസേനയുള്ള വിൽപ്പന റിപ്പോർട്ട്',
+  'Inspection Reports': 'ഇൻസ്പെക്ഷൻ റിപ്പോർട്ടുകൾ',
+  'IRAS shift data': 'IRAS ഷിഫ്റ്റ് വിവരങ്ങൾ',
+  'BPCL day readings': 'BPCL ദിവസ റീഡിങ്ങുകൾ',
+  'HPCL day readings': 'HPCL ദിവസ റീഡിങ്ങുകൾ',
+  'HPCL account and orders': 'HPCL അക്കൗണ്ടും ഓർഡറുകളും',
+  'HPCL inspection reports': 'HPCL ഇൻസ്പെക്ഷൻ റിപ്പോർട്ടുകൾ',
+  'TT Density': 'TT സാന്ദ്രത',
+  'Tanker documents': 'ടാങ്കർ രേഖകൾ',
+  'Water ingress testing': 'വെള്ളം കയറുന്നതിന്റെ പരിശോധന',
+  'Calibration subsidy claim': 'കാലിബ്രേഷൻ സബ്സിഡി ക്ലെയിം',
+  'DU OTP acknowledgement': 'DU OTP അക്നോളജ്മെന്റ്',
+  'Mock drill report': 'മോക്ക് ഡ്രിൽ റിപ്പോർട്ട്',
+  'TT acknowledgement': 'TT അക്നോളജ്മെന്റ്',
+  'Fuel orders': 'ഇന്ധന ഓർഡറുകൾ',
+  'Stock check': 'സ്റ്റോക്ക് പരിശോധന',
+  Complaints: 'പരാതികൾ',
+  'Work permits': 'വർക്ക് പെർമിറ്റുകൾ',
+  'Forgot SDMS password': 'SDMS പാസ്വേഡ് മറന്നു',
+  'Forgot old SDMS password': 'പഴയ SDMS പാസ്വേഡ് മറന്നു',
+  'Forgot IRAS password': 'IRAS പാസ്വേഡ് മറന്നു',
+  "the day's sales and the stock in the tanks, as two sheets every day":
+    'ദിവസത്തെ വിൽപ്പനയും ടാങ്കുകളിലെ സ്റ്റോക്കും, എല്ലാ ദിവസവും രണ്ട് ഷീറ്റുകളായി',
+  "how much has to reach IndianOil's account, and by when":
+    'IndianOil അക്കൗണ്ടിൽ എത്ര തുക എത്തണം, ഏത് തീയതിക്കകം എന്നത്',
+  'the tank water checks, kept up to date on time':
+    'ടാങ്കിലെ വെള്ളത്തിന്റെ പരിശോധനകൾ, കൃത്യസമയത്ത് പുതുക്കി സൂക്ഷിക്കുന്നു',
+  "the density of each new tanker, as a report that opens from the team's note in your chat":
+    'ഓരോ പുതിയ ടാങ്കറിന്റെയും സാന്ദ്രത, ടീമിന്റെ കുറിപ്പിൽ നിന്ന് ചാറ്റിൽ തുറക്കുന്ന ഒരു റിപ്പോർട്ടായി',
+  "your tanker's papers, such as the road permit, insurance and licences, kept in one place, with a warning in your chat before any of them runs out":
+    'നിങ്ങളുടെ ടാങ്കറിന്റെ രേഖകൾ, റോഡ് പെർമിറ്റ്, ഇൻഷുറൻസ്, ലൈസൻസുകൾ എന്നിവ ഒരിടത്ത്, ഏതെങ്കിലും തീർന്നുപോകുന്നതിന് മുൻപ് നിങ്ങളുടെ ചാറ്റിൽ മുന്നറിയിപ്പോടെ',
+  'whether supply to the pump is open, and what to do if it stops':
+    'പെട്രോൾ പമ്പിലേക്കുള്ള സപ്ലൈ തുറന്നിട്ടുണ്ടോ എന്നതും, നിലച്ചാൽ എന്ത് ചെയ്യണം എന്നതും',
+  "the pump's inspection reports, kept in one place":
+    'പെട്രോൾ പമ്പിന്റെ ഇൻസ്പെക്ഷൻ റിപ്പോർട്ടുകൾ, ഒരിടത്ത് സൂക്ഷിച്ചത്',
+  'when to order the next tanker, planned a few days ahead':
+    'അടുത്ത ടാങ്കർ എപ്പോൾ ഓർഡർ ചെയ്യണം എന്നത്, ഏതാനും ദിവസം മുൻപേ പ്ലാൻ ചെയ്തത്',
+  'Satisfactory Darpan responses for consenting visitors, submitted to the mapped outlet page':
+    'സമ്മതം നൽകിയ സന്ദർശകരുടെ തൃപ്തികരമായ Darpan പ്രതികരണങ്ങൾ, ബന്ധപ്പെട്ട പെട്രോൾ പമ്പ് പേജിലേക്ക് സമർപ്പിക്കുന്നു',
+  'the readings of every shift, which the daily sales report is built from':
+    'ഓരോ ഷിഫ്റ്റിന്റെയും റീഡിങ്ങുകൾ, ദിവസേനയുള്ള വിൽപ്പന റിപ്പോർട്ട് ഉണ്ടാക്കുന്നത് ഇതിൽ നിന്നാണ്',
+  "the day's meter and tank readings, which the daily sales report is built from":
+    'ദിവസത്തെ മീറ്റർ, ടാങ്ക് റീഡിങ്ങുകൾ, ദിവസേനയുള്ള വിൽപ്പന റിപ്പോർട്ട് ഉണ്ടാക്കുന്നത് ഇതിൽ നിന്നാണ്',
+  "an HPCL pump's day of meter and tank readings, which the daily sales report is built from":
+    'ഒരു HPCL പെട്രോൾ പമ്പിന്റെ ദിവസത്തെ മീറ്റർ, ടാങ്ക് റീഡിങ്ങുകൾ, ദിവസേനയുള്ള വിൽപ്പന റിപ്പോർട്ട് ഉണ്ടാക്കുന്നത് ഇതിൽ നിന്നാണ്',
+  'what the pump owes HPCL, the interest HPCL charged on it, the payments HPCL received, and where each fuel order stands':
+    'പമ്പ് HPCL-ന് നൽകാനുള്ളത്, അതിന് HPCL ഈടാക്കിയ പലിശ, HPCL-ന് ലഭിച്ച പേയ്മെന്റുകൾ, ഓരോ ഫ്യൂവൽ ഓർഡറും ഇപ്പോൾ എവിടെ വരെയായി എന്നിവ',
+  "an HPCL pump's QA inspection reports, kept in one place":
+    'ഒരു HPCL പെട്രോൾ പമ്പിന്റെ QA ഇൻസ്പെക്ഷൻ റിപ്പോർട്ടുകൾ, ഒരിടത്ത് സൂക്ഷിച്ചത്',
+  'any other piece of work the owner asks MDG for':
+    'ഉടമ MDG-യോട് ആവശ്യപ്പെടുന്ന മറ്റേതെങ്കിലും ജോലി',
+  'the yearly calibration subsidy, claimed from IndianOil for the owner':
+    'ഉടമയ്ക്കായി IndianOil-ൽ നിന്ന് ക്ലെയിം ചെയ്യുന്ന വാർഷിക കാലിബ്രേഷൻ സബ്സിഡി',
+  "the emergency mock drill report filed on IndianOil's portal for the owner, from two photos and the kind of emergency practised":
+    'ഉടമയ്ക്കായി IndianOil പോർട്ടലിൽ സമർപ്പിക്കുന്ന അടിയന്തര മോക്ക് ഡ്രിൽ റിപ്പോർട്ട്, രണ്ട് ഫോട്ടോയിൽ നിന്നും പരിശീലിച്ച അടിയന്തര സാഹചര്യത്തിന്റെ തരത്തിൽ നിന്നും',
+  "IndianOil's dealer declarations kept up to date for the owner: the daily safety declaration, the weekly washroom cleanliness declaration from two photos, and the one-time standard form; MDG's team is told if the one-time Branded Fuels form is still empty":
+    'IndianOil-ന്റെ ഡീലർ ഡിക്ലറേഷനുകൾ ഉടമയ്ക്കായി പുതുക്കി സൂക്ഷിക്കുന്നു: ദിവസേനയുള്ള സുരക്ഷാ ഡിക്ലറേഷൻ, രണ്ട് ഫോട്ടോകളിൽ നിന്നുള്ള ആഴ്ചതോറുമുള്ള വാഷ്റൂം ശുചിത്വ ഡിക്ലറേഷൻ, ഒറ്റത്തവണ സ്റ്റാൻഡേർഡ് ഫോം; ഒറ്റത്തവണ Branded Fuels ഫോം ഇപ്പോഴും ശൂന്യമാണെങ്കിൽ MDG ടീമിനെ അറിയിക്കും',
+  "the day's tanker receipts acknowledged on IndianOil's portal for the owner, with the vehicle condition entered as excellent and not inspected by MDG, and the portal's confirmation told to you in the chat and listed on your Today page under Done for you":
+    'ഉടമയ്ക്കായി IndianOil പോർട്ടലിൽ ദിവസത്തെ ടാങ്കർ രസീതുകൾക്ക് അക്നോളജ്മെന്റ് നൽകുന്നു; വാഹനത്തിന്റെ അവസ്ഥ "excellent" എന്ന് നൽകുന്നു, MDG പരിശോധിച്ചതല്ല; പോർട്ടലിന്റെ സ്ഥിരീകരണം ചാറ്റിൽ അറിയിക്കുകയും നിങ്ങളുടെ Today പേജിൽ Done for you എന്നതിന് താഴെ കാണിക്കുകയും ചെയ്യുന്നു',
+  "fuel orders (indents) placed on IndianOil's portal for the owner after the owner says yes to the order read back in the chat, every order tracked, and the owners and manager told in the chat the moment a tanker is assigned, with its number and shipment time":
+    'ഉടമ ചാറ്റിൽ വായിച്ചുകേൾപ്പിച്ച ഓർഡറിന് അതെ എന്ന് പറഞ്ഞശേഷം ഉടമയ്ക്കായി IndianOil പോർട്ടലിൽ ഇന്ധന ഓർഡറുകൾ (ഇൻഡന്റ്) നൽകുന്നു, ഓരോ ഓർഡറും പിന്തുടരുന്നു, ടാങ്കർ നിശ്ചയിക്കുന്ന നിമിഷം അതിന്റെ നമ്പറും അയയ്ക്കുന്ന സമയവും ചാറ്റിൽ ഉടമകളെയും മാനേജരെയും അറിയിക്കുന്നു',
+  "the fuel in each tank right now, read from IRAS whenever the owner or manager asks in the chat, and shown as a report with each tank, its litres and the time of the reading, which opens from the team's note in the chat":
+    'ഓരോ ടാങ്കിലും ഇപ്പോഴുള്ള ഇന്ധനം, ഉടമയോ മാനേജരോ ചാറ്റിൽ ചോദിക്കുമ്പോഴെല്ലാം IRAS-ൽ നിന്ന് വായിച്ച്, ഓരോ ടാങ്കും ലിറ്ററും റീഡിങ്ങിന്റെ സമയവും ഉള്ള റിപ്പോർട്ടായി കാണിക്കുന്നു, ടീമിന്റെ കുറിപ്പിൽ നിന്ന് ചാറ്റിൽ തുറക്കുന്നു',
+  "the open points of IndianOil's electrical audit closed on the portal for the owner when the owner or manager asks in the chat: every point marked complied with the action taken as done, saved and submitted, and what was filed told in the chat":
+    'ഉടമയോ മാനേജരോ ചാറ്റിൽ ആവശ്യപ്പെടുമ്പോൾ ഉടമയ്ക്കായി പോർട്ടലിൽ IndianOil-ന്റെ ഇലക്ട്രിക്കൽ ഓഡിറ്റിലെ തുറന്ന പോയിന്റുകൾ അടയ്ക്കുന്നു: ഓരോ പോയിന്റും പാലിച്ചതായി അടയാളപ്പെടുത്തി, എടുത്ത നടപടി ചെയ്തതായി, സേവ് ചെയ്ത് സമർപ്പിക്കുന്നു, സമർപ്പിച്ചത് എന്തെന്ന് ചാറ്റിൽ അറിയിക്കുന്നു',
+  "something broken at the pump — the card machine, the automation, a dispenser or another facility — reported in the chat in your own words, filed on IndianOil's portal after your yes, followed step by step, and closed when you say it works again":
+    'പെട്രോൾ പമ്പിൽ കേടായ എന്തെങ്കിലും, കാർഡ് മെഷീൻ, ഓട്ടോമേഷൻ, ഡിസ്പെൻസർ അല്ലെങ്കിൽ മറ്റൊരു സൗകര്യം, നിങ്ങളുടെ സ്വന്തം വാക്കുകളിൽ ചാറ്റിൽ അറിയിക്കുന്നു, നിങ്ങളുടെ അതെ എന്ന് പറഞ്ഞശേഷം IndianOil പോർട്ടലിൽ ഫയൽ ചെയ്യുന്നു, ഘട്ടം ഘട്ടമായി പിന്തുടരുന്നു, വീണ്ടും പ്രവർത്തിക്കുന്നു എന്ന് നിങ്ങൾ പറയുമ്പോൾ അടയ്ക്കുന്നു',
+  "the work permit an engineer needs before starting work at the pump, issued on SDMS from the chat: say who came and for what, MDG fills IndianOil's form, writes the letter of authorization on your letterhead, sends you the permit PDF, and closes it when you say the work is done":
+    'പമ്പിൽ പണി തുടങ്ങുന്നതിന് മുൻപ് എൻജിനീയർക്ക് വേണ്ട വർക്ക് പെർമിറ്റ്, ചാറ്റിൽ നിന്ന് SDMS-ൽ എടുക്കുന്നു: ആരാണ് വന്നതെന്നും എന്തിനാണെന്നും പറയൂ, MDG IndianOil-ന്റെ ഫോം പൂരിപ്പിക്കുന്നു, നിങ്ങളുടെ ലെറ്റർഹെഡിൽ അംഗീകാര കത്ത് എഴുതുന്നു, പെർമിറ്റ് PDF നിങ്ങൾക്ക് അയയ്ക്കുന്നു, പണി കഴിഞ്ഞു എന്ന് പറയുമ്പോൾ അത് അവസാനിപ്പിക്കുന്നു',
+  "a new SDMS password when IndianOil expires the old one, set with the OTP from the owner's phone":
+    'IndianOil പഴയ പാസ്വേഡ് കാലഹരണപ്പെടുത്തുമ്പോൾ പുതിയ SDMS പാസ്വേഡ്, ഉടമയുടെ ഫോണിലെ OTP ഉപയോഗിച്ച് സെറ്റ് ചെയ്യുന്നു',
+  "a new password for the old SDMS login (IndianOil's Business Login), set with the OTP from the owner's phone":
+    'പഴയ SDMS ലോഗിനിനുള്ള (IndianOil-ന്റെ Business Login) പുതിയ പാസ്വേഡ്, ഉടമയുടെ ഫോണിലെ OTP ഉപയോഗിച്ച് സെറ്റ് ചെയ്യുന്നു',
+  "a new IRAS password when the owner has forgotten it, set with the OTP from the owner's phone":
+    'ഉടമ IRAS പാസ്വേഡ് മറന്നുപോകുമ്പോൾ പുതിയ പാസ്വേഡ്, ഉടമയുടെ ഫോണിലെ OTP ഉപയോഗിച്ച് സെറ്റ് ചെയ്യുന്നു',
+  'We have your message': 'നിങ്ങളുടെ സന്ദേശം ഞങ്ങൾക്ക് കിട്ടി',
+  'We are looking at it': 'ഞങ്ങൾ അത് നോക്കുകയാണ്',
+  'update by {when}': '{when}-നകം അറിയിപ്പ്',
+  'We will look at this from 9 am': 'രാവിലെ 9 മുതൽ ഞങ്ങൾ ഇത് നോക്കും',
+  'We are on it · update by {when}': 'ഞങ്ങൾ അതിന്റെ പിന്നിലുണ്ട് · {when}-നകം അറിയിപ്പ്',
+  'Taking a little longer than we said': 'ഞങ്ങൾ പറഞ്ഞതിലും കുറച്ച് കൂടുതൽ സമയം എടുക്കുന്നു',
+  'Done ✓': 'ചെയ്തു ✓',
+  "Send yesterday's DSR again": 'ഇന്നലത്തെ DSR വീണ്ടും അയയ്ക്കൂ',
+  'How much diesel did we sell today?': 'ഇന്ന് നമ്മൾ എത്ര ഡീസൽ വിറ്റു?',
+  'How much variation is there in diesel?': 'ഡീസലിൽ എത്ര വ്യത്യാസമുണ്ട്?',
+  'How much due do I have to pay today?': 'ഇന്ന് എത്ര ബാക്കി തുക അടയ്ക്കണം?',
+  'How much DOD is left?': 'DOD എത്ര ബാക്കിയുണ്ട്?',
+  'How much of my credit limit is left?': 'എന്റെ ക്രെഡിറ്റ് പരിധിയിൽ എത്ര ബാക്കിയുണ്ട്?',
+  'Place a load of 12 KL HSD': '12 KL HSD ഓർഡർ ചെയ്യൂ',
+  'Order 8 KL diesel and 4 KL petrol for tomorrow':
+    'നാളത്തേക്ക് 8 KL ഡീസലും 4 KL പെട്രോളും ഓർഡർ ചെയ്യൂ',
+  'Cancel this order': 'ഈ ഓർഡർ റദ്ദാക്കൂ',
+  'How much stock do I have?': 'എനിക്ക് എത്ര സ്റ്റോക്ക് ഉണ്ട്?',
+  'How much diesel is left in the tank?': 'ടാങ്കിൽ എത്ര ഡീസൽ ബാക്കിയുണ്ട്?',
+  'What does the load plan say?': 'ലോഡ് പ്ലാൻ എന്താണ് പറയുന്നത്?',
+  'Show me the tanker plan for the next few days': 'അടുത്ത ഏതാനും ദിവസത്തെ ടാങ്കർ പ്ലാൻ കാണിക്കൂ',
+  'Is my supply open or stopped?': 'എന്റെ സപ്ലൈ തുറന്നിട്ടുണ്ടോ നിലച്ചോ?',
+  'How many of today’s tank water checks are recorded?':
+    'ഇന്നത്തെ ടാങ്ക് വെള്ളപരിശോധനകളിൽ എത്രയെണ്ണം രേഖപ്പെടുത്തി?',
+  'Washroom cleanliness': 'വാഷ്റൂമിന്റെ വൃത്തി',
+  'Branded fuels': 'ബ്രാൻഡഡ് ഇന്ധനങ്ങൾ',
+  'Dealer commission paid': 'ഡീലർ കമ്മീഷൻ നൽകി',
+  'Licence fee (SSLF) recovered': 'ലൈസൻസ് ഫീസ് (SSLF) തിരികെ പിടിച്ചു',
+  'Xtra Power machine monthly rental': 'Xtra Power മെഷീൻ പ്രതിമാസ വാടക',
+  'K0 merchant consent charge': 'K0 മർച്ചന്റ് സമ്മത ചാർജ്',
+  'Machinery lease / rental charge': 'മെഷിനറി പാട്ടം / വാടക ചാർജ്',
+  'Site modernisation EMI recovered': 'സൈറ്റ് മോഡേണൈസേഷൻ EMI തിരിച്ചുപിടിച്ചത്',
+  'Corpus fund EMI recovered': 'കോർപ്പസ് ഫണ്ട് EMI തിരിച്ചുപിടിച്ചത്',
+  'Fleet card settlement reversed': 'ഫ്ലീറ്റ് കാർഡ് സെറ്റിൽമെന്റ് തിരിച്ചാക്കി',
+  'Indian Oil': 'ഇന്ത്യൻ ഓയിൽ',
+  'Bharat Petroleum': 'ഭാരത് പെട്രോളിയം',
+  'Hindustan Petroleum': 'ഹിന്ദുസ്ഥാൻ പെട്രോളിയം',
 };
