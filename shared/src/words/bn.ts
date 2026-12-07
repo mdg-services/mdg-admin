@@ -4133,4 +4133,10 @@ export const words: Readonly<Record<string, string>> = {
   '{0} things left today': 'আজ {0}টি কাজ বাকি',
   ' — {0} late': ' — {0} দেরি',
   'Valid till {expiresOn}.': 'এটি {expiresOn} পর্যন্ত বৈধ থাকবে।',
+  'Short by: {rupees}': 'এই পরিমাণ ঘাটতি: {rupees}',
+  'Filed, {fmtDay}': 'জমা দেওয়া হয়েছে, {fmtDay}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds}-এর মধ্যে (আশা করা হচ্ছে {fmtSeconds2})',
+  'Started {start}': 'শুরু হয়েছে {start}',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} পোর্টালে আছে ({what}){status}; এখনও কোনো ট্যাঙ্কার নেই{checked}',
 };
