@@ -3726,4 +3726,88 @@ export const words: Readonly<Record<string, string>> = {
   '"{name}" cannot be answered here.': '"{name}" याचे उत्तर येथे देता येत नाही.',
   'One of these questions is not on the form any more. Please open the form again.':
     'यांपैकी एक प्रश्न आता फॉर्मवर नाही. कृपया फॉर्म पुन्हा उघडा.',
+  '{0} tank gave no reading and is not counted':
+    '{0} टाकीने रीडिंग दिले नाही आणि ती हिशोबात धरलेली नाही',
+  '{0} tanks gave no reading and are not counted':
+    '{0} टाक्यांनी रीडिंग दिले नाही आणि त्या हिशोबात धरलेल्या नाहीत',
+  'Complaint filed, number {0}.': 'तक्रार नोंदवली आहे, क्रमांक {0}.',
+  'Complaint filed.': 'तक्रार नोंदवली आहे.',
+  'Complaint filed again, new number {0}.': 'तक्रार पुन्हा नोंदवली आहे, नवीन क्रमांक {0}.',
+  'Complaint filed again.': 'तक्रार पुन्हा नोंदवली आहे.',
+  'Complaint filed ({0})': 'तक्रार नोंदवली आहे ({0})',
+  'Engineer {0} ({1}) is on it.': 'इंजिनिअर {0} ({1}) यावर काम करत आहेत.',
+  'Engineer {0} is on it.': 'इंजिनिअर {0} यावर काम करत आहेत.',
+  'He is expected within {0} hours.': 'ते {0} तासांच्या आत येणे अपेक्षित आहे.',
+  "Your Dealer's Kavach bill was due on {0}.": 'तुमचे Dealer Kavach बिल {0} रोजी भरायचे होते.',
+  'Tanker number now: {0} (was {1})': 'टँकर नंबर आता: {0} (आधी {1})',
+  'Tanker number now: {0}': 'टँकर नंबर आता: {0}',
+  'We have entered the acknowledgement for tanker {0} on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'आम्ही तुमच्या वतीने टँकर {0} ची पोच भरली आहे. वाहनाची स्थिती {1} अशी भरली आहे; आम्ही वाहनाची तपासणी केलेली नाही.',
+  'We have entered the acknowledgement for tanker {0} ({1} invoices) on your behalf. The vehicle condition is entered as {2}; we have not inspected the vehicle.':
+    'आम्ही तुमच्या वतीने टँकर {0} ({1} इन्व्हॉइस) ची पोच भरली आहे. वाहनाची स्थिती {2} अशी भरली आहे; आम्ही वाहनाची तपासणी केलेली नाही.',
+  'We have entered the acknowledgement for tanker on your behalf. The vehicle condition is entered as {0}; we have not inspected the vehicle.':
+    'आम्ही तुमच्या वतीने टँकरची पोच भरली आहे. वाहनाची स्थिती {0} अशी भरली आहे; आम्ही वाहनाची तपासणी केलेली नाही.',
+  'We have entered the acknowledgement for tanker ({0} invoices) on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'आम्ही तुमच्या वतीने टँकरची ({0} इन्व्हॉइस) पोच भरली आहे. वाहनाची स्थिती {1} अशी भरली आहे; आम्ही वाहनाची तपासणी केलेली नाही.',
+  'Please note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    'कृपया लक्षात घ्या: पोर्टलवर तूट दिसत आहे. आम्ही कोणताही क्लेम भरलेला नाही; बदलासाठी कृपया तुमच्या IndianOil सेल्स ऑफिसरशी बोला.',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil च्या पोर्टलवर {0} DU OTP पोच बाकी आहेत:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil च्या पोर्टलवर एक DU OTP पोच बाकी आहे:',
+  '• DU {0}, nozzle {1} — {2}': '• DU {0}, नोझल {1} — {2}',
+  'Tank {0}': 'टाकी {0}',
+  '{0} total ({1} tanks)': 'एकूण {0} ({1} टाक्या)',
+  'Read at {0}': '{0} वाजता वाचले',
+  '{0} of {1} windows recorded': '{1} पैकी {0} वेळा नोंदवल्या',
+  '{0} to {1}': '{0} ते {1}',
+  '{0}evaporation & handling on sales ({1} L)': '{0}विक्रीवरील बाष्पीभवन आणि हाताळणी ({1} L)',
+  'Stock at 6 AM, {0}': 'सकाळी 6 वाजताचा स्टॉक, {0}',
+  'Tanker {0}': 'टँकर {0}',
+  'Order on {0}': '{0} रोजी ऑर्डर',
+  'Unload on {0}': '{0} रोजी उतरवणे',
+  'Orders for the next {0} days': 'पुढील {0} दिवसांच्या ऑर्डर',
+  'Deposit {0} before ordering': 'ऑर्डर देण्यापूर्वी {0} जमा करा',
+  'Credit covers this tanker ({0} available)': 'क्रेडिट या टँकरसाठी पुरेसे आहे ({0} उपलब्ध)',
+  '{0} of {1} · full list in the app': '{1} पैकी {0} · पूर्ण यादी ॲपमध्ये',
+  'Showing the {0} most recent of {1} — the totals below cover all {1}':
+    '{1} पैकी सर्वात अलीकडचे {0} दाखवत आहोत — खालील एकूण आकडे सर्व {1} चे आहेत',
+  'Charged, of these {0}': 'आकारले, यापैकी {0}',
+  'Paid to you, of these {0}': 'तुम्हाला दिलेले पेमेंट, यापैकी {0}',
+  '{0} condition(s) could not be read from the portal — please check those directly.':
+    '{0} स्थिती पोर्टलवरून वाचता आल्या नाहीत — कृपया त्या थेट तपासा.',
+  'Short: {0} L': 'तूट: {0} L',
+  '{0}: total short {1} L · claim short {2} L': '{0}: एकूण तूट {1} L · क्लेमची तूट {2} L',
+  'and {0} more — see the app': 'आणि आणखी {0} — ॲपमध्ये पहा',
+  '{0} items': '{0} बाबी',
+  '{0} items pending': '{0} बाबी बाकी',
+  '{0} acknowledgements': '{0} पोच',
+  'Order {0} is cancelled on the portal.': 'ऑर्डर {0} पोर्टलवर रद्द झाली आहे.',
+  'Your order is cancelled on the portal.': 'तुमची ऑर्डर पोर्टलवर रद्द झाली आहे.',
+  'The portal did not cancel order {0}.': 'पोर्टलने ऑर्डर {0} रद्द केली नाही.',
+  'The portal did not cancel your order.': 'पोर्टलने तुमची ऑर्डर रद्द केली नाही.',
+  "Cancel was pressed for order {0}, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ऑर्डर {0} साठी रद्द करा दाबले गेले, पण पोर्टलचे उत्तर वाचता आले नाही. आम्ही ऑर्डरची यादी तपासू आणि तुम्हाला सांगू.',
+  "Cancel was pressed for your order, but the portal's answer could not be read. We will check the order list and tell you.":
+    'तुमच्या ऑर्डरसाठी रद्द करा दाबले गेले, पण पोर्टलचे उत्तर वाचता आले नाही. आम्ही ऑर्डरची यादी तपासू आणि तुम्हाला सांगू.',
+  'Order {0} was not cancelled — the portal could not be reached within 30 minutes.':
+    'ऑर्डर {0} रद्द झाली नाही — 30 मिनिटांत पोर्टलशी संपर्क होऊ शकला नाही.',
+  'Your order was not cancelled — the portal could not be reached within 30 minutes.':
+    'तुमची ऑर्डर रद्द झाली नाही — 30 मिनिटांत पोर्टलशी संपर्क होऊ शकला नाही.',
+  "Order {0} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ऑर्डर {0} आता IndianOil च्या ऑर्डर यादीत नाही, त्यामुळे रद्द करण्यासारखे काही उरलेले नाही. आम्ही काहीही बदललेले नाही.',
+  "Your order is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'तुमची ऑर्डर आता IndianOil च्या ऑर्डर यादीत नाही, त्यामुळे रद्द करण्यासारखे काही उरलेले नाही. आम्ही काहीही बदललेले नाही.',
+  'Order {0} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ऑर्डर {0} रद्द झाली नाही — पोर्टलने ती रद्द करण्याचा पर्याय दिला नाही, किंवा आम्हाला निवडता येईल असे कारण दिले नाही. काहीही बदललेले नाही.',
+  'Your order was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'तुमची ऑर्डर रद्द झाली नाही — पोर्टलने ती रद्द करण्याचा पर्याय दिला नाही, किंवा आम्हाला निवडता येईल असे कारण दिले नाही. काहीही बदललेले नाही.',
+  'IndianOil has stopped your supply until it is submitted.':
+    'ती सादर होईपर्यंत IndianOil ने तुमचा पुरवठा थांबवला आहे.',
+  'It must be submitted soon, or IndianOil may stop your supply.':
+    'ते लवकर सादर करावे लागेल, नाहीतर IndianOil तुमचा पुरवठा थांबवू शकते.',
+  'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
+    'आम्ही ते तुमच्यासाठी सादर करू. खाली “Do it for me” दाबा आणि ते जे मागते ते पाठवा.',
+  'We have submitted the DU OTP acknowledgement to IndianOil:':
+    'आम्ही IndianOil कडे DU OTP पोच सादर केली आहे:',
 };
