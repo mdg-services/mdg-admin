@@ -25,10 +25,20 @@ const TABLES = new Map<Code, WordsTable>();
  * A key written with `{name}` holes ("We've sent the Daily Sales Report for {date}.") also matches a
  * sentence the code built with real values ("... for 4 Dec."), so a line made of variable parts is
  * translated by one key. Compiled once per table, only for keys that have a hole.
+ *
+ * What a hole may be, so that a template can never swallow more than a value:
+ *  - at most {@link MAX_HOLE} characters, and never across a sentence end (". ") or a new line, so a
+ *    short key cannot eat a second sentence and leave half the line in English;
+ *  - two holes with no fixed text between them are not a template at all (they match in a cubic
+ *    number of ways), and a key with more than {@link MAX_HOLES} holes is skipped.
+ * When several templates fit, the one with the MOST fixed text wins (ties: table order), so a longer,
+ * more exact key always beats a shorter one that is contained in it.
  */
 interface Template {
   /** The key's literal pieces between the holes, in order. */
   pieces: readonly string[];
+  /** How many characters of the key are fixed text. */
+  fixed: number;
   re: RegExp;
   /** Hole names, in the order of the capture groups. */
   names: readonly string[];
@@ -42,6 +52,14 @@ const SEEN_MAX = 4000;
 
 /** A template needs this much fixed text, or it would match almost any sentence. */
 const MIN_FIXED_TEXT = 12;
+/** The longest value a hole takes (a name, a date, a list of fuels), in characters. */
+const MAX_HOLE = 400;
+const MAX_HOLES = 5;
+/** A sentence longer than this is never matched against templates (a hostile or runaway string). */
+const MAX_INPUT = 1500;
+
+/** One hole: lazy, bounded, and stopped by a sentence end or a new line. */
+const HOLE = `((?:(?!\\. )[^\\n]){1,${MAX_HOLE}}?)`;
 
 function escapeRe(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -53,16 +71,22 @@ function compile(table: WordsTable): readonly Template[] {
     if (!/\{\w+\}/.test(key)) continue;
     const pieces = key.split(/\{\w+\}/);
     const names = [...key.matchAll(/\{(\w+)\}/g)].map((m) => m[1]!);
+    const fixed = pieces.join('').length;
     if (pieces.join('').trim().length < MIN_FIXED_TEXT) continue;
-    // Non-greedy holes, anchored: a hole never swallows the fixed text after it.
-    const re = new RegExp(`^${pieces.map(escapeRe).join('(.+?)')}$`, 's');
-    out.push({ pieces, re, names, key });
+    if (names.length > MAX_HOLES) continue;
+    // Two holes touching each other (nothing between them) cannot be told apart.
+    if (pieces.slice(1, -1).some((piece) => piece === '')) continue;
+    // Anchored; the fixed text after a hole ends it.
+    const re = new RegExp(`^${pieces.map(escapeRe).join(HOLE)}$`);
+    out.push({ pieces, fixed, re, names, key });
   }
-  return out;
+  // Most fixed text first: the exact, longer key wins over a short one it contains. Stable for ties.
+  return out.sort((x, y) => y.fixed - x.fixed);
 }
 
 /** The line written for a sentence built from a key with holes, or `undefined`. */
 function overlayTemplate(lang: Code, table: WordsTable, english: string): string | undefined {
+  if (english.length > MAX_INPUT) return undefined;
   let templates = TEMPLATES.get(lang);
   if (!templates) {
     templates = compile(table);
@@ -78,7 +102,8 @@ function overlayTemplate(lang: Code, table: WordsTable, english: string): string
   if (known !== undefined) return known === null ? undefined : known;
   let found: string | undefined;
   for (const t of templates) {
-    // Cheap rejections before the pattern: the first and last fixed pieces must be there.
+    // Cheap rejections before the pattern: long enough, and the first and last fixed pieces are there.
+    if (english.length < t.fixed + t.names.length) continue;
     const first = t.pieces[0]!;
     const last = t.pieces[t.pieces.length - 1]!;
     if (first && !english.startsWith(first)) continue;
