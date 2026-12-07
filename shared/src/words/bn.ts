@@ -4139,4 +4139,11 @@ export const words: Readonly<Record<string, string>> = {
   'Started {start}': 'শুরু হয়েছে {start}',
   '{no} is on the portal ({what}){status}; no tanker yet{checked}':
     '{no} পোর্টালে আছে ({what}){status}; এখনও কোনো ট্যাঙ্কার নেই{checked}',
+  'Next check: {nextWords}': 'পরের যাচাই: {nextWords}',
+  'FY {financialYear}': 'অর্থবছর {financialYear}',
+  'Before this: {fmtDay}': 'এর আগে: {fmtDay}',
+  'All clear {fmtClock}': 'সব ঠিক আছে {fmtClock}',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'ক্যালিব্রেশন ভর্তুকির দাবি {financialYear}: {fmtRs}',
+  'Next: {nextDate}': 'পরের তারিখ: {nextDate}',
 };
