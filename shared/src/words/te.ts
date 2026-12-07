@@ -4127,4 +4127,5 @@ export const words: Readonly<Record<string, string>> = {
   ' — {0} late': ' — {0} ఆలస్యం',
   '{en}\nDownload the PDF from eMaaptaul, then tap “Choose file” below and pick that PDF. A photo of the paper cannot be used.':
     '{en}\neMaaptaul నుండి PDF డౌన్‌లోడ్ చేసుకోండి, తర్వాత కింద ఉన్న “Choose file” నొక్కి ఆ PDF ని ఎంచుకోండి. పత్రం ఫోటోను ఉపయోగించలేము.',
+  'Valid till {expiresOn}.': '{expiresOn} వరకు చెల్లుబాటు అవుతుంది.',
 };
