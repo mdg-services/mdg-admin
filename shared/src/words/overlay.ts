@@ -26,22 +26,29 @@ const TABLES = new Map<Code, WordsTable>();
  * sentence the code built with real values ("... for 4 Dec."), so a line made of variable parts is
  * translated by one key. Compiled once per table, only for keys that have a hole.
  *
- * What a hole may be, so that a template can never swallow more than a value:
- *  - at most {@link MAX_HOLE} characters, and never across a sentence end (". ") or a new line, so a
- *    short key cannot eat a second sentence and leave half the line in English;
- *  - two holes with no fixed text between them are not a template at all (they match in a cubic
- *    number of ways), and a key with more than {@link MAX_HOLES} holes is skipped.
+ * What a hole may be:
+ *  - FREE: any text, with spaces, ". " and new lines inside (a name with initials, a list of bullet
+ *    lines, a portal's own sentence), from 1 to {@link MAX_HOLE} characters;
+ *  - except ONE case. A key that ends "... {hole}." (the hole followed by nothing but the final
+ *    sentence terminator) is a one-sentence key: its hole may not hold ". " or a new line, so it can
+ *    never swallow a second sentence and leave a half-translated line. A key that ends in a hole, or in
+ *    longer fixed text, is not restricted;
+ *  - holes that touch ("{a}{b}", the translation prints them back to back) are ONE hole: the whole
+ *    value goes to the first name and '' to the rest. That is only done when the translation prints
+ *    them touching and in the same order; otherwise the key is skipped.
  * When several templates fit, the one with the MOST fixed text wins (ties: table order), so a longer,
- * more exact key always beats a shorter one that is contained in it.
+ * more exact key always beats a shorter one contained in it. The work per sentence is bounded
+ * ({@link BUDGET} steps per template, {@link MAX_INPUT} characters in), so a hostile line is quick.
  */
 interface Template {
-  /** The key's literal pieces between the holes, in order. */
+  /** The key's fixed texts around the holes: pieces[0], hole 1, pieces[1], hole 2 ... pieces[n]. */
   pieces: readonly string[];
+  /** The names in each hole, in order (more than one name: touching holes). */
+  groups: readonly (readonly string[])[];
   /** How many characters of the key are fixed text. */
   fixed: number;
-  re: RegExp;
-  /** Hole names, in the order of the capture groups. */
-  names: readonly string[];
+  /** The last hole is followed by nothing but a sentence terminator: it may not hold ". " or a newline. */
+  restrictedLast: boolean;
   /** The translation, read lazily from the table. */
   key: string;
 }
@@ -52,36 +59,77 @@ const SEEN_MAX = 4000;
 
 /** A template needs this much fixed text, or it would match almost any sentence. */
 const MIN_FIXED_TEXT = 12;
-/** The longest value a hole takes (a name, a date, a list of fuels), in characters. */
-const MAX_HOLE = 400;
+/** The longest value a hole takes, in characters (a name, a date, a list, a portal message). */
+const MAX_HOLE = 1000;
 const MAX_HOLES = 5;
 /** A sentence longer than this is never matched against templates (a hostile or runaway string). */
 const MAX_INPUT = 1500;
-
-/** One hole: lazy, bounded, and stopped by a sentence end or a new line. */
-const HOLE = `((?:(?!\\. )[^\\n]){1,${MAX_HOLE}}?)`;
-
-function escapeRe(text: string): string {
-  return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-}
+/** Work allowed per template per sentence (positions tried). */
+const BUDGET = 4000;
+const TERMINATORS = '.!?।۔';
 
 function compile(table: WordsTable): readonly Template[] {
   const out: Template[] = [];
   for (const key of Object.keys(table)) {
     if (!/\{\w+\}/.test(key)) continue;
-    const pieces = key.split(/\{\w+\}/);
-    const names = [...key.matchAll(/\{(\w+)\}/g)].map((m) => m[1]!);
+    const parts = key.split(/\{(\w+)\}/); // even: fixed text, odd: a hole's name
+    const pieces: string[] = [parts[0]!];
+    const groups: string[][] = [];
+    for (let i = 1; i < parts.length; i += 2) {
+      const name = parts[i]!;
+      const after = parts[i + 1] ?? '';
+      if (groups.length > 0 && pieces[pieces.length - 1] === '') {
+        groups[groups.length - 1]!.push(name); // touching the hole before it: the same hole
+        pieces[pieces.length - 1] = after;
+      } else {
+        groups.push([name]);
+        pieces.push(after);
+      }
+    }
     const fixed = pieces.join('').length;
     if (pieces.join('').trim().length < MIN_FIXED_TEXT) continue;
-    if (names.length > MAX_HOLES) continue;
-    // Two holes touching each other (nothing between them) cannot be told apart.
-    if (pieces.slice(1, -1).some((piece) => piece === '')) continue;
-    // Anchored; the fixed text after a hole ends it.
-    const re = new RegExp(`^${pieces.map(escapeRe).join(HOLE)}$`);
-    out.push({ pieces, fixed, re, names, key });
+    if (groups.length > MAX_HOLES) continue;
+    const text = table[key];
+    if (text === undefined || text === '') continue;
+    // Touching holes need the translation to print them touching, in the same order.
+    if (groups.some((g) => g.length > 1 && !text.includes(g.map((n) => `{${n}}`).join('')))) continue;
+    const last = pieces[pieces.length - 1]!;
+    out.push({ pieces, groups, fixed, restrictedLast: last.length === 1 && TERMINATORS.includes(last), key });
   }
   // Most fixed text first: the exact, longer key wins over a short one it contains. Stable for ties.
   return out.sort((x, y) => y.fixed - x.fixed);
+}
+
+/** The values of the holes if `english` is this template filled in, else null. Bounded work. */
+function matchTemplate(t: Template, english: string): string[] | null {
+  const n = t.groups.length;
+  const first = t.pieces[0]!;
+  const last = t.pieces[n]!;
+  if (english.length < t.fixed + n) return null;
+  if (!english.startsWith(first) || !english.endsWith(last)) return null;
+  const end = english.length - last.length; // where the last hole must stop
+  const values: string[] = [];
+  let steps = 0;
+  const okLast = (hole: string) =>
+    !(t.restrictedLast && (hole.includes('\n') || hole.includes('. ')));
+  const place = (i: number, from: number): boolean => {
+    if (i === n - 1) {
+      const hole = english.slice(from, end);
+      if (hole.length < 1 || hole.length > MAX_HOLE || !okLast(hole)) return false;
+      values[i] = hole;
+      return true;
+    }
+    const piece = t.pieces[i + 1]!;
+    let at = english.indexOf(piece, from + 1);
+    while (at !== -1 && at - from <= MAX_HOLE && at + piece.length <= end) {
+      if (++steps > BUDGET) return false;
+      values[i] = english.slice(from, at);
+      if (place(i + 1, at + piece.length)) return true;
+      at = english.indexOf(piece, at + 1);
+    }
+    return false;
+  };
+  return place(0, first.length) ? values : null;
 }
 
 /** The line written for a sentence built from a key with holes, or `undefined`. */
@@ -102,19 +150,14 @@ function overlayTemplate(lang: Code, table: WordsTable, english: string): string
   if (known !== undefined) return known === null ? undefined : known;
   let found: string | undefined;
   for (const t of templates) {
-    // Cheap rejections before the pattern: long enough, and the first and last fixed pieces are there.
-    if (english.length < t.fixed + t.names.length) continue;
-    const first = t.pieces[0]!;
-    const last = t.pieces[t.pieces.length - 1]!;
-    if (first && !english.startsWith(first)) continue;
-    if (last && !english.endsWith(last)) continue;
-    const m = t.re.exec(english);
-    if (!m) continue;
-    const text = table[t.key];
-    if (text === undefined || text === '') continue;
+    const held = matchTemplate(t, english);
+    if (!held) continue;
+    const text = table[t.key]!;
     const values: Record<string, string> = {};
-    t.names.forEach((name, i) => {
-      if (!(name in values)) values[name] = m[i + 1]!;
+    t.groups.forEach((names, i) => {
+      names.forEach((name, j) => {
+        if (!(name in values)) values[name] = j === 0 ? held[i]! : '';
+      });
     });
     let complete = true;
     const filled = text.replace(/\{(\w+)\}/g, (hole, name: string) => {
