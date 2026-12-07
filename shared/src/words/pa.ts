@@ -2999,4 +2999,620 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'ਤੁਹਾਡੇ ਆਪਣੇ ਲੈਟਰਹੈੱਡ ਦੀ ਫੋਟੋ',
   "MDG's letterhead": 'MDG ਦਾ ਲੈਟਰਹੈੱਡ',
   'You choose only once': 'ਤੁਸੀਂ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਚੁਣਦੇ ਹੋ',
+  'Autopay did not go through': 'Autopay ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ',
+  'This outlet is not active any more.': 'ਇਹ ਪੈਟਰੋਲ ਪੰਪ ਹੁਣ ਚਾਲੂ ਨਹੀਂ ਹੈ।',
+  'This account is no longer active.': 'ਇਹ ਖਾਤਾ ਹੁਣ ਚਾਲੂ ਨਹੀਂ ਹੈ।',
+  'That report just changed. Try again.': 'ਉਹ ਰਿਪੋਰਟ ਹੁਣੇ ਬਦਲ ਗਈ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'ਹੁਣ ਭਰਨ ਲਈ ਕੁਝ ਨਹੀਂ ਹੈ: ਮਹੀਨਾ ਬਦਲ ਗਿਆ ਹੈ ਅਤੇ ਕੁੱਲ ਵਿੱਚ ਪੂਰਾ ਮਹੀਨਾ ਆ ਜਾਂਦਾ ਹੈ।',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1 ਤਾਰੀਖ਼ ਤੋਂ {days} ਤਾਰੀਖ਼ ਤੱਕ ਵਿਕੇ ਲੀਟਰ ਦੱਸੋ, 0 ਤੋਂ {max} ਤੱਕ ਦੇ ਨੰਬਰ ਵਜੋਂ।',
+  'The figure could not be saved to the DSR settings.':
+    'ਇਹ ਅੰਕੜਾ DSR ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।',
+  'That DU has nothing pending any more.': 'ਉਸ DU ਦਾ ਹੁਣ ਕੁਝ ਵੀ ਬਾਕੀ ਨਹੀਂ ਹੈ।',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'ਇਹ ਹੁਣੇ IndianOil ਨੂੰ ਜਮ੍ਹਾਂ ਕਰਵਾਇਆ ਜਾ ਰਿਹਾ ਹੈ। ਇੱਕ ਮਿੰਟ ਉਡੀਕ ਕਰੋ।',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫਿਕੇਟ ਸਾਡੇ ਕੋਲ ਅਜੇ ਨਹੀਂ ਹੈ। ਇਸ ਨੂੰ ਅੱਪਲੋਡ ਕਰੋ, ਜਾਂ eMaaptaul ਤੋਂ ਲਿਆਓ।',
+  'Something is still missing. Fill every step first.': 'ਕੁਝ ਅਜੇ ਵੀ ਬਾਕੀ ਹੈ। ਪਹਿਲਾਂ ਹਰ ਕਦਮ ਭਰੋ।',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'ਪੋਰਟਲ ਤੋਂ ਇਵੈਂਟ {id} ਦੀ OTP ਤਾਰੀਖ਼ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ, ਇਸ ਲਈ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦੀ ਤਾਰੀਖ਼ ਪਤਾ ਨਹੀਂ ਹੈ। MDG ਦੀ ਟੀਮ ਇਸ ਨੂੰ ਵੇਖੇਗੀ।',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'ਉਹ ਫ਼ਾਈਲ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਈ ਸੀ। ਇਸ ਨੂੰ ਦੁਬਾਰਾ ਅੱਪਲੋਡ ਕਰੋ।',
+  'The upload did not arrive. Upload the file again.':
+    'ਅੱਪਲੋਡ ਪਹੁੰਚਿਆ ਨਹੀਂ। ਫ਼ਾਈਲ ਦੁਬਾਰਾ ਅੱਪਲੋਡ ਕਰੋ।',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP acknowledgement ਸੇਵਾ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਨਾਲ ਜੁੜੀ ਹੋਈ ਨਹੀਂ ਹੈ।',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ DU OTP acknowledgement ਸੇਵਾ ਫ਼ਿਲਹਾਲ ਰੋਕੀ ਹੋਈ ਹੈ।',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ਡ੍ਰਿਲ ਸਿਰਫ਼ ਅੱਜ ਜਾਂ ਬੀਤੇ ਕੱਲ੍ਹ ਲਈ ਦਰਜ ਹੋ ਸਕਦੀ ਹੈ। ਦਿਨ ਦੁਬਾਰਾ ਚੁਣੋ।',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'ਅੱਜ ਲਈ ਡ੍ਰਿਲ ਦਰਜ ਕਰਨ ਵਿੱਚ ਹਾਲੇ ਬਹੁਤ ਜਲਦੀ ਹੈ। ਬੀਤੇ ਕੱਲ੍ਹ ਚੁਣੋ, ਜਾਂ ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'ਉਹ ਫੋਟੋ 5 MB ਤੋਂ ਵੱਡੀ ਹੈ, ਜੋ IndianOil ਦਾ ਪੇਜ ਨਹੀਂ ਲੈਂਦਾ। ਛੋਟੀ ਫੋਟੋ ਭੇਜੋ।',
+  'That file is not a picture. Send a photo of the drill.':
+    'ਉਹ ਫ਼ਾਈਲ ਤਸਵੀਰ ਨਹੀਂ ਹੈ। ਡ੍ਰਿਲ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'ਉਹ ਫ਼ਾਈਲ JPEG, PNG ਜਾਂ WebP ਤਸਵੀਰ ਨਹੀਂ ਹੈ। ਡ੍ਰਿਲ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'A mock drill report is already open for this outlet.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਮੌਕ ਡ੍ਰਿਲ ਦੀ ਰਿਪੋਰਟ ਪਹਿਲਾਂ ਹੀ ਖੁੱਲ੍ਹੀ ਹੈ।',
+  'There is no mock drill report open. Start one first.':
+    'ਕੋਈ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਖੁੱਲ੍ਹੀ ਨਹੀਂ ਹੈ। ਪਹਿਲਾਂ ਇੱਕ ਸ਼ੁਰੂ ਕਰੋ।',
+  'There is no mock drill report open.': 'ਕੋਈ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਖੁੱਲ੍ਹੀ ਨਹੀਂ ਹੈ।',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'ਇਹ ਹੁਣੇ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਖ਼ਲ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ। ਇੱਕ ਮਿੰਟ ਉਡੀਕ ਕਰੋ।',
+  'That report has already been sent. It cannot be changed now.':
+    'ਉਹ ਰਿਪੋਰਟ ਪਹਿਲਾਂ ਹੀ ਭੇਜੀ ਜਾ ਚੁੱਕੀ ਹੈ। ਹੁਣ ਇਸ ਨੂੰ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil ਕੋਲ Field Officer ਦੀ ਮਨਜ਼ੂਰੀ ਲਈ ਇੱਕ ਮੌਕ ਡ੍ਰਿਲ ਰਿਪੋਰਟ ਪਹਿਲਾਂ ਹੀ ਉਡੀਕ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਹਾਲੇ ਦੂਜੀ ਦਰਜ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ। ਅਸੀਂ ਦੁਬਾਰਾ ਜਾਂਚ ਕਰ ਰਹੇ ਹਾਂ; ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'The mock drill service is not switched on for this outlet.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਮੌਕ ਡ੍ਰਿਲ ਸੇਵਾ ਚਾਲੂ ਨਹੀਂ ਹੈ।',
+  'The mock drill service is not attached to this outlet.':
+    'ਮੌਕ ਡ੍ਰਿਲ ਸੇਵਾ ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਨਾਲ ਜੁੜੀ ਨਹੀਂ ਹੈ।',
+  'The mock drill service is paused for this outlet.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਮੌਕ ਡ੍ਰਿਲ ਸੇਵਾ ਕੁਝ ਸਮੇਂ ਲਈ ਰੋਕੀ ਹੋਈ ਹੈ।',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'ਇਸ ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਹਾਲੇ ਤੱਕ ਕੋਈ ਮੌਕ ਡ੍ਰਿਲ ਮਨਜ਼ੂਰ ਨਹੀਂ ਹੋਈ। ਨਵੀਂ ਸ਼ੁਰੂ ਕਰੋ।',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'ਇਹ ਰਿਪੋਰਟ ਪਿਛਲੀ ਡ੍ਰਿਲ ਨੂੰ ਹੀ ਵਰਤਦੀ ਹੈ। ਕੋਈ ਹੋਰ ਐਮਰਜੈਂਸੀ ਚੁਣਨ ਲਈ “A new kind of drill” ਚੁਣੋ।',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'ਇਹ ਰਿਪੋਰਟ ਪਿਛਲੀ ਡ੍ਰਿਲ ਦੀਆਂ ਫੋਟੋਆਂ ਹੀ ਵਰਤਦੀ ਹੈ। ਨਵੀਆਂ ਭੇਜਣ ਲਈ “A new kind of drill” ਚੁਣੋ।',
+  'Pick which emergency you practised first.': 'ਪਹਿਲਾਂ ਚੁਣੋ ਕਿ ਤੁਸੀਂ ਕਿਹੜੀ ਐਮਰਜੈਂਸੀ ਦਾ ਅਭਿਆਸ ਕੀਤਾ।',
+  'Send both photos of the drill first ({n} are needed).':
+    'ਪਹਿਲਾਂ ਡ੍ਰਿਲ ਦੀਆਂ ਦੋਵੇਂ ਫੋਟੋਆਂ ਭੇਜੋ ({n} ਚਾਹੀਦੀਆਂ ਹਨ)।',
+  'Say which day you did the drill first (today or yesterday).':
+    'ਪਹਿਲਾਂ ਦੱਸੋ ਕਿ ਡ੍ਰਿਲ ਕਿਸ ਦਿਨ ਕੀਤੀ ਸੀ (ਅੱਜ ਜਾਂ ਬੀਤੇ ਕੱਲ੍ਹ)।',
+  'The scenario and both photos are needed first.': 'ਪਹਿਲਾਂ ਹਾਲਾਤ ਅਤੇ ਦੋਵੇਂ ਫੋਟੋਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।',
+  'The approved drill is gone. Start a new one.': 'ਮਨਜ਼ੂਰ ਹੋਈ ਡ੍ਰਿਲ ਹੁਣ ਨਹੀਂ ਰਹੀ। ਨਵੀਂ ਸ਼ੁਰੂ ਕਰੋ।',
+  'There is no step before this one.': 'ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਕੋਈ ਕਦਮ ਨਹੀਂ ਹੈ।',
+  'That work permit is not here': 'ਉਹ ਵਰਕ ਪਰਮਿਟ ਇੱਥੇ ਨਹੀਂ ਹੈ',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'MDG ਇਸ ਪੰਪ ਲਈ ਇਸ ਵੇਲੇ ਵਰਕ ਪਰਮਿਟ ਜਾਰੀ ਨਹੀਂ ਕਰ ਸਕਦਾ (ਸੇਵਾ ਰੋਕੀ ਹੋਈ ਹੈ ਜਾਂ SDMS ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ)। ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਨੂੰ ਆਪ SDMS ਵਿੱਚ ਜਾਰੀ ਕਰੋ, ਜਾਂ ਇਸ ਚੈਟ ਵਿੱਚ MDG ਦੀ ਟੀਮ ਨੂੰ ਪੁੱਛੋ।',
+  'Finish the permit you are already filling in first.':
+    'ਪਹਿਲਾਂ ਉਹ ਪਰਮਿਟ ਪੂਰਾ ਕਰੋ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਭਰ ਰਹੇ ਹੋ।',
+  'That answer did not work. Please try again.':
+    'ਉਹ ਜਵਾਬ ਕੰਮ ਨਹੀਂ ਆਇਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
+  'No such file': 'ਇਹ ਫ਼ਾਈਲ ਨਹੀਂ ਮਿਲੀ',
+  'No such complaint': 'ਇਹ ਸ਼ਿਕਾਇਤ ਨਹੀਂ ਮਿਲੀ',
+  'This one is not yours to answer': 'ਇਸ ਦਾ ਜਵਾਬ ਦੇਣਾ ਤੁਹਾਡੇ ਵੱਲੋਂ ਨਹੀਂ ਹੈ',
+  'That is not one of the choices': 'ਇਹ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਨਹੀਂ ਹੈ',
+  'Tell me what is still wrong': 'ਦੱਸੋ ਕਿ ਹੁਣ ਵੀ ਕੀ ਗ਼ਲਤ ਹੈ',
+  'Pick one': 'ਇੱਕ ਚੁਣੋ',
+  'That does not fit the question': 'ਇਹ ਸਵਾਲ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ',
+  'Pick one of the buttons': 'ਬਟਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ',
+  'That is not in the summary': 'ਇਹ ਸਾਰ ਵਿੱਚ ਨਹੀਂ ਹੈ',
+  'It is not on the portal yet': 'ਇਹ ਹਾਲੇ ਪੋਰਟਲ ਉੱਤੇ ਨਹੀਂ ਹੈ',
+  'I could not read that day': 'ਮੈਂ ਉਹ ਦਿਨ ਪੜ੍ਹ ਨਹੀਂ ਸਕਿਆ',
+  'That day has not come yet': 'ਉਹ ਦਿਨ ਹਾਲੇ ਆਇਆ ਨਹੀਂ ਹੈ',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" ਖਾਲੀ ਨਹੀਂ ਛੱਡਿਆ ਜਾ ਸਕਦਾ। ਕੋਈ ਜਵਾਬ ਚੁਣੋ।',
+  '"{name}" — pick a state from the list.': '"{name}" — ਸੂਚੀ ਵਿੱਚੋਂ ਇੱਕ ਰਾਜ ਚੁਣੋ।',
+  '"{name}" — pick one of the choices.': '"{name}" — ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ।',
+  '"{name}" — write an answer.': '"{name}" — ਜਵਾਬ ਲਿਖੋ।',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਨੂੰ {max} ਅੱਖਰਾਂ ਜਾਂ ਇਸ ਤੋਂ ਘੱਟ ਰੱਖੋ।',
+  '"{name}" — write a number.': '"{name}" — ਨੰਬਰ ਲਿਖੋ।',
+  '"{name}" — the number cannot be less than {min}.': '"{name}" — ਨੰਬਰ {min} ਤੋਂ ਘੱਟ ਨਹੀਂ ਹੋ ਸਕਦਾ।',
+  '"{name}" — the number cannot be more than {max}.': '"{name}" — ਨੰਬਰ {max} ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦਾ।',
+  '"{name}" — answer yes or no.': '"{name}" — ਹਾਂ ਜਾਂ ਨਹੀਂ ਵਿੱਚ ਜਵਾਬ ਦਿਓ।',
+  '"{name}" — pick a real date.': '"{name}" — ਕੋਈ ਅਸਲੀ ਤਾਰੀਖ਼ ਚੁਣੋ।',
+  '"{name}" cannot be answered here.': '"{name}" ਦਾ ਜਵਾਬ ਇੱਥੇ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ।',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'ਇਹਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸਵਾਲ ਹੁਣ ਫਾਰਮ ਵਿੱਚ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਫਾਰਮ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।',
+  'DTO trade licence': 'DTO ਵਪਾਰਕ ਲਾਇਸੰਸ',
+  'Electrical audit compliance': 'ਬਿਜਲੀ ਆਡਿਟ ਦੀ ਪਾਲਣਾ',
+  'Density register page': 'ਘਣਤਾ ਰਜਿਸਟਰ ਦਾ ਪੰਨਾ',
+  'One flat photo of that day’s density register page, with the date and every line readable.':
+    'ਉਸ ਦਿਨ ਦੇ ਘਣਤਾ ਰਜਿਸਟਰ ਦੇ ਪੰਨੇ ਦੀ ਇੱਕ ਸਿੱਧੀ ਫੋਟੋ, ਜਿਸ ਵਿੱਚ ਤਾਰੀਖ਼ ਅਤੇ ਹਰ ਲਾਈਨ ਪੜ੍ਹੀ ਜਾ ਸਕੇ।',
+  'Send this register page?': 'ਇਹ ਰਜਿਸਟਰ ਦਾ ਪੰਨਾ ਭੇਜਣਾ ਹੈ?',
+  'Fire NOC': 'ਫਾਇਰ NOC',
+  'Every page of the fire NOC, with the date it is valid until clearly readable.':
+    'ਫਾਇਰ NOC ਦਾ ਹਰ ਪੰਨਾ, ਜਿਸ ਵਿੱਚ ਇਸ ਦੀ ਮਿਆਦ ਦੀ ਆਖ਼ਰੀ ਤਾਰੀਖ਼ ਸਾਫ਼ ਪੜ੍ਹੀ ਜਾ ਸਕੇ।',
+  'Send your fire NOC?': 'ਆਪਣਾ ਫਾਇਰ NOC ਭੇਜਣਾ ਹੈ?',
+  'A document MDG asked for': 'MDG ਵੱਲੋਂ ਮੰਗਿਆ ਗਿਆ ਇੱਕ ਕਾਗਜ਼',
+  'Photograph the whole paper MDG named, flat and in good light.':
+    'MDG ਨੇ ਜਿਸ ਕਾਗਜ਼ ਦਾ ਨਾਮ ਦੱਸਿਆ ਹੈ, ਉਸ ਦੀ ਪੂਰੀ ਫੋਟੋ ਸਿੱਧੀ ਅਤੇ ਚੰਗੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਖਿੱਚੋ।',
+  'Send this document?': 'ਇਹ ਕਾਗਜ਼ ਭੇਜਣਾ ਹੈ?',
+  'Explosive (PESO) licence': 'ਵਿਸਫੋਟਕ (PESO) ਲਾਇਸੰਸ',
+  'Every page of the PESO licence, with the date it runs to clearly readable.':
+    'PESO ਲਾਇਸੰਸ ਦਾ ਹਰ ਪੰਨਾ, ਜਿਸ ਵਿੱਚ ਇਹ ਜਿਸ ਤਾਰੀਖ਼ ਤੱਕ ਚੱਲਦਾ ਹੈ, ਉਹ ਸਾਫ਼ ਪੜ੍ਹੀ ਜਾ ਸਕੇ।',
+  'Send your explosive licence?': 'ਆਪਣਾ ਵਿਸਫੋਟਕ ਲਾਇਸੰਸ ਭੇਜਣਾ ਹੈ?',
+  'The whole trade licence, with the date it runs to clearly readable.':
+    'ਪੂਰਾ ਵਪਾਰਕ ਲਾਇਸੰਸ, ਜਿਸ ਵਿੱਚ ਇਹ ਜਿਸ ਤਾਰੀਖ਼ ਤੱਕ ਚੱਲਦਾ ਹੈ, ਉਹ ਸਾਫ਼ ਪੜ੍ਹੀ ਜਾ ਸਕੇ।',
+  'Send your trade licence?': 'ਆਪਣਾ ਵਪਾਰਕ ਲਾਇਸੰਸ ਭੇਜਣਾ ਹੈ?',
+  'Weights & Measures licence': 'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦਾ ਲਾਇਸੰਸ',
+  'The whole W&M licence, with the date it is valid till clearly readable.':
+    'ਪੂਰਾ W&M ਲਾਇਸੰਸ, ਜਿਸ ਵਿੱਚ ਇਸ ਦੀ ਮਿਆਦ ਦੀ ਆਖ਼ਰੀ ਤਾਰੀਖ਼ ਸਾਫ਼ ਪੜ੍ਹੀ ਜਾ ਸਕੇ।',
+  'Send your Weights & Measures licence?': 'ਆਪਣਾ ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦਾ ਲਾਇਸੰਸ ਭੇਜਣਾ ਹੈ?',
+  'Signed calibration claim letter': 'ਦਸਤਖ਼ਤ ਕੀਤਾ ਹੋਇਆ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਦਾਅਵਾ ਪੱਤਰ',
+  'The letter MDG sent, printed, signed and stamped by the owner — the whole page, clearly readable.':
+    'MDG ਵੱਲੋਂ ਭੇਜਿਆ ਗਿਆ ਪੱਤਰ, ਜਿਸ ਨੂੰ ਮਾਲਕ ਨੇ ਪ੍ਰਿੰਟ ਕਰਕੇ ਦਸਤਖ਼ਤ ਅਤੇ ਮੋਹਰ ਲਗਾਈ ਹੋਵੇ, ਪੂਰਾ ਪੰਨਾ ਸਾਫ਼ ਪੜ੍ਹਿਆ ਜਾ ਸਕੇ।',
+  'Send the signed letter?': 'ਦਸਤਖ਼ਤ ਕੀਤਾ ਹੋਇਆ ਪੱਤਰ ਭੇਜਣਾ ਹੈ?',
+  'Happy Independence Day': 'ਆਜ਼ਾਦੀ ਦਿਵਸ ਮੁਬਾਰਕ',
+  'Happy Republic Day': 'ਗਣਤੰਤਰ ਦਿਵਸ ਮੁਬਾਰਕ',
+  'Happy Diwali': 'ਦੀਵਾਲੀ ਮੁਬਾਰਕ',
+  'Happy Holi': 'ਹੋਲੀ ਮੁਬਾਰਕ',
+  'Happy New Year': 'ਨਵਾਂ ਸਾਲ ਮੁਬਾਰਕ',
+  "Update today's DSR (before 10 am)": 'ਅੱਜ ਦੀ DSR ਅੱਪਡੇਟ ਕਰੋ (ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ ਪਹਿਲਾਂ)',
+  "Copy yesterday's figures into the DSR book before 10 am. Send a photo of the full page.":
+    'ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ ਪਹਿਲਾਂ ਬੀਤੇ ਕੱਲ੍ਹ ਦੇ ਅੰਕੜੇ DSR ਬੁੱਕ ਵਿੱਚ ਉਤਾਰੋ। ਪੂਰੇ ਪੰਨੇ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'Update density book (before 10 am)': 'ਘਣਤਾ ਬੁੱਕ ਅੱਪਡੇਟ ਕਰੋ (ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ ਪਹਿਲਾਂ)',
+  'We read this from the density register page you send each morning. Nothing more to send.':
+    'ਅਸੀਂ ਇਹ ਉਸ ਘਣਤਾ ਰਜਿਸਟਰ ਦੇ ਪੰਨੇ ਤੋਂ ਪੜ੍ਹਦੇ ਹਾਂ ਜੋ ਤੁਸੀਂ ਹਰ ਸਵੇਰ ਭੇਜਦੇ ਹੋ। ਹੋਰ ਕੁਝ ਭੇਜਣ ਦੀ ਲੋੜ ਨਹੀਂ।',
+  'Update stock board (by 10 am)': 'ਸਟਾਕ ਬੋਰਡ ਅੱਪਡੇਟ ਕਰੋ (ਸਵੇਰੇ 10 ਵਜੇ ਤੱਕ)',
+  "Write the morning stock on the board. The photo must show the whole board and today's date.":
+    'ਬੋਰਡ ਉੱਤੇ ਸਵੇਰ ਦਾ ਸਟਾਕ ਲਿਖੋ। ਫੋਟੋ ਵਿੱਚ ਪੂਰਾ ਬੋਰਡ ਅਤੇ ਅੱਜ ਦੀ ਤਾਰੀਖ਼ ਦਿਖਣੀ ਚਾਹੀਦੀ ਹੈ।',
+  'Fill toilet inspection sheet': 'ਪਖਾਨੇ ਦੀ ਨਿਰੀਖਣ ਸ਼ੀਟ ਭਰੋ',
+  'Print the sheet, fill every time slot, sign it. Send a photo showing all rows and the signature.':
+    'ਸ਼ੀਟ ਪ੍ਰਿੰਟ ਕਰੋ, ਹਰ ਸਮੇਂ ਦਾ ਖਾਨਾ ਭਰੋ ਅਤੇ ਦਸਤਖ਼ਤ ਕਰੋ। ਸਾਰੀਆਂ ਕਤਾਰਾਂ ਅਤੇ ਦਸਤਖ਼ਤ ਦਿਖਾਉਂਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'Fill bathroom display sheet outside': 'ਬਾਹਰ ਬਾਥਰੂਮ ਡਿਸਪਲੇ ਸ਼ੀਟ ਭਰੋ',
+  'Print the sheet, put it on the bathroom door and fill it. Send a photo with the door in view.':
+    'ਸ਼ੀਟ ਪ੍ਰਿੰਟ ਕਰੋ, ਬਾਥਰੂਮ ਦੇ ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਲਗਾਓ ਅਤੇ ਭਰੋ। ਦਰਵਾਜ਼ੇ ਸਮੇਤ ਫੋਟੋ ਭੇਜੋ।',
+  'Display PESO licence number': 'PESO ਲਾਇਸੰਸ ਨੰਬਰ ਲਗਾਓ',
+  'The PESO licence number must be displayed where customers can see it. Photo must show the number clearly.':
+    'PESO ਲਾਇਸੰਸ ਨੰਬਰ ਉੱਥੇ ਲੱਗਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ ਜਿੱਥੇ ਗਾਹਕ ਵੇਖ ਸਕਣ। ਫੋਟੋ ਵਿੱਚ ਨੰਬਰ ਸਾਫ਼ ਦਿਖਣਾ ਚਾਹੀਦਾ ਹੈ।',
+  'Display emergency number outside': 'ਬਾਹਰ ਐਮਰਜੈਂਸੀ ਨੰਬਰ ਲਗਾਓ',
+  'Print the emergency numbers poster and put it up outside. Send a photo of it on the wall.':
+    'ਐਮਰਜੈਂਸੀ ਨੰਬਰਾਂ ਦਾ ਪੋਸਟਰ ਪ੍ਰਿੰਟ ਕਰੋ ਅਤੇ ਬਾਹਰ ਲਗਾਓ। ਕੰਧ ਉੱਤੇ ਲੱਗੇ ਪੋਸਟਰ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'Keep first-aid box stocked': 'ਫਸਟ-ਏਡ ਬਾਕਸ ਭਰਿਆ ਰੱਖੋ',
+  'Open the box and photograph everything inside. Medicines must be in date.':
+    'ਬਾਕਸ ਖੋਲ੍ਹੋ ਅਤੇ ਅੰਦਰ ਦੀ ਹਰ ਚੀਜ਼ ਦੀ ਫੋਟੋ ਖਿੱਚੋ। ਦਵਾਈਆਂ ਮਿਆਦ ਦੇ ਅੰਦਰ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।',
+  'Keep complaint book ready': 'ਸ਼ਿਕਾਇਤ ਬੁੱਕ ਤਿਆਰ ਰੱਖੋ',
+  'The complaint book must be at the counter. Photo shows the book open at the first page with the outlet name.':
+    'ਸ਼ਿਕਾਇਤ ਬੁੱਕ ਕਾਊਂਟਰ ਉੱਤੇ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ। ਫੋਟੋ ਵਿੱਚ ਬੁੱਕ ਪਹਿਲੇ ਪੰਨੇ ਉੱਤੇ ਖੁੱਲ੍ਹੀ ਹੋਵੇ ਅਤੇ ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਨਾਮ ਦਿਖੇ।',
+  'Keep stock variation within limit': 'ਸਟਾਕ ਵੇਰੀਏਸ਼ਨ ਹੱਦ ਦੇ ਅੰਦਰ ਰੱਖੋ',
+  "We read this from the day's DSR. Every product must be within the permitted variation.":
+    'ਅਸੀਂ ਇਹ ਦਿਨ ਦੀ DSR ਤੋਂ ਪੜ੍ਹਦੇ ਹਾਂ। ਹਰ ਪ੍ਰੋਡਕਟ ਇਜਾਜ਼ਤ ਵਾਲੀ ਵੇਰੀਏਸ਼ਨ ਦੇ ਅੰਦਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।',
+  'Keep DTO trade licence valid': 'DTO ਵਪਾਰਕ ਲਾਇਸੰਸ ਚਾਲੂ ਰੱਖੋ',
+  'We read the expiry date from your pump papers. Keep it renewed and the date filled in.':
+    'ਅਸੀਂ ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਕਾਗਜ਼ਾਤ ਤੋਂ ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ਼ ਪੜ੍ਹਦੇ ਹਾਂ। ਇਸ ਨੂੰ ਨਵਿਆ ਕੇ ਰੱਖੋ ਅਤੇ ਤਾਰੀਖ਼ ਭਰੀ ਰੱਖੋ।',
+  'Keep weights & measures certificate valid': 'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦਾ ਸਰਟੀਫਿਕੇਟ ਚਾਲੂ ਰੱਖੋ',
+  'We read the valid-till date from your pump papers. Keep it renewed and the date filled in.':
+    'ਅਸੀਂ ਤੁਹਾਡੇ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਕਾਗਜ਼ਾਤ ਤੋਂ ਮਿਆਦ ਦੀ ਆਖ਼ਰੀ ਤਾਰੀਖ਼ ਪੜ੍ਹਦੇ ਹਾਂ। ਇਸ ਨੂੰ ਨਵਿਆ ਕੇ ਰੱਖੋ ਅਤੇ ਤਾਰੀਖ਼ ਭਰੀ ਰੱਖੋ।',
+  'Upload TDS certificate to IOCL portal': 'TDS ਸਰਟੀਫਿਕੇਟ IOCL ਪੋਰਟਲ ਉੱਤੇ ਅੱਪਲੋਡ ਕਰੋ',
+  'Upload the TDS certificate on the IOCL portal. Send the portal page that shows it was uploaded.':
+    'TDS ਸਰਟੀਫਿਕੇਟ IOCL ਪੋਰਟਲ ਉੱਤੇ ਅੱਪਲੋਡ ਕਰੋ। ਪੋਰਟਲ ਦਾ ਉਹ ਪੰਨਾ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਦਿਖੇ ਕਿ ਇਹ ਅੱਪਲੋਡ ਹੋ ਗਿਆ ਹੈ।',
+  'File subsidy & claim in SDMS': 'SDMS ਵਿੱਚ ਸਬਸਿਡੀ ਅਤੇ ਦਾਅਵਾ ਦਾਖ਼ਲ ਕਰੋ',
+  'When you file a subsidy or claim in SDMS, send the page showing it was filed.':
+    'ਜਦੋਂ ਤੁਸੀਂ SDMS ਵਿੱਚ ਸਬਸਿਡੀ ਜਾਂ ਦਾਅਵਾ ਦਾਖ਼ਲ ਕਰੋ, ਤਾਂ ਉਹ ਪੰਨਾ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਦਿਖੇ ਕਿ ਇਹ ਦਾਖ਼ਲ ਹੋ ਗਿਆ ਹੈ।',
+  'Service the air compressor': 'ਏਅਰ ਕੰਪ੍ਰੈਸਰ ਦੀ ਸਰਵਿਸ ਕਰਵਾਓ',
+  'Send a photo of the service slip or the compressor with the service sticker. The date must be readable.':
+    'ਸਰਵਿਸ ਦੀ ਪਰਚੀ ਦੀ ਫੋਟੋ ਭੇਜੋ, ਜਾਂ ਸਰਵਿਸ ਸਟਿੱਕਰ ਵਾਲੇ ਕੰਪ੍ਰੈਸਰ ਦੀ ਫੋਟੋ ਭੇਜੋ। ਤਾਰੀਖ਼ ਪੜ੍ਹੀ ਜਾ ਸਕੇ।',
+  'Clean the underground tank chamber': 'ਜ਼ਮੀਨਦੋਜ਼ ਟੈਂਕ ਦਾ ਚੈਂਬਰ ਸਾਫ਼ ਕਰੋ',
+  'Open the tank chamber lid and photograph the inside. It must be clean and dry.':
+    'ਟੈਂਕ ਚੈਂਬਰ ਦਾ ਢੱਕਣ ਖੋਲ੍ਹੋ ਅਤੇ ਅੰਦਰ ਦੀ ਫੋਟੋ ਖਿੱਚੋ। ਇਹ ਸਾਫ਼ ਅਤੇ ਸੁੱਕਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।',
+  'Clean the water cooler area': 'ਪਾਣੀ ਠੰਢਾ ਕਰਨ ਵਾਲੇ ਕੂਲਰ ਦੀ ਜਗ੍ਹਾ ਸਾਫ਼ ਕਰੋ',
+  'Photograph the water cooler and the floor around it after cleaning.':
+    'ਸਫ਼ਾਈ ਤੋਂ ਬਾਅਦ ਵਾਟਰ ਕੂਲਰ ਅਤੇ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਫ਼ਰਸ਼ ਦੀ ਫੋਟੋ ਖਿੱਚੋ।',
+  'Clean the solar panels': 'ਸੋਲਰ ਪੈਨਲ ਸਾਫ਼ ਕਰੋ',
+  'Photograph the solar panels after cleaning. No dust or bird droppings on them.':
+    'ਸਫ਼ਾਈ ਤੋਂ ਬਾਅਦ ਸੋਲਰ ਪੈਨਲਾਂ ਦੀ ਫੋਟੋ ਖਿੱਚੋ। ਉਨ੍ਹਾਂ ਉੱਤੇ ਧੂੜ ਜਾਂ ਪੰਛੀਆਂ ਦੀ ਬਿੱਠ ਨਹੀਂ ਹੋਣੀ ਚਾਹੀਦੀ।',
+  'Display Servo neatly on island': 'ਆਈਲੈਂਡ ਉੱਤੇ Servo ਸਲੀਕੇ ਨਾਲ ਸਜਾਓ',
+  'Arrange the Servo oils neatly on the island. Photo shows the whole display.':
+    'Servo ਤੇਲ ਆਈਲੈਂਡ ਉੱਤੇ ਸਲੀਕੇ ਨਾਲ ਲਗਾਓ। ਫੋਟੋ ਵਿੱਚ ਪੂਰਾ ਡਿਸਪਲੇ ਦਿਖੇ।',
+  'Register equipment complaint': 'ਉਪਕਰਨ ਦੀ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰੋ',
+  'When a machine, dispenser or pipeline has a problem, send a photo of the complaint you registered.':
+    'ਜਦੋਂ ਕਿਸੇ ਮਸ਼ੀਨ, ਡਿਸਪੈਂਸਰ ਜਾਂ ਪਾਈਪਲਾਈਨ ਵਿੱਚ ਸਮੱਸਿਆ ਹੋਵੇ, ਤਾਂ ਤੁਹਾਡੇ ਵੱਲੋਂ ਦਰਜ ਕੀਤੀ ਸ਼ਿਕਾਇਤ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'Store product samples correctly': 'ਉਤਪਾਦ ਦੇ ਨਮੂਨੇ ਸਹੀ ਢੰਗ ਨਾਲ ਰੱਖੋ',
+  'After taking a product sample, send a photo of the sample box stored in its place.':
+    'ਉਤਪਾਦ ਦਾ ਨਮੂਨਾ ਲੈਣ ਤੋਂ ਬਾਅਦ, ਨਮੂਨੇ ਦੇ ਡੱਬੇ ਦੀ ਫੋਟੋ ਭੇਜੋ ਜੋ ਆਪਣੀ ਜਗ੍ਹਾ ਉੱਤੇ ਰੱਖਿਆ ਹੋਵੇ।',
+  'Do tanker decantation & paperwork': 'ਟੈਂਕਰ ਖਾਲੀ ਕਰਨ ਦਾ ਕੰਮ ਅਤੇ ਕਾਗਜ਼ੀ ਕਾਰਵਾਈ ਕਰੋ',
+  'After each tanker is emptied, send a photo of the decantation papers, signed.':
+    'ਹਰ ਟੈਂਕਰ ਖਾਲੀ ਹੋਣ ਤੋਂ ਬਾਅਦ, ਦਸਤਖ਼ਤ ਕੀਤੇ ਹੋਏ ਡੀਕੈਂਟੇਸ਼ਨ ਕਾਗਜ਼ਾਂ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'Fill mock drill on web portal': 'ਵੈੱਬ ਪੋਰਟਲ ਉੱਤੇ ਮੌਕ ਡ੍ਰਿਲ ਭਰੋ',
+  'We read this from the mock drill MDG filed for you. Nothing to send.':
+    'ਅਸੀਂ ਇਹ ਉਸ ਮੌਕ ਡ੍ਰਿਲ ਤੋਂ ਪੜ੍ਹਦੇ ਹਾਂ ਜੋ MDG ਨੇ ਤੁਹਾਡੇ ਲਈ ਦਾਖ਼ਲ ਕੀਤੀ ਹੈ। ਭੇਜਣ ਲਈ ਕੁਝ ਨਹੀਂ।',
+  'Complete safety declaration in SDMS': 'SDMS ਵਿੱਚ ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ ਪੂਰੀ ਕਰੋ',
+  'We read this from the safety declaration MDG files each day. Nothing to send.':
+    'ਅਸੀਂ ਇਹ ਉਸ ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ ਤੋਂ ਪੜ੍ਹਦੇ ਹਾਂ ਜੋ MDG ਹਰ ਰੋਜ਼ ਜਮ੍ਹਾਂ ਕਰਦਾ ਹੈ। ਭੇਜਣ ਲਈ ਕੁਝ ਨਹੀਂ ਹੈ।',
+  'Declare minimum wages in SDMS': 'SDMS ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਉਜਰਤ ਦੀ ਘੋਸ਼ਣਾ ਕਰੋ',
+  'Fill the minimum wages declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਮਜ਼ਦੂਰੀ ਦੀ ਡਿਕਲੇਰੇਸ਼ਨ ਭਰੋ। ਉਹ ਪੇਜ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਦਿਸੇ ਕਿ ਇਹ ਜਮ੍ਹਾਂ ਹੋ ਗਈ ਹੈ।',
+  'Declare cleanliness in SDMS': 'SDMS ਵਿੱਚ ਸਫ਼ਾਈ ਦੀ ਘੋਸ਼ਣਾ ਕਰੋ',
+  'Fill the cleanliness declaration in SDMS. Send the page showing it was submitted.':
+    'SDMS ਵਿੱਚ ਸਫ਼ਾਈ ਦੀ ਡਿਕਲੇਰੇਸ਼ਨ ਭਰੋ। ਉਹ ਪੇਜ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਦਿਸੇ ਕਿ ਇਹ ਜਮ੍ਹਾਂ ਹੋ ਗਈ ਹੈ।',
+  'Fill staff evaluation in SDMS': 'SDMS ਵਿੱਚ ਸਟਾਫ਼ ਦਾ ਮੁਲਾਂਕਣ ਭਰੋ',
+  'Fill the staff evaluation in SDMS. Send the page showing it was submitted.':
+    'SDMS ਵਿੱਚ ਸਟਾਫ਼ ਮੁਲਾਂਕਣ ਭਰੋ। ਉਹ ਪੰਨਾ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਦਿਸਦਾ ਹੈ ਕਿ ਇਹ ਜਮ੍ਹਾਂ ਹੋ ਗਿਆ ਹੈ।',
+  'Keep RO matching PESO map': 'ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਨਕਸ਼ਾ PESO ਦੇ ਨਕਸ਼ੇ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਰੱਖੋ',
+  'Keep the PESO approved map at the outlet. Send a photo of the map; it must match the layout.':
+    'PESO ਤੋਂ ਮਨਜ਼ੂਰ ਹੋਇਆ ਨਕਸ਼ਾ ਪੈਟਰੋਲ ਪੰਪ ਉੱਤੇ ਰੱਖੋ। ਨਕਸ਼ੇ ਦੀ ਫੋਟੋ ਭੇਜੋ; ਇਹ ਲੇਆਊਟ ਨਾਲ ਮੇਲ ਖਾਣਾ ਚਾਹੀਦਾ ਹੈ।',
+  'Renew NH/SH road NOC': 'NH/SH ਸੜਕ NOC ਦਾ ਨਵੀਨੀਕਰਨ ਕਰਵਾਓ',
+  'Send a photo or PDF of the current road NOC. The validity date must be readable.':
+    'ਮੌਜੂਦਾ ਸੜਕ NOC ਦੀ ਫੋਟੋ ਜਾਂ PDF ਭੇਜੋ। ਮਿਆਦ ਦੀ ਤਾਰੀਖ਼ ਪੜ੍ਹੀ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ।',
+  'Keep hydrometer/thermometer calibrated': 'ਹਾਈਡ੍ਰੋਮੀਟਰ/ਥਰਮਾਮੀਟਰ ਦੀ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਕਰਵਾ ਕੇ ਰੱਖੋ',
+  'Send a photo or PDF of the calibration certificate for the hydrometer and thermometer.':
+    'ਹਾਈਡ੍ਰੋਮੀਟਰ ਅਤੇ ਥਰਮਾਮੀਟਰ ਦੇ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਰਟੀਫਿਕੇਟ ਦੀ ਫੋਟੋ ਜਾਂ PDF ਭੇਜੋ।',
+  'Keep insurance renewed': 'ਬੀਮਾ ਨਵਾਂ ਕਰਵਾ ਕੇ ਰੱਖੋ',
+  'Send a photo or PDF of the current insurance paper. The end date must be readable.':
+    'ਮੌਜੂਦਾ ਬੀਮੇ ਦੇ ਕਾਗਜ਼ ਦੀ ਫੋਟੋ ਜਾਂ PDF ਭੇਜੋ। ਖ਼ਤਮ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਪੜ੍ਹੀ ਜਾਣੀ ਚਾਹੀਦੀ ਹੈ।',
+  'Keep MDG copy at the RO': 'MDG ਦੀ ਕਾਪੀ ਪੈਟਰੋਲ ਪੰਪ ਉੱਤੇ ਰੱਖੋ',
+  'Keep the MDG copy at the outlet. Photo shows the copy on the counter or file.':
+    'MDG ਦੀ ਕਾਪੀ ਪੈਟਰੋਲ ਪੰਪ ਉੱਤੇ ਰੱਖੋ। ਫੋਟੋ ਵਿੱਚ ਕਾਊਂਟਰ ਜਾਂ ਫ਼ਾਈਲ ਉੱਤੇ ਕਾਪੀ ਦਿਸਣੀ ਚਾਹੀਦੀ ਹੈ।',
+  'Number the earthing pits': 'ਅਰਥਿੰਗ ਪਿਟਾਂ ਉੱਤੇ ਨੰਬਰ ਲਗਾਓ',
+  'Every earthing pit has a painted number. Send a photo of each pit with its number.':
+    'ਹਰ ਅਰਥਿੰਗ ਪਿਟ ਉੱਤੇ ਪੇਂਟ ਨਾਲ ਨੰਬਰ ਲਿਖਿਆ ਹੋਇਆ ਹੈ। ਹਰ ਪਿਟ ਦੀ ਉਸ ਦੇ ਨੰਬਰ ਸਮੇਤ ਫੋਟੋ ਭੇਜੋ।',
+  'Give all staff ID cards': 'ਸਾਰੇ ਸਟਾਫ਼ ਨੂੰ ID ਕਾਰਡ ਦਿਓ',
+  'Every staff member wears an ID card. Send a group photo with the cards visible.':
+    'ਹਰ ਸਟਾਫ਼ ਮੈਂਬਰ ID ਕਾਰਡ ਪਾ ਕੇ ਰੱਖਦਾ ਹੈ। ਸਾਰਿਆਂ ਦੀ ਗਰੁੱਪ ਫੋਟੋ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਕਾਰਡ ਦਿਖਾਈ ਦੇਣ।',
+  'Keep staff photos on file': 'ਸਟਾਫ਼ ਦੀਆਂ ਫੋਟੋਆਂ ਫ਼ਾਈਲ ਵਿੱਚ ਰੱਖੋ',
+  'Keep a recent photo of every staff member on file. Send a photo of the file page.':
+    'ਹਰ ਸਟਾਫ਼ ਮੈਂਬਰ ਦੀ ਨਵੀਂ ਫੋਟੋ ਫ਼ਾਈਲ ਵਿੱਚ ਰੱਖੋ। ਫ਼ਾਈਲ ਦੇ ਪੰਨੇ ਦੀ ਫੋਟੋ ਭੇਜੋ।',
+  'File DAR in SDMS': 'SDMS ਵਿੱਚ DAR ਭਰੋ',
+  'File the yearly DAR in SDMS. Send the page showing it was submitted.':
+    'SDMS ਵਿੱਚ ਸਾਲਾਨਾ DAR ਭਰੋ। ਉਹ ਪੰਨਾ ਭੇਜੋ ਜਿਸ ਵਿੱਚ ਦਿਸਦਾ ਹੈ ਕਿ ਇਹ ਜਮ੍ਹਾਂ ਹੋ ਗਿਆ ਹੈ।',
+  'Display trade licence copy': 'ਵਪਾਰਕ ਲਾਇਸੈਂਸ ਦੀ ਕਾਪੀ ਲਗਾਓ',
+  'Display a copy of the trade licence. Photo shows the copy on the wall, readable.':
+    'ਵਪਾਰਕ ਲਾਇਸੈਂਸ ਦੀ ਕਾਪੀ ਲਗਾਓ। ਫੋਟੋ ਵਿੱਚ ਕੰਧ ਉੱਤੇ ਲੱਗੀ ਕਾਪੀ ਪੜ੍ਹਨ ਯੋਗ ਦਿਸਣੀ ਚਾਹੀਦੀ ਹੈ।',
+  'Display GST certificate copy': 'GST ਸਰਟੀਫ਼ਿਕੇਟ ਦੀ ਕਾਪੀ ਲਗਾਓ',
+  'Display a copy of the GST certificate. Photo shows the copy on the wall, readable.':
+    'GST ਸਰਟੀਫ਼ਿਕੇਟ ਦੀ ਇੱਕ ਕਾਪੀ ਲਗਾਓ। ਫੋਟੋ ਵਿੱਚ ਕੰਧ ਉੱਤੇ ਲੱਗੀ ਕਾਪੀ ਪੜ੍ਹਨ ਯੋਗ ਦਿਸਦੀ ਹੈ।',
+  'Display weights & measures copy': 'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਕਾਪੀ ਲਗਾਓ',
+  'Display a copy of the weights and measures certificate. Photo shows it on the wall, readable.':
+    'ਵਜ਼ਨ ਅਤੇ ਮਾਪ ਦੇ ਸਰਟੀਫਿਕੇਟ ਦੀ ਕਾਪੀ ਲਗਾਓ। ਫੋਟੋ ਵਿੱਚ ਕੰਧ ਉੱਤੇ ਲੱਗੀ ਕਾਪੀ ਪੜ੍ਹਨ ਯੋਗ ਦਿਸਣੀ ਚਾਹੀਦੀ ਹੈ।',
+  'Make work permit in SDMS': 'SDMS ਵਿੱਚ ਵਰਕ ਪਰਮਿਟ ਬਣਾਓ',
+  'Before any repair or digging work, make the work permit in SDMS and send the permit page.':
+    'ਕੋਈ ਵੀ ਮੁਰੰਮਤ ਜਾਂ ਖੁਦਾਈ ਦਾ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ SDMS ਵਿੱਚ ਵਰਕ ਪਰਮਿਟ ਬਣਾਓ ਅਤੇ ਪਰਮਿਟ ਦਾ ਪੇਜ ਭੇਜੋ।',
+  'Keep quality & quantity kit ready': 'ਗੁਣਵੱਤਾ ਅਤੇ ਮਾਤਰਾ ਦੀ ਕਿੱਟ ਤਿਆਰ ਰੱਖੋ',
+  'Lay out the 5-litre measure, filter paper and density kit. One photo with all of it.':
+    '5 ਲੀਟਰ ਦਾ ਮਾਪ, ਫ਼ਿਲਟਰ ਪੇਪਰ ਅਤੇ ਘਣਤਾ ਕਿੱਟ ਵਿਛਾ ਕੇ ਰੱਖੋ। ਸਭ ਕੁਝ ਇੱਕੋ ਫੋਟੋ ਵਿੱਚ ਹੋਵੇ।',
+  'Display safety signage': 'ਸੁਰੱਖਿਆ ਦੇ ਸਾਈਨ ਲਗਾਓ',
+  'Safety posters (no smoking, switch off engine, no mobile) are up. Photo shows them on the forecourt.':
+    'ਸੁਰੱਖਿਆ ਦੇ ਪੋਸਟਰ (ਸਿਗਰਟ ਪੀਣੀ ਮਨ੍ਹਾ ਹੈ, ਇੰਜਣ ਬੰਦ ਕਰੋ, ਮੋਬਾਈਲ ਦੀ ਵਰਤੋਂ ਮਨ੍ਹਾ ਹੈ) ਲੱਗੇ ਹੋਏ ਹਨ। ਫੋਟੋ ਵਿੱਚ ਉਹ ਫੋਰਕੋਰਟ ਉੱਤੇ ਦਿਸਣੇ ਚਾਹੀਦੇ ਹਨ।',
+  'Keep crocodile clips & bucket ready': 'ਮਗਰਮੱਛ ਕਲਿੱਪ ਅਤੇ ਬਾਲਟੀ ਤਿਆਰ ਰੱਖੋ',
+  'Keep the crocodile clip wires and the aluminium bucket ready. One photo with both.':
+    'ਮਗਰਮੱਛ ਕਲਿੱਪ ਵਾਲੀਆਂ ਤਾਰਾਂ ਅਤੇ ਐਲੂਮੀਨੀਅਮ ਦੀ ਬਾਲਟੀ ਤਿਆਰ ਰੱਖੋ। ਦੋਵੇਂ ਇੱਕੋ ਫੋਟੋ ਵਿੱਚ ਹੋਣ।',
+  'Keep tanker crocodile clips ready': 'ਟੈਂਕਰ ਦੇ ਮਗਰਮੱਛ ਕਲਿੱਪ ਤਿਆਰ ਰੱਖੋ',
+  'The tanker earthing clip wires are in place at the unloading point. Photo shows them.':
+    'ਟੈਂਕਰ ਦੀ ਅਰਥਿੰਗ ਕਲਿੱਪ ਵਾਲੀਆਂ ਤਾਰਾਂ ਖ਼ਾਲੀ ਕਰਨ ਵਾਲੀ ਥਾਂ ਉੱਤੇ ਲੱਗੀਆਂ ਹੋਈਆਂ ਹਨ। ਫੋਟੋ ਵਿੱਚ ਉਹ ਦਿਸਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।',
+  'Get the automation link at the pump working again — your vendor fixes this.':
+    'ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਆਟੋਮੇਸ਼ਨ ਲਿੰਕ ਦੁਬਾਰਾ ਚਾਲੂ ਕਰਵਾਓ — ਇਹ ਤੁਹਾਡਾ ਵੈਂਡਰ ਠੀਕ ਕਰਦਾ ਹੈ।',
+  'Approve the pending OTP on the portal.': 'ਪੋਰਟਲ ਉੱਤੇ ਪੈਂਡਿੰਗ OTP ਮਨਜ਼ੂਰ ਕਰੋ।',
+  'Take this up with your Sales Officer — the block is set on their side.':
+    'ਇਹ ਗੱਲ ਆਪਣੇ ਸੇਲਜ਼ ਅਫ਼ਸਰ ਕੋਲ ਚੁੱਕੋ — ਰੋਕ ਉਨ੍ਹਾਂ ਦੇ ਪਾਸੇ ਤੋਂ ਲੱਗੀ ਹੈ।',
+  'Check that every dispensing unit and tank is reporting again.':
+    'ਜਾਂਚ ਕਰੋ ਕਿ ਹਰ ਡਿਸਪੈਂਸਿੰਗ ਯੂਨਿਟ ਅਤੇ ਟੈਂਕ ਦੁਬਾਰਾ ਰਿਪੋਰਟ ਕਰ ਰਿਹਾ ਹੈ।',
+  'Conduct the quarterly mock drill and file the declaration on the portal.':
+    'ਤਿਮਾਹੀ ਮੌਕ ਡ੍ਰਿਲ ਕਰੋ ਅਤੇ ਪੋਰਟਲ ਉੱਤੇ ਡਿਕਲੇਰੇਸ਼ਨ ਜਮ੍ਹਾਂ ਕਰੋ।',
+  'Close the electrical audit points and upload the proof.':
+    'ਬਿਜਲੀ ਆਡਿਟ ਦੇ ਨੁਕਤੇ ਪੂਰੇ ਕਰੋ ਅਤੇ ਸਬੂਤ ਅੱਪਲੋਡ ਕਰੋ।',
+  'Put the outlet back on automation.': 'ਪੈਟਰੋਲ ਪੰਪ ਨੂੰ ਦੁਬਾਰਾ ਆਟੋਮੇਸ਼ਨ ਉੱਤੇ ਲਿਆਓ।',
+  'Counts only if completed before 10 AM.':
+    'ਸਿਰਫ਼ ਤਾਂ ਗਿਣਿਆ ਜਾਵੇਗਾ ਜੇ ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ ਪਹਿਲਾਂ ਪੂਰਾ ਹੋਇਆ ਹੋਵੇ।',
+  'per vehicle': 'ਪ੍ਰਤੀ ਗੱਡੀ',
+  'per ₹1000': 'ਪ੍ਰਤੀ ₹1000',
+  'per guest': 'ਪ੍ਰਤੀ ਮਹਿਮਾਨ',
+  'per customer': 'ਪ੍ਰਤੀ ਗਾਹਕ',
+  'per transaction': 'ਪ੍ਰਤੀ ਲੈਣ-ਦੇਣ',
+  'per item': 'ਪ੍ਰਤੀ ਚੀਜ਼',
+  'per tank': 'ਪ੍ਰਤੀ ਟੈਂਕ',
+  'per photo': 'ਪ੍ਰਤੀ ਫੋਟੋ',
+  'Clean the sales building and driveway': 'ਸੇਲਜ਼ ਬਿਲਡਿੰਗ ਅਤੇ ਡਰਾਈਵਵੇਅ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean sales building & driveway': 'ਸੇਲਜ਼ ਬਿਲਡਿੰਗ ਅਤੇ ਡਰਾਈਵਵੇਅ ਦੀ ਸਫ਼ਾਈ',
+  'Clean the DU island': 'DU ਆਈਲੈਂਡ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean DU island': 'DU ਆਈਲੈਂਡ ਦੀ ਸਫ਼ਾਈ',
+  'Maintain the air machine': 'ਏਅਰ ਮਸ਼ੀਨ ਦੀ ਸੰਭਾਲ ਕਰੋ',
+  'Maintain air machine': 'ਏਅਰ ਮਸ਼ੀਨ ਦੀ ਸੰਭਾਲ',
+  'Give air service to a customer': 'ਗਾਹਕ ਨੂੰ ਹਵਾ ਦੀ ਸੇਵਾ ਦਿਓ',
+  'Give air to a vehicle': 'ਗੱਡੀ ਵਿੱਚ ਹਵਾ ਭਰੋ',
+  'Clean the men’s and women’s toilets': 'ਮਰਦਾਂ ਅਤੇ ਔਰਤਾਂ ਦੇ ਟਾਇਲਟਾਂ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean the toilets': 'ਟਾਇਲਟਾਂ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean underground tank chamber': 'ਅੰਡਰਗਰਾਊਂਡ ਟੈਂਕ ਚੈਂਬਰ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean the water cooler outside and its surroundings':
+    'ਬਾਹਰ ਲੱਗੇ ਵਾਟਰ ਕੂਲਰ ਅਤੇ ਉਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean water cooler (outside)': 'ਵਾਟਰ ਕੂਲਰ (ਬਾਹਰੋਂ) ਦੀ ਸਫ਼ਾਈ',
+  'Clean the water cooler from inside': 'ਵਾਟਰ ਕੂਲਰ ਦੀ ਅੰਦਰੋਂ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean water cooler (inside)': 'ਵਾਟਰ ਕੂਲਰ (ਅੰਦਰੋਂ) ਦੀ ਸਫ਼ਾਈ',
+  'Clean solar panels': 'ਸੋਲਰ ਪੈਨਲਾਂ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Stay in proper uniform on the premises during duty hours':
+    'ਡਿਊਟੀ ਦੇ ਸਮੇਂ ਦੌਰਾਨ ਪੈਟਰੋਲ ਪੰਪ ਉੱਤੇ ਠੀਕ ਵਰਦੀ ਵਿੱਚ ਰਹੋ',
+  'Proper uniform on duty': 'ਡਿਊਟੀ ਉੱਤੇ ਠੀਕ ਵਰਦੀ',
+  'Clean uniform, shoes, I-card and cap.': 'ਸਾਫ਼ ਵਰਦੀ, ਜੁੱਤੇ, ID ਕਾਰਡ ਅਤੇ ਟੋਪੀ।',
+  'Clean the CCTV cameras': 'CCTV ਕੈਮਰਿਆਂ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean CCTV cameras': 'CCTV ਕੈਮਰਿਆਂ ਦੀ ਸਫ਼ਾਈ',
+  'Clean the electric panel': 'ਬਿਜਲੀ ਦੇ ਪੈਨਲ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean electric panel': 'ਬਿਜਲੀ ਦੇ ਪੈਨਲ ਦੀ ਸਫ਼ਾਈ',
+  'Clean and maintain all automation-related equipment':
+    'ਆਟੋਮੇਸ਼ਨ ਨਾਲ ਜੁੜੇ ਸਾਰੇ ਸਾਮਾਨ ਦੀ ਸਫ਼ਾਈ ਅਤੇ ਸੰਭਾਲ ਕਰੋ',
+  'Clean & maintain automation equipment': 'ਆਟੋਮੇਸ਼ਨ ਸਾਮਾਨ ਦੀ ਸਫ਼ਾਈ ਅਤੇ ਸੰਭਾਲ',
+  'Clean the inverter': 'ਇਨਵਰਟਰ ਦੀ ਸਫ਼ਾਈ ਕਰੋ',
+  'Clean inverter': 'ਇਨਵਰਟਰ ਦੀ ਸਫ਼ਾਈ',
+  'Clean and maintain the DU': 'DU ਦੀ ਸਫ਼ਾਈ ਅਤੇ ਸੰਭਾਲ ਕਰੋ',
+  'Clean & maintain DU': 'DU ਦੀ ਸਫ਼ਾਈ ਅਤੇ ਸੰਭਾਲ',
+  'Maintain the green area — watering, weeding, trimming plants':
+    'ਹਰਿਆਲੀ ਵਾਲੀ ਥਾਂ ਦੀ ਸੰਭਾਲ ਕਰੋ — ਪਾਣੀ ਦੇਣਾ, ਗੋਡੀ ਕਰਨੀ, ਬੂਟਿਆਂ ਦੀ ਕਾਂਟ-ਛਾਂਟ',
+  'Maintain green area': 'ਹਰਿਆਲੀ ਵਾਲੀ ਥਾਂ ਦੀ ਸੰਭਾਲ',
+  'Fix a technical problem in a tap, motor or flush':
+    'ਟੂਟੀ, ਮੋਟਰ ਜਾਂ ਫਲੱਸ਼ ਦੀ ਤਕਨੀਕੀ ਸਮੱਸਿਆ ਠੀਕ ਕਰੋ',
+  'Fix tap / motor / flush issue': 'ਟੂਟੀ / ਮੋਟਰ / ਫਲੱਸ਼ ਦੀ ਸਮੱਸਿਆ ਠੀਕ ਕਰੋ',
+  'Any other cleaning-related work beyond the above':
+    'ਉੱਪਰ ਦੱਸੇ ਕੰਮਾਂ ਤੋਂ ਇਲਾਵਾ ਸਫ਼ਾਈ ਨਾਲ ਜੁੜਿਆ ਕੋਈ ਹੋਰ ਕੰਮ',
+  'Other cleaning work': 'ਸਫ਼ਾਈ ਦਾ ਹੋਰ ਕੰਮ',
+  'Check the seals of all DUs': 'ਸਾਰੇ DU ਦੀਆਂ ਸੀਲਾਂ ਦੀ ਜਾਂਚ ਕਰੋ',
+  'Check all DU seals': 'ਸਾਰੇ DU ਦੀਆਂ ਸੀਲਾਂ ਦੀ ਜਾਂਚ ਕਰੋ',
+  'Handle DU problems/upkeep — rain protection, change nozzle/hose, fix oil leaks, clean filters, etc.':
+    'DU ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ ਅਤੇ ਸੰਭਾਲ ਦਾ ਕੰਮ ਵੇਖੋ — ਮੀਂਹ ਤੋਂ ਬਚਾਅ, ਨੋਜ਼ਲ/ਪਾਈਪ ਬਦਲਣਾ, ਤੇਲ ਦੇ ਲੀਕ ਠੀਕ ਕਰਨੇ, ਫਿਲਟਰ ਸਾਫ਼ ਕਰਨੇ ਆਦਿ।',
+  'DU upkeep (nozzle / hose / leak / filter)': 'DU ਦੀ ਸੰਭਾਲ (ਨੋਜ਼ਲ / ਪਾਈਪ / ਲੀਕ / ਫਿਲਟਰ)',
+  'Sell ₹1000 of HSD & XTRA GREEN from the nozzle': 'ਨੋਜ਼ਲ ਤੋਂ ₹1000 ਦਾ HSD ਅਤੇ XTRA GREEN ਵੇਚੋ',
+  'Sell HSD / XTRA GREEN': 'HSD / XTRA GREEN ਵੇਚੋ',
+  'Sell ₹1000 of MS & XP-95 from the nozzle': 'ਨੋਜ਼ਲ ਤੋਂ ₹1000 ਦਾ MS ਅਤੇ XP-95 ਵੇਚੋ',
+  'Clean the generator inside and out and add diesel':
+    'ਜਨਰੇਟਰ ਨੂੰ ਅੰਦਰੋਂ ਬਾਹਰੋਂ ਸਾਫ਼ ਕਰੋ ਅਤੇ ਡੀਜ਼ਲ ਪਾਓ',
+  'Clean generator & add diesel': 'ਜਨਰੇਟਰ ਸਾਫ਼ ਕਰੋ ਅਤੇ ਡੀਜ਼ਲ ਪਾਓ',
+  'With an entry in the generator log book.': 'ਜਨਰੇਟਰ ਦੀ ਲੌਗ ਬੁੱਕ ਵਿੱਚ ਐਂਟਰੀ ਸਮੇਤ।',
+  'Turn electric switches off and on daily': 'ਬਿਜਲੀ ਦੇ ਸਵਿੱਚ ਰੋਜ਼ ਬੰਦ ਅਤੇ ਚਾਲੂ ਕਰੋ',
+  'Daily electric switch on/off': 'ਰੋਜ਼ਾਨਾ ਬਿਜਲੀ ਦੇ ਸਵਿੱਚ ਬੰਦ/ਚਾਲੂ ਕਰੋ',
+  'Promptly, morning and evening.': 'ਸਮੇਂ ਸਿਰ, ਸਵੇਰੇ ਅਤੇ ਸ਼ਾਮ।',
+  'Check and fill the battery water': 'ਬੈਟਰੀ ਦਾ ਪਾਣੀ ਵੇਖੋ ਅਤੇ ਭਰੋ',
+  'Check & fill battery water': 'ਬੈਟਰੀ ਦਾ ਪਾਣੀ ਵੇਖੋ ਅਤੇ ਭਰੋ',
+  'Do proper marshaling': 'ਗੱਡੀਆਂ ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਖੜ੍ਹਾ ਕਰਵਾਓ (ਮਾਰਸ਼ਲਿੰਗ)',
+  'Proper marshaling': 'ਸਹੀ ਮਾਰਸ਼ਲਿੰਗ',
+  'Send customer vehicles to the right nozzle so they don’t wait.':
+    'ਗਾਹਕਾਂ ਦੀਆਂ ਗੱਡੀਆਂ ਨੂੰ ਸਹੀ ਨੋਜ਼ਲ ਵੱਲ ਭੇਜੋ ਤਾਂ ਜੋ ਉਨ੍ਹਾਂ ਨੂੰ ਉਡੀਕ ਨਾ ਕਰਨੀ ਪਵੇ।',
+  'Welcome a guest properly': 'ਮਹਿਮਾਨ ਦਾ ਠੀਕ ਢੰਗ ਨਾਲ ਸਵਾਗਤ ਕਰੋ',
+  'Welcome a guest': 'ਮਹਿਮਾਨ ਦਾ ਸਵਾਗਤ ਕਰੋ',
+  'Inform the dealer and MDG Services in an emergency':
+    'ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਡੀਲਰ ਅਤੇ MDG Services ਨੂੰ ਦੱਸੋ',
+  'Report an emergency': 'ਐਮਰਜੈਂਸੀ ਦੱਸੋ',
+  'Draw oil directly from the tanker lorry into the drum':
+    'ਟੈਂਕਰ ਲਾਰੀ ਤੋਂ ਤੇਲ ਸਿੱਧਾ ਡਰੰਮ ਵਿੱਚ ਕੱਢੋ',
+  'Tanker → drum oil transfer': 'ਟੈਂਕਰ → ਡਰੰਮ ਤੇਲ ਟ੍ਰਾਂਸਫਰ',
+  'Accompany the freight oil with the tanker': 'ਮਾਲ-ਭਾੜੇ ਵਾਲੇ ਤੇਲ ਦੇ ਟੈਂਕਰ ਦੇ ਨਾਲ ਜਾਓ',
+  'Accompany freight oil tanker': 'ਮਾਲ-ਭਾੜੇ ਵਾਲੇ ਤੇਲ ਦੇ ਟੈਂਕਰ ਦੇ ਨਾਲ ਜਾਓ',
+  'Do a transaction on the swiping machine': 'ਸਵਾਈਪ ਮਸ਼ੀਨ ਉੱਤੇ ਲੈਣ-ਦੇਣ ਕਰੋ',
+  'Swiping-machine transaction': 'ਸਵਾਈਪ ਮਸ਼ੀਨ ਦਾ ਲੈਣ-ਦੇਣ',
+  'Per item — litres do not matter.': 'ਪ੍ਰਤੀ ਆਈਟਮ — ਲੀਟਰ ਨਾਲ ਕੋਈ ਫ਼ਰਕ ਨਹੀਂ ਪੈਂਦਾ।',
+  'Any other DU-related work beyond the above':
+    'ਉੱਪਰ ਦੱਸੇ ਕੰਮਾਂ ਤੋਂ ਇਲਾਵਾ DU ਨਾਲ ਜੁੜਿਆ ਕੋਈ ਹੋਰ ਕੰਮ',
+  'Other DU work': 'DU ਦਾ ਹੋਰ ਕੰਮ',
+  'Fill the DSR book': 'DSR ਬੁੱਕ ਭਰੋ',
+  'Fill DSR book': 'DSR ਬੁੱਕ ਭਰੋ',
+  'Fill the density book': 'ਘਣਤਾ ਵਾਲੀ ਬੁੱਕ ਭਰੋ',
+  'Fill density book': 'ਘਣਤਾ ਬੁੱਕ ਭਰੋ',
+  'Fill the toilet inspection sheet': 'ਟਾਇਲਟ ਨਿਰੀਖਣ ਸ਼ੀਟ ਭਰੋ',
+  'Write the account book (Credit & Debit, Lubricant, Digital payment, etc.)':
+    'ਖਾਤਾ ਬਹੀ ਲਿਖੋ (ਕ੍ਰੈਡਿਟ ਅਤੇ ਡੈਬਿਟ, ਲੁਬਰੀਕੈਂਟ, ਡਿਜੀਟਲ ਭੁਗਤਾਨ ਆਦਿ)',
+  'Write account book': 'ਖਾਤਾ ਬੁੱਕ ਲਿਖੋ',
+  'Keep the stock board updated': 'ਸਟਾਕ ਬੋਰਡ ਨੂੰ ਅੱਪਡੇਟ ਰੱਖੋ',
+  'Update stock board': 'ਸਟਾਕ ਬੋਰਡ ਅੱਪਡੇਟ ਕਰੋ',
+  'Deposit cash in the bank': 'ਬੈਂਕ ਵਿੱਚ ਕੈਸ਼ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'Deposit cash in bank': 'ਬੈਂਕ ਵਿੱਚ ਕੈਸ਼ ਜਮ੍ਹਾਂ ਕਰੋ',
+  'For the whole day.': 'ਪੂਰੇ ਦਿਨ ਲਈ।',
+  'Fill the sampling box (complete task)': 'ਸੈਂਪਲਿੰਗ ਬਾਕਸ ਭਰੋ (ਪੂਰਾ ਕੰਮ)',
+  'Fill sampling box': 'ਸੈਂਪਲਿੰਗ ਬਾਕਸ ਭਰੋ',
+  'Empty and refill the tanker lorry in Automation':
+    'Automation ਵਿੱਚ ਟੈਂਕਰ ਲਾਰੀ ਖਾਲੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਭਰੋ',
+  'Automation: empty & refill tanker': 'Automation: ਟੈਂਕਰ ਖਾਲੀ ਕਰੋ ਅਤੇ ਭਰੋ',
+  'Help when the price does not change in Automation (after dealer approval)':
+    'ਜਦੋਂ ਆਟੋਮੇਸ਼ਨ ਵਿੱਚ ਕੀਮਤ ਨਾ ਬਦਲੇ ਤਾਂ ਮਦਦ ਕਰੋ (ਡੀਲਰ ਦੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਾਅਦ)',
+  'Help with Automation price change': 'ਆਟੋਮੇਸ਼ਨ ਦੀ ਕੀਮਤ ਬਦਲਣ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Help with any problem in Automation (after dealer approval)':
+    'Automation ਦੀ ਕਿਸੇ ਵੀ ਸਮੱਸਿਆ ਵਿੱਚ ਮਦਦ ਕਰੋ (ਡੀਲਰ ਦੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਾਅਦ)',
+  'Help with an Automation issue': 'Automation ਦੀ ਸਮੱਸਿਆ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Take a manual dip of the underground tank along with the water dip':
+    'ਪਾਣੀ ਦੀ ਡਿੱਪ ਦੇ ਨਾਲ ਜ਼ਮੀਨਦੋਜ਼ ਟੈਂਕ ਦੀ ਹੱਥ ਨਾਲ ਡਿੱਪ ਲਓ',
+  'Manual dip + water dip of tank': 'ਟੈਂਕ ਦੀ ਹੱਥ ਨਾਲ ਡਿੱਪ + ਪਾਣੀ ਦੀ ਡਿੱਪ',
+  '2 points for each tank.': 'ਹਰ ਟੈਂਕ ਲਈ 2 ਪੁਆਇੰਟ।',
+  'Report an emergency (major)': 'ਐਮਰਜੈਂਸੀ ਦੱਸੋ (ਵੱਡੀ)',
+  'Do all the paperwork for the tanker lorry': 'ਟੈਂਕਰ ਲਾਰੀ ਦਾ ਸਾਰਾ ਕਾਗਜ਼ੀ ਕੰਮ ਕਰੋ',
+  'Tanker paperwork': 'ਟੈਂਕਰ ਦੇ ਕਾਗਜ਼ਾਤ',
+  'Take the density of the tanker lorry': 'ਟੈਂਕਰ ਲਾਰੀ ਦੀ ਘਣਤਾ ਲਓ',
+  'Take tanker density': 'ਟੈਂਕਰ ਦੀ ਘਣਤਾ ਲਓ',
+  'Any other office-related work beyond the above':
+    'ਉੱਪਰ ਦੱਸੇ ਕੰਮਾਂ ਤੋਂ ਇਲਾਵਾ ਦਫ਼ਤਰ ਨਾਲ ਜੁੜਿਆ ਕੋਈ ਹੋਰ ਕੰਮ',
+  'Other office work': 'ਦਫ਼ਤਰ ਦਾ ਹੋਰ ਕੰਮ',
+  'Do the customer-attendant accounting (24-hour point)':
+    'ਗਾਹਕ-ਅਟੈਂਡੈਂਟ ਦਾ ਹਿਸਾਬ ਕਰੋ (24 ਘੰਟੇ ਦਾ ਪੁਆਇੰਟ)',
+  'Customer-attendant accounting': 'ਗਾਹਕ-ਅਟੈਂਡੈਂਟ ਦਾ ਹਿਸਾਬ',
+  'Shake out the tanker lorry when empty': "ਖਾਲੀ ਹੋਣ 'ਤੇ ਟੈਂਕਰ ਲਾਰੀ ਨੂੰ ਝਾੜੋ",
+  'Shake out empty tanker': 'ਖਾਲੀ ਟੈਂਕਰ ਝਾੜੋ',
+  'Take the tanker lorry dip (checking water dip too)':
+    'ਟੈਂਕਰ ਲਾਰੀ ਦੀ ਡਿੱਪ ਲਓ (ਪਾਣੀ ਦੀ ਡਿੱਪ ਵੀ ਜਾਂਚੋ)',
+  'Take tanker dip (water + product)': 'ਟੈਂਕਰ ਡਿੱਪ ਲਓ (ਪਾਣੀ + ਤੇਲ)',
+  'Get water & product dip recorded by the manager and ensure the office record.':
+    'ਮੈਨੇਜਰ ਤੋਂ ਪਾਣੀ ਅਤੇ ਤੇਲ ਦੀ ਡਿੱਪ ਦਰਜ ਕਰਵਾਓ ਅਤੇ ਦਫ਼ਤਰ ਦਾ ਰਿਕਾਰਡ ਪੱਕਾ ਕਰੋ।',
+  'Do the safety check of the tanker lorry': 'ਟੈਂਕਰ ਲਾਰੀ ਦੀ ਸੁਰੱਖਿਆ ਜਾਂਚ ਕਰੋ',
+  'Tanker safety check': 'ਟੈਂਕਰ ਸੁਰੱਖਿਆ ਜਾਂਚ',
+  'Attach and stow the crocodile clip while emptying the tanker lorry':
+    'ਟੈਂਕਰ ਲਾਰੀ ਖਾਲੀ ਕਰਦੇ ਸਮੇਂ ਕਰੋਕੋਡਾਈਲ ਕਲਿੱਪ ਲਾਓ ਅਤੇ ਸਾਂਭ ਕੇ ਰੱਖੋ',
+  'Crocodile clip on/off (tanker)': 'ਕਰੋਕੋਡਾਈਲ ਕਲਿੱਪ ਲਾਉਣਾ/ਹਟਾਉਣਾ (ਟੈਂਕਰ)',
+  'Attach and stow the fencing chain while emptying the tanker lorry':
+    'ਟੈਂਕਰ ਲਾਰੀ ਖਾਲੀ ਕਰਦੇ ਸਮੇਂ ਫੈਂਸਿੰਗ ਚੇਨ ਲਾਓ ਅਤੇ ਸਾਂਭ ਕੇ ਰੱਖੋ',
+  'Fencing chain on/off (tanker)': 'ਫੈਂਸਿੰਗ ਚੇਨ ਲਾਉਣਾ/ਹਟਾਉਣਾ (ਟੈਂਕਰ)',
+  'Help when there is a problem opening the tanker lorry’s e-lock':
+    "ਟੈਂਕਰ ਲਾਰੀ ਦਾ ਈ-ਲਾਕ ਖੋਲ੍ਹਣ ਵਿੱਚ ਸਮੱਸਿਆ ਹੋਣ 'ਤੇ ਮਦਦ ਕਰੋ",
+  'Help open tanker e-lock': 'ਟੈਂਕਰ ਦਾ ਈ-ਲਾਕ ਖੋਲ੍ਹਣ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Do any paint-related work inside the petrol pump':
+    'ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਅੰਦਰ ਪੇਂਟ ਨਾਲ ਜੁੜਿਆ ਕੋਈ ਵੀ ਕੰਮ ਕਰੋ',
+  'Paint work in the pump': 'ਪੰਪ ਵਿੱਚ ਪੇਂਟ ਦਾ ਕੰਮ',
+  'Park vehicles properly inside the petrol pump':
+    'ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਅੰਦਰ ਗੱਡੀਆਂ ਠੀਕ ਤਰ੍ਹਾਂ ਖੜ੍ਹੀਆਂ ਕਰੋ',
+  'Park vehicles properly': 'ਗੱਡੀਆਂ ਠੀਕ ਤਰ੍ਹਾਂ ਖੜ੍ਹੀਆਂ ਕਰੋ',
+  'Do electric work': 'ਬਿਜਲੀ ਦਾ ਕੰਮ ਕਰੋ',
+  'Electric work': 'ਬਿਜਲੀ ਦਾ ਕੰਮ',
+  'Inform all credit customers of their credit status (via SMS, WhatsApp or call)':
+    'ਸਾਰੇ ਕ੍ਰੈਡਿਟ ਗਾਹਕਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕ੍ਰੈਡਿਟ ਦੀ ਸਥਿਤੀ ਦੱਸੋ (SMS, WhatsApp ਜਾਂ ਫ਼ੋਨ ਰਾਹੀਂ)',
+  'Inform credit customer of balance': 'ਕ੍ਰੈਡਿਟ ਗਾਹਕ ਨੂੰ ਉਸ ਦੇ ਬੈਲੈਂਸ ਬਾਰੇ ਦੱਸੋ',
+  'Add a new customer': 'ਨਵਾਂ ਗਾਹਕ ਜੋੜੋ',
+  'Make the morning breakfast': 'ਸਵੇਰ ਦਾ ਨਾਸ਼ਤਾ ਬਣਾਓ',
+  'Make morning breakfast': 'ਸਵੇਰ ਦਾ ਨਾਸ਼ਤਾ ਬਣਾਓ',
+  'Help make the roti for breakfast': 'ਨਾਸ਼ਤੇ ਲਈ ਰੋਟੀਆਂ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Help make breakfast roti': 'ਨਾਸ਼ਤੇ ਦੀਆਂ ਰੋਟੀਆਂ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Make the afternoon meal (lunch)': 'ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ (ਲੰਚ) ਬਣਾਓ',
+  'Make lunch': 'ਲੰਚ ਬਣਾਓ',
+  'Make the night meal (dinner)': 'ਰਾਤ ਦਾ ਖਾਣਾ (ਡਿਨਰ) ਬਣਾਓ',
+  'Make dinner': 'ਡਿਨਰ ਬਣਾਓ',
+  'Help make the roti at night': 'ਰਾਤ ਨੂੰ ਰੋਟੀਆਂ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Help make dinner roti': 'ਡਿਨਰ ਦੀਆਂ ਰੋਟੀਆਂ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Wash the kitchen utensils': 'ਰਸੋਈ ਦੇ ਭਾਂਡੇ ਧੋਵੋ',
+  'Wash kitchen utensils': 'ਰਸੋਈ ਦੇ ਭਾਂਡੇ ਧੋਵੋ',
+  'Wash the guest utensils': 'ਮਹਿਮਾਨਾਂ ਦੇ ਭਾਂਡੇ ਧੋਵੋ',
+  'Wash guest utensils': 'ਮਹਿਮਾਨਾਂ ਦੇ ਭਾਂਡੇ ਧੋਵੋ',
+  'Bring the kitchen supplies from the market': 'ਬਾਜ਼ਾਰ ਤੋਂ ਰਸੋਈ ਦਾ ਸਾਮਾਨ ਲਿਆਓ',
+  'Bring kitchen supplies': 'ਰਸੋਈ ਦਾ ਸਾਮਾਨ ਲਿਆਓ',
+  'Drive the vehicle to the refinery, bring the load and return':
+    'ਗੱਡੀ ਰਿਫ਼ਾਈਨਰੀ ਲੈ ਜਾਓ, ਮਾਲ ਲਿਆਓ ਅਤੇ ਵਾਪਸ ਆਓ',
+  'Drive to refinery for load': 'ਮਾਲ ਲਈ ਰਿਫ਼ਾਈਨਰੀ ਤੱਕ ਗੱਡੀ ਚਲਾਓ',
+  'Accompany the tanker to the refinery for the load and return':
+    'ਮਾਲ ਲਈ ਟੈਂਕਰ ਦੇ ਨਾਲ ਰਿਫ਼ਾਈਨਰੀ ਜਾਓ ਅਤੇ ਵਾਪਸ ਆਓ',
+  'Accompany tanker for refinery load': 'ਰਿਫ਼ਾਈਨਰੀ ਦੇ ਮਾਲ ਲਈ ਟੈਂਕਰ ਦੇ ਨਾਲ ਜਾਓ',
+  'Help when the vehicle breaks down': "ਗੱਡੀ ਖਰਾਬ ਹੋਣ 'ਤੇ ਮਦਦ ਕਰੋ",
+  'Help with a vehicle breakdown': 'ਗੱਡੀ ਦੀ ਖਰਾਬੀ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Do some work on the vehicle to keep it from breaking down':
+    'ਗੱਡੀ ਨੂੰ ਖਰਾਬ ਹੋਣ ਤੋਂ ਬਚਾਉਣ ਲਈ ਕੁਝ ਕੰਮ ਕਰੋ',
+  'Preventive work on the vehicle': 'ਗੱਡੀ ਦਾ ਬਚਾਅ ਵਾਲਾ ਕੰਮ',
+  'Sell oil at the petrol pump from the mobile dispenser':
+    "ਪੈਟਰੋਲ ਪੰਪ 'ਤੇ ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਤੋਂ ਤੇਲ ਵੇਚੋ",
+  'Sell oil from mobile dispenser': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਤੋਂ ਤੇਲ ਵੇਚੋ',
+  'Help when the mobile dispenser has any kind of fault':
+    "ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਵਿੱਚ ਕਿਸੇ ਵੀ ਤਰ੍ਹਾਂ ਦੀ ਖਰਾਬੀ ਹੋਣ 'ਤੇ ਮਦਦ ਕਰੋ",
+  'Help with a mobile dispenser fault': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਦੀ ਖਰਾਬੀ ਵਿੱਚ ਮਦਦ ਕਰੋ',
+  'Load oil into the mobile dispenser': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਵਿੱਚ ਤੇਲ ਭਰੋ',
+  'Load oil into mobile dispenser': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਵਿੱਚ ਤੇਲ ਭਰੋ',
+  'Update the mobile dispenser accounts': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਦਾ ਹਿਸਾਬ ਅੱਪਡੇਟ ਕਰੋ',
+  'Update mobile dispenser accounts': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਦਾ ਹਿਸਾਬ ਅੱਪਡੇਟ ਕਰੋ',
+  "Share the mobile dispenser's totalizer reading on WhatsApp":
+    "ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਦੀ ਟੋਟਲਾਈਜ਼ਰ ਰੀਡਿੰਗ WhatsApp 'ਤੇ ਸਾਂਝੀ ਕਰੋ",
+  'Share totalizer reading on WhatsApp': "ਟੋਟਲਾਈਜ਼ਰ ਰੀਡਿੰਗ WhatsApp 'ਤੇ ਸਾਂਝੀ ਕਰੋ",
+  "Clean the mobile dispenser's filter": 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਦਾ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ',
+  'Clean mobile dispenser filter': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਦਾ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ',
+  'Go to another place and deliver oil from the mobile dispenser':
+    'ਕਿਸੇ ਹੋਰ ਥਾਂ ਜਾ ਕੇ ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਤੋਂ ਤੇਲ ਪਹੁੰਚਾਓ',
+  'Deliver oil off-site by mobile dispenser': 'ਮੋਬਾਈਲ ਡਿਸਪੈਂਸਰ ਨਾਲ ਪੰਪ ਤੋਂ ਬਾਹਰ ਤੇਲ ਪਹੁੰਚਾਓ',
+  'A positive variation beyond the limit: samples are drawn for lab testing and sales & supplies of all products are suspended immediately.':
+    'ਹੱਦ ਤੋਂ ਵੱਧ ਪਾਜ਼ੀਟਿਵ ਵੇਰੀਏਸ਼ਨ: ਲੈਬ ਵਿੱਚ ਟੈਸਟ ਲਈ ਸੈਂਪਲ ਲਏ ਜਾਂਦੇ ਹਨ ਅਤੇ ਸਾਰੇ ਪ੍ਰੋਡਕਟਾਂ ਦੀ ਵਿਕਰੀ ਅਤੇ ਸਪਲਾਈ ਤੁਰੰਤ ਰੋਕ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।',
+  'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
+    'ਹੱਦ ਤੋਂ ਵੱਧ ਨੈਗੇਟਿਵ ਵੇਰੀਏਸ਼ਨ: ਟੈਸਟ ਲਈ ਸੈਂਪਲ ਲਏ ਜਾਂਦੇ ਹਨ ਅਤੇ ਡੀਲਰ ਤੋਂ ਸਪੱਸ਼ਟੀਕਰਨ ਮੰਗਿਆ ਜਾਂਦਾ ਹੈ; ਜੇ ਉਹ ਤਸੱਲੀਬਖ਼ਸ਼ ਨਾ ਪਾਇਆ ਜਾਵੇ ਤਾਂ ਸਪਲਾਈ ਰੋਕ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।',
+  English: 'ਅੰਗਰੇਜ਼ੀ',
+  'What do I need to do now?': 'ਹੁਣ ਮੈਨੂੰ ਕੀ ਕਰਨਾ ਹੈ?',
+  'Where has my setup reached?': 'ਮੇਰਾ ਸੈੱਟਅੱਪ ਕਿੱਥੋਂ ਤੱਕ ਪਹੁੰਚਿਆ ਹੈ?',
+  'When will my services start?': 'ਮੇਰੀਆਂ ਸੇਵਾਵਾਂ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਣਗੀਆਂ?',
+  'When will I get my first report?': 'ਮੈਨੂੰ ਮੇਰੀ ਪਹਿਲੀ ਰਿਪੋਰਟ ਕਦੋਂ ਮਿਲੇਗੀ?',
+  'Where do I enter my login?': 'ਮੈਂ ਆਪਣਾ ਲੌਗਇਨ ਕਿੱਥੇ ਭਰਾਂ?',
+  'Where do I fill in the bill name and address?': 'ਮੈਂ ਬਿੱਲ ਦਾ ਨਾਮ ਅਤੇ ਪਤਾ ਕਿੱਥੇ ਭਰਾਂ?',
+  'What is the current stock?': 'ਮੌਜੂਦਾ ਸਟਾਕ ਕਿੰਨਾ ਹੈ?',
+  'Create indent': 'ਇੰਡੈਂਟ ਬਣਾਓ',
+  'Which of my services are running?': 'ਮੇਰੀਆਂ ਕਿਹੜੀਆਂ ਸੇਵਾਵਾਂ ਚੱਲ ਰਹੀਆਂ ਹਨ?',
+  'How far from a highway junction must a pump be?':
+    'ਹਾਈਵੇ ਦੇ ਚੌਰਾਹੇ ਤੋਂ ਪੈਟਰੋਲ ਪੰਪ ਕਿੰਨੀ ਦੂਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?',
+  'How much land does a pump need?': 'ਪੈਟਰੋਲ ਪੰਪ ਲਈ ਕਿੰਨੀ ਜ਼ਮੀਨ ਚਾਹੀਦੀ ਹੈ?',
+  'Which licences are needed?': 'ਕਿਹੜੇ ਲਾਇਸੰਸ ਚਾਹੀਦੇ ਹਨ?',
+  'How does dealer selection work?': 'ਡੀਲਰ ਦੀ ਚੋਣ ਕਿਵੇਂ ਹੁੰਦੀ ਹੈ?',
+  'What does it cost to build a pump?': 'ਪੈਟਰੋਲ ਪੰਪ ਬਣਾਉਣ ਵਿੱਚ ਕਿੰਨਾ ਖ਼ਰਚਾ ਆਉਂਦਾ ਹੈ?',
+  'What does PESO approve?': 'PESO ਕਿਸ ਚੀਜ਼ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੰਦਾ ਹੈ?',
+  'Credit & DOD Monitoring': 'ਕ੍ਰੈਡਿਟ ਅਤੇ DOD ਨਿਗਰਾਨੀ',
+  'Custom request': 'ਆਪਣੀ ਮੰਗ',
+  'Daily Sales Report': 'ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਦੀ ਰਿਪੋਰਟ',
+  'Inspection Reports': 'ਨਿਰੀਖਣ ਦੀਆਂ ਰਿਪੋਰਟਾਂ',
+  'IRAS shift data': 'IRAS ਦਾ ਸ਼ਿਫ਼ਟ ਡੇਟਾ',
+  'BPCL day readings': 'BPCL ਦੇ ਦਿਨ ਦੀਆਂ ਰੀਡਿੰਗਾਂ',
+  'HPCL day readings': 'HPCL ਦੇ ਦਿਨ ਦੀਆਂ ਰੀਡਿੰਗਾਂ',
+  'HPCL account and orders': 'HPCL ਦਾ ਖਾਤਾ ਅਤੇ ਆਰਡਰ',
+  'HPCL inspection reports': 'HPCL ਦੀਆਂ ਨਿਰੀਖਣ ਰਿਪੋਰਟਾਂ',
+  'TT Density': 'TT ਘਣਤਾ',
+  'Tanker documents': 'ਟੈਂਕਰ ਦੇ ਕਾਗਜ਼ਾਤ',
+  'Water ingress testing': 'ਪਾਣੀ ਦੀ ਘੁਸਪੈਠ ਦੀ ਜਾਂਚ',
+  'Calibration subsidy claim': 'ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ ਦਾ ਦਾਅਵਾ',
+  'DU OTP acknowledgement': 'DU OTP ਐਕਨਾਲੇਜਮੈਂਟ',
+  'Mock drill report': 'ਮੌਕ ਡ੍ਰਿੱਲ ਦੀ ਰਿਪੋਰਟ',
+  'Fuel orders': 'ਫ਼ਿਊਲ ਆਰਡਰ',
+  'Stock check': 'ਸਟਾਕ ਦੀ ਜਾਂਚ',
+  Complaints: 'ਸ਼ਿਕਾਇਤਾਂ',
+  'Work permits': 'ਵਰਕ ਪਰਮਿਟ',
+  'Forgot SDMS password': 'SDMS ਪਾਸਵਰਡ ਭੁੱਲ ਗਿਆ',
+  'Forgot old SDMS password': 'ਪੁਰਾਣਾ SDMS ਪਾਸਵਰਡ ਭੁੱਲ ਗਿਆ',
+  'Forgot IRAS password': 'IRAS ਪਾਸਵਰਡ ਭੁੱਲ ਗਿਆ',
+  "the day's sales and the stock in the tanks, as two sheets every day":
+    'ਦਿਨ ਦੀ ਵਿਕਰੀ ਅਤੇ ਟੈਂਕਾਂ ਵਿੱਚ ਸਟਾਕ, ਹਰ ਰੋਜ਼ ਦੋ ਸ਼ੀਟਾਂ ਵਿੱਚ',
+  "how much has to reach IndianOil's account, and by when":
+    'IndianOil ਦੇ ਖਾਤੇ ਵਿੱਚ ਕਿੰਨੀ ਰਕਮ ਪਹੁੰਚਣੀ ਹੈ, ਅਤੇ ਕਦੋਂ ਤੱਕ',
+  'the tank water checks, kept up to date on time':
+    'ਟੈਂਕ ਵਿੱਚ ਪਾਣੀ ਦੀ ਜਾਂਚ, ਸਮੇਂ ਸਿਰ ਪੂਰੀ ਰੱਖੀ ਹੋਈ',
+  "the density of each new tanker, as a report that opens from the team's note in your chat":
+    'ਹਰ ਨਵੇਂ ਟੈਂਕਰ ਦੀ ਘਣਤਾ, ਇੱਕ ਰਿਪੋਰਟ ਦੇ ਰੂਪ ਵਿੱਚ ਜੋ ਤੁਹਾਡੀ ਚੈਟ ਵਿੱਚ ਟੀਮ ਦੇ ਨੋਟ ਤੋਂ ਖੁੱਲ੍ਹਦੀ ਹੈ',
+  "your tanker's papers, such as the road permit, insurance and licences, kept in one place, with a warning in your chat before any of them runs out":
+    'ਤੁਹਾਡੇ ਟੈਂਕਰ ਦੇ ਕਾਗਜ਼ਾਤ, ਜਿਵੇਂ ਰੋਡ ਪਰਮਿਟ, ਇੰਸ਼ੋਰੈਂਸ ਅਤੇ ਲਾਇਸੈਂਸ, ਇੱਕ ਥਾਂ ਸਾਂਭ ਕੇ ਰੱਖੇ ਹੋਏ, ਅਤੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਦੇ ਵੀ ਖ਼ਤਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਡੀ ਚੈਟ ਵਿੱਚ ਚੇਤਾਵਨੀ',
+  'whether supply to the pump is open, and what to do if it stops':
+    'ਪੈਟਰੋਲ ਪੰਪ ਨੂੰ ਸਪਲਾਈ ਚਾਲੂ ਹੈ ਜਾਂ ਨਹੀਂ, ਅਤੇ ਜੇ ਰੁਕ ਜਾਵੇ ਤਾਂ ਕੀ ਕਰਨਾ ਹੈ',
+  "the pump's inspection reports, kept in one place":
+    'ਪੈਟਰੋਲ ਪੰਪ ਦੀਆਂ ਨਿਰੀਖਣ ਰਿਪੋਰਟਾਂ, ਇੱਕ ਥਾਂ ਸੰਭਾਲੀਆਂ ਹੋਈਆਂ',
+  'when to order the next tanker, planned a few days ahead':
+    'ਅਗਲਾ ਟੈਂਕਰ ਕਦੋਂ ਮੰਗਵਾਉਣਾ ਹੈ, ਕੁਝ ਦਿਨ ਪਹਿਲਾਂ ਤੋਂ ਯੋਜਨਾ ਬਣਾ ਕੇ',
+  'Satisfactory Darpan responses for consenting visitors, submitted to the mapped outlet page':
+    'ਸਹਿਮਤੀ ਦੇਣ ਵਾਲੇ ਵਿਜ਼ਟਰਾਂ ਦੇ ਤਸੱਲੀਬਖ਼ਸ਼ Darpan ਜਵਾਬ, ਜੋ ਜੋੜੇ ਹੋਏ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਪੇਜ ਉੱਤੇ ਜਮ੍ਹਾਂ ਕੀਤੇ ਜਾਂਦੇ ਹਨ',
+  'the readings of every shift, which the daily sales report is built from':
+    'ਹਰ ਸ਼ਿਫ਼ਟ ਦੀਆਂ ਰੀਡਿੰਗਾਂ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਦੀ ਰਿਪੋਰਟ ਬਣਦੀ ਹੈ',
+  "the day's meter and tank readings, which the daily sales report is built from":
+    'ਦਿਨ ਦੀਆਂ ਮੀਟਰ ਅਤੇ ਟੈਂਕ ਦੀਆਂ ਰੀਡਿੰਗਾਂ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਦੀ ਰਿਪੋਰਟ ਬਣਦੀ ਹੈ',
+  "an HPCL pump's day of meter and tank readings, which the daily sales report is built from":
+    'HPCL ਦੇ ਪੈਟਰੋਲ ਪੰਪ ਦੇ ਦਿਨ ਦੀਆਂ ਮੀਟਰ ਅਤੇ ਟੈਂਕ ਦੀਆਂ ਰੀਡਿੰਗਾਂ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਰੋਜ਼ਾਨਾ ਵਿਕਰੀ ਦੀ ਰਿਪੋਰਟ ਬਣਦੀ ਹੈ',
+  'what the pump owes HPCL, the interest HPCL charged on it, the payments HPCL received, and where each fuel order stands':
+    'ਪੈਟਰੋਲ ਪੰਪ ਨੇ HPCL ਨੂੰ ਕਿੰਨਾ ਦੇਣਾ ਹੈ, ਉਸ ਉੱਤੇ HPCL ਨੇ ਕਿੰਨਾ ਵਿਆਜ ਲਾਇਆ, HPCL ਨੂੰ ਕਿਹੜੇ ਭੁਗਤਾਨ ਮਿਲੇ, ਅਤੇ ਹਰ ਫ਼ਿਊਲ ਆਰਡਰ ਕਿਸ ਪੜਾਅ ਉੱਤੇ ਹੈ',
+  "an HPCL pump's QA inspection reports, kept in one place":
+    'HPCL ਦੇ ਪੈਟਰੋਲ ਪੰਪ ਦੀਆਂ QA ਨਿਰੀਖਣ ਰਿਪੋਰਟਾਂ, ਇੱਕ ਥਾਂ ਸੰਭਾਲੀਆਂ ਹੋਈਆਂ',
+  'any other piece of work the owner asks MDG for': 'ਮਾਲਕ ਵੱਲੋਂ MDG ਤੋਂ ਮੰਗਿਆ ਹੋਇਆ ਕੋਈ ਵੀ ਹੋਰ ਕੰਮ',
+  'the yearly calibration subsidy, claimed from IndianOil for the owner':
+    'ਸਾਲਾਨਾ ਕੈਲੀਬ੍ਰੇਸ਼ਨ ਸਬਸਿਡੀ, ਮਾਲਕ ਲਈ IndianOil ਤੋਂ ਮੰਗੀ ਹੋਈ',
+  "IndianOil's DU OTP acknowledgements, spotted and filed for the owner so supply is not stopped":
+    'IndianOil ਦੇ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ, ਜੋ ਮਾਲਕ ਲਈ ਲੱਭ ਕੇ ਜਮ੍ਹਾਂ ਕੀਤੇ ਜਾਂਦੇ ਹਨ ਤਾਂ ਜੋ ਸਪਲਾਈ ਰੋਕੀ ਨਾ ਜਾਵੇ',
+  "the emergency mock drill report filed on IndianOil's portal for the owner, from two photos and the kind of emergency practised":
+    'ਐਮਰਜੈਂਸੀ ਮੌਕ ਡ੍ਰਿੱਲ ਦੀ ਰਿਪੋਰਟ, ਦੋ ਫੋਟੋਆਂ ਅਤੇ ਅਭਿਆਸ ਕੀਤੀ ਗਈ ਐਮਰਜੈਂਸੀ ਦੀ ਕਿਸਮ ਤੋਂ, ਮਾਲਕ ਲਈ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਾਇਰ ਕੀਤੀ ਹੋਈ',
+  "IndianOil's dealer declarations kept up to date for the owner: the daily safety declaration, the weekly washroom cleanliness declaration from two photos, and the one-time standard form; MDG's team is told if the one-time Branded Fuels form is still empty":
+    'ਮਾਲਕ ਲਈ IndianOil ਦੀਆਂ ਡੀਲਰ ਡਿਕਲੇਰੇਸ਼ਨਾਂ ਅੱਪਡੇਟ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ: ਰੋਜ਼ ਦੀ ਸੁਰੱਖਿਆ ਡਿਕਲੇਰੇਸ਼ਨ, ਦੋ ਫੋਟੋਆਂ ਤੋਂ ਭਰੀ ਜਾਣ ਵਾਲੀ ਹਫ਼ਤੇ ਦੀ ਵਾਸ਼ਰੂਮ ਸਫ਼ਾਈ ਦੀ ਡਿਕਲੇਰੇਸ਼ਨ, ਅਤੇ ਇੱਕ ਵਾਰ ਦਾ ਸਟੈਂਡਰਡ ਫ਼ਾਰਮ; ਜੇ ਇੱਕ ਵਾਰ ਵਾਲਾ Branded Fuels ਫ਼ਾਰਮ ਹਾਲੇ ਵੀ ਖ਼ਾਲੀ ਹੈ ਤਾਂ MDG ਟੀਮ ਨੂੰ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ',
+  "the day's tanker receipts acknowledged on IndianOil's portal for the owner, with the vehicle condition entered as excellent and not inspected by MDG, and the portal's confirmation told to you in the chat and listed on your Today page under Done for you":
+    'ਦਿਨ ਦੀਆਂ ਟੈਂਕਰ ਦੀਆਂ acknowledgement, ਮਾਲਕ ਲਈ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਕੀਤੀਆਂ ਹੋਈਆਂ, ਵਾਹਨ ਦੀ ਹਾਲਤ "ਸ਼ਾਨਦਾਰ" ਭਰੀ ਹੋਈ ਅਤੇ MDG ਵੱਲੋਂ ਨਿਰੀਖਣ ਨਹੀਂ ਕੀਤਾ ਗਿਆ, ਅਤੇ ਪੋਰਟਲ ਦੀ ਪੁਸ਼ਟੀ ਤੁਹਾਨੂੰ ਚੈਟ ਵਿੱਚ ਦੱਸੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਤੁਹਾਡੇ Today ਪੰਨੇ ਉੱਤੇ "ਤੁਹਾਡੇ ਲਈ ਕੀਤਾ" ਹੇਠ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ',
+  "fuel orders (indents) placed on IndianOil's portal for the owner after the owner says yes to the order read back in the chat, every order tracked, and the owners and manager told in the chat the moment a tanker is assigned, with its number and shipment time":
+    'ਮਾਲਕ ਦੇ ਹਾਂ ਕਹਿਣ ਤੋਂ ਬਾਅਦ, ਚੈਟ ਵਿੱਚ ਪੜ੍ਹ ਕੇ ਸੁਣਾਏ ਗਏ ਆਰਡਰ ਮੁਤਾਬਕ, ਮਾਲਕ ਲਈ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਲਾਏ ਗਏ ਫ਼ਿਊਲ ਆਰਡਰ (ਇੰਡੈਂਟ), ਹਰ ਆਰਡਰ ਦੀ ਨਿਗਰਾਨੀ, ਅਤੇ ਜਿਸ ਪਲ ਟੈਂਕਰ ਅਲਾਟ ਹੋਵੇ, ਮਾਲਕਾਂ ਅਤੇ ਮੈਨੇਜਰ ਨੂੰ ਚੈਟ ਵਿੱਚ ਉਸ ਦਾ ਨੰਬਰ ਅਤੇ ਰਵਾਨਗੀ ਦਾ ਸਮਾਂ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ',
+  "the fuel in each tank right now, read from IRAS whenever the owner or manager asks in the chat, and shown as a report with each tank, its litres and the time of the reading, which opens from the team's note in the chat":
+    'ਹਰ ਟੈਂਕ ਵਿੱਚ ਇਸ ਵੇਲੇ ਕਿੰਨਾ ਬਾਲਣ ਹੈ, ਜਦੋਂ ਵੀ ਮਾਲਕ ਜਾਂ ਮੈਨੇਜਰ ਚੈਟ ਵਿੱਚ ਪੁੱਛੇ ਤਾਂ IRAS ਤੋਂ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਇੱਕ ਰਿਪੋਰਟ ਵਜੋਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਹਰ ਟੈਂਕ, ਉਸ ਦੇ ਲੀਟਰ ਅਤੇ ਰੀਡਿੰਗ ਦਾ ਸਮਾਂ ਹੁੰਦਾ ਹੈ, ਜੋ ਚੈਟ ਵਿੱਚ ਟੀਮ ਦੇ ਨੋਟ ਤੋਂ ਖੁੱਲ੍ਹਦੀ ਹੈ',
+  "the open points of IndianOil's electrical audit closed on the portal for the owner when the owner or manager asks in the chat: every point marked complied with the action taken as done, saved and submitted, and what was filed told in the chat":
+    'IndianOil ਦੇ ਬਿਜਲੀ ਆਡਿਟ ਦੇ ਖੁੱਲ੍ਹੇ ਨੁਕਤੇ, ਜਦੋਂ ਮਾਲਕ ਜਾਂ ਮੈਨੇਜਰ ਚੈਟ ਵਿੱਚ ਕਹੇ ਤਾਂ ਮਾਲਕ ਲਈ ਪੋਰਟਲ ਉੱਤੇ ਬੰਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ: ਹਰ ਨੁਕਤਾ ਪਾਲਣਾ ਕੀਤੀ ਹੋਈ ਵਜੋਂ ਚਿੰਨ੍ਹਿਤ, ਕੀਤੀ ਕਾਰਵਾਈ ਹੋ ਚੁੱਕੀ ਵਜੋਂ ਭਰੀ, ਸੁਰੱਖਿਅਤ ਕੀਤਾ ਅਤੇ ਜਮ੍ਹਾਂ ਕੀਤਾ, ਅਤੇ ਜੋ ਦਾਇਰ ਕੀਤਾ ਗਿਆ ਉਹ ਚੈਟ ਵਿੱਚ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ',
+  "something broken at the pump — the card machine, the automation, a dispenser or another facility — reported in the chat in your own words, filed on IndianOil's portal after your yes, followed step by step, and closed when you say it works again":
+    'ਪੈਟਰੋਲ ਪੰਪ ਉੱਤੇ ਕੁਝ ਟੁੱਟ ਗਿਆ ਹੋਵੇ, ਜਿਵੇਂ ਕਾਰਡ ਮਸ਼ੀਨ, ਆਟੋਮੇਸ਼ਨ, ਡਿਸਪੈਂਸਰ ਜਾਂ ਕੋਈ ਹੋਰ ਸਹੂਲਤ, ਤਾਂ ਉਹ ਤੁਹਾਡੇ ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਚੈਟ ਵਿੱਚ ਦੱਸੀ ਜਾਂਦੀ ਹੈ, ਤੁਹਾਡੇ ਹਾਂ ਕਹਿਣ ਤੋਂ ਬਾਅਦ IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਦਰਜ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਕਦਮ-ਦਰ-ਕਦਮ ਪਿੱਛਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਜਦੋਂ ਤੁਸੀਂ ਕਹੋ ਕਿ ਇਹ ਫਿਰ ਚੱਲ ਪਿਆ ਹੈ ਤਾਂ ਬੰਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ',
+  "the work permit an engineer needs before starting work at the pump, issued on SDMS from the chat: say who came and for what, MDG fills IndianOil's form, writes the letter of authorization on your letterhead, sends you the permit PDF, and closes it when you say the work is done":
+    'ਵਰਕ ਪਰਮਿਟ, ਜੋ ਇੰਜੀਨੀਅਰ ਨੂੰ ਪੈਟਰੋਲ ਪੰਪ ਉੱਤੇ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਚਾਹੀਦਾ ਹੁੰਦਾ ਹੈ, SDMS ਉੱਤੇ ਚੈਟ ਤੋਂ ਜਾਰੀ ਕੀਤਾ ਜਾਂਦਾ ਹੈ: ਤੁਸੀਂ ਦੱਸੋ ਕੌਣ ਆਇਆ ਅਤੇ ਕਿਸ ਕੰਮ ਲਈ, MDG IndianOil ਦਾ ਫ਼ਾਰਮ ਭਰਦਾ ਹੈ, ਤੁਹਾਡੇ ਲੈਟਰਹੈੱਡ ਉੱਤੇ ਆਥੋਰਾਈਜ਼ੇਸ਼ਨ ਲੈਟਰ ਲਿਖਦਾ ਹੈ, ਤੁਹਾਨੂੰ ਪਰਮਿਟ ਦੀ PDF ਭੇਜਦਾ ਹੈ, ਅਤੇ ਜਦੋਂ ਤੁਸੀਂ ਕੰਮ ਪੂਰਾ ਹੋਣ ਦੀ ਗੱਲ ਕਹਿੰਦੇ ਹੋ ਤਾਂ ਇਸ ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ',
+  "a new SDMS password when IndianOil expires the old one, set with the OTP from the owner's phone":
+    'ਨਵਾਂ SDMS ਪਾਸਵਰਡ ਜਦੋਂ IndianOil ਪੁਰਾਣੇ ਪਾਸਵਰਡ ਦੀ ਮਿਆਦ ਖ਼ਤਮ ਕਰ ਦਿੰਦਾ ਹੈ, ਜੋ ਮਾਲਕ ਦੇ ਫ਼ੋਨ ਉੱਤੇ ਆਏ OTP ਨਾਲ ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ',
+  "a new password for the old SDMS login (IndianOil's Business Login), set with the OTP from the owner's phone":
+    'ਪੁਰਾਣੇ SDMS ਲੌਗਇਨ (IndianOil ਦਾ Business Login) ਲਈ ਨਵਾਂ ਪਾਸਵਰਡ, ਜੋ ਮਾਲਕ ਦੇ ਫ਼ੋਨ ਉੱਤੇ ਆਏ OTP ਨਾਲ ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ',
+  "a new IRAS password when the owner has forgotten it, set with the OTP from the owner's phone":
+    'ਨਵਾਂ IRAS ਪਾਸਵਰਡ ਜਦੋਂ ਮਾਲਕ ਪੁਰਾਣਾ ਭੁੱਲ ਗਿਆ ਹੋਵੇ, ਜੋ ਮਾਲਕ ਦੇ ਫ਼ੋਨ ਉੱਤੇ ਆਏ OTP ਨਾਲ ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ',
+  'We have your message': 'ਸਾਨੂੰ ਤੁਹਾਡਾ ਮੈਸੇਜ ਮਿਲ ਗਿਆ ਹੈ',
+  'We are looking at it': 'ਅਸੀਂ ਇਸ ਨੂੰ ਵੇਖ ਰਹੇ ਹਾਂ',
+  'update by {when}': '{when} ਤੱਕ ਖ਼ਬਰ ਦੇਵਾਂਗੇ',
+  'We will look at this from 9 am': 'ਅਸੀਂ ਇਸ ਨੂੰ ਸਵੇਰੇ 9 ਵਜੇ ਤੋਂ ਵੇਖਾਂਗੇ',
+  'We are on it · update by {when}': 'ਅਸੀਂ ਇਸ ਉੱਤੇ ਲੱਗੇ ਹੋਏ ਹਾਂ · {when} ਤੱਕ ਖ਼ਬਰ ਦੇਵਾਂਗੇ',
+  'Taking a little longer than we said': 'ਦੱਸੇ ਸਮੇਂ ਨਾਲੋਂ ਥੋੜ੍ਹਾ ਵੱਧ ਸਮਾਂ ਲੱਗ ਰਿਹਾ ਹੈ',
+  'Done ✓': 'ਹੋ ਗਿਆ ✓',
+  "Send yesterday's DSR again": 'ਬੀਤੇ ਕੱਲ੍ਹ ਦੀ DSR ਦੁਬਾਰਾ ਭੇਜੋ',
+  'How much diesel did we sell today?': 'ਅੱਜ ਅਸੀਂ ਕਿੰਨਾ ਡੀਜ਼ਲ ਵੇਚਿਆ?',
+  'How much variation is there in diesel?': 'ਡੀਜ਼ਲ ਵਿੱਚ ਕਿੰਨੀ ਵੇਰੀਏਸ਼ਨ ਹੈ?',
+  'How much due do I have to pay today?': 'ਅੱਜ ਮੈਨੂੰ ਕਿੰਨਾ ਬਕਾਇਆ ਦੇਣਾ ਹੈ?',
+  'How much DOD is left?': 'DOD ਕਿੰਨਾ ਬਚਿਆ ਹੈ?',
+  'How much of my credit limit is left?': 'ਮੇਰੀ ਕ੍ਰੈਡਿਟ ਲਿਮਿਟ ਵਿੱਚੋਂ ਕਿੰਨੀ ਬਾਕੀ ਹੈ?',
+  'Place a load of 12 KL HSD': '12 KL HSD ਦਾ ਲੋਡ ਆਰਡਰ ਕਰੋ',
+  'Order 8 KL diesel and 4 KL petrol for tomorrow': 'ਭਲਕੇ ਲਈ 8 KL ਡੀਜ਼ਲ ਅਤੇ 4 KL ਪੈਟਰੋਲ ਆਰਡਰ ਕਰੋ',
+  'Cancel this order': 'ਇਹ ਆਰਡਰ ਰੱਦ ਕਰੋ',
+  'How much stock do I have?': 'ਮੇਰੇ ਕੋਲ ਕਿੰਨਾ ਸਟਾਕ ਹੈ?',
+  'How much diesel is left in the tank?': 'ਟੈਂਕ ਵਿੱਚ ਕਿੰਨਾ ਡੀਜ਼ਲ ਬਚਿਆ ਹੈ?',
+  'What does the load plan say?': 'ਲੋਡ ਪਲਾਨ ਕੀ ਕਹਿੰਦਾ ਹੈ?',
+  'Show me the tanker plan for the next few days': 'ਮੈਨੂੰ ਅਗਲੇ ਕੁਝ ਦਿਨਾਂ ਦਾ ਟੈਂਕਰ ਪਲਾਨ ਵਿਖਾਓ',
+  'Is my supply open or stopped?': 'ਮੇਰੀ ਸਪਲਾਈ ਚਾਲੂ ਹੈ ਜਾਂ ਰੁਕੀ ਹੋਈ ਹੈ?',
+  'How many of today’s tank water checks are recorded?':
+    'ਅੱਜ ਦੀਆਂ ਟੈਂਕ ਵਿੱਚ ਪਾਣੀ ਦੀਆਂ ਕਿੰਨੀਆਂ ਜਾਂਚਾਂ ਦਰਜ ਹੋਈਆਂ ਹਨ?',
+  'Washroom cleanliness': 'ਵਾਸ਼ਰੂਮ ਦੀ ਸਫ਼ਾਈ',
+  'MDG & Customer Service Standard': 'MDG ਅਤੇ ਗਾਹਕ ਸੇਵਾ ਦਾ ਮਿਆਰ',
+  'Branded fuels': 'ਬ੍ਰਾਂਡਿਡ ਬਾਲਣ',
+  'Dealer commission paid': 'ਡੀਲਰ ਕਮਿਸ਼ਨ ਦਾ ਭੁਗਤਾਨ ਹੋਇਆ',
+  'Licence fee (SSLF) recovered': 'ਲਾਇਸੈਂਸ ਫ਼ੀਸ (SSLF) ਵਸੂਲ ਕੀਤੀ ਗਈ',
+  'Xtra Power machine monthly rental': 'Xtra Power ਮਸ਼ੀਨ ਦਾ ਮਹੀਨਾਵਾਰ ਕਿਰਾਇਆ',
+  'K0 merchant consent charge': 'K0 ਮਰਚੈਂਟ ਸਹਿਮਤੀ ਦਾ ਚਾਰਜ',
+  'Machinery lease / rental charge': 'ਮਸ਼ੀਨਰੀ ਲੀਜ਼ / ਕਿਰਾਏ ਦਾ ਚਾਰਜ',
+  'Site modernisation EMI recovered': 'ਸਾਈਟ ਆਧੁਨਿਕੀਕਰਨ ਦੀ EMI ਵਸੂਲ ਕੀਤੀ ਗਈ',
+  'Corpus fund EMI recovered': 'ਕਾਰਪਸ ਫੰਡ ਦੀ EMI ਵਸੂਲ ਕੀਤੀ ਗਈ',
+  'Fleet card settlement reversed': 'ਫਲੀਟ ਕਾਰਡ ਦਾ ਨਿਪਟਾਰਾ ਉਲਟਾਇਆ ਗਿਆ',
+  'Indian Oil': 'ਇੰਡੀਅਨ ਆਇਲ',
+  'Bharat Petroleum': 'ਭਾਰਤ ਪੈਟਰੋਲੀਅਮ',
+  'Hindustan Petroleum': 'ਹਿੰਦੁਸਤਾਨ ਪੈਟਰੋਲੀਅਮ',
 };

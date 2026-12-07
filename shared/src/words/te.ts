@@ -3437,4 +3437,105 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'మీ సొంత లెటర్‌హెడ్ ఫోటో',
   "MDG's letterhead": 'MDG లెటర్‌హెడ్',
   'You choose only once': 'మీరు ఒక్కసారే ఎంచుకోవాలి',
+  'This outlet is not active any more.': 'ఈ పెట్రోల్ బంక్ ఇప్పుడు యాక్టివ్ గా లేదు.',
+  'This account is no longer active.': 'ఈ ఖాతా ఇప్పుడు యాక్టివ్ గా లేదు.',
+  'That report just changed. Try again.': 'ఆ రిపోర్ట్ ఇప్పుడే మారింది. మళ్ళీ ప్రయత్నించండి.',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'ఇప్పుడు నింపడానికి ఏమీ లేదు: నెల మారింది, మొత్తం నెల అంతటినీ కవర్ చేస్తోంది.',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1వ తేదీ నుండి {days}వ తేదీ వరకు అమ్మిన లీటర్లను 0 నుండి {max} మధ్య సంఖ్యగా ఇవ్వండి.',
+  'The figure could not be saved to the DSR settings.':
+    'ఆ సంఖ్యను DSR సెట్టింగ్స్ లో సేవ్ చేయలేకపోయాము.',
+  'That DU has nothing pending any more.': 'ఆ DU కి ఇక పెండింగ్ ఏమీ లేదు.',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'ఇప్పుడే IndianOil కి సమర్పిస్తున్నారు. ఒక నిమిషం ఆగండి.',
+  'There is no DU OTP acknowledgement pending.': 'DU OTP అక్నాలెడ్జ్మెంట్ ఏదీ పెండింగ్ లో లేదు.',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'ఈ పెట్రోల్ బంక్ కి మా దగ్గర ఇంకా క్యాలిబ్రేషన్ సర్టిఫికెట్ లేదు. దాన్ని అప్‌లోడ్ చేయండి, లేదా eMaaptaul నుండి తెచ్చుకోండి.',
+  'Something is still missing. Fill every step first.':
+    'ఇంకా ఏదో మిగిలి ఉంది. ముందు ప్రతి స్టెప్ నింపండి.',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'ఈవెంట్ {id} OTP తేదీ పోర్టల్ నుండి చదవడం కుదరలేదు, అందుకే కాలిబ్రేషన్ తేదీ తెలియదు. MDG టీమ్ దీన్ని చూస్తుంది.',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'ఆ ఫైల్ ఈ పెట్రోల్ బంక్ కోసం అప్‌లోడ్ కాలేదు. మళ్ళీ అప్‌లోడ్ చేయండి.',
+  'The upload did not arrive. Upload the file again.':
+    'అప్‌లోడ్ చేరలేదు. ఫైల్ ను మళ్ళీ అప్‌లోడ్ చేయండి.',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP అక్నాలెడ్జ్మెంట్ సర్వీస్ ఈ పెట్రోల్ బంక్ కి జత చేయలేదు.',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'DU OTP అక్నాలెడ్జ్మెంట్ సర్వీస్ ఈ పెట్రోల్ బంక్ కి తాత్కాలికంగా ఆగింది.',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'డ్రిల్ ను ఈ రోజు లేదా నిన్నటికి మాత్రమే నమోదు చేయవచ్చు. రోజును మళ్ళీ ఎంచుకోండి.',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'ఈ రోజుకు డ్రిల్ నమోదు చేయడానికి ఇంకా చాలా ముందుగా ఉంది. నిన్నటి రోజును ఎంచుకోండి, లేదా ఉదయం 10 గంటల తర్వాత మళ్ళీ ప్రయత్నించండి.',
+  'That file is not a picture. Send a photo of the drill.': 'ఆ ఫైల్ ఫోటో కాదు. డ్రిల్ ఫోటో పంపండి.',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'ఆ ఫైల్ JPEG, PNG లేదా WebP ఫోటో కాదు. డ్రిల్ ఫోటో పంపండి.',
+  'A mock drill report is already open for this outlet.':
+    'ఈ పెట్రోల్ బంక్ కి మాక్ డ్రిల్ రిపోర్ట్ ఇప్పటికే తెరిచి ఉంది.',
+  'There is no mock drill report open. Start one first.':
+    'తెరిచి ఉన్న మాక్ డ్రిల్ రిపోర్ట్ ఏదీ లేదు. ముందు ఒకటి మొదలుపెట్టండి.',
+  'There is no mock drill report open.': 'తెరిచి ఉన్న మాక్ డ్రిల్ రిపోర్ట్ ఏదీ లేదు.',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'ఇప్పుడే IndianOil పోర్టల్ లో దాఖలు చేస్తున్నారు. ఒక నిమిషం ఆగండి.',
+  'That report has already been sent. It cannot be changed now.':
+    'ఆ రిపోర్ట్ ఇప్పటికే పంపబడింది. ఇప్పుడు మార్చడం సాధ్యం కాదు.',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil దగ్గర ఫీల్డ్ ఆఫీసర్ ఆమోదం కోసం ఇప్పటికే ఒక మాక్ డ్రిల్ రిపోర్ట్ వేచి ఉంది, కాబట్టి మరొకటి ఇంకా ఫైల్ చేయలేము. మేము మళ్ళీ పరిశీలిస్తున్నాము; కొన్ని నిమిషాల్లో ప్రయత్నించండి.',
+  'The mock drill service is not switched on for this outlet.':
+    'ఈ పెట్రోల్ బంక్ కి మాక్ డ్రిల్ సర్వీస్ ఆన్ చేయలేదు.',
+  'The mock drill service is not attached to this outlet.':
+    'ఈ పెట్రోల్ బంక్ కి మాక్ డ్రిల్ సర్వీస్ జత చేయలేదు.',
+  'The mock drill service is paused for this outlet.':
+    'ఈ పెట్రోల్ బంక్ కి మాక్ డ్రిల్ సర్వీస్ ప్రస్తుతానికి ఆపి ఉంది.',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'ఈ పెట్రోల్ బంక్ కి ఇంకా ఏ మాక్ డ్రిల్ కూ ఆమోదం రాలేదు. కొత్తది మొదలుపెట్టండి.',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'ఈ రిపోర్ట్ చివరి డ్రిల్ నే మళ్ళీ వాడుతోంది. వేరే అత్యవసర పరిస్థితిని ఎంచుకోవడానికి “A new kind of drill” ఎంచుకోండి.',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'ఈ రిపోర్ట్ చివరి డ్రిల్ ఫోటోలనే మళ్ళీ వాడుతోంది. కొత్తవి పంపడానికి “A new kind of drill” ఎంచుకోండి.',
+  'Pick which emergency you practised first.':
+    'ముందు మీరు ఏ అత్యవసర పరిస్థితి సాధన చేశారో ఎంచుకోండి.',
+  'Send both photos of the drill first ({n} are needed).':
+    'ముందు డ్రిల్ రెండు ఫోటోలనూ పంపండి ({n} కావాలి).',
+  'Say which day you did the drill first (today or yesterday).':
+    'ముందు డ్రిల్ ను ఏ రోజు చేశారో చెప్పండి (ఈ రోజు లేదా నిన్న).',
+  'The scenario and both photos are needed first.': 'ముందు సన్నివేశం, రెండు ఫోటోలు కావాలి.',
+  'The approved drill is gone. Start a new one.':
+    'ఆమోదం వచ్చిన డ్రిల్ ఇప్పుడు లేదు. కొత్తది మొదలుపెట్టండి.',
+  'There is no step before this one.': 'దీనికి ముందు స్టెప్ లేదు.',
+  'That work permit is not here': 'ఆ వర్క్ పర్మిట్ ఇక్కడ లేదు',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'ఇప్పుడు ఈ పెట్రోల్ బంక్ కి MDG వర్క్ పర్మిట్లు ఇవ్వలేము (సర్వీస్ తాత్కాలికంగా ఆగింది లేదా SDMS లాగిన్ పని చేయడం లేదు). దయచేసి మీరే SDMS లో ఇష్యూ చేయండి, లేదా ఈ చాట్ లో MDG టీమ్ ని అడగండి.',
+  'Finish the permit you are already filling in first.':
+    'ముందు మీరు ఇప్పటికే నింపుతున్న పర్మిట్ ను పూర్తి చేయండి.',
+  'That answer did not work. Please try again.': 'ఆ జవాబు పని చేయలేదు. దయచేసి మళ్ళీ ప్రయత్నించండి.',
+  'No such file': 'అలాంటి ఫైల్ లేదు',
+  'No such complaint': 'అలాంటి ఫిర్యాదు లేదు',
+  'This one is not yours to answer': 'దీనికి జవాబు ఇవ్వడం మీ పని కాదు',
+  'That is not one of the choices': 'అది ఎంపికలలో ఒకటి కాదు',
+  'Tell me what is still wrong': 'ఇంకా ఏది తప్పుగా ఉందో చెప్పండి',
+  'Pick one': 'ఒకటి ఎంచుకోండి',
+  'Pick one of the buttons': 'బటన్లలో ఒకటి ఎంచుకోండి',
+  'That is not in the summary': 'అది సారాంశంలో లేదు',
+  'It is not on the portal yet': 'అది ఇంకా పోర్టల్ లో లేదు',
+  'I could not read that day': 'ఆ రోజును చదవలేకపోయాను',
+  'That day has not come yet': 'ఆ రోజు ఇంకా రాలేదు',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" ను ఖాళీగా వదలకూడదు. ఒక సమాధానం ఎంచుకోండి.',
+  '"{name}" — pick a state from the list.': '"{name}" — జాబితా నుండి ఒక రాష్ట్రాన్ని ఎంచుకోండి.',
+  '"{name}" — pick one of the choices.': '"{name}" — ఎంపికలలో ఒకటి ఎంచుకోండి.',
+  '"{name}" — write an answer.': '"{name}" — జవాబు రాయండి.',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — దయచేసి {max} అక్షరాలు లేదా అంతకంటే తక్కువలో ఉంచండి.',
+  '"{name}" — write a number.': '"{name}" — సంఖ్య రాయండి.',
+  '"{name}" — the number cannot be less than {min}.':
+    '"{name}" — సంఖ్య {min} కంటే తక్కువ ఉండకూడదు.',
+  '"{name}" — the number cannot be more than {max}.':
+    '"{name}" — సంఖ్య {max} కంటే ఎక్కువ ఉండకూడదు.',
+  '"{name}" — answer yes or no.': '"{name}" — అవును లేదా కాదు అని జవాబు ఇవ్వండి.',
+  '"{name}" — pick a real date.': '"{name}" — సరైన తేదీని ఎంచుకోండి.',
+  '"{name}" cannot be answered here.': '"{name}" కి ఇక్కడ సమాధానం ఇవ్వలేరు.',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'ఈ ప్రశ్నలలో ఒకటి ఇప్పుడు ఫారమ్ లో లేదు. దయచేసి ఫారమ్ ను మళ్ళీ తెరవండి.',
 };

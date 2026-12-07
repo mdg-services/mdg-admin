@@ -3481,4 +3481,108 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'آپ کے اپنے لیٹر ہیڈ کی تصویر',
   "MDG's letterhead": 'MDG کا لیٹر ہیڈ',
   'You choose only once': 'آپ کو صرف ایک بار چننا ہے',
+  '1. Download the letter and print it.\n2. Sign it and put your stamp on it.\n3. Send a photo or a scan of the signed letter here, with the button below.\nNo printer? Reply here and our team will help.':
+    '1. خط ڈاؤن لوڈ کریں اور پرنٹ کریں۔\n2. اس پر دستخط کریں اور اپنی مہر لگائیں۔\n3. نیچے دیے گئے بٹن سے دستخط شدہ خط کی تصویر یا اسکین یہاں بھیجیں۔\nپرنٹر نہیں ہے؟ یہاں جواب دیں، ہماری ٹیم مدد کرے گی۔',
+  'IndianOil will do it itself': 'IndianOil خود کر دے گا',
+  'This outlet is not active any more.': 'یہ پیٹرول پمپ اب فعال نہیں ہے۔',
+  'This account is no longer active.': 'یہ اکاؤنٹ اب فعال نہیں ہے۔',
+  'That report just changed. Try again.': 'وہ رپورٹ ابھی بدل گئی ہے۔ دوبارہ کوشش کریں۔',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'اب بھرنے کے لیے کچھ نہیں ہے: مہینہ بدل گیا ہے اور کل میں پورا مہینہ شامل ہے۔',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1 تاریخ سے {days} تاریخ تک فروخت ہوئے لیٹر 0 سے {max} کے درمیان ایک نمبر کی صورت میں لکھیں۔',
+  'The figure could not be saved to the DSR settings.':
+    'یہ عدد DSR کی سیٹنگ میں محفوظ نہیں ہو سکی۔',
+  'That DU has nothing pending any more.': 'اس DU میں اب کچھ بھی بقایا نہیں ہے۔',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'یہ ابھی IndianOil کو جمع کیا جا رہا ہے۔ ایک منٹ رکیں۔',
+  'Press “Do it for me” first.': 'پہلے “Do it for me” دبائیں۔',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'اس پیٹرول پمپ کا کیلیبریشن سرٹیفکیٹ ہمارے پاس ابھی نہیں ہے۔ اسے اپ لوڈ کریں، یا eMaaptaul سے حاصل کریں۔',
+  'Something is still missing. Fill every step first.': 'ابھی کچھ باقی ہے۔ پہلے ہر مرحلہ بھریں۔',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'پورٹل سے event {id} کی OTP تاریخ پڑھی نہیں جا سکی، اس لیے کیلیبریشن کی تاریخ معلوم نہیں ہے۔ MDG ٹیم اسے دیکھے گی۔',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'وہ فائل اس پیٹرول پمپ کے لیے اپ لوڈ نہیں ہوئی تھی۔ دوبارہ اپ لوڈ کریں۔',
+  'The upload did not arrive. Upload the file again.':
+    'اپ لوڈ پہنچا نہیں۔ فائل دوبارہ اپ لوڈ کریں۔',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP acknowledgement سروس اس پیٹرول پمپ سے جڑی ہوئی نہیں ہے۔',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'اس پیٹرول پمپ کے لیے DU OTP acknowledgement سروس عارضی طور پر روکی گئی ہے۔',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ڈرل صرف آج یا گزشتہ کل کی درج ہو سکتی ہے۔ دن دوبارہ منتخب کریں۔',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'آج کی ڈرل درج کرنا ابھی جلدی ہے۔ گزشتہ کل منتخب کریں، یا صبح 10 بجے کے بعد دوبارہ کوشش کریں۔',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'وہ تصویر 5 MB سے بڑی ہے، جسے IndianOil کا صفحہ قبول نہیں کرتا۔ چھوٹی تصویر بھیجیں۔',
+  'That file is not a picture. Send a photo of the drill.':
+    'وہ فائل تصویر نہیں ہے۔ ڈرل کی تصویر بھیجیں۔',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'وہ فائل JPEG، PNG یا WebP تصویر نہیں ہے۔ ڈرل کی تصویر بھیجیں۔',
+  'A mock drill report is already open for this outlet.':
+    'اس پیٹرول پمپ کے لیے موک ڈرل کی رپورٹ پہلے سے کھلی ہوئی ہے۔',
+  'There is no mock drill report open. Start one first.':
+    'موک ڈرل کی کوئی رپورٹ کھلی ہوئی نہیں ہے۔ پہلے ایک شروع کریں۔',
+  'There is no mock drill report open.': 'موک ڈرل کی کوئی رپورٹ کھلی ہوئی نہیں ہے۔',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'یہ ابھی IndianOil کے پورٹل پر جمع کی جا رہی ہے۔ ایک منٹ رکیں۔',
+  'That report has already been sent. It cannot be changed now.':
+    'وہ رپورٹ پہلے ہی بھیجی جا چکی ہے۔ اب اسے بدلا نہیں جا سکتا۔',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil کے پاس ماک ڈرل کی ایک رپورٹ پہلے سے Field Officer کی منظوری کے انتظار میں ہے، اس لیے ابھی دوسری جمع نہیں کی جا سکتی۔ ہم دوبارہ جانچ رہے ہیں؛ چند منٹ بعد کوشش کریں۔',
+  'The mock drill service is not switched on for this outlet.':
+    'اس پیٹرول پمپ کے لیے موک ڈرل سروس چالو نہیں ہے۔',
+  'The mock drill service is not attached to this outlet.':
+    'موک ڈرل سروس اس پیٹرول پمپ سے جڑی ہوئی نہیں ہے۔',
+  'The mock drill service is paused for this outlet.':
+    'اس پیٹرول پمپ کے لیے موک ڈرل سروس عارضی طور پر روکی گئی ہے۔',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'اس پیٹرول پمپ کے لیے ابھی کوئی موک ڈرل منظور نہیں ہوئی۔ نئی شروع کریں۔',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'یہ رپورٹ پچھلی ڈرل کو ہی دوبارہ استعمال کرتی ہے۔ دوسری ایمرجنسی چننے کے لیے “A new kind of drill” منتخب کریں۔',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'یہ رپورٹ پچھلی ڈرل کی تصویریں ہی دوبارہ استعمال کرتی ہے۔ نئی تصویریں بھیجنے کے لیے “A new kind of drill” منتخب کریں۔',
+  'Pick which emergency you practised first.': 'پہلے چنیں کہ آپ نے کون سی ایمرجنسی کی مشق کی۔',
+  'Send both photos of the drill first ({n} are needed).':
+    'پہلے ڈرل کی دونوں تصویریں بھیجیں ({n} درکار ہیں)۔',
+  'Say which day you did the drill first (today or yesterday).':
+    'پہلے بتائیں کہ آپ نے ڈرل کس دن کی (آج یا گزشتہ کل)۔',
+  'The scenario and both photos are needed first.': 'پہلے منظر نامہ اور دونوں تصویریں درکار ہیں۔',
+  'The approved drill is gone. Start a new one.': 'منظور شدہ ڈرل اب موجود نہیں ہے۔ نئی شروع کریں۔',
+  'There is no step before this one.': 'اس سے پہلے کوئی مرحلہ نہیں ہے۔',
+  'That work permit is not here': 'وہ ورک پرمٹ یہاں نہیں ہے',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'MDG اس وقت اس پیٹرول پمپ کے لیے ورک پرمٹ جاری نہیں کر سکتا (سروس عارضی طور پر روکی گئی ہے یا SDMS لاگ ان کام نہیں کر رہا)۔ براہ کرم اسے خود SDMS پر جاری کریں، یا اس چیٹ میں MDG ٹیم سے پوچھیں۔',
+  'Finish the permit you are already filling in first.':
+    'پہلے وہ پرمٹ مکمل کریں جو آپ پہلے سے بھر رہے ہیں۔',
+  'That answer did not work. Please try again.': 'وہ جواب کام نہیں کیا۔ براہ کرم دوبارہ کوشش کریں۔',
+  'No such file': 'ایسی کوئی فائل نہیں ہے',
+  'No such complaint': 'ایسی کوئی شکایت نہیں ہے',
+  'This one is not yours to answer': 'اس کا جواب دینا آپ کا کام نہیں ہے',
+  'That is not one of the choices': 'یہ انتخابات میں سے نہیں ہے',
+  'Tell me what is still wrong': 'ہمیں بتائیں کہ اب بھی کیا غلط ہے',
+  'Pick one': 'کوئی ایک چنیں',
+  'That does not fit the question': 'یہ سوال سے میل نہیں کھاتا',
+  'Pick one of the buttons': 'بٹنوں میں سے کوئی ایک چنیں',
+  'That is not in the summary': 'یہ خلاصے میں نہیں ہے',
+  'It is not on the portal yet': 'یہ ابھی پورٹل پر نہیں ہے',
+  'I could not read that day': 'میں وہ دن پڑھ نہیں سکا',
+  'That day has not come yet': 'وہ دن ابھی آیا نہیں ہے',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" خالی نہیں چھوڑا جا سکتا۔ ایک جواب منتخب کریں۔',
+  '"{name}" — pick a state from the list.': '"{name}" — فہرست میں سے ایک ریاست چنیں۔',
+  '"{name}" — pick one of the choices.': '"{name}" — انتخابات میں سے کوئی ایک چنیں۔',
+  '"{name}" — write an answer.': '"{name}" — ایک جواب لکھیں۔',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — براہ کرم اسے {max} حروف یا اس سے کم رکھیں۔',
+  '"{name}" — write a number.': '"{name}" — ایک نمبر لکھیں۔',
+  '"{name}" — the number cannot be less than {min}.': '"{name}" — نمبر {min} سے کم نہیں ہو سکتا۔',
+  '"{name}" — the number cannot be more than {max}.':
+    '"{name}" — نمبر {max} سے زیادہ نہیں ہو سکتا۔',
+  '"{name}" — answer yes or no.': '"{name}" — جی ہاں یا نہیں میں جواب دیں۔',
+  '"{name}" — pick a real date.': '"{name}" — ایک صحیح تاریخ چنیں۔',
+  '"{name}" cannot be answered here.': '"{name}" کا جواب یہاں نہیں دیا جا سکتا۔',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'ان سوالوں میں سے ایک اب فارم میں نہیں ہے۔ براہ کرم فارم دوبارہ کھولیں۔',
 };
