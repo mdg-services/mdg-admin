@@ -4193,4 +4193,16 @@ export const words: Readonly<Record<string, string>> = {
   'a voice note': 'ಒಂದು ವಾಯ್ಸ್ ನೋಟ್',
   'a document': 'ಒಂದು ದಾಖಲೆ',
   'This one is not yours to answer': 'ಇದಕ್ಕೆ ಉತ್ತರಿಸುವುದು ನಿಮ್ಮ ಕೆಲಸವಲ್ಲ',
+  'Tanker assigned — order {0}.': 'ಟ್ಯಾಂಕರ್ ನೇಮಕವಾಗಿದೆ — ಆರ್ಡರ್ {0}.',
+  'Tanker assigned — your order.': 'ಟ್ಯಾಂಕರ್ ನೇಮಕವಾಗಿದೆ — ನಿಮ್ಮ ಆರ್ಡರ್.',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ಟ್ಯಾಂಕರ್ ನೇಮಕವಾಗಿತ್ತು — ಆರ್ಡರ್ {0} (ಈಗಷ್ಟೇ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕಂಡಿದೆ).',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ಟ್ಯಾಂಕರ್ ನೇಮಕವಾಗಿತ್ತು — ನಿಮ್ಮ ಆರ್ಡರ್ (ಈಗಷ್ಟೇ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕಂಡಿದೆ).',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} ಗಾಗಿ ನಿಮ್ಮ ಕ್ಯಾಲಿಬ್ರೇಶನ್ ಸಬ್ಸಿಡಿ ಕ್ಲೇಮ್‌ಗೆ ನೀವು ಸಹಿ ಮಾಡಿದ ಪತ್ರ ಬೇಕು. ಪತ್ರವನ್ನು ನಾವೇ ಮಾಡಿದ್ದೇವೆ — ಅದು ಈ ಸಂದೇಶದಲ್ಲಿ ಲಗತ್ತಿಸಲಾಗಿದೆ.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'ಜ್ಞಾಪನೆ — ಕ್ಯಾಲಿಬ್ರೇಶನ್ ಕ್ಲೇಮ್‌ಗಾಗಿ ({en}) ನೀವು ಸಹಿ ಮಾಡಿದ ಪತ್ರಕ್ಕಾಗಿ ನಾವು ಇನ್ನೂ ಕಾಯುತ್ತಿದ್ದೇವೆ.',
+  '{0} tanker': '{0} ಟ್ಯಾಂಕರ್',
+  '{0} tankers': '{0} ಟ್ಯಾಂಕರ್‌ಗಳು',
 };
