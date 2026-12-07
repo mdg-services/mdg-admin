@@ -3589,4 +3589,127 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'உங்கள் சொந்த லெட்டர்ஹெட்டின் போட்டோ',
   "MDG's letterhead": 'MDG லெட்டர்ஹெட்',
   'You choose only once': 'ஒருமுறை மட்டுமே தேர்ந்தெடுக்க வேண்டும்',
+  'IndianOil needs 2 photos of your washroom this week for the cleanliness declaration, one from outside and one from inside. Send them below and we will file the rest.':
+    'சுத்தம் குறித்த அறிவிப்புக்காக IndianOil க்கு இந்த வாரம் உங்கள் கழிவறையின் 2 போட்டோக்கள் தேவை, ஒன்று வெளியிலிருந்து, ஒன்று உள்ளிருந்து. அவற்றை கீழே அனுப்புங்கள், மீதியை நாங்கள் தாக்கல் செய்கிறோம்.',
+  'The photos have already been sent. We are filing the declaration.':
+    'போட்டோக்கள் ஏற்கனவே அனுப்பப்பட்டுவிட்டன. நாங்கள் அறிவிப்பை தாக்கல் செய்கிறோம்.',
+  'We could not file the last declaration and we are looking into it. Nothing is needed from you yet.':
+    'கடைசி அறிவிப்பை எங்களால் தாக்கல் செய்ய முடியவில்லை, அதைப் பார்த்துக் கொண்டிருக்கிறோம். இப்போது உங்களிடமிருந்து எதுவும் தேவையில்லை.',
+  'The declarations service is not switched on for this outlet.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு அறிவிப்புகள் சேவை இயக்கப்படவில்லை.',
+  'The portal does not offer this fuel for this pump.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு இந்த எரிபொருளை போர்ட்டல் வழங்கவில்லை.',
+  'If you want both, nothing to do. If one is a mistake, tell us — we never cancel anything by ourselves.':
+    'இரண்டும் வேண்டுமென்றால், நீங்கள் எதுவும் செய்ய வேண்டாம். ஒன்று தவறாக இருந்தால், எங்களிடம் சொல்லுங்கள் — நாங்கள் எதையும் தாங்களாகவே ரத்து செய்ய மாட்டோம்.',
+  'IndianOil will do this itself': 'IndianOil இதைத் தானே செய்யும்',
+  'This outlet is not active any more.': 'இந்த பெட்ரோல் பங்க் இனி செயலில் இல்லை.',
+  'This account is no longer active.': 'இந்த கணக்கு இனி செயலில் இல்லை.',
+  'That report just changed. Try again.':
+    'அந்த ரிப்போர்ட் இப்போதுதான் மாறியது. மீண்டும் முயற்சி செய்யுங்கள்.',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'இப்போது நிரப்ப எதுவும் இல்லை: மாதம் மாறிவிட்டது, மொத்தம் முழு மாதத்தையும் உள்ளடக்கியது.',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1ஆம் தேதி முதல் {days}ஆம் தேதி வரை விற்ற லிட்டரை, 0 முதல் {max} வரை ஒரு எண்ணாகக் கொடுங்கள்.',
+  'The figure could not be saved to the DSR settings.':
+    'அந்த எண்ணை DSR அமைப்புகளில் சேமிக்க முடியவில்லை.',
+  'That DU has nothing pending any more.': 'அந்த DU க்கு இனி நிலுவையில் எதுவும் இல்லை.',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'இது இப்போது IndianOil இடம் சமர்ப்பிக்கப்படுகிறது. ஒரு நிமிடம் காத்திருங்கள்.',
+  'Press “Do it for me” first.': 'முதலில் “Do it for me” ஐ அழுத்துங்கள்.',
+  'There is no DU OTP acknowledgement pending.': 'நிலுவையில் உள்ள DU OTP ஒப்புகை எதுவும் இல்லை.',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'இந்த பெட்ரோல் பங்க்கிற்கான அளவுத்திருத்தச் சான்றிதழ் எங்களிடம் இன்னும் இல்லை. அதைப் பதிவேற்றுங்கள், அல்லது eMaaptaul இலிருந்து பெறுங்கள்.',
+  'Something is still missing. Fill every step first.':
+    'இன்னும் ஏதோ விடுபட்டுள்ளது. முதலில் எல்லா படிகளையும் நிரப்புங்கள்.',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'நிகழ்வு {id} இன் OTP தேதியை போர்ட்டலில் இருந்து படிக்க முடியவில்லை, அதனால் அளவுத்திருத்த தேதி தெரியவில்லை. MDG டீம் அதைப் பார்க்கும்.',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'அந்த கோப்பு இந்த பெட்ரோல் பங்க்கிற்காக பதிவேற்றப்படவில்லை. மீண்டும் பதிவேற்றுங்கள்.',
+  'The upload did not arrive. Upload the file again.':
+    'பதிவேற்றம் வந்து சேரவில்லை. கோப்பை மீண்டும் பதிவேற்றுங்கள்.',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP ஒப்புகை சேவை இந்த பெட்ரோல் பங்க்குடன் இணைக்கப்படவில்லை.',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'DU OTP ஒப்புகை சேவை இந்த பெட்ரோல் பங்க்கிற்கு தற்காலிகமாக நிறுத்தப்பட்டுள்ளது.',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ஒரு டிரில்லை இன்று அல்லது நேற்றுக்கு மட்டுமே பதிவு செய்ய முடியும். தேதியை மீண்டும் தேர்ந்தெடுங்கள்.',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'இன்றைக்கான டிரில்லைப் பதிவு செய்ய இது மிகவும் முன்னதாக உள்ளது. நேற்றைத் தேர்ந்தெடுங்கள், அல்லது காலை 10 மணிக்குப் பிறகு மீண்டும் முயற்சி செய்யுங்கள்.',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'அந்த போட்டோ 5 MB ஐ விடப் பெரியது, IndianOil இன் பக்கம் அதை ஏற்காது. சிறியதை அனுப்புங்கள்.',
+  'That file is not a picture. Send a photo of the drill.':
+    'அந்த கோப்பு ஒரு படம் இல்லை. டிரில்லின் போட்டோவை அனுப்புங்கள்.',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'அந்த கோப்பு JPEG, PNG அல்லது WebP படம் இல்லை. டிரில்லின் போட்டோவை அனுப்புங்கள்.',
+  'A mock drill report is already open for this outlet.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு ஒரு மாக் டிரில் ரிப்போர்ட் ஏற்கனவே திறந்திருக்கிறது.',
+  'There is no mock drill report open. Start one first.':
+    'திறந்திருக்கும் மாக் டிரில் ரிப்போர்ட் எதுவும் இல்லை. முதலில் ஒன்றைத் தொடங்குங்கள்.',
+  'There is no mock drill report open.': 'திறந்திருக்கும் மாக் டிரில் ரிப்போர்ட் எதுவும் இல்லை.',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'இது இப்போது IndianOil இன் போர்ட்டலில் பதிவு செய்யப்படுகிறது. ஒரு நிமிடம் காத்திருங்கள்.',
+  'That report has already been sent. It cannot be changed now.':
+    'அந்த ரிப்போர்ட் ஏற்கனவே அனுப்பப்பட்டுவிட்டது. இப்போது அதை மாற்ற முடியாது.',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'Field Officer இன் ஒப்புதலுக்காக IndianOil இல் ஏற்கனவே ஒரு மாக் டிரில் ரிப்போர்ட் காத்திருக்கிறது, அதனால் இன்னொன்றை இப்போது தாக்கல் செய்ய முடியாது. நாங்கள் மீண்டும் சரிபார்க்கிறோம்; சில நிமிடங்களில் முயற்சி செய்யுங்கள்.',
+  'The mock drill service is not switched on for this outlet.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு மாக் டிரில் சேவை இயக்கப்படவில்லை.',
+  'The mock drill service is not attached to this outlet.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு மாக் டிரில் சேவை இணைக்கப்படவில்லை.',
+  'The mock drill service is paused for this outlet.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு மாக் டிரில் சேவை இடைநிறுத்தப்பட்டுள்ளது.',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு எந்த மாக் டிரில்லும் இன்னும் அங்கீகரிக்கப்படவில்லை. புதியதைத் தொடங்குங்கள்.',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'இந்த ரிப்போர்ட் கடைசி டிரில்லையே மீண்டும் பயன்படுத்துகிறது. வேறு அவசரநிலையைத் தேர்ந்தெடுக்க “A new kind of drill” ஐத் தேர்ந்தெடுங்கள்.',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'இந்த ரிப்போர்ட் கடைசி டிரில்லின் போட்டோக்களையே மீண்டும் பயன்படுத்துகிறது. புதியவற்றை அனுப்ப “A new kind of drill” ஐத் தேர்ந்தெடுங்கள்.',
+  'Pick which emergency you practised first.':
+    'முதலில் நீங்கள் எந்த அவசரநிலையைப் பயிற்சி செய்தீர்கள் என்பதைத் தேர்ந்தெடுங்கள்.',
+  'Send both photos of the drill first ({n} are needed).':
+    'முதலில் டிரில்லின் இரண்டு போட்டோக்களையும் அனுப்புங்கள் ({n} தேவை).',
+  'Say which day you did the drill first (today or yesterday).':
+    'முதலில் நீங்கள் எந்த நாளில் டிரில் செய்தீர்கள் என்று சொல்லுங்கள் (இன்று அல்லது நேற்று).',
+  'The scenario and both photos are needed first.':
+    'முதலில் சூழ்நிலையும் இரண்டு போட்டோக்களும் தேவை.',
+  'The approved drill is gone. Start a new one.':
+    'அங்கீகரிக்கப்பட்ட டிரில் இல்லாமல் போய்விட்டது. புதியதைத் தொடங்குங்கள்.',
+  'There is no step before this one.': 'இதற்கு முந்தைய படி எதுவும் இல்லை.',
+  'That work permit is not here': 'அந்த வேலை அனுமதி இங்கே இல்லை',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'இந்த பெட்ரோல் பங்க்கிற்கு இப்போது MDG வேலை அனுமதிகளை வழங்க முடியாது (சேவை நிறுத்தப்பட்டுள்ளது அல்லது SDMS லாகின் வேலை செய்யவில்லை). தயவுசெய்து SDMS இல் நீங்களே வழங்குங்கள், அல்லது இந்த சாட்டில் MDG டீமிடம் கேளுங்கள்.',
+  'Finish the permit you are already filling in first.':
+    'முதலில் நீங்கள் ஏற்கனவே நிரப்பிக் கொண்டிருக்கும் அனுமதியை முடியுங்கள்.',
+  'That answer did not work. Please try again.':
+    'அந்த பதில் வேலை செய்யவில்லை. தயவுசெய்து மீண்டும் முயற்சி செய்யுங்கள்.',
+  'No such file': 'அப்படி ஒரு கோப்பு இல்லை',
+  'No such complaint': 'அப்படி ஒரு புகார் இல்லை',
+  'This one is not yours to answer': 'இதற்குப் பதில் சொல்வது உங்களுடைய வேலை இல்லை',
+  'That is not one of the choices': 'அது தேர்வுகளில் ஒன்று இல்லை',
+  'Tell me what is still wrong': 'இன்னும் என்ன தவறு என்று எங்களிடம் சொல்லுங்கள்',
+  'Pick one': 'ஒன்றைத் தேர்ந்தெடுங்கள்',
+  'That does not fit the question': 'அது கேள்விக்குப் பொருந்தவில்லை',
+  'Pick one of the buttons': 'பட்டன்களில் ஒன்றைத் தேர்ந்தெடுங்கள்',
+  'That is not in the summary': 'அது சுருக்கத்தில் இல்லை',
+  'It is not on the portal yet': 'அது இன்னும் போர்ட்டலில் இல்லை',
+  'I could not read that day': 'அந்த நாளைப் படிக்க முடியவில்லை',
+  'That day has not come yet': 'அந்த நாள் இன்னும் வரவில்லை',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" ஐ காலியாக விட முடியாது. ஒரு பதிலைத் தேர்ந்தெடுங்கள்.',
+  '"{name}" — pick a state from the list.':
+    '"{name}" — பட்டியலில் இருந்து ஒரு மாநிலத்தைத் தேர்ந்தெடுங்கள்.',
+  '"{name}" — pick one of the choices.': '"{name}" — தேர்வுகளில் ஒன்றைத் தேர்ந்தெடுங்கள்.',
+  '"{name}" — write an answer.': '"{name}" — ஒரு பதிலை எழுதுங்கள்.',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — தயவுசெய்து {max} எழுத்துகளுக்கு மிகாமல் வைத்திருங்கள்.',
+  '"{name}" — write a number.': '"{name}" — ஒரு எண்ணை எழுதுங்கள்.',
+  '"{name}" — the number cannot be less than {min}.':
+    '"{name}" — எண் {min} ஐ விடக் குறைவாக இருக்கக்கூடாது.',
+  '"{name}" — the number cannot be more than {max}.':
+    '"{name}" — எண் {max} ஐ விட அதிகமாக இருக்கக்கூடாது.',
+  '"{name}" — answer yes or no.': '"{name}" — ஆம் அல்லது இல்லை என்று பதில் சொல்லுங்கள்.',
+  '"{name}" — pick a real date.': '"{name}" — சரியான தேதியைத் தேர்ந்தெடுங்கள்.',
+  '"{name}" cannot be answered here.': '"{name}" க்கு இங்கே பதில் அளிக்க முடியாது.',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'இந்த கேள்விகளில் ஒன்று இனி படிவத்தில் இல்லை. தயவுசெய்து படிவத்தை மீண்டும் திறங்கள்.',
 };
