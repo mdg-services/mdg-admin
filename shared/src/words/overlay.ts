@@ -51,3 +51,54 @@ export function registeredWordLangs(): Code[] {
 export function overlaySize(lang: Code): number {
   return Object.keys(TABLES.get(lang) ?? {}).length;
 }
+
+/** A template's values: by position (`{0}`) or by name (`{name}`). */
+export type TemplateValues = readonly (string | number)[] | Readonly<Record<string, string | number>>;
+
+const HOLE = /\{(\w+)\}/g;
+
+function valueFor(values: TemplateValues, name: string): string | undefined {
+  const v = Array.isArray(values)
+    ? /^\d+$/.test(name)
+      ? (values as readonly (string | number)[])[Number(name)]
+      : undefined
+    : Object.prototype.hasOwnProperty.call(values, name)
+      ? (values as Readonly<Record<string, string | number>>)[name]
+      : undefined;
+  return v === undefined ? undefined : String(v);
+}
+
+/**
+ * Put values into a template, once, literally: a value is never read again, so a value that holds
+ * "{0}" or a sentence stays exactly as given. A hole with no value is left as written.
+ */
+export function fillTemplate(template: string, values: TemplateValues): string {
+  return template.replace(HOLE, (hole, name: string) => valueFor(values, name) ?? hole);
+}
+
+/** The hole names a template uses, in order, once each. */
+function holesOf(template: string): string[] {
+  return [...new Set([...template.matchAll(HOLE)].map((m) => m[1]!))];
+}
+
+/**
+ * A sentence with values in it, in a language, with NO guessing: the CALLER names the template (the
+ * English sentence with `{holes}`, exactly as it is a key in the words table) and gives the values.
+ * The language's line for that exact template is used when it has one and it uses the same holes
+ * (so a translation can not drop a number); the values go in literally. Otherwise the result is the
+ * English template with the same values put in: exactly what the code printed before.
+ *
+ * A hole is a VALUE (a name, a number, a date, a code, money). A phrase or sentence that varies is
+ * its own line, translated on its own, and then given here as a value.
+ */
+export function tpl(lang: Code, template: string, values: TemplateValues): string {
+  const own = overlayWord(lang, template);
+  if (own !== undefined) {
+    const need = holesOf(template);
+    const has = holesOf(own);
+    if (need.length === has.length && need.every((n) => has.includes(n)) && has.every((n) => valueFor(values, n) !== undefined)) {
+      return fillTemplate(own, values);
+    }
+  }
+  return fillTemplate(template, values);
+}
