@@ -4186,4 +4186,13 @@ export const words: Readonly<Record<string, string>> = {
   'Acknowledge my TT': 'میرے TT کا اکنالجمنٹ کریں',
   'DU OTP acknowledgement': 'DU OTP ایکنالجمنٹ',
   'TT acknowledgement': 'TT اکنالجمنٹ',
+  'Tanker assigned — order {0}.': 'ٹینکر مقرر کر دیا گیا — آرڈر {0}۔',
+  'Tanker assigned — your order.': 'ٹینکر مقرر کر دیا گیا — آپ کا آرڈر۔',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ٹینکر مقرر ہو چکا تھا — آرڈر {0} (ابھی پورٹل پر دیکھا گیا)۔',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ٹینکر مقرر ہو چکا تھا — آپ کا آرڈر (ابھی پورٹل پر دیکھا گیا)۔',
+  '{0} tanker': '{0} ٹینکر',
+  '{0} tankers': '{0} ٹینکر',
+  'Started {start}': 'شروع ہوا {start}',
 };
