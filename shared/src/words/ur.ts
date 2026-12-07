@@ -4204,4 +4204,13 @@ export const words: Readonly<Record<string, string>> = {
   '{0} things left today': 'آج {0} کام باقی ہیں',
   ' — {0} late': ' — {0} دیر سے',
   'Valid till {expiresOn}.': 'یہ {expiresOn} تک درست رہے گا۔',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil کے پورٹل پر {0} DU OTP اکنالجمنٹ باقی ہیں:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil کے پورٹل پر ایک DU OTP اکنالجمنٹ باقی ہے:',
+  '1 acknowledgement': '1 ایکنالجمنٹ',
+  '{0} acknowledgements': '{0} ایکنالجمنٹ',
+  'Short by: {rupees}': 'کمی کی رقم: {rupees}',
+  'All clear {fmtClock}': 'سب ٹھیک ہے {fmtClock}',
+  'Next: {nextDate}': 'اگلی تاریخ: {nextDate}',
 };
