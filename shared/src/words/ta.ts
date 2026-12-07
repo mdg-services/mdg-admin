@@ -3712,4 +3712,93 @@ export const words: Readonly<Record<string, string>> = {
   '"{name}" cannot be answered here.': '"{name}" க்கு இங்கே பதில் அளிக்க முடியாது.',
   'One of these questions is not on the form any more. Please open the form again.':
     'இந்த கேள்விகளில் ஒன்று இனி படிவத்தில் இல்லை. தயவுசெய்து படிவத்தை மீண்டும் திறங்கள்.',
+  '{0} tank gave no reading and is not counted':
+    '{0} டேங்கில் ரீடிங் கிடைக்கவில்லை, அதனால் அது கணக்கில் எடுக்கப்படவில்லை',
+  '{0} tanks gave no reading and are not counted':
+    '{0} டேங்குகளில் ரீடிங் கிடைக்கவில்லை, அதனால் அவை கணக்கில் எடுக்கப்படவில்லை',
+  'Complaint filed, number {0}.': 'புகார் பதிவு செய்யப்பட்டது, எண் {0}.',
+  'Complaint filed.': 'புகார் பதிவு செய்யப்பட்டது.',
+  'Complaint filed again, new number {0}.': 'புகார் மீண்டும் பதிவு செய்யப்பட்டது, புதிய எண் {0}.',
+  'Complaint filed again.': 'புகார் மீண்டும் பதிவு செய்யப்பட்டது.',
+  'Complaint filed ({0})': 'புகார் பதிவு செய்யப்பட்டது ({0})',
+  'Engineer {0} ({1}) is on it.': 'இன்ஜினியர் {0} ({1}) இதைப் பார்த்துக் கொண்டிருக்கிறார்.',
+  'Engineer {0} is on it.': 'இன்ஜினியர் {0} இதைப் பார்த்துக் கொண்டிருக்கிறார்.',
+  'He is expected within {0} hours.':
+    'அவர் {0} மணி நேரத்திற்குள் வருவார் என எதிர்பார்க்கப்படுகிறது.',
+  "Your Dealer's Kavach bill was due on {0}.":
+    'உங்கள் Dealer Kavach பில் {0} அன்று செலுத்த வேண்டியதாக இருந்தது.',
+  'Tanker number now: {0} (was {1})': 'டேங்கர் எண் இப்போது: {0} (முன்பு {1})',
+  'Tanker number now: {0}': 'டேங்கர் எண் இப்போது: {0}',
+  'We have entered the acknowledgement for tanker {0} on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'டேங்கர் {0} க்கான ஒப்புகையை உங்கள் சார்பாக நாங்கள் பதிவு செய்துள்ளோம். வாகனத்தின் நிலை {1} என்று பதிவு செய்யப்பட்டுள்ளது; நாங்கள் வாகனத்தை ஆய்வு செய்யவில்லை.',
+  'We have entered the acknowledgement for tanker {0} ({1} invoices) on your behalf. The vehicle condition is entered as {2}; we have not inspected the vehicle.':
+    'டேங்கர் {0} ({1} இன்வாய்ஸ்கள்) க்கான ஒப்புகையை உங்கள் சார்பாக நாங்கள் பதிவு செய்துள்ளோம். வாகனத்தின் நிலை {2} என்று பதிவு செய்யப்பட்டுள்ளது; நாங்கள் வாகனத்தை ஆய்வு செய்யவில்லை.',
+  'We have entered the acknowledgement for tanker on your behalf. The vehicle condition is entered as {0}; we have not inspected the vehicle.':
+    'டேங்கருக்கான ஒப்புகையை உங்கள் சார்பாக நாங்கள் பதிவு செய்துள்ளோம். வாகனத்தின் நிலை {0} என்று பதிவு செய்யப்பட்டுள்ளது; நாங்கள் வாகனத்தை ஆய்வு செய்யவில்லை.',
+  'We have entered the acknowledgement for tanker ({0} invoices) on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'டேங்கருக்கான ({0} இன்வாய்ஸ்கள்) ஒப்புகையை உங்கள் சார்பாக நாங்கள் பதிவு செய்துள்ளோம். வாகனத்தின் நிலை {1} என்று பதிவு செய்யப்பட்டுள்ளது; நாங்கள் வாகனத்தை ஆய்வு செய்யவில்லை.',
+  'Please note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    'கவனியுங்கள்: போர்ட்டலில் பற்றாக்குறை காட்டப்படுகிறது. நாங்கள் எந்த கிளெய்மும் தாக்கல் செய்யவில்லை; மாற்றம் தேவைப்பட்டால், தயவுசெய்து உங்கள் IndianOil விற்பனை அதிகாரியிடம் பேசுங்கள்.',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil போர்ட்டலில் {0} DU OTP ஒப்புகைகள் நிலுவையில் உள்ளன:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil போர்ட்டலில் ஒரு DU OTP ஒப்புகை நிலுவையில் உள்ளது:',
+  '• DU {0}, nozzle {1} — {2}': '• DU {0}, நோசில் {1} — {2}',
+  'Tank {0}': 'டேங்க் {0}',
+  '{0} total ({1} tanks)': 'மொத்தம் {0} ({1} டேங்க்குகள்)',
+  'Read at {0}': '{0} மணிக்கு எடுக்கப்பட்டது',
+  '{0} of {1} windows recorded': '{1} நேர இடைவெளிகளில் {0} பதிவாகியுள்ளன',
+  '{0} to {1}': '{0} முதல் {1} வரை',
+  '{0}evaporation & handling on sales ({1} L)':
+    '{0}ஆவியாதல் மற்றும் கையாளுதல், விற்பனையில் ({1} L)',
+  'Stock at 6 AM, {0}': 'காலை 6 மணிக்கு ஸ்டாக், {0}',
+  'Tanker {0}': 'டேங்கர் {0}',
+  'Order on {0}': '{0} அன்று ஆர்டர்',
+  'Unload on {0}': '{0} அன்று இறக்குதல்',
+  'Orders for the next {0} days': 'அடுத்த {0} நாட்களுக்கான ஆர்டர்கள்',
+  'Deposit {0} before ordering': 'ஆர்டர் செய்வதற்கு முன் {0} டெபாசிட் செய்யுங்கள்',
+  'Credit covers this tanker ({0} available)':
+    'இந்த டேங்கருக்கு கிரெடிட் போதுமானது ({0} கையிருப்பில் உள்ளது)',
+  '{0} of {1} · full list in the app': '{1} இல் {0} · முழு பட்டியல் ஆப்பில் உள்ளது',
+  'Showing the {0} most recent of {1} — the totals below cover all {1}':
+    '{1} இல் மிகச் சமீபத்திய {0} காட்டப்படுகின்றன — கீழே உள்ள மொத்தங்கள் அனைத்து {1} ஐயும் உள்ளடக்கியவை',
+  'Charged, of these {0}': 'கட்டணம் வசூலிக்கப்பட்டது, இவற்றில் {0}',
+  'Paid to you, of these {0}': 'உங்களுக்குச் செலுத்தப்பட்டது, இவற்றில் {0}',
+  '{0} condition(s) could not be read from the portal — please check those directly.':
+    '{0} நிபந்தனை(கள்) போர்ட்டலில் இருந்து படிக்க முடியவில்லை — தயவுசெய்து அவற்றை நேரடியாகச் சரிபார்த்துக் கொள்ளுங்கள்.',
+  'Short: {0} L': 'பற்றாக்குறை: {0} L',
+  '{0}: total short {1} L · claim short {2} L':
+    '{0}: மொத்த பற்றாக்குறை {1} L · கிளெய்ம் பற்றாக்குறை {2} L',
+  'and {0} more — see the app': 'மேலும் {0} உள்ளன — ஆப்பில் பாருங்கள்',
+  '{0} items': '{0} பொருட்கள்',
+  '{0} items pending': '{0} பொருட்கள் நிலுவையில் உள்ளன',
+  '{0} acknowledgements': '{0} ஒப்புகைகள்',
+  'Order {0} is cancelled on the portal.': 'ஆர்டர் {0} போர்ட்டலில் ரத்து செய்யப்பட்டுள்ளது.',
+  'Your order is cancelled on the portal.': 'உங்கள் ஆர்டர் போர்ட்டலில் ரத்து செய்யப்பட்டுள்ளது.',
+  'The portal did not cancel order {0}.': 'போர்ட்டல் ஆர்டர் {0} ஐ ரத்து செய்யவில்லை.',
+  'The portal did not cancel your order.': 'போர்ட்டல் உங்கள் ஆர்டரை ரத்து செய்யவில்லை.',
+  "Cancel was pressed for order {0}, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ஆர்டர் {0} க்கு ரத்து செய்யும் பொத்தான் அழுத்தப்பட்டது, ஆனால் போர்ட்டலின் பதிலைப் படிக்க முடியவில்லை. நாங்கள் ஆர்டர் பட்டியலைச் சரிபார்த்து உங்களுக்குத் தெரிவிப்போம்.',
+  "Cancel was pressed for your order, but the portal's answer could not be read. We will check the order list and tell you.":
+    'உங்கள் ஆர்டருக்கு ரத்து செய்யும் பொத்தான் அழுத்தப்பட்டது, ஆனால் போர்ட்டலின் பதிலைப் படிக்க முடியவில்லை. நாங்கள் ஆர்டர் பட்டியலைச் சரிபார்த்து உங்களுக்குத் தெரிவிப்போம்.',
+  'Order {0} was not cancelled — the portal could not be reached within 30 minutes.':
+    'ஆர்டர் {0} ரத்து செய்யப்படவில்லை — 30 நிமிடங்களுக்குள் போர்ட்டலை அணுக முடியவில்லை.',
+  'Your order was not cancelled — the portal could not be reached within 30 minutes.':
+    'உங்கள் ஆர்டர் ரத்து செய்யப்படவில்லை — 30 நிமிடங்களுக்குள் போர்ட்டலை அணுக முடியவில்லை.',
+  "Order {0} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ஆர்டர் {0} இப்போது IndianOil இன் ஆர்டர் பட்டியலில் இல்லை, அதனால் ரத்து செய்ய எதுவும் மீதமில்லை. நாங்கள் எதையும் மாற்றவில்லை.',
+  "Your order is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'உங்கள் ஆர்டர் இப்போது IndianOil இன் ஆர்டர் பட்டியலில் இல்லை, அதனால் ரத்து செய்ய எதுவும் மீதமில்லை. நாங்கள் எதையும் மாற்றவில்லை.',
+  'Order {0} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ஆர்டர் {0} ரத்து செய்யப்படவில்லை — போர்ட்டல் அதை ரத்து செய்யும் வசதியை வழங்கவில்லை, அல்லது நாங்கள் தேர்ந்தெடுக்கக்கூடிய காரணம் எதையும் வழங்கவில்லை. எதுவும் மாறவில்லை.',
+  'Your order was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'உங்கள் ஆர்டர் ரத்து செய்யப்படவில்லை — போர்ட்டல் அதை ரத்து செய்யும் வசதியை வழங்கவில்லை, அல்லது நாங்கள் தேர்ந்தெடுக்கக்கூடிய காரணம் எதையும் வழங்கவில்லை. எதுவும் மாறவில்லை.',
+  'IndianOil has stopped your supply until it is submitted.':
+    'இது சமர்ப்பிக்கப்படும் வரை IndianOil உங்கள் சப்ளையை நிறுத்தியுள்ளது.',
+  'It must be submitted soon, or IndianOil may stop your supply.':
+    'இதை விரைவில் சமர்ப்பிக்க வேண்டும், இல்லையெனில் IndianOil உங்கள் சப்ளையை நிறுத்தக்கூடும்.',
+  'We will submit it for you. Tap “Do it for me” below and send what it asks for.':
+    'இதை நாங்கள் உங்களுக்காகச் சமர்ப்பிப்போம். கீழே உள்ள “Do it for me” ஐ அழுத்தி, அது கேட்பதை அனுப்புங்கள்.',
+  'We have submitted the DU OTP acknowledgement to IndianOil:':
+    'DU OTP ஒப்புகையை நாங்கள் IndianOil க்கு சமர்ப்பித்துள்ளோம்:',
 };
