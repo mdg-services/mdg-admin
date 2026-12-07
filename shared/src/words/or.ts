@@ -901,4 +901,353 @@ export const words: Readonly<Record<string, string>> = {
   'Here is a short video for each of your services, and sentences you can use to ask in this chat. Watch one to get a ✓.':
     'ଆପଣଙ୍କ ପ୍ରତ୍ୟେକ ସେବା ପାଇଁ ଏଠାରେ ଗୋଟିଏ ଛୋଟ ଭିଡିଓ ଅଛି, ଏବଂ ଏହି ଚାଟ୍ ରେ ପଚାରିବା ପାଇଁ ବ୍ୟବହାର କରିପାରିବା ଭଳି ବାକ୍ୟ ଅଛି । ଗୋଟିଏ ଦେଖନ୍ତୁ, ✓ ପାଇବେ ।',
   'Your videos': 'ଆପଣଙ୍କ ଭିଡିଓ',
+  '{0} tank gave no reading and is not counted': '{0} ଟାଙ୍କ କୌଣସି ରିଡିଂ ଦେଇ ନାହିଁ ଏବଂ ଗଣାଯାଇ ନାହିଁ',
+  '{0} tanks gave no reading and are not counted':
+    '{0} ଟାଙ୍କ କୌଣସି ରିଡିଂ ଦେଇ ନାହାନ୍ତି ଏବଂ ଗଣାଯାଇ ନାହିଁ',
+  'Deadline passed {0} day ago — payment may not be posted yet':
+    'ଶେଷ ତାରିଖ {0} ଦିନ ପୂର୍ବେ ପାର ହୋଇଛି — ପେମେଣ୍ଟ ହୁଏତ ଏପର୍ଯ୍ୟନ୍ତ ପୋଷ୍ଟ ହୋଇନାହିଁ',
+  'Deadline passed {0} days ago — payment may not be posted yet':
+    'ଶେଷ ତାରିଖ {0} ଦିନ ପୂର୍ବେ ପାର ହୋଇଛି — ପେମେଣ୍ଟ ହୁଏତ ଏପର୍ଯ୍ୟନ୍ତ ପୋଷ୍ଟ ହୋଇନାହିଁ',
+  'Deadline passed at least {0} day ago — payment may not be posted yet':
+    'ଶେଷ ତାରିଖ ଅତିକମରେ {0} ଦିନ ପୂର୍ବେ ପାର ହୋଇଛି — ପେମେଣ୍ଟ ହୁଏତ ଏପର୍ଯ୍ୟନ୍ତ ପୋଷ୍ଟ ହୋଇନାହିଁ',
+  'Deadline passed at least {0} days ago — payment may not be posted yet':
+    'ଶେଷ ତାରିଖ ଅତିକମରେ {0} ଦିନ ପୂର୍ବେ ପାର ହୋଇଛି — ପେମେଣ୍ଟ ହୁଏତ ଏପର୍ଯ୍ୟନ୍ତ ପୋଷ୍ଟ ହୋଇନାହିଁ',
+  'Overdue by {0} day — deposit now': '{0} ଦିନ ଦେଇ ଯାଇଛି — ଏବେ ଜମା କରନ୍ତୁ',
+  'Overdue by {0} days — deposit now': '{0} ଦିନ ଦେଇ ଯାଇଛି — ଏବେ ଜମା କରନ୍ତୁ',
+  'Overdue by at least {0} day — deposit now': 'ଅତିକମରେ {0} ଦିନ ଦେଇ ଯାଇଛି — ଏବେ ଜମା କରନ୍ତୁ',
+  'Overdue by at least {0} days — deposit now': 'ଅତିକମରେ {0} ଦିନ ଦେଇ ଯାଇଛି — ଏବେ ଜମା କରନ୍ତୁ',
+  'Overdue by {0} day': '{0} ଦିନ ଦେଇ ଯାଇଛି',
+  'Overdue by {0} days': '{0} ଦିନ ଦେଇ ଯାଇଛି',
+  'Complaint filed, number {0}.': 'ଅଭିଯୋଗ ଦାଖଲ ହୋଇଛି, ନମ୍ବର {0} ।',
+  'Complaint filed.': 'ଅଭିଯୋଗ ଦାଖଲ ହୋଇଛି ।',
+  'Complaint filed again, new number {0}.': 'ଅଭିଯୋଗ ପୁଣି ଦାଖଲ ହୋଇଛି, ନୂଆ ନମ୍ବର {0} ।',
+  'Complaint filed again.': 'ଅଭିଯୋଗ ପୁଣି ଦାଖଲ ହୋଇଛି ।',
+  'Complaint filed ({0})': 'ଅଭିଯୋଗ ଦାଖଲ ହୋଇଛି ({0})',
+  'Complaint filed': 'ଅଭିଯୋଗ ଦାଖଲ ହୋଇଛି',
+  'Engineer {0} ({1}) is on it.': 'ଇଞ୍ଜିନିୟର {0} ({1}) ଏହା ଦେଖୁଛନ୍ତି ।',
+  'Engineer {0} is on it.': 'ଇଞ୍ଜିନିୟର {0} ଏହା ଦେଖୁଛନ୍ତି ।',
+  'He is expected within {0} hours.': 'ସେ {0} ଘଣ୍ଟା ମଧ୍ୟରେ ଆସିବେ ବୋଲି ଆଶା କରାଯାଉଛି ।',
+  "Your Dealer's Kavach bill was due on {0}.": 'ଆପଣଙ୍କ Dealer Kavach ବିଲ୍ {0} ରେ ଦେବାକୁ ଥିଲା ।',
+  'Tanker number now: {0} (was {1})': 'ଟ୍ୟାଙ୍କର ନମ୍ବର ଏବେ: {0} (ପୂର୍ବରୁ {1} ଥିଲା)',
+  'Tanker number now: {0}': 'ଟ୍ୟାଙ୍କର ନମ୍ବର ଏବେ: {0}',
+  'Please note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
+    'ଦୟାକରି ଧ୍ୟାନ ଦିଅନ୍ତୁ: ପୋର୍ଟାଲ୍ ରେ ଘାଟି ଦେଖାଯାଉଛି । ଆମେ କୌଣସି କ୍ଲେମ୍ ଦାଖଲ କରିନାହୁଁ; ବଦଳାଇବା ପାଇଁ ଦୟାକରି ଆପଣଙ୍କ IndianOil ସେଲ୍ସ ଅଫିସରଙ୍କ ସହ କଥା ହୁଅନ୍ତୁ ।',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil ର ପୋର୍ଟାଲ୍ ରେ {0} ଟି DU OTP ସ୍ୱୀକୃତି ବାକି ଅଛି:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil ର ପୋର୍ଟାଲ୍ ରେ ଗୋଟିଏ DU OTP ସ୍ୱୀକୃତି ବାକି ଅଛି:',
+  '• DU {0}, nozzle {1} — {2}': '• DU {0}, ନଜଲ୍ {1} — {2}',
+  'Please send the mock drill photos again. {reason}':
+    'ଦୟାକରି ମକ୍ ଡ୍ରିଲ୍ ଫଟୋ ପୁଣି ପଠାନ୍ତୁ । {reason}',
+  '{amt} was due by {en}. Already paid? The portal can take 1–2 days.':
+    '{amt} {en} ସୁଦ୍ଧା ଦେବାକୁ ଥିଲା । ଆଗରୁ ଦେଇସାରିଛନ୍ତି କି? ପୋର୍ଟାଲ୍ ରେ ଦେଖାଯିବାକୁ 1–2 ଦିନ ଲାଗିପାରେ ।',
+  'The IndianOil portal shows {amt} overdue, the deadline was {en}. Please deposit it now.':
+    'IndianOil ପୋର୍ଟାଲ୍ ରେ {amt} ଦେଇ ଯାଇଥିବା ଦେଖାଯାଉଛି, ଶେଷ ତାରିଖ {en} ଥିଲା । ଦୟାକରି ଏବେ ଜମା କରନ୍ତୁ ।',
+  'Your credit is locked, the review date {en} has passed. Please talk to your sales officer.':
+    'ଆପଣଙ୍କ କ୍ରେଡିଟ୍ ଲକ୍ ହୋଇଛି, ରିଭ୍ୟୁ ତାରିଖ {en} ପାର ହୋଇଛି । ଦୟାକରି ଆପଣଙ୍କ ସେଲ୍ସ ଅଫିସରଙ୍କ ସହ କଥା ହୁଅନ୍ତୁ ।',
+  'The IndianOil portal shows {amt} due by about {en}. Please deposit it by then.':
+    'IndianOil ପୋର୍ଟାଲ୍ ରେ {amt} ପ୍ରାୟ {en} ସୁଦ୍ଧା ଦେବାକୁ ଥିବା ଦେଖାଯାଉଛି । ଦୟାକରି ସେତେବେଳକୁ ଜମା କରନ୍ତୁ ।',
+  'The IndianOil portal shows {amt} due by {en}. Please deposit it by then.':
+    'IndianOil ପୋର୍ଟାଲ୍ ରେ {amt} {en} ସୁଦ୍ଧା ଦେବାକୁ ଥିବା ଦେଖାଯାଉଛି । ଦୟାକରି ସେତେବେଳକୁ ଜମା କରନ୍ତୁ ।',
+  ' (position on {en})': ' ({en} ରେ ଅବସ୍ଥା)',
+  'We need a document. Please send: {en}.': 'ଆମକୁ ଗୋଟିଏ କାଗଜ ଦରକାର । ଦୟାକରି ପଠାନ୍ତୁ: {en} ।',
+  'Still waiting for: {en}.': 'ଏବେ ବି ଅପେକ୍ଷା କରୁଛୁ: {en} ।',
+  '{en} has been checked by our team. Thank you.': '{en} ଆମ ଟିମ୍ ଯାଞ୍ଚ କରିଛି । ଧନ୍ୟବାଦ ।',
+  'We have received: {en}.': 'ଆମେ ପାଇଛୁ: {en} ।',
+  'Please send {en} again.': 'ଦୟାକରି {en} ପୁଣି ପଠାନ୍ତୁ ।',
+  'We have the density for tanker {truck}.': 'ଟ୍ୟାଙ୍କର {truck} ପାଇଁ ଆମ ପାଖରେ ଘନତା ଅଛି ।',
+  '{amount} will be taken by autopay on {when}. Nothing to do.':
+    '{when} ରେ ଅଟୋପେ ଦ୍ୱାରା {amount} କଟାଯିବ । କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ ।',
+  '{now} taken for the first month. {amount} from {from}, then every month. Nothing to do.':
+    "ପ୍ରଥମ ମାସ ପାଇଁ {now} କଟାଗଲା । {from} ରୁ {amount}, ତା'ପରେ ପ୍ରତି ମାସ । କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ ।",
+  'Got your {name} login, thank you. We will use it for the work we asked for.':
+    'ଆପଣଙ୍କ {name} ଲଗଇନ୍ ମିଳିଲା, ଧନ୍ୟବାଦ । ଆମେ ଯେଉଁ କାମ ପାଇଁ ମାଗିଥିଲୁ ସେଥିପାଇଁ ଏହାକୁ ବ୍ୟବହାର କରିବୁ ।',
+  "Got your {name} login, thank you. We will use it to do your services' work.":
+    'ଆପଣଙ୍କ {name} ଲଗଇନ୍ ମିଳିଲା, ଧନ୍ୟବାଦ । ଆପଣଙ୍କ ସେବାଗୁଡ଼ିକର କାମ କରିବା ପାଇଁ ଆମେ ଏହାକୁ ବ୍ୟବହାର କରିବୁ ।',
+  'We got your {name} login': 'ଆମକୁ ଆପଣଙ୍କ {name} ଲଗଇନ୍ ମିଳିଲା',
+  'We entered your {name} login for you.': 'ଆମେ ଆପଣଙ୍କ ପାଇଁ ଆପଣଙ୍କ {name} ଲଗଇନ୍ ଭର୍ତ୍ତି କରିଦେଇଛୁ ।',
+  'We entered your {name} login': 'ଆମେ ଆପଣଙ୍କ {name} ଲଗଇନ୍ ଭର୍ତ୍ତି କରିଛୁ',
+  'We tried your {name} login and it works.':
+    'ଆମେ ଆପଣଙ୍କ {name} ଲଗଇନ୍ ଚେଷ୍ଟା କରି ଦେଖିଲୁ ଏବଂ ଏହା କାମ କରୁଛି ।',
+  'Your {name} login works': 'ଆପଣଙ୍କ {name} ଲଗଇନ୍ କାମ କରୁଛି',
+  'IndianOil has sent a new {name} password to your registered mobile or email. Enter it in the login box when it arrives.':
+    'IndianOil ଆପଣଙ୍କ ରେଜିଷ୍ଟର୍ଡ ମୋବାଇଲ୍ କିମ୍ବା ଇମେଲ୍ କୁ ଏକ ନୂଆ {name} ପାସୱାର୍ଡ ପଠାଇଛି । ଆସିଲେ ଲଗଇନ୍ ବକ୍ସରେ ଏହାକୁ ଲେଖନ୍ତୁ ।',
+  'We have asked IndianOil for a new {name} password. If it reaches your registered mobile or email, enter it in the login box.':
+    'ଆମେ IndianOil ଠାରୁ ଏକ ନୂଆ {name} ପାସୱାର୍ଡ ମାଗିଛୁ । ଯଦି ଏହା ଆପଣଙ୍କ ରେଜିଷ୍ଟର୍ଡ ମୋବାଇଲ୍ କିମ୍ବା ଇମେଲ୍ କୁ ଆସେ, ତେବେ ଲଗଇନ୍ ବକ୍ସରେ ଏହାକୁ ଲେଖନ୍ତୁ ।',
+  'We could not reset your {name} password just now. Please try again from the login box in a while.':
+    'ଆମେ ଏବେ ଆପଣଙ୍କ {name} ପାସୱାର୍ଡ ରିସେଟ୍ କରିପାରିଲୁ ନାହିଁ । ଦୟାକରି କିଛି ସମୟ ପରେ ଲଗଇନ୍ ବକ୍ସରୁ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ।',
+  'A new {name} password was sent': 'ଏକ ନୂଆ {name} ପାସୱାର୍ଡ ପଠାଯାଇଛି',
+  'We asked IndianOil for a new {name} password':
+    'ଆମେ IndianOil ଠାରୁ ଏକ ନୂଆ {name} ପାସୱାର୍ଡ ମାଗିଲୁ',
+  '{name} password was not reset': '{name} ପାସୱାର୍ଡ ରିସେଟ୍ ହୋଇନାହିଁ',
+  'Please add your {slash} login': 'ଦୟାକରି ଆପଣଙ୍କ {slash} ଲଗଇନ୍ ଯୋଡ଼ନ୍ତୁ',
+  'We need your {slash} login': 'ଆମକୁ ଆପଣଙ୍କ {slash} ଲଗଇନ୍ ଦରକାର',
+  'Payment received, thank you. Your Kavach Shuruaat plan is active until {day}. Ask your first question now.':
+    'ପେମେଣ୍ଟ ମିଳିଲା, ଧନ୍ୟବାଦ । ଆପଣଙ୍କ Kavach Shuruaat ପ୍ଲାନ୍ {day} ପର୍ଯ୍ୟନ୍ତ ଚାଲୁ ଅଛି । ଏବେ ଆପଣଙ୍କ ପ୍ରଥମ ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ ।',
+  'Signed letter: {reason}': 'ସ୍ବାକ୍ଷର ହୋଇଥିବା ଚିଠି: {reason}',
+  'We submitted your calibration claim, {total}':
+    'ଆମେ ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ୍ କ୍ଲେମ୍ ଦାଖଲ କରିଛୁ, {total}',
+  'The {amount} autopay did not go through. Please check your bank balance. It will be tried again in the next few days.':
+    '{amount} ର ଅଟୋପେ ସଫଳ ହେଲା ନାହିଁ । ଦୟାକରି ଆପଣଙ୍କ ବ୍ୟାଙ୍କ ବାଲାନ୍ସ ଯାଞ୍ଚ କରନ୍ତୁ । ଆଗାମୀ କିଛି ଦିନରେ ପୁଣି ଚେଷ୍ଟା କରାଯିବ ।',
+  'Your first month of {amount} has been refunded.': 'ଆପଣଙ୍କ ପ୍ରଥମ ମାସର {amount} ଫେରାଇ ଦିଆଯାଇଛି ।',
+  '{amount} will be taken each month by itself. Nothing to do.':
+    '{amount} ପ୍ରତି ମାସ ନିଜେ ନିଜେ କଟାଯିବ । କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ ।',
+  '{0}% used': '{0}% ବ୍ୟବହାର ହୋଇଛି',
+  '{0}% left': '{0}% ବାକି ଅଛି',
+  'Tank {0}': 'ଟାଙ୍କ {0}',
+  '{0} total ({1} tanks)': 'ମୋଟ {0} ({1} ଟାଙ୍କ)',
+  'Read at {0}': '{0} ରେ ପଢ଼ାଗଲା',
+  '{0} of {1} windows recorded': '{1} ରୁ {0} ଟି ୱିଣ୍ଡୋ ରେକର୍ଡ ହୋଇଛି',
+  '{0} to {1}': '{0} ରୁ {1}',
+  'PRODUCT : {1}': 'ପ୍ରଡକ୍ଟ : {1}',
+  '{0} of tank stock ({1} L)': 'ଟାଙ୍କ ଷ୍ଟକ୍ ର {0} ({1} L)',
+  '{0}evaporation & handling on sales ({1} L)': '{0}ବାଷ୍ପୀକରଣ ଓ ସମ୍ଭାଳିବା, ବିକ୍ରି ଉପରେ ({1} L)',
+  'Guideline {0} — {1} of tank stock plus the evaporation/handling allowance on sales':
+    'ନିର୍ଦ୍ଦେଶିକା {0} — ଟାଙ୍କ ଷ୍ଟକ୍ ର {1} ସହିତ ବିକ୍ରି ଉପରେ ବାଷ୍ପୀକରଣ/ସମ୍ଭାଳିବା ଭତ୍ତା',
+  'MDG GUIDELINE {0}': 'MDG ନିର୍ଦ୍ଦେଶିକା {0}',
+  'Total receipt from {0}': '{0} ରୁ ମୋଟ ପ୍ରାପ୍ତି',
+  'Total test from {0}': '{0} ରୁ ମୋଟ ପରୀକ୍ଷା',
+  '+ sales before {0}': '+ {0} ପୂର୍ବର ବିକ୍ରି',
+  'Stock at 6 AM, {0}': 'ସକାଳ 6 ଟାରେ ଷ୍ଟକ୍, {0}',
+  'Tanker {0}': 'ଟ୍ୟାଙ୍କର {0}',
+  'Order on {0}': '{0} ରେ ଅର୍ଡର',
+  'Unload on {0}': '{0} ରେ ଖାଲି କରିବା',
+  'Orders for the next {0} days': 'ଆଗାମୀ {0} ଦିନର ଅର୍ଡର',
+  'Deposit {0} before ordering': 'ଅର୍ଡର କରିବା ପୂର୍ବରୁ {0} ଜମା କରନ୍ତୁ',
+  'Credit covers this tanker ({0} available)': 'କ୍ରେଡିଟ୍ ଏହି ଟ୍ୟାଙ୍କର ପାଇଁ ଯଥେଷ୍ଟ ({0} ଉପଲବ୍ଧ)',
+  '{0} of {1} · full list in the app': '{1} ମଧ୍ୟରୁ {0} · ପୂରା ତାଲିକା ଆପ୍ ରେ',
+  'Showing the {0} most recent of {1} — the totals below cover all {1}':
+    '{1} ମଧ୍ୟରୁ ସବୁଠାରୁ ନୂଆ {0} ଦେଖାଯାଉଛି — ତଳେ ଥିବା ମୋଟ ସମସ୍ତ {1} କୁ ଧରିଛି',
+  'Charged, of these {0}': 'ଚାର୍ଜ ହୋଇଛି, ଏଥିମଧ୍ୟରୁ {0}',
+  'Paid to you, of these {0}': 'ଆପଣଙ୍କୁ ଦିଆଯାଇଛି, ଏଥିମଧ୍ୟରୁ {0}',
+  '{0} condition(s) could not be read from the portal — please check those directly.':
+    '{0} ଟି ସର୍ତ୍ତ ପୋର୍ଟାଲରୁ ପଢ଼ାଯାଇପାରିଲା ନାହିଁ — ଦୟାକରି ସେଗୁଡ଼ିକୁ ସିଧାସଳଖ ଯାଞ୍ଚ କରନ୍ତୁ ।',
+  'Short: {0} L': 'କମ୍: {0} L',
+  '{0}: total short {1} L · claim short {2} L': '{0}: ମୋଟ ଘାଟି {1} ଲିଟର · କ୍ଲେମ୍ ଘାଟି {2} ଲିଟର',
+  'and {0} more — see the app': 'ଏବଂ ଆହୁରି {0} — ଆପ୍ ରେ ଦେଖନ୍ତୁ',
+  '{0} day ago': '{0} ଦିନ ପୂର୍ବେ',
+  '{0} days ago': '{0} ଦିନ ପୂର୍ବେ',
+  'SOLD {0}': 'ବିକ୍ରି {0}',
+  'RECEIVED {0}': 'ଗ୍ରହଣ {0}',
+  '1 item': '1 ଟି ଜିନିଷ',
+  '{0} items': '{0} ଟି ଜିନିଷ',
+  '{0} items pending': '{0} ଟି ଜିନିଷ ବାକି ଅଛି',
+  '1 ITEM NOT CLEAR': '1 ଟି ଜିନିଷ ସ୍ପଷ୍ଟ ନୁହେଁ',
+  '{0} ITEMS NOT CLEAR': '{0} ଟି ଜିନିଷ ସ୍ପଷ୍ଟ ନୁହେଁ',
+  '1 acknowledgement': '1 ଟି ଅଭିସ୍ବୀକୃତି',
+  '{0} acknowledgements': '{0} ଟି ଅଭିସ୍ବୀକୃତି',
+  "Please note: IRAS's last reading is from {w}. No newer reading has come from the pump's automation since, so the stock now may differ.":
+    'ଦୟାକରି ଧ୍ୟାନ ଦିଅନ୍ତୁ: IRAS ର ଶେଷ ରିଡିଂ {w} ର । ତା ପରେ ପେଟ୍ରୋଲ ପମ୍ପର ଅଟୋମେସନ୍ ରୁ କୌଣସି ନୂଆ ରିଡିଂ ଆସିନାହିଁ, ତେଣୁ ଏବେର ଷ୍ଟକ୍ ଭିନ୍ନ ହୋଇପାରେ ।',
+  'Filed every {everyDays} days': 'ପ୍ରତି {everyDays} ଦିନରେ ଦାଖଲ ହୁଏ',
+  'Order {0} is cancelled on the portal.': 'ଅର୍ଡର {0} ପୋର୍ଟାଲ୍ ରେ ବାତିଲ୍ ହୋଇଛି ।',
+  'Your order is cancelled on the portal.': 'ଆପଣଙ୍କ ଅର୍ଡର ପୋର୍ଟାଲ୍ ରେ ବାତିଲ୍ ହୋଇଛି ।',
+  'The portal did not cancel order {0}.': 'ପୋର୍ଟାଲ୍ ଅର୍ଡର {0} ବାତିଲ୍ କରିଲା ନାହିଁ ।',
+  'The portal did not cancel your order.': 'ପୋର୍ଟାଲ୍ ଆପଣଙ୍କ ଅର୍ଡର ବାତିଲ୍ କରିଲା ନାହିଁ ।',
+  "Cancel was pressed for order {0}, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ଅର୍ଡର {0} ପାଇଁ ବାତିଲ୍ ଦବାଯାଇଥିଲା, କିନ୍ତୁ ପୋର୍ଟାଲର ଉତ୍ତର ପଢ଼ାଯାଇପାରିଲା ନାହିଁ । ଆମେ ଅର୍ଡର ତାଲିକା ଯାଞ୍ଚ କରି ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  "Cancel was pressed for your order, but the portal's answer could not be read. We will check the order list and tell you.":
+    'ଆପଣଙ୍କ ଅର୍ଡର ପାଇଁ ବାତିଲ୍ ଦବାଯାଇଥିଲା, କିନ୍ତୁ ପୋର୍ଟାଲର ଉତ୍ତର ପଢ଼ାଯାଇପାରିଲା ନାହିଁ । ଆମେ ଅର୍ଡର ତାଲିକା ଯାଞ୍ଚ କରି ଆପଣଙ୍କୁ ଜଣାଇବୁ ।',
+  'Order {0} was not cancelled — the portal could not be reached within 30 minutes.':
+    'ଅର୍ଡର {0} ବାତିଲ୍ ହୋଇନାହିଁ — 30 ମିନିଟ୍ ଭିତରେ ପୋର୍ଟାଲ୍ ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ ।',
+  'Your order was not cancelled — the portal could not be reached within 30 minutes.':
+    'ଆପଣଙ୍କ ଅର୍ଡର ବାତିଲ୍ ହୋଇନାହିଁ — 30 ମିନିଟ୍ ଭିତରେ ପୋର୍ଟାଲ୍ ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ ।',
+  "Order {0} is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ଅର୍ଡର {0} ଆଉ IndianOil ର ଅର୍ଡର ତାଲିକାରେ ନାହିଁ, ତେଣୁ ବାତିଲ୍ କରିବାକୁ କିଛି ନାହିଁ । ଆମେ କିଛି ବଦଳାଇନାହୁଁ ।',
+  "Your order is no longer on IndianOil's order list, so there is nothing left to cancel. We changed nothing.":
+    'ଆପଣଙ୍କ ଅର୍ଡର ଆଉ IndianOil ର ଅର୍ଡର ତାଲିକାରେ ନାହିଁ, ତେଣୁ ବାତିଲ୍ କରିବାକୁ କିଛି ନାହିଁ । ଆମେ କିଛି ବଦଳାଇନାହୁଁ ।',
+  'Order {0} was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ଅର୍ଡର {0} ବାତିଲ୍ ହୋଇନାହିଁ — ପୋର୍ଟାଲ୍ ଏହାକୁ ବାତିଲ୍ କରିବାର ବିକଳ୍ପ ଦେଖାଇଲା ନାହିଁ, କିମ୍ବା ଆମେ ବାଛିପାରିବା ଭଳି କୌଣସି କାରଣ ଦେଲା ନାହିଁ । କିଛି ବଦଳିନାହିଁ ।',
+  'Your order was not cancelled — the portal did not offer to cancel it, or offered no reason we could pick. Nothing changed.':
+    'ଆପଣଙ୍କ ଅର୍ଡର ବାତିଲ୍ ହୋଇନାହିଁ — ପୋର୍ଟାଲ୍ ଏହାକୁ ବାତିଲ୍ କରିବାର ବିକଳ୍ପ ଦେଖାଇଲା ନାହିଁ, କିମ୍ବା ଆମେ ବାଛିପାରିବା ଭଳି କୌଣସି କାରଣ ଦେଲା ନାହିଁ । କିଛି ବଦଳିନାହିଁ ।',
+  'The portal said: "{text}"': 'ପୋର୍ଟାଲ୍ କହିଲା: "{text}"',
+  'Tanker number: *{tt}*': 'ଟ୍ୟାଙ୍କର ନମ୍ବର: *{tt}*',
+  'Shipment: {ship}': 'ସିପମେଣ୍ଟ: {ship}',
+  'Delivery asked for: {dateWords}': 'ଡେଲିଭରି ମାଗାଯାଇଛି: {dateWords}',
+  'Short by: {rupees}': 'ଏତିକି କମ୍ ଅଛି: {rupees}',
+  'Checked the portal just now ({istClock}):': 'ଏବେ ପୋର୍ଟାଲ୍ ଯାଞ୍ଚ କଲୁ ({istClock}):',
+  'Next check: {nextWords}': 'ପରବର୍ତ୍ତୀ ଯାଞ୍ଚ: {nextWords}',
+  'It was tanker {oldTt} before.': 'ପୂର୍ବରୁ ଏହା ଟ୍ୟାଙ୍କର {oldTt} ଥିଲା ।',
+  'Tanker assigned: {tt}': 'ଟ୍ୟାଙ୍କର ଦିଆଯାଇଛି: {tt}',
+  'Tanker assigned — order {0}.': 'ଟ୍ୟାଙ୍କର ଦିଆଯାଇଛି — ଅର୍ଡର {0} ।',
+  'Tanker assigned — your order.': 'ଟ୍ୟାଙ୍କର ଦିଆଯାଇଛି — ଆପଣଙ୍କ ଅର୍ଡର ।',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ଗୋଟିଏ ଟ୍ୟାଙ୍କର ଦିଆଯାଇଥିଲା — ଅର୍ଡର {0} (ଏବେ ପୋର୍ଟାଲରେ ଦେଖାଗଲା) ।',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ଗୋଟିଏ ଟ୍ୟାଙ୍କର ଦିଆଯାଇଥିଲା — ଆପଣଙ୍କ ଅର୍ଡର (ଏବେ ପୋର୍ଟାଲରେ ଦେଖାଗଲା) ।',
+  '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
+    '{fuel}: {k} KL ସମସ୍ତ ଟାଙ୍କର ମୋଟ ଧାରଣ କ୍ଷମତାଠାରୁ ଅଧିକ ({k2} KL)',
+  '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
+    '{fuel}: ସେଦିନ ପ୍ରାୟ {k} KL ପାଇଁ ଜାଗା ରହିବ ({asOf} ର ଲୋଡ୍ ପ୍ଲାନ୍ ଅନୁସାରେ); ଅର୍ଡର {k2} KL',
+  '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
+    '{fuel}: {k} KL ଗତ 2 ମାସର ସବୁଠାରୁ ବଡ଼ ଅର୍ଡରଠାରୁ ବହୁତ ଅଧିକ ({k2} KL)',
+  '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
+    'ମୋଟ {k} KL ଆପଣଙ୍କ ସାଧାରଣ ଟ୍ୟାଙ୍କରଠାରୁ କମ୍ ({k2} KL) — ପ୍ଲାଣ୍ଟ ଏହାକୁ ମନା କରିପାରେ',
+  "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
+    'ଆପଣଙ୍କ ଟ୍ୟାଙ୍କରର ଚେମ୍ବର ({ch} KL) ପୂରା ଭରାଯିବ ନାହିଁ — ଦୟାକରି ପରିମାଣ ଯାଞ୍ଚ କରନ୍ତୁ',
+  'The depot is closed on {day} — the load may leave on the next open day':
+    '{day} ରେ ଡିପୋ ବନ୍ଦ ଅଛି — ଲୋଡ୍ ପରବର୍ତ୍ତୀ ଖୋଲା ଦିନରେ ଯାଇପାରେ',
+  'The portal has been failing since {at} — placing it may take longer':
+    '{at} ଠାରୁ ପୋର୍ଟାଲ୍ ଚାଲୁନାହିଁ — ଏହାକୁ ଦେବାକୁ ଅଧିକ ସମୟ ଲାଗିପାରେ',
+  'Order number {no}': 'ଅର୍ଡର ନମ୍ବର {no}',
+  'Your tanker: {ch} KL': 'ଆପଣଙ୍କ ଟ୍ୟାଙ୍କର: {ch} KL',
+  'The portal did not take the order — the account is {en} short.':
+    'ପୋର୍ଟାଲ୍ ଅର୍ଡର ନେଲା ନାହିଁ — ଆକାଉଣ୍ଟରେ {en} କମ୍ ଅଛି ।',
+  "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
+    'ପୋର୍ଟାଲ୍ ଅର୍ଡର ନେଲା ନାହିଁ — ଡିପୋର ଟ୍ୟାଙ୍କର {kl} KL ଠାରୁ ବଡ଼ ଅଛି ।',
+  'The portal said: "{said}"': 'ପୋର୍ଟାଲ୍ କହିଲା: "{said}"',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en} ପାଇଁ ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ୍ ସବସିଡି ଦାବିରେ ଆପଣଙ୍କ ସହି କରା ଏକ ଚିଠି ଦରକାର । ଆମେ ଆପଣଙ୍କ ପାଇଁ ଚିଠି ତିଆରି କରିଦେଇଛୁ — ଏହା ଏହି ମେସେଜ୍ ସହିତ ଯୋଡ଼ାଯାଇଛି ।',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'ମନେ ପକାଇଦେଉଛୁ — କ୍ୟାଲିବ୍ରେସନ୍ ଦାବି ({en}) ପାଇଁ ଆମେ ଏବେ ବି ଆପଣଙ୍କ ସହି କରା ଚିଠିର ଅପେକ୍ଷାରେ ଅଛୁ ।',
+  'Please sign the calibration claim letter ({en}) and send it back':
+    'ଦୟାକରି କ୍ୟାଲିବ୍ରେସନ୍ ଦାବି ଚିଠିରେ ({en}) ସହି କରି ଏହାକୁ ଫେରାଇ ପଠାନ୍ତୁ',
+  'Print the calibration claim letter ({en}), sign it and send it back.':
+    'କ୍ୟାଲିବ୍ରେସନ୍ ଦାବି ଚିଠି ({en}) ପ୍ରିଣ୍ଟ୍ କରନ୍ତୁ, ସେଥିରେ ସହି କରି ଏହାକୁ ଫେରାଇ ପଠାନ୍ତୁ ।',
+  'Still waiting for the signed calibration claim letter ({en}).':
+    'ସହି କରା କ୍ୟାଲିବ୍ରେସନ୍ ଦାବି ଚିଠି ({en}) ପାଇଁ ଏବେ ବି ଅପେକ୍ଷା କରୁଛୁ ।',
+  'Calibration certificate ({en})': 'କ୍ୟାଲିବ୍ରେସନ୍ ସାର୍ଟିଫିକେଟ୍ ({en})',
+  'Calibration fee receipt ({en})': 'କ୍ୟାଲିବ୍ରେସନ୍ ଫି ରସିଦ ({en})',
+  'An OTP was sent to {mobileMasked}. Type it here within 2 minutes.':
+    '{mobileMasked} କୁ ଏକ OTP ପଠାଯାଇଛି । 2 ମିନିଟ୍ ଭିତରେ ଏହାକୁ ଏଠାରେ ଲେଖନ୍ତୁ ।',
+  'Enter the new {en} password in the box below — it is never shown in the chat.':
+    'ତଳେ ଥିବା ବାକ୍ସରେ ନୂଆ {en} ପାସୱାର୍ଡ ଲେଖନ୍ତୁ — ଏହା ଚାଟ୍ ଭିତରେ କେବେ ଦେଖାଯାଏ ନାହିଁ ।',
+  "{en} Also fill your {en2} login (IndianOil's Business Login) — we need it for a piece of work.":
+    '{en} ଆପଣଙ୍କ {en2} ଲଗଇନ୍ (IndianOil ର Business Login) ମଧ୍ୟ ଭରନ୍ତୁ — ଆମକୁ ଏକ କାମ ପାଇଁ ଏହା ଦରକାର ।',
+  'We need your {en} login (IndianOil\'s Business Login) for a piece of work on your outlet. Fill it in the box below — it is never shown in the chat. Don\'t remember the password? Tap "Forgot password?" — an OTP will come to the registered mobile.':
+    'ଆପଣଙ୍କ ପେଟ୍ରୋଲ ପମ୍ପର ଏକ କାମ ପାଇଁ ଆମକୁ ଆପଣଙ୍କ {en} ଲଗଇନ୍ (IndianOil ର Business Login) ଦରକାର । ତଳେ ଥିବା ବାକ୍ସରେ ଏହାକୁ ଭରନ୍ତୁ — ଏହା ଚାଟ୍ ଭିତରେ କେବେ ଦେଖାଯାଏ ନାହିଁ । ପାସୱାର୍ଡ ମନେ ନାହିଁ କି? "Forgot password?" ଦବାନ୍ତୁ — ରେଜିଷ୍ଟର୍ ହୋଇଥିବା ମୋବାଇଲ୍ ନମ୍ବରକୁ ଏକ OTP ଆସିବ ।',
+  'Your old {en} password no longer works — it may have been changed. Enter the new one in the box below.':
+    'ଆପଣଙ୍କ ପୁରୁଣା {en} ପାସୱାର୍ଡ ଆଉ କାମ କରୁନାହିଁ — ଏହା ବଦଳାଯାଇଥାଇପାରେ । ତଳେ ଥିବା ବାକ୍ସରେ ନୂଆଟି ଲେଖନ୍ତୁ ।',
+  'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
+    'ଆପଣଙ୍କ ସେବା ଚଲାଇବା ପାଇଁ ଆମକୁ ଆପଣଙ୍କ {en} ଲଗଇନ୍ ଦରକାର । ତଳେ ଥିବା ବାକ୍ସରେ ଏହାକୁ ଭରନ୍ତୁ — ଏହା ଚାଟ୍ ଭିତରେ କେବେ ଦେଖାଯାଏ ନାହିଁ ।',
+  'Your {name} login did not work. Please check the ID and password and enter them again.':
+    'ଆପଣଙ୍କ {name} ଲଗଇନ୍ କାମ କଲା ନାହିଁ । ଦୟାକରି ଆଇଡି ଓ ପାସୱାର୍ଡ ଯାଞ୍ଚ କରି ପୁଣି ଲେଖନ୍ତୁ ।',
+  'Your {name} login did not work': 'ଆପଣଙ୍କ {name} ଲଗଇନ୍ କାମ କଲା ନାହିଁ',
+  'IndianOil did not recognise that {name} user ID. Check the ID (your vendor SAP code) in the login box and try again.':
+    'IndianOil ଏହି {name} ୟୁଜର୍ ଆଇଡି ଚିହ୍ନିଲା ନାହିଁ । ଲଗଇନ୍ ବାକ୍ସରେ ଆଇଡି (ଆପଣଙ୍କ ଭେଣ୍ଡର SAP କୋଡ୍) ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ।',
+  'We need this from you: {w}.': 'ଆମକୁ ଆପଣଙ୍କଠାରୁ ଏହା ଦରକାର: {w} ।',
+  'Reminder — we are still waiting for: {w}.':
+    'ମନେପକାଇ ଦେଉଛୁ — ଆମେ ଏବେ ବି ଏହା ଅପେକ୍ଷା କରିଛୁ: {w} ।',
+  'Please send this again: {w}.': 'ଦୟାକରି ଏହାକୁ ପୁଣି ପଠାନ୍ତୁ: {w} ।',
+  '{en}: {left}. Please send the new one.': '{en}: {left} । ଦୟାକରି ନୂଆଟି ପଠାନ୍ତୁ ।',
+  'We have received {what}, thank you.': 'ଆମେ {what} ପାଇଛୁ, ଧନ୍ୟବାଦ ।',
+  'We already have {en}’s page.': 'ଆମ ପାଖରେ {en} ର ପୃଷ୍ଠା ପୂର୍ବରୁ ଅଛି ।',
+  'Complaint ready: {en}': 'ଅଭିଯୋଗ ପ୍ରସ୍ତୁତ: {en}',
+  'Now: {en}. I am following that one.': 'ଏବେ: {en} । ମୁଁ ସେହିଟିକୁ ଅନୁସରଣ କରୁଛି ।',
+  'The engineer says "{en}" is fixed.': 'ଇଞ୍ଜିନିୟର କହୁଛନ୍ତି "{en}" ଠିକ୍ ହୋଇଯାଇଛି ।',
+  'A reminder: is "{en}" working now?': 'ମନେପକାଇ ଦେଉଛୁ: "{en}" ଏବେ ଚାଲୁଛି କି?',
+  'Complaint{n1} has not moved': 'ଅଭିଯୋଗ{n1} ଆଗକୁ ବଢ଼ିନାହିଁ',
+  'Complaint closed ({en})': 'ଅଭିଯୋଗ ବନ୍ଦ ହୋଇଛି ({en})',
+  ' {eta} hours promised.': ' {eta} ଘଣ୍ଟା ପ୍ରତିଶ୍ରୁତି ଦିଆଯାଇଛି ।',
+  'Already filed, number {number}': 'ପୂର୍ବରୁ ଦାଖଲ ହୋଇସାରିଛି, ନମ୍ବର {number}',
+  'Complaint{num} ({en}) has not moved for {days} days. IndianOil still shows it as: {en2}.':
+    'ଅଭିଯୋଗ{num} ({en}) {days} ଦିନ ହେଲା ଆଗକୁ ବଢ଼ିନାହିଁ । IndianOil ଏହାକୁ ଏବେ ବି ଏହିପରି ଦେଖାଉଛି: {en2} ।',
+  "{name}'s SDMS validity ended on {till}.": '{name} ଙ୍କ SDMS ର ବୈଧତା {till} ରେ ଶେଷ ହୋଇଛି ।',
+  'Permit {n} is issued — valid till {till}. The PDF is below; show it to the engineer.':
+    'ପର୍ମିଟ୍ {n} ଜାରି ହୋଇଛି — {till} ପର୍ଯ୍ୟନ୍ତ ବୈଧ । PDF ତଳେ ଅଛି; ଏହାକୁ ଇଞ୍ଜିନିୟରଙ୍କୁ ଦେଖାନ୍ତୁ ।',
+  'Permit {n} is closed.': 'ପର୍ମିଟ୍ {n} ବନ୍ଦ ହୋଇଛି ।',
+  "Permit {n}'s time is over. Tell us when the work is done and we'll close it.":
+    'ପର୍ମିଟ୍ {n} ର ସମୟ ଶେଷ ହୋଇଯାଇଛି । କାମ ସରିଲେ ଆମକୁ କହନ୍ତୁ, ଆମେ ଏହାକୁ ବନ୍ଦ କରିଦେବୁ ।',
+  'Permit {number} issued': 'ପର୍ମିଟ୍ {number} ଜାରି ହୋଇଛି',
+  'No action needed — stock is within the allowed limit':
+    'କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ — ଷ୍ଟକ୍ ଅନୁମତି ଥିବା ଲିମିଟ୍ ଭିତରେ ଅଛି',
+  'Top up ≈ {1} L from the DU into the underground tank':
+    'DU ରୁ ଭୂତଳ ଟାଙ୍କକୁ ≈ {1} L ଟପ୍ ଅପ୍ କରନ୍ତୁ',
+  'Account for ≈ {1} L (show testing / draw off) before the next decant':
+    'ପରବର୍ତ୍ତୀ ଡେକାଣ୍ଟ ପୂର୍ବରୁ ≈ {1} L ର ହିସାବ ଦିଅନ୍ତୁ (ଟେଷ୍ଟିଂ ଦେଖାଇବା / ବାହାର କରିବା)',
+  "This month's total counts from {0}; sales before that are not in it. Send your own figure in the chat and the full total will show.":
+    "{0} ଠାରୁ ଏହି ମାସର ମୋଟ ଗଣାଯାଇଛି; ତା'ପୂର୍ବର ବିକ୍ରି ଏଥିରେ ନାହିଁ । ଆପଣଙ୍କ ନିଜ ହିସାବ ଚାଟ୍ ରେ ପଠାନ୍ତୁ, ତେବେ ପୂରା ମୋଟ ଦେଖାଯିବ ।",
+  '{0} tanker': '{0} ଟ୍ୟାଙ୍କର',
+  '{0} tankers': '{0} ଟ୍ୟାଙ୍କର',
+  'On the way: about {l} {n2}, billed {d}': 'ରାସ୍ତାରେ ଅଛି: ପ୍ରାୟ {l} {n2}, {d} ବିଲ୍ ହୋଇଛି',
+  'On the way: {l} {n2}, invoiced {d}': 'ରାସ୍ତାରେ ଅଛି: {l} {n2}, {d} ଇନଭଏସ୍ ହୋଇଛି',
+  "The safety declaration for {d} is filed on IndianOil's portal.":
+    '{d} ପାଇଁ ସୁରକ୍ଷା ଘୋଷଣା IndianOil ର ପୋର୍ଟାଲ୍ ରେ ଦାଖଲ ହୋଇଛି ।',
+  "The washroom declaration for {d} is filed on IndianOil's portal.":
+    '{d} ପାଇଁ ୱାଶରୁମ୍ ଘୋଷଣା IndianOil ର ପୋର୍ଟାଲ୍ ରେ ଦାଖଲ ହୋଇଛି ।',
+  'It was for {forDay}. It went in on {filed}.':
+    'ଏହା {forDay} ପାଇଁ ଥିଲା । ଏହା {filed} ରେ ଦାଖଲ ହେଲା ।',
+  'Filed every {days} days.': 'ପ୍ରତି {days} ଦିନରେ ଦାଖଲ ହୁଏ ।',
+  'Filed {filed}. Next {next}.': '{filed} ରେ ଦାଖଲ ହେଲା । ପରବର୍ତ୍ତୀ {next} ।',
+  'Filed {filed}.': '{filed} ରେ ଦାଖଲ ହେଲା ।',
+  'Already on the portal, {fmtDay}': 'ପୋର୍ଟାଲ୍ ରେ ପୂର୍ବରୁ ଅଛି, {fmtDay}',
+  'Filed, {fmtDay}': 'ଦାଖଲ ହୋଇଛି, {fmtDay}',
+  'Before this: {fmtDay}': 'ଏହାପୂର୍ବରୁ: {fmtDay}',
+  '{n} was already on the portal, {d}': '{n} ପୋର୍ଟାଲ୍ ରେ ପୂର୍ବରୁ ଥିଲା, {d}',
+  '{n} filed, {d}': '{n} ଦାଖଲ ହେଲା, {d}',
+  'Step {n1}': 'ପର୍ଯ୍ୟାୟ {n1}',
+  'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} ରେ (ଆଶା କରାଯାଉଥିଲା {fmtSeconds2})',
+  'Started {start}': '{start} ରେ ଆରମ୍ଭ ହେଲା',
+  'All clear {fmtClock}': '{fmtClock} ରେ ସବୁ ଠିକ୍',
+  'Level {level} drill': 'ସ୍ତର {level} ଡ୍ରିଲ୍',
+  "Waiting for IndianOil's officer (as of {day})": 'IndianOil ର ଅଫିସରଙ୍କ ଅପେକ୍ଷାରେ ({day} ଅନୁଯାୟୀ)',
+  "Filed {day}. The approval is IndianOil's.": '{day} ରେ ଦାଖଲ ହେଲା । ଅନୁମୋଦନ IndianOil ର ଅଟେ ।',
+  'Days counted from {fmtDay}': '{fmtDay} ରୁ ଦିନ ଗଣାଯାଇଛି',
+  'Papers running out (as of {fmtDay})': 'କାଗଜପତ୍ର ସରି ଆସୁଛି ({fmtDay} ଅନୁଯାୟୀ)',
+  '+{more} more': '+{more} ଅଧିକ',
+  'We filed your calibration subsidy claim for {fy}.':
+    'ଆମେ {fy} ପାଇଁ ଆପଣଙ୍କ କ୍ୟାଲିବ୍ରେସନ୍ ସବସିଡି ଦାବି ଦାଖଲ କରିଛୁ ।',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'କ୍ୟାଲିବ୍ରେସନ୍ ସବସିଡି ଦାବି {financialYear}: {fmtRs}',
+  'Filed {fmtDay}': '{fmtDay} ରେ ଦାଖଲ ହେଲା',
+  'Audit {no}': 'ଅଡିଟ୍ {no}',
+  'Play the video: {title}': 'ଭିଡିଓ ଚଲାନ୍ତୁ: {title}',
+  'For outlets with {name}': '{name} ଥିବା ପେଟ୍ରୋଲ ପମ୍ପ ପାଇଁ',
+  'Sent {when}': '{when} ରେ ପଠାଗଲା',
+  'We received {amount} for {title}. Thank you.': 'ଆମେ {title} ପାଇଁ {amount} ପାଇଛୁ । ଧନ୍ୟବାଦ ।',
+  'Your payment date for {title} is now {shortDay}.':
+    '{title} ପାଇଁ ଆପଣଙ୍କ ପେମେଣ୍ଟ ତାରିଖ ଏବେ {shortDay} ହୋଇଛି ।',
+  'Nothing more will be taken automatically. Dealer Kavach works till {till}.':
+    'ଆଉ କିଛି ନିଜେ ନିଜେ କଟାଯିବ ନାହିଁ । Dealer Kavach {till} ପର୍ଯ୍ୟନ୍ତ ଚାଲିବ ।',
+  'Next: {nextDate}': 'ପରବର୍ତ୍ତୀ: {nextDate}',
+  '…and {hidden} more.': '…ଏବଂ ଆଉ {hidden} ଟି ।',
+  'Order {no}': 'ଅର୍ଡର {no}',
+  'This order': 'ଏହି ଅର୍ଡର',
+  ' — as checked at {seen}': ' — {seen} ରେ ଯାଞ୍ଚ ଅନୁସାରେ',
+  'There is no open order.': 'କୌଣସି ଖୋଲା ଅର୍ଡର ନାହିଁ ।',
+  '{no} was sent to the portal but its answer could not be read ({what}) — the order list is being checked; please do not place it again meanwhile':
+    '{no} ପୋର୍ଟାଲ୍ କୁ ପଠାଯାଇଥିଲା, କିନ୍ତୁ ପୋର୍ଟାଲ୍ ର ଉତ୍ତର ପଢ଼ାଯାଇପାରିଲା ନାହିଁ ({what}) — ଅର୍ଡର ତାଲିକା ଯାଞ୍ଚ ହେଉଛି; ଏହି ମଧ୍ୟରେ ଦୟାକରି ଏହାକୁ ପୁଣି ଅର୍ଡର ନକରନ୍ତୁ',
+  '{no} is being placed on the portal now ({what}) — the answer comes here in a few minutes':
+    '{no} ଏବେ ପୋର୍ଟାଲ୍ ରେ ଦିଆଯାଉଛି ({what}) — ଉତ୍ତର କିଛି ମିନିଟ୍ ମଧ୍ୟରେ ଏଠାକୁ ଆସିବ',
+  '{no} is on the portal ({what}){status}; no tanker yet{checked}':
+    '{no} ପୋର୍ଟାଲ୍ ରେ ଅଛି ({what}){status}; ଏପର୍ଯ୍ୟନ୍ତ ଟ୍ୟାଙ୍କର ନାହିଁ{checked}',
+  'The portal did not accept this order ({what}){n2}':
+    'ପୋର୍ଟାଲ୍ ଏହି ଅର୍ଡର ଗ୍ରହଣ କଲା ନାହିଁ ({what}){n2}',
+  '{no} is cancelled ({what})': '{no} ବାତିଲ୍ ହୋଇଛି ({what})',
+  '{orderLabel} is not executed by IndianOil yet.':
+    '{orderLabel} କୁ IndianOil ଏବେ ପର୍ଯ୍ୟନ୍ତ ଏକ୍ସିକ୍ୟୁଟ୍ କରିନାହିଁ ।',
+  '{orderLabel} — delivery is today, but no tanker was assigned by the 3 pm check.':
+    '{orderLabel} — ଆଜି ଡେଲିଭରି ଅଛି, କିନ୍ତୁ ଅପରାହ୍ଣ 3 ଟା ଯାଞ୍ଚ ବେଳକୁ କୌଣସି ଟ୍ୟାଙ୍କର ଦିଆଯାଇ ନଥିଲା ।',
+  'The tanker on {orderLabel} has changed.': '{orderLabel} ର ଟ୍ୟାଙ୍କର ବଦଳିଛି ।',
+  'More details are in for the tanker on {orderLabel}.':
+    '{orderLabel} ର ଟ୍ୟାଙ୍କର ବିଷୟରେ ଅଧିକ ବିବରଣୀ ଆସିଛି ।',
+  'Status on the portal: "{status}"': 'ପୋର୍ଟାଲ୍ ରେ ଅବସ୍ଥା: "{status}"',
+  'Your order': 'ଆପଣଙ୍କ ଅର୍ଡର',
+  ' for {code}': ' {code} ପାଇଁ',
+  'Credit and DOD{n1}, position as of {asOfDate}.':
+    'କ୍ରେଡିଟ୍ ଓ DOD{n1}, {asOfDate} ସୁଦ୍ଧା ଅବସ୍ଥା ।',
+  'Credit and DOD{n1}, as on the IndianOil portal on {asOfDate}.':
+    'କ୍ରେଡିଟ୍ ଓ DOD{n1}, {asOfDate} ରେ IndianOil ପୋର୍ଟାଲ୍ ରେ ଯେପରି ଥିଲା ।',
+  'Credit and DOD update{n1}.': 'କ୍ରେଡିଟ୍ ଓ DOD ଅପଡେଟ୍{n1} ।',
+  'The deposit date has passed: {amt} was due on {since}.':
+    'ଜମା କରିବାର ତାରିଖ ପାର ହୋଇଛି: {since} ରେ {amt} ଦେବାକୁ ଥିଲା ।',
+  'at least {0} day': 'ଅତି କମରେ {0} ଦିନ',
+  'at least {0} days': 'ଅତି କମରେ {0} ଦିନ',
+  '{0} day': '{0} ଦିନ',
+  '{0} days': '{0} ଦିନ',
+  '{amt} is overdue. The deadline was {since} ({days} ago).':
+    '{amt} ଦେବାର ତାରିଖ ପାର ହୋଇଯାଇଛି । ଶେଷ ତାରିଖ ଥିଲା {since} ({days} ଆଗେ) ।',
+  'This covers {n} missed deadlines.': 'ଏଥିରେ {n} ଟି ଛାଡ଼ିଯାଇଥିବା ଶେଷ ତାରିଖ ଅଛି ।',
+  'by approx. {d}': 'ପ୍ରାୟ {d} ସୁଦ୍ଧା',
+  'by {d}': '{d} ସୁଦ୍ଧା',
+  '{amt} is due, {by}.': '{amt} ଦେବାକୁ ହେବ, {by} ।',
+  'Your credit is locked, the review date {on} has passed.':
+    'ଆପଣଙ୍କ କ୍ରେଡିଟ୍ ଲକ୍ ହୋଇଛି, କ୍ରେଡିଟ୍ ରିଭ୍ୟୁ ତାରିଖ {on} ପାର ହୋଇଯାଇଛି ।',
+  ', locked': ', ଲକ୍ ହୋଇଛି',
+  locked: 'ଲକ୍ ହୋଇଛି',
+  'Out of your {cur} limit, {av} is used and {free} is available{form}.':
+    'ଆପଣଙ୍କ {cur} ଲିମିଟ୍ ମଧ୍ୟରୁ {av} ବ୍ୟବହାର ହୋଇଛି ଓ {free} ଉପଲବ୍ଧ ଅଛି{form} ।',
+  'No order needed today — next order on {shortDate}':
+    'ଆଜି କୌଣସି ଅର୍ଡର ଦରକାର ନାହିଁ — ପରବର୍ତ୍ତୀ ଅର୍ଡର {shortDate} ରେ',
+  'No order needed in the next {horizonDays} days':
+    'ପରବର୍ତ୍ତୀ {horizonDays} ଦିନରେ କୌଣସି ଅର୍ଡର ଦରକାର ନାହିଁ',
 };
