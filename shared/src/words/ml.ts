@@ -4271,4 +4271,16 @@ export const words: Readonly<Record<string, string>> = {
   "IndianOil's DU OTP acknowledgements, spotted and filed for the owner so supply is not stopped":
     'IndianOil-ന്റെ DU OTP acknowledgement-കൾ കണ്ടെത്തി ഉടമയ്ക്കായി സമർപ്പിച്ചു, അതുകൊണ്ട് വിതരണം നിലയ്ക്കില്ല',
   'MDG & Customer Service Standard': 'MDG & കസ്റ്റമർ സർവീസ് സ്റ്റാൻഡേർഡ്',
+  'Tanker assigned — order {0}.': 'ടാങ്കർ നിശ്ചയിച്ചു — ഓർഡർ {0}.',
+  'Tanker assigned — your order.': 'ടാങ്കർ നിശ്ചയിച്ചു — നിങ്ങളുടെ ഓർഡർ.',
+  'A tanker had been assigned — order {0} (seen on the portal just now).':
+    'ഒരു ടാങ്കർ നിശ്ചയിച്ചിരുന്നു — ഓർഡർ {0} (പോർട്ടലിൽ ഇപ്പോൾ കണ്ടത്).',
+  'A tanker had been assigned — your order (seen on the portal just now).':
+    'ഒരു ടാങ്കർ നിശ്ചയിച്ചിരുന്നു — നിങ്ങളുടെ ഓർഡർ (പോർട്ടലിൽ ഇപ്പോൾ കണ്ടത്).',
+  'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.':
+    '{en}-നുള്ള നിങ്ങളുടെ കാലിബ്രേഷൻ സബ്സിഡി ക്ലെയിമിന് നിങ്ങൾ ഒപ്പിട്ട ഒരു കത്ത് വേണം. കത്ത് ഞങ്ങൾ നിങ്ങൾക്കായി തയ്യാറാക്കിയിട്ടുണ്ട്, അത് ഈ സന്ദേശത്തോടൊപ്പം ചേർത്തിട്ടുണ്ട്.',
+  'Reminder — we are still waiting for your signed letter for the calibration claim ({en}).':
+    'ഓർമ്മപ്പെടുത്തൽ — കാലിബ്രേഷൻ ക്ലെയിമിനായുള്ള ({en}) നിങ്ങൾ ഒപ്പിട്ട കത്തിനായി ഞങ്ങൾ ഇപ്പോഴും കാത്തിരിക്കുകയാണ്.',
+  '{0} tanker': '{0} ടാങ്കർ',
+  '{0} tankers': '{0} ടാങ്കറുകൾ',
 };
