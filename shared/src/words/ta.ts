@@ -4340,4 +4340,11 @@ export const words: Readonly<Record<string, string>> = {
   '+{more} more': 'இன்னும் +{more} உள்ளன',
   'We received {amount} for {title}. Thank you.':
     '{title} க்காக {amount} எங்களுக்குக் கிடைத்தது. நன்றி.',
+  'FY {financialYear}': 'நிதியாண்டு FY {financialYear}',
+  'VC number: {n}': 'VC எண்: {n}',
+  'Calibration subsidy claim {financialYear}: {fmtRs}':
+    'மானியம் கோரிக்கை (கேலிப்ரேஷன்) {financialYear}: {fmtRs}',
+  'Next: {nextDate}': 'அடுத்தது: {nextDate}',
+  '{orderLabel} is not executed by IndianOil yet.':
+    '{orderLabel} ஐ IndianOil இன்னும் நிறைவேற்றவில்லை.',
 };
