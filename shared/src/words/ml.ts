@@ -3058,4 +3058,106 @@ export const words: Readonly<Record<string, string>> = {
   'A photo of your own letterhead': 'നിങ്ങളുടെ സ്വന്തം ലെറ്റർഹെഡിന്റെ ഫോട്ടോ',
   "MDG's letterhead": 'MDG-യുടെ ലെറ്റർഹെഡ്',
   'You choose only once': 'നിങ്ങൾ ഒരു തവണ മാത്രമേ തിരഞ്ഞെടുക്കേണ്ടതുള്ളൂ',
+  'This outlet is not active any more.': 'ഈ പെട്രോൾ പമ്പ് ഇനി സജീവമല്ല.',
+  'This account is no longer active.': 'ഈ അക്കൗണ്ട് ഇനി സജീവമല്ല.',
+  'That report just changed. Try again.': 'ആ റിപ്പോർട്ട് ഇപ്പോൾ മാറി. വീണ്ടും ശ്രമിക്കൂ.',
+  'There is nothing to fill now: the month has changed and the total covers the whole month.':
+    'ഇപ്പോൾ പൂരിപ്പിക്കാൻ ഒന്നുമില്ല: മാസം മാറി, ആകെ തുക മാസം മുഴുവനും ഉൾപ്പെടുന്നു.',
+  '{fuel}: give the litres sold from the 1st to the {days}th, as a number from 0 to {max}.':
+    '{fuel}: 1-ാം തീയതി മുതൽ {days}-ാം തീയതി വരെ വിറ്റ ലിറ്റർ 0 മുതൽ {max} വരെയുള്ള ഒരു സംഖ്യയായി നൽകൂ.',
+  'The figure could not be saved to the DSR settings.':
+    'ഈ കണക്ക് DSR ക്രമീകരണങ്ങളിൽ സേവ് ചെയ്യാനായില്ല.',
+  'That DU has nothing pending any more.': 'ആ DU-വിന് ഇനി ഒന്നും ബാക്കിയില്ല.',
+  'It is being submitted to IndianOil right now. Wait a minute.':
+    'ഇത് ഇപ്പോൾ IndianOil-ലേക്ക് സമർപ്പിക്കുകയാണ്. ഒരു മിനിറ്റ് കാത്തിരിക്കൂ.',
+  'Press “Do it for me” first.': 'ആദ്യം “എനിക്കായി ചെയ്യൂ” അമർത്തൂ.',
+  'We have no calibration certificate for this outlet yet. Upload it, or fetch it from eMaaptaul.':
+    'ഈ പെട്രോൾ പമ്പിന് ഞങ്ങളുടെ പക്കൽ ഇതുവരെ കാലിബ്രേഷൻ സർട്ടിഫിക്കറ്റ് ഇല്ല. അത് അപ്ലോഡ് ചെയ്യൂ, അല്ലെങ്കിൽ eMaaptaul-ൽ നിന്ന് എടുക്കൂ.',
+  'Something is still missing. Fill every step first.':
+    'ഇനിയും എന്തോ ബാക്കിയുണ്ട്. ആദ്യം എല്ലാ ഘട്ടങ്ങളും പൂരിപ്പിക്കൂ.',
+  "The OTP date of event {id} could not be read from the portal, so the calibration date is unknown. MDG's team will look at it.":
+    'ഇവന്റ് {id}-ന്റെ OTP തീയതി പോർട്ടലിൽ നിന്ന് വായിക്കാൻ കഴിഞ്ഞില്ല, അതിനാൽ കാലിബ്രേഷൻ തീയതി അറിയില്ല. MDG ടീം ഇത് പരിശോധിക്കും.',
+  'That file was not uploaded for this outlet. Upload it again.':
+    'ആ ഫയൽ ഈ പെട്രോൾ പമ്പിനായി അപ്ലോഡ് ചെയ്തതല്ല. വീണ്ടും അപ്ലോഡ് ചെയ്യൂ.',
+  'The upload did not arrive. Upload the file again.':
+    'അപ്ലോഡ് എത്തിയില്ല. ഫയൽ വീണ്ടും അപ്ലോഡ് ചെയ്യൂ.',
+  'The DU OTP acknowledgement service is not attached to this outlet.':
+    'DU OTP acknowledgement സേവനം ഈ പെട്രോൾ പമ്പിൽ ചേർത്തിട്ടില്ല.',
+  'The DU OTP acknowledgement service is paused for this outlet.':
+    'ഈ പെട്രോൾ പമ്പിൽ DU OTP acknowledgement സേവനം തൽക്കാലം നിർത്തിവച്ചിരിക്കുന്നു.',
+  'A drill can only be recorded for today or yesterday. Pick the day again.':
+    'ഇന്നോ ഇന്നലെയോ ഉള്ള ഡ്രിൽ മാത്രമേ രേഖപ്പെടുത്താനാകൂ. ദിവസം വീണ്ടും തിരഞ്ഞെടുക്കൂ.',
+  'It is too early to record a drill for today. Pick yesterday, or try again after 10 AM.':
+    'ഇന്നത്തെ ഡ്രിൽ രേഖപ്പെടുത്താൻ ഇപ്പോൾ നേരത്തെയാണ്. ഇന്നലെ തിരഞ്ഞെടുക്കൂ, അല്ലെങ്കിൽ രാവിലെ 10 മണിക്ക് ശേഷം വീണ്ടും ശ്രമിക്കൂ.',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'ആ ഫോട്ടോ 5 MB-യിൽ കൂടുതലാണ്, IndianOil-ന്റെ പേജ് അത് സ്വീകരിക്കില്ല. ചെറിയതൊന്ന് അയയ്ക്കൂ.',
+  'That file is not a picture. Send a photo of the drill.':
+    'ആ ഫയൽ ചിത്രമല്ല. ഡ്രില്ലിന്റെ ഒരു ഫോട്ടോ അയയ്ക്കൂ.',
+  'That file is not a JPEG, PNG or WebP picture. Send a photo of the drill.':
+    'ആ ഫയൽ JPEG, PNG അല്ലെങ്കിൽ WebP ചിത്രമല്ല. ഡ്രില്ലിന്റെ ഒരു ഫോട്ടോ അയയ്ക്കൂ.',
+  'A mock drill report is already open for this outlet.':
+    'ഈ പെട്രോൾ പമ്പിന് ഒരു മോക്ക് ഡ്രിൽ റിപ്പോർട്ട് ഇതിനകം തുറന്നിട്ടുണ്ട്.',
+  'There is no mock drill report open. Start one first.':
+    'തുറന്ന മോക്ക് ഡ്രിൽ റിപ്പോർട്ട് ഒന്നുമില്ല. ആദ്യം ഒന്ന് തുടങ്ങൂ.',
+  'There is no mock drill report open.': 'തുറന്ന മോക്ക് ഡ്രിൽ റിപ്പോർട്ട് ഒന്നുമില്ല.',
+  'It is being filed on IndianOil’s portal right now. Wait a minute.':
+    'ഇത് ഇപ്പോൾ IndianOil-ന്റെ പോർട്ടലിൽ ഫയൽ ചെയ്യുകയാണ്. ഒരു മിനിറ്റ് കാത്തിരിക്കൂ.',
+  'That report has already been sent. It cannot be changed now.':
+    'ആ റിപ്പോർട്ട് ഇതിനകം അയച്ചു. ഇനി മാറ്റാൻ കഴിയില്ല.',
+  "IndianOil already has a mock drill report waiting for the Field Officer's approval, so another cannot be filed yet. We are checking again; try in a few minutes.":
+    'IndianOil-ൽ ഒരു മോക്ക് ഡ്രിൽ റിപ്പോർട്ട് ഫീൽഡ് ഓഫീസറുടെ അംഗീകാരത്തിനായി ഇപ്പോൾത്തന്നെ കാത്തിരിക്കുന്നു, അതിനാൽ മറ്റൊന്ന് ഇപ്പോൾ ഫയൽ ചെയ്യാൻ കഴിയില്ല. ഞങ്ങൾ വീണ്ടും പരിശോധിക്കുകയാണ്; കുറച്ച് മിനിറ്റ് കഴിഞ്ഞ് ശ്രമിക്കൂ.',
+  'The mock drill service is not switched on for this outlet.':
+    'ഈ പെട്രോൾ പമ്പിന് മോക്ക് ഡ്രിൽ സേവനം ഓണാക്കിയിട്ടില്ല.',
+  'The mock drill service is not attached to this outlet.':
+    'ഈ പെട്രോൾ പമ്പിൽ മോക്ക് ഡ്രിൽ സേവനം ചേർത്തിട്ടില്ല.',
+  'The mock drill service is paused for this outlet.':
+    'ഈ പെട്രോൾ പമ്പിന് മോക്ക് ഡ്രിൽ സേവനം തൽക്കാലം നിർത്തിവച്ചിരിക്കുന്നു.',
+  'No mock drill has been approved for this outlet yet. Start a new one.':
+    'ഈ പെട്രോൾ പമ്പിന് ഇതുവരെ ഒരു മോക്ക് ഡ്രില്ലും അംഗീകരിച്ചിട്ടില്ല. പുതിയത് തുടങ്ങൂ.',
+  'This report reuses the last drill. Choose “A new kind of drill” to pick another emergency.':
+    'ഈ റിപ്പോർട്ട് അവസാനത്തെ ഡ്രിൽ വീണ്ടും ഉപയോഗിക്കുന്നു. മറ്റൊരു അടിയന്തര സാഹചര്യം തിരഞ്ഞെടുക്കാൻ “പുതിയ തരം ഡ്രിൽ” തിരഞ്ഞെടുക്കൂ.',
+  'This report reuses the last drill’s photos. Choose “A new kind of drill” to send new ones.':
+    'ഈ റിപ്പോർട്ട് അവസാനത്തെ ഡ്രില്ലിന്റെ ഫോട്ടോകൾ വീണ്ടും ഉപയോഗിക്കുന്നു. പുതിയവ അയയ്ക്കാൻ “പുതിയ തരം ഡ്രിൽ” തിരഞ്ഞെടുക്കൂ.',
+  'Pick which emergency you practised first.':
+    'നിങ്ങൾ പരിശീലിച്ച അടിയന്തര സാഹചര്യം ആദ്യം തിരഞ്ഞെടുക്കൂ.',
+  'Send both photos of the drill first ({n} are needed).':
+    'ആദ്യം ഡ്രില്ലിന്റെ രണ്ട് ഫോട്ടോകളും അയയ്ക്കൂ ({n} വേണം).',
+  'Say which day you did the drill first (today or yesterday).':
+    'ഡ്രിൽ ചെയ്തത് ഏത് ദിവസമാണെന്ന് ആദ്യം പറയൂ (ഇന്ന് അല്ലെങ്കിൽ ഇന്നലെ).',
+  'The scenario and both photos are needed first.': 'ആദ്യം സാഹചര്യവും രണ്ട് ഫോട്ടോകളും വേണം.',
+  'The approved drill is gone. Start a new one.': 'അംഗീകരിച്ച ഡ്രിൽ ഇപ്പോഴില്ല. പുതിയത് തുടങ്ങൂ.',
+  'There is no step before this one.': 'ഇതിന് മുമ്പുള്ള ഘട്ടമില്ല.',
+  'That work permit is not here': 'ആ വർക്ക് പെർമിറ്റ് ഇവിടെ ഇല്ല',
+  'MDG cannot issue work permits for this pump right now (the service is paused or the SDMS login is not working). Please issue it on SDMS yourself, or ask MDG’s team in this chat.':
+    'ഈ പെട്രോൾ പമ്പിന് വേണ്ടി വർക്ക് പെർമിറ്റുകൾ ഇഷ്യൂ ചെയ്യാൻ MDG ക്ക് ഇപ്പോൾ കഴിയില്ല (സേവനം തൽക്കാലം നിർത്തിവച്ചിരിക്കുന്നു, അല്ലെങ്കിൽ SDMS ലോഗിൻ പ്രവർത്തിക്കുന്നില്ല). ദയവായി SDMS ൽ നിങ്ങൾ തന്നെ ഇഷ്യൂ ചെയ്യൂ, അല്ലെങ്കിൽ ഈ ചാറ്റിൽ MDG ടീമിനോട് ചോദിക്കൂ.',
+  'Finish the permit you are already filling in first.':
+    'നിങ്ങൾ ഇപ്പോൾ പൂരിപ്പിച്ചുകൊണ്ടിരിക്കുന്ന പെർമിറ്റ് ആദ്യം പൂർത്തിയാക്കൂ.',
+  'No such file': 'അങ്ങനെയൊരു ഫയൽ ഇല്ല',
+  'No such complaint': 'അങ്ങനെയൊരു പരാതി ഇല്ല',
+  'This one is not yours to answer': 'ഇതിന് ഉത്തരം നൽകേണ്ടത് നിങ്ങളല്ല',
+  'That is not one of the choices': 'അത് തിരഞ്ഞെടുപ്പുകളിൽ ഒന്നല്ല',
+  'Tell me what is still wrong': 'ഇനിയും എന്താണ് ശരിയാകാത്തതെന്ന് പറയൂ',
+  'Pick one': 'ഒന്ന് തിരഞ്ഞെടുക്കൂ',
+  'That does not fit the question': 'അത് ചോദ്യത്തിന് യോജിക്കുന്നില്ല',
+  'Pick one of the buttons': 'ബട്ടണുകളിൽ ഒന്ന് തിരഞ്ഞെടുക്കൂ',
+  'That is not in the summary': 'അത് സംഗ്രഹത്തിൽ ഇല്ല',
+  'It is not on the portal yet': 'അത് ഇതുവരെ പോർട്ടലിൽ ഇല്ല',
+  'I could not read that day': 'ആ ദിവസം എനിക്ക് വായിക്കാൻ കഴിഞ്ഞില്ല',
+  'That day has not come yet': 'ആ ദിവസം ഇതുവരെ വന്നിട്ടില്ല',
+  '"{name}" cannot be left empty. Pick an answer.':
+    '"{name}" ഒഴിച്ചിടാൻ കഴിയില്ല. ഒരു ഉത്തരം തിരഞ്ഞെടുക്കൂ.',
+  '"{name}" — pick a state from the list.':
+    '"{name}" — പട്ടികയിൽ നിന്ന് ഒരു സംസ്ഥാനം തിരഞ്ഞെടുക്കൂ.',
+  '"{name}" — pick one of the choices.': '"{name}" — തിരഞ്ഞെടുപ്പുകളിൽ ഒന്ന് തിരഞ്ഞെടുക്കൂ.',
+  '"{name}" — write an answer.': '"{name}" — ഒരു ഉത്തരം എഴുതൂ.',
+  '"{name}" — please keep it to {max} letters or fewer.':
+    '"{name}" — ദയവായി {max} അക്ഷരങ്ങളിലോ അതിൽ കുറവോ ആക്കൂ.',
+  '"{name}" — write a number.': '"{name}" — ഒരു സംഖ്യ എഴുതൂ.',
+  '"{name}" — the number cannot be less than {min}.': '"{name}" — സംഖ്യ {min}-ൽ കുറയാൻ പാടില്ല.',
+  '"{name}" — the number cannot be more than {max}.': '"{name}" — സംഖ്യ {max}-ൽ കൂടാൻ പാടില്ല.',
+  '"{name}" — answer yes or no.': '"{name}" — അതെ അല്ലെങ്കിൽ അല്ല എന്ന് ഉത്തരം നൽകൂ.',
+  '"{name}" — pick a real date.': '"{name}" — ശരിയായ ഒരു തീയതി തിരഞ്ഞെടുക്കൂ.',
+  '"{name}" cannot be answered here.': '"{name}" ഇവിടെ ഉത്തരം നൽകാൻ കഴിയില്ല.',
+  'One of these questions is not on the form any more. Please open the form again.':
+    'ഈ ചോദ്യങ്ങളിൽ ഒന്ന് ഇനി ഫോമിൽ ഇല്ല. ദയവായി ഫോം വീണ്ടും തുറക്കൂ.',
 };
