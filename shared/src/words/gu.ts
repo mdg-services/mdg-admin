@@ -4134,5 +4134,4 @@ export const words: Readonly<Record<string, string>> = {
     'યાદ અપાવીએ છીએ, કેલિબ્રેશન ક્લેમ ({en}) માટે અમે હજી તમારા સહી કરેલા પત્રની રાહ જોઈ રહ્યા છીએ.',
   '{0} tanker': '{0} ટેન્કર',
   '{0} tankers': '{0} ટેન્કર',
-  '{fuel}: *{kl} KL*': '{fuel}: *{kl} KL*',
 };
