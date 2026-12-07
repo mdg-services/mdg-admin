@@ -1117,8 +1117,6 @@ export const words: Readonly<Record<string, string>> = {
     'దయచేసి సమయానికి రెన్యూ చేయించండి. కొత్త తేదీ IndianOil Partners లో వచ్చిన తర్వాత, మాకు మరుసటి రోజు కనిపిస్తుంది.',
   'Your {names} login is not working': 'మీ {names} లాగిన్ పని చేయడం లేదు',
   'Enter your {names} login': 'మీ {names} లాగిన్ ఎంటర్ చేయండి',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'ట్యాంకర్{truck}{n2} కోసం అక్నాలెడ్జ్‌మెంట్ ను మేము మీ తరఫున నమోదు చేశాము. వాహనం పరిస్థితి {VEHICLE_CONDITION} అని నమోదు చేశాము; మేము వాహనాన్ని తనిఖీ చేయలేదు.',
   '• Invoice {named}: acknowledged': '• ఇన్వాయిస్ {named}: అక్నాలెడ్జ్ చేశాము',
   'We have the density for tanker {truck}.': 'ట్యాంకర్ {truck} సాంద్రత మా దగ్గర ఉంది.',
   'We have the density for the new tanker.': 'కొత్త ట్యాంకర్ సాంద్రత మా దగ్గర ఉంది.',
@@ -2225,8 +2223,6 @@ export const words: Readonly<Record<string, string>> = {
     'గుర్తు చేస్తున్నాము — మీ చివరి తనిఖీ రిపోర్ట్ ఇంకా మాకు అందలేదు. అది లేకుండా మీ స్టాక్ తేడా షీట్ తయారు చేయలేము, మీ సేవలు కూడా అది వచ్చాకే మొదలవుతాయి.\n{en}\n{en2}',
   "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
     'మీ స్టాక్ తేడా షీట్ తయారు చేయడానికి మాకు మీ చివరి తనిఖీ రిపోర్ట్ కావాలి — పెట్రోల్ బంక్ చివరి తనిఖీ తర్వాత HPCL అధికారి మీకు ఇచ్చిన పత్రం.\n{en}\n{en2}\nరిపోర్ట్ వచ్చాకే మీ సేవలు మొదలవుతాయి.',
-  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
-    '{en}\nగమనించండి: పోర్టల్ లో లోటు కనిపిస్తోంది. మేము ఏ క్లెయిమ్ ను ఫైల్ చేయలేదు; మార్పు కోసం దయచేసి మీ IndianOil సేల్స్ ఆఫీసర్ తో మాట్లాడండి.',
   '{n1} hours from now (starts in {START_IN_MINUTES} minutes)':
     'ఇప్పటి నుండి {n1} గంటల్లో ({START_IN_MINUTES} నిమిషాల్లో మొదలవుతుంది)',
   'An Aadhaar number has 12 digits. Please type the whole number again.':

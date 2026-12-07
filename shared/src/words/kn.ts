@@ -1803,10 +1803,6 @@ export const words: Readonly<Record<string, string>> = {
   'Short: {l} L': 'ಕೊರತೆ: {l} ಲೀಟರ್',
   '{p}: total short {t} L · claim short {c} L':
     '{p}: ಒಟ್ಟು ಕೊರತೆ {t} ಲೀಟರ್ · ಕ್ಲೇಮ್ ಕೊರತೆ {c} ಲೀಟರ್',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'ನಿಮ್ಮ ಪರವಾಗಿ ನಾವು ಟ್ಯಾಂಕರ್{truck}{n2} ಗೆ ಸ್ವೀಕೃತಿಯನ್ನು ನಮೂದಿಸಿದ್ದೇವೆ. ವಾಹನದ ಸ್ಥಿತಿಯನ್ನು {VEHICLE_CONDITION} ಎಂದು ನಮೂದಿಸಲಾಗಿದೆ; ನಾವು ವಾಹನವನ್ನು ತಪಾಸಣೆ ಮಾಡಿಲ್ಲ.',
-  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
-    '{en}\nದಯವಿಟ್ಟು ಗಮನಿಸಿ: ಪೋರ್ಟಲ್ ಕೊರತೆಯನ್ನು ತೋರಿಸುತ್ತಿದೆ. ನಾವು ಯಾವುದೇ ಕ್ಲೇಮ್ ಸಲ್ಲಿಸಿಲ್ಲ; ಬದಲಾವಣೆ ಬೇಕಿದ್ದರೆ, ದಯವಿಟ್ಟು ನಿಮ್ಮ IndianOil ಸೇಲ್ಸ್ ಆಫೀಸರ್ ಜೊತೆ ಮಾತನಾಡಿ.',
   '• Invoice {named}: acknowledged': '• ಇನ್ವಾಯ್ಸ್ {named}: ಸ್ವೀಕೃತಿ ಆಗಿದೆ',
   'Write this density in your register.': 'ಈ ಸಾಂದ್ರತೆಯನ್ನು ನಿಮ್ಮ ರಿಜಿಸ್ಟರ್‌ನಲ್ಲಿ ಬರೆಯಿರಿ.',
   'We have the density for tanker {truck}.': 'ಟ್ಯಾಂಕರ್ {truck} ನ ಸಾಂದ್ರತೆ ನಮ್ಮ ಬಳಿ ಇದೆ.',

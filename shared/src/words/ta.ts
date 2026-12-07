@@ -1163,8 +1163,6 @@ export const words: Readonly<Record<string, string>> = {
     'தயவுசெய்து சரியான நேரத்தில் புதுப்பித்துக் கொள்ளுங்கள். புதிய தேதி IndianOil Partners இல் வந்ததும், மறுநாள் எங்களுக்குத் தெரியும்.',
   'Your {names} login is not working': 'உங்கள் {names} லாகின் வேலை செய்யவில்லை',
   'Enter your {names} login': 'உங்கள் {names} லாகினை உள்ளிடுங்கள்',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'டேங்கர்{truck}{n2} க்கான ஒப்புகையை உங்கள் சார்பாக நாங்கள் உள்ளிட்டுள்ளோம். வாகனத்தின் நிலை {VEHICLE_CONDITION} என்று உள்ளிடப்பட்டுள்ளது; நாங்கள் வாகனத்தை ஆய்வு செய்யவில்லை.',
   '• Invoice {named}: acknowledged': '• இன்வாய்ஸ் {named}: ஒப்புகை அளிக்கப்பட்டது',
   'We have the density for tanker {truck}.': 'டேங்கர் {truck} க்கான அடர்த்தி எங்களிடம் உள்ளது.',
   'We have the density for the new tanker.': 'புதிய டேங்கருக்கான அடர்த்தி எங்களிடம் உள்ளது.',

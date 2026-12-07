@@ -646,8 +646,6 @@ export const words: Readonly<Record<string, string>> = {
     'ہمیں پورٹل سے صاف جواب نہیں مل سکا۔ براہ کرم سپلائی رپورٹ دیکھیں اور پورٹل خود بھی جانچ لیں۔',
   'Your {names} login is not working': 'آپ کے {names} لاگ ان کام نہیں کر رہے',
   'Enter your {names} login': 'اپنے {names} لاگ ان لکھیں',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'ہم نے آپ کی طرف سے ٹینکر{truck}{n2} کی acknowledgement درج کر دی ہے۔ گاڑی کی حالت {VEHICLE_CONDITION} درج کی گئی ہے؛ ہم نے گاڑی کا معائنہ نہیں کیا۔',
   'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows recorded so far.':
     '{en} کی پانی کی جانچ کی رپورٹ تیار ہے۔ اب تک {totalSlots} میں سے {recordedSlots} ونڈو درج ہوئیں۔',
   'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded.':

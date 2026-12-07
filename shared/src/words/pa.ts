@@ -871,8 +871,6 @@ export const words: Readonly<Record<string, string>> = {
     'ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ ਅਤੇ ਸਪਲਾਈ ਬੰਦ ਹੈ। ਅਸੀਂ ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਸਬਮਿਟ ਕਰ ਸਕਦੇ ਹਾਂ।',
   "A DU OTP acknowledgement is pending on IndianOil's portal. We can submit it for you.":
     'IndianOil ਦੇ ਪੋਰਟਲ ਉੱਤੇ ਇੱਕ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਬਾਕੀ ਹੈ। ਅਸੀਂ ਇਸ ਨੂੰ ਤੁਹਾਡੇ ਲਈ ਸਬਮਿਟ ਕਰ ਸਕਦੇ ਹਾਂ।',
-  'We have submitted the DU OTP acknowledgement to IndianOil:\n{lines}':
-    'ਅਸੀਂ IndianOil ਨੂੰ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਸਬਮਿਟ ਕਰ ਦਿੱਤੀ ਹੈ:\n{lines}',
   'We submitted the DU OTP acknowledgement': 'ਅਸੀਂ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ ਸਬਮਿਟ ਕਰ ਦਿੱਤੀ',
   'We submitted your DU OTP acknowledgement to IndianOil':
     'ਅਸੀਂ ਤੁਹਾਡੀ DU OTP ਐਕਨਾਲੇਜਮੈਂਟ IndianOil ਨੂੰ ਸਬਮਿਟ ਕਰ ਦਿੱਤੀ',
@@ -1821,10 +1819,6 @@ export const words: Readonly<Record<string, string>> = {
   'See the shortage details on the portal': "ਘਾਟ ਦਾ ਵੇਰਵਾ ਪੋਰਟਲ 'ਤੇ ਵੇਖੋ",
   'Short: {l} L': 'ਘਾਟ: {l} L',
   '{p}: total short {t} L · claim short {c} L': '{p}: ਕੁੱਲ ਘਾਟ {t} L · ਕਲੇਮ ਲਈ ਘਾਟ {c} L',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'ਅਸੀਂ ਤੁਹਾਡੇ ਵੱਲੋਂ ਟੈਂਕਰ{truck}{n2} ਦੀ ਐਕਨਾਲਿਜਮੈਂਟ ਦਰਜ ਕਰ ਦਿੱਤੀ ਹੈ। ਗੱਡੀ ਦੀ ਹਾਲਤ {VEHICLE_CONDITION} ਦਰਜ ਕੀਤੀ ਗਈ ਹੈ; ਅਸੀਂ ਗੱਡੀ ਦਾ ਨਿਰੀਖਣ ਨਹੀਂ ਕੀਤਾ।',
-  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
-    '{en}\nਧਿਆਨ ਦਿਓ: ਪੋਰਟਲ ਵਿੱਚ ਘਾਟ ਵਿਖਾਈ ਦੇ ਰਹੀ ਹੈ। ਅਸੀਂ ਕੋਈ ਕਲੇਮ ਦਰਜ ਨਹੀਂ ਕੀਤਾ; ਬਦਲਾਅ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ IndianOil ਸੇਲਜ਼ ਅਫ਼ਸਰ ਨਾਲ ਗੱਲ ਕਰੋ।',
   '• Invoice {named}: acknowledged': '• ਇਨਵੌਇਸ {named}: ਐਕਨਾਲਿਜਮੈਂਟ ਹੋ ਗਈ',
   'Write this density in your register.': 'ਇਹ ਘਣਤਾ ਆਪਣੇ ਰਜਿਸਟਰ ਵਿੱਚ ਲਿਖੋ।',
   'From the IndianOil invoice': 'ਇੰਡੀਅਨ ਆਇਲ ਦੇ ਇਨਵੌਇਸ ਤੋਂ',

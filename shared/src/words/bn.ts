@@ -1127,10 +1127,6 @@ export const words: Readonly<Record<string, string>> = {
     'দয়া করে সময়মতো নবীকরণ করান। নতুন তারিখ IndianOil Partners-এ উঠলে আমরা পরের দিন দেখতে পাই।',
   'Your {names} login is not working': 'আপনার {names} লগইন কাজ করছে না',
   'Enter your {names} login': 'আপনার {names} লগইন লিখুন',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'আমরা আপনার হয়ে ট্যাঙ্কার{truck}{n2}-এর প্রাপ্তিস্বীকার লিখে দিয়েছি। গাড়ির অবস্থা {VEHICLE_CONDITION} লেখা হয়েছে; আমরা গাড়িটি পরিদর্শন করিনি।',
-  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
-    '{en}\nদয়া করে মনে রাখবেন: পোর্টালে ঘাটতি দেখাচ্ছে। আমরা কোনো দাবি জমা দিইনি; কিছু বদলাতে হলে দয়া করে আপনার IndianOil সেলস অফিসারের সঙ্গে কথা বলুন।',
   '• Invoice {named}: acknowledged': '• ইনভয়েস {named}: স্বীকৃত হয়েছে',
   'We have the density for tanker {truck}.': 'ট্যাঙ্কার {truck}-এর ঘনত্ব আমাদের কাছে আছে।',
   'We have the density for the new tanker.': 'নতুন ট্যাঙ্কারের ঘনত্ব আমাদের কাছে আছে।',

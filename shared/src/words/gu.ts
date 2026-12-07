@@ -1772,8 +1772,6 @@ export const words: Readonly<Record<string, string>> = {
   'See the shortage details on the portal': 'પોર્ટલ પર ઘટની વિગતો જુઓ',
   'Short: {l} L': 'ઘટ: {l} L',
   '{p}: total short {t} L · claim short {c} L': '{p}: કુલ ઘટ {t} L · ક્લેમ ઘટ {c} L',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'અમે તમારા વતી ટેન્કર{truck}{n2} માટે સ્વીકૃતિ દાખલ કરી છે. વાહનની સ્થિતિ {VEHICLE_CONDITION} તરીકે દાખલ કરી છે; અમે વાહનનું નિરીક્ષણ કર્યું નથી.',
   '• Invoice {named}: acknowledged': '• ઇનવોઇસ {named}: સ્વીકૃત',
   'Write this density in your register.': 'આ ઘનતા તમારા રજીસ્ટરમાં લખો.',
   'We have the density for tanker {truck}.': 'અમારી પાસે ટેન્કર {truck} માટે ઘનતા છે.',
@@ -2646,8 +2644,6 @@ export const words: Readonly<Record<string, string>> = {
     '{en}\neMaaptaul પરથી PDF ડાઉનલોડ કરો, પછી નીચે “ફાઇલ પસંદ કરો” દબાવો અને તે PDF પસંદ કરો. કાગળનો ફોટો ઉપયોગમાં લઈ શકાશે નહીં.',
   'For your yearly calibration subsidy claim, we need your eMaaptaul (Bihar weights and measures) login to download your calibration certificate and fee receipt. Fill it in below.\nForgot the password? Tap “Forgot password” and we will reset it with an OTP sent to your registered mobile.':
     'તમારા વાર્ષિક કેલિબ્રેશન સબસિડી ક્લેમ માટે, તમારું કેલિબ્રેશન પ્રમાણપત્ર અને ફીની રસીદ ડાઉનલોડ કરવા અમને તમારું eMaaptaul (બિહાર વજન અને માપ) લૉગિન જોઈએ. તે નીચે ભરો.\nપાસવર્ડ ભૂલી ગયા? “પાસવર્ડ ભૂલી ગયા” દબાવો અને તમારા રજીસ્ટર્ડ મોબાઇલ પર આવેલા OTP થી અમે તેને રીસેટ કરી દઈશું.',
-  'We have submitted the DU OTP acknowledgement to IndianOil:\n{lines}':
-    'અમે DU OTP એક્નોલેજમેન્ટ IndianOil ને સબમિટ કર્યું છે:\n{lines}',
   '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nA special sale is on: Kavach Shuruaat is free for a limited time. There is nothing to pay, and you can start asking now.':
     '{n1}, Kavach Shuruaat માં તમારું સ્વાગત છે.\n\nપેટ્રોલ પંપ ખોલવા વિશે અહીં કોઈ પણ પ્રશ્ન પૂછો: જમીન, અંતરના નિયમો, લાઇસન્સ, ડીલરની પસંદગી, બાંધકામ અને શરૂઆત. જવાબો ઓઇલ કંપનીઓ અને સરકારના સત્તાવાર નિયમ પુસ્તકોમાંથી આવે છે. તે સામાન્ય માર્ગદર્શન છે, મંજૂરી નથી: ઓઇલ કંપની, PESO અને હાઇવે ઓથોરિટી નક્કી કરે છે.\n\nખાસ સેલ ચાલુ છે: Kavach Shuruaat મર્યાદિત સમય માટે મફત છે. ચૂકવવાનું કંઈ નથી, અને તમે હમણાં જ પૂછવાનું શરૂ કરી શકો છો.',
   '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nThe plan is monthly, and it starts as soon as the first payment is done. The payment details have been sent to your WhatsApp and SMS.{en}':
@@ -2656,8 +2652,6 @@ export const words: Readonly<Record<string, string>> = {
     'યાદ અપાવીએ છીએ — અમને તમારો છેલ્લો નિરીક્ષણ રિપોર્ટ હજી મળ્યો નથી. તેના વગર તમારી સ્ટોક વેરિએશન શીટ બની શકતી નથી, અને તમારી સેવાઓ તે પછી જ શરૂ થાય છે.\n{en}\n{en2}',
   "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
     'તમારી સ્ટોક વેરિએશન શીટ બનાવવા માટે અમને તમારો છેલ્લો નિરીક્ષણ રિપોર્ટ જોઈએ — પેટ્રોલ પંપના છેલ્લા નિરીક્ષણ પછી HPCL અધિકારીએ તમને આપેલો કાગળ.\n{en}\n{en2}\nરિપોર્ટ આવ્યા પછી જ તમારી સેવાઓ શરૂ થાય છે.',
-  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
-    '{en}\nમહેરબાની કરીને નોંધ લો: પોર્ટલ ઘટ બતાવે છે. અમે કોઈ ક્લેમ દાખલ કર્યો નથી; ફેરફાર માટે મહેરબાની કરીને તમારા IndianOil સેલ્સ ઓફિસર સાથે વાત કરો.',
   'SAFETY DECLARATION': 'સેફ્ટી ડિક્લેરેશન',
   'WASHROOM CLEANLINESS': 'વૉશરૂમ સ્વચ્છતા',
   'DU OTP ACKNOWLEDGEMENT': 'DU OTP એક્નોલેજમેન્ટ',

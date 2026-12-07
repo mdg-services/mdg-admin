@@ -877,8 +877,6 @@ export const words: Readonly<Record<string, string>> = {
     'DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്, സപ്ലൈ നിർത്തിയിരിക്കുന്നു. ഞങ്ങൾക്ക് അത് നിങ്ങൾക്കായി സബ്മിറ്റ് ചെയ്യാൻ കഴിയും.',
   "A DU OTP acknowledgement is pending on IndianOil's portal. We can submit it for you.":
     'IndianOil പോർട്ടലിൽ DU OTP അക്നോളജ്മെന്റ് ചെയ്യാൻ ബാക്കിയുണ്ട്. ഞങ്ങൾക്ക് അത് നിങ്ങൾക്കായി സബ്മിറ്റ് ചെയ്യാൻ കഴിയും.',
-  'We have submitted the DU OTP acknowledgement to IndianOil:\n{lines}':
-    'DU OTP അക്നോളജ്മെന്റ് ഞങ്ങൾ IndianOil ന് സബ്മിറ്റ് ചെയ്തിട്ടുണ്ട്:\n{lines}',
   'We submitted the DU OTP acknowledgement': 'DU OTP അക്നോളജ്മെന്റ് ഞങ്ങൾ സബ്മിറ്റ് ചെയ്തു',
   'We submitted your DU OTP acknowledgement to IndianOil':
     'നിങ്ങളുടെ DU OTP അക്നോളജ്മെന്റ് ഞങ്ങൾ IndianOil ന് സബ്മിറ്റ് ചെയ്തു',
@@ -1860,10 +1858,6 @@ export const words: Readonly<Record<string, string>> = {
   'See the shortage details on the portal': 'കുറവിന്റെ വിവരങ്ങൾ പോർട്ടലിൽ കാണൂ',
   'Short: {l} L': 'കുറവ്: {l} L',
   '{p}: total short {t} L · claim short {c} L': '{p}: ആകെ കുറവ് {t} L · ക്ലെയിം കുറവ് {c} L',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'നിങ്ങൾക്കു വേണ്ടി ടാങ്കർ{truck}{n2}-ന്റെ അക്നോളജ്മെന്റ് ഞങ്ങൾ നൽകിയിട്ടുണ്ട്. വാഹനത്തിന്റെ അവസ്ഥ {VEHICLE_CONDITION} എന്ന് നൽകിയിരിക്കുന്നു; ഞങ്ങൾ വാഹനം പരിശോധിച്ചിട്ട് ഇല്ല.',
-  '{en}\nPlease note: the portal shows a shortage. We have filed no claim; for a change, please speak to your IndianOil sales officer.':
-    '{en}\nശ്രദ്ധിക്കൂ: പോർട്ടൽ കുറവ് കാണിക്കുന്നു. ഞങ്ങൾ ഒരു ക്ലെയിമും ഫയൽ ചെയ്തിട്ട് ഇല്ല; മാറ്റം വേണമെങ്കിൽ ദയവായി നിങ്ങളുടെ IndianOil സെയിൽസ് ഓഫീസറോട് സംസാരിക്കൂ.',
   '• Invoice {named}: acknowledged': '• ഇൻവോയ്സ് {named}: അക്നോളജ് ചെയ്തു',
   'TANKER DENSITY': 'ടാങ്കർ സാന്ദ്രത',
   'TANKER NUMBER': 'ടാങ്കർ നമ്പർ',

@@ -1763,8 +1763,6 @@ export const words: Readonly<Record<string, string>> = {
     'तुमच्या सप्लायमधील {n1} {n2} अजून स्पष्ट नाहीत, आणि त्यातील कोणतेही एक तुमचे इंधन थांबवू शकते. कृपया सप्लाय रिपोर्ट पहा.',
   'Your {names} login is not working': 'तुमचे {names} लॉगिन चालत नाही',
   'Enter your {names} login': 'तुमचे {names} लॉगिन टाका',
-  'We have entered the acknowledgement for tanker{truck}{n2} on your behalf. The vehicle condition is entered as {VEHICLE_CONDITION}; we have not inspected the vehicle.':
-    'आम्ही तुमच्या वतीने टँकर{truck}{n2} साठी पोचपावती भरली आहे. वाहनाची स्थिती {VEHICLE_CONDITION} अशी भरली आहे; आम्ही वाहनाचे निरीक्षण केलेले नाही.',
   '• Invoice {named}: acknowledged': '• इन्व्हॉइस {named}: पोचपावती दिली',
   'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded and the rest were missed. Please open the report to see which.':
     '{en} चा पाणी तपासणी रिपोर्ट तयार आहे. {totalSlots} पैकी {recordedSlots} वेळा नोंदवल्या गेल्या आणि बाकीच्या चुकल्या. कोणत्या ते पाहण्यासाठी कृपया रिपोर्ट उघडा.',
