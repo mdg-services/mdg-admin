@@ -4153,4 +4153,47 @@ export const words: Readonly<Record<string, string>> = {
   'The tanker on {orderLabel} has changed.': '{orderLabel} లోని ట్యాంకర్ మారింది.',
   'Your tanker plan is ready. {headlineSentences}':
     'మీ ట్యాంకర్ ప్లాన్ సిద్ధంగా ఉంది. {headlineSentences}',
+  'Welcome to Dealer Kavach': 'Dealer Kavach కి స్వాగతం',
+  'Welcome to the Dealer Kavach app': 'Dealer Kavach యాప్ కి స్వాగతం',
+  'Dealer Kavach: your code': 'Dealer Kavach: మీ కోడ్',
+  'Your Dealer Kavach code': 'మీ Dealer Kavach కోడ్',
+  'IndianOil will do it itself': 'IndianOil తానే చేస్తుంది',
+  'IndianOil contractor': 'IndianOil కాంట్రాక్టర్',
+  'XtraMile diesel': 'XtraMile డీజిల్',
+  'The fee for Kavach Shuruaat has been removed': 'Kavach Shuruaat కోసం ఉన్న ఫీజును తీసేశాము',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat కి స్వాగతం',
+  'From the IndianOil invoice.': 'IndianOil ఇన్వాయిస్ నుండి.',
+  'IndianOil portal': 'IndianOil పోర్టల్',
+  'From the IndianOil invoice': 'IndianOil ఇన్వాయిస్ నుండి',
+  'IndianOil invoice': 'IndianOil ఇన్వాయిస్',
+  'Indian Oil portal': 'Indian Oil పోర్టల్',
+  'IndianOil\'s reason: "{reason}"': 'IndianOil చెప్పిన కారణం: "{reason}"',
+  'IndianOil\'s reason: "{notExecutedReason}"': 'IndianOil చెప్పిన కారణం: "{notExecutedReason}"',
+  'IndianOil says': 'IndianOil ఇలా చెబుతోంది',
+  'IndianOil reference {ref}': 'IndianOil రిఫరెన్స్ {ref}',
+  'IndianOil reference ': 'IndianOil రిఫరెన్స్ ',
+  'Send WhatsApp photos as required by MDG Services':
+    'MDG Services కోరినట్లు WhatsApp ఫోటోలు పంపండి',
+  'Send WhatsApp photo to MDG': 'MDG కి WhatsApp ఫోటో పంపండి',
+  'Darpan feedback': 'Darpan ఫీడ్‌బ్యాక్',
+  'How Dealer Kavach works': 'Dealer Kavach ఎలా పని చేస్తుంది',
+  'Getting started with Dealer Kavach': 'Dealer Kavach తో మొదలుపెట్టడం',
+  'Kavach photos': 'Kavach ఫోటోలు',
+  'What Kavach is': 'Kavach అంటే ఏమిటి',
+  'Khata Kavach: a wrong or forgotten PIN (Pump app)':
+    'Khata Kavach: తప్పు లేదా మర్చిపోయిన PIN (Pump యాప్)',
+  'The code from their WhatsApp': 'వారి WhatsApp లోని కోడ్',
+  'Khata Kavach Pump: payment alerts on the counter phone':
+    'Khata Kavach Pump: కౌంటర్ ఫోన్‌లో పేమెంట్ అలర్ట్‌లు',
+  'Khata Kavach Pump: the morning rate, and when there is no signal':
+    'Khata Kavach Pump: ఉదయం రేటు, సిగ్నల్ లేనప్పుడు',
+  'Khata Kavach Transporter: the pump’s link, the first time':
+    'Khata Kavach Transporter: పెట్రోల్ బంక్ లింక్, మొదటిసారి',
+  'Khata Kavach Transporter: read your account, the bill and every fill':
+    'Khata Kavach Transporter: మీ ఖాతా, బిల్లు, ప్రతి ఫిల్లింగ్ చదవండి',
+  'Khata Kavach Transporter: add a manager and trucks':
+    'Khata Kavach Transporter: మేనేజర్‌ను, ట్రక్కులను చేర్చండి',
+  'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: యాప్ పరిచయం',
+  'With MDG Services': 'MDG Services తో',
+  'Darpan reports': 'Darpan రిపోర్ట్‌లు',
 };
