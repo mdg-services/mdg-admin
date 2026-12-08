@@ -4198,4 +4198,46 @@ export const words: Readonly<Record<string, string>> = {
     '{no} पोर्टलवर आहे ({what}){status}; अजून टँकर नाही{checked}',
   'Your tanker plan is ready. {headlineSentences}':
     'तुमचा टँकर प्लॅन तयार आहे. {headlineSentences}',
+  'Indian Oil portal': 'Indian Oil पोर्टल',
+  'IndianOil will do it itself': 'IndianOil हे स्वतः करेल',
+  'Welcome to Dealer Kavach': 'Dealer Kavach मध्ये स्वागत आहे',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat मध्ये स्वागत आहे',
+  'Enter your eMaaptaul login': 'तुमचे eMaaptaul लॉगिन टाका',
+  'IndianOil declarations': 'IndianOil डिक्लेरेशन',
+  'Kavach Shuruaat: looking after planners': 'Kavach Shuruaat: प्लॅनर्सची काळजी घेणे',
+  'How Dealer Kavach works': 'Dealer Kavach कसे काम करते',
+  'Getting started with Dealer Kavach': 'Dealer Kavach सुरू करणे',
+  'Kavach photos': 'Kavach फोटो',
+  'Khata Kavach: add a nozzle man': 'Khata Kavach: नोझल मॅन जोडा',
+  'Khata Kavach: a wrong or forgotten PIN (Pump app)':
+    'Khata Kavach: चुकीचा किंवा विसरलेला PIN (Pump ॲप)',
+  'Khata Kavach Transporter: new phone, forgotten PIN, or a second pump’s link':
+    'Khata Kavach Transporter: नवीन फोन, विसरलेला PIN किंवा दुसऱ्या पंपाची लिंक',
+  'Khata Kavach Transporter: the pump’s link, the first time':
+    'Khata Kavach Transporter: पंपाची लिंक, पहिल्यांदा',
+  'Khata Kavach Transporter: read your account, the bill and every fill':
+    'Khata Kavach Transporter: तुमचे खाते, बिल आणि प्रत्येक फिल वाचा',
+  'Khata Kavach Transporter: add a manager and trucks':
+    'Khata Kavach Transporter: मॅनेजर आणि ट्रक जोडा',
+  'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ॲपची सफर',
+  'Dealer Kavach: your code': 'Dealer Kavach: तुमचा कोड',
+  'Your Dealer Kavach code': 'तुमचा Dealer Kavach कोड',
+  'IndianOil contractor': 'IndianOil कंत्राटदार',
+  'XtraMile diesel': 'XtraMile डिझेल',
+  'IndianOil will do this itself': 'IndianOil हे स्वतः करेल',
+  'The fee for Kavach Shuruaat has been removed': 'Kavach Shuruaat ची फी काढून टाकली आहे',
+  'IndianOil says': 'IndianOil म्हणते',
+  "IndianOil's own words": 'IndianOil चे स्वतःचे शब्द',
+  'IndianOil portal': 'IndianOil पोर्टल',
+  'IndianOil invoice': 'IndianOil इन्व्हॉइस',
+  'IndianOil reference {ref}': 'IndianOil संदर्भ {ref}',
+  'IndianOil reference ': 'IndianOil संदर्भ ',
+  'Darpan reports': 'Darpan रिपोर्ट',
+  'IndianOil\'s reason: "{reason}"': 'IndianOil चे कारण: "{reason}"',
+  'IndianOil\'s reason: "{notExecutedReason}"': 'IndianOil चे कारण: "{notExecutedReason}"',
+  'When the pump opens: Dealer Kavach': 'पंप सुरू होताना: Dealer Kavach',
+  'The WhatsApp code, then his PIN': 'WhatsApp कोड, मग त्याचा PIN',
+  'With a Paytm QR or soundbox at the pump, Paytm’s own list comes in even when the phone is off. MID and Merchant Key from Paytm for Business: Developer Settings, API Keys, Production; enter them, "Check and add", your PIN. The key only reads the list.':
+    'पंपावर Paytm QR किंवा साउंडबॉक्स असेल तर फोन बंद असतानाही Paytm ची स्वतःची यादी येते. Paytm for Business मधून MID आणि Merchant Key घ्या: Developer Settings, API Keys, Production; ते टाका, "तपासा आणि जोडा", तुमचा PIN. ही की फक्त यादी वाचते.',
+  'With MDG Services': 'MDG Services सोबत',
 };
