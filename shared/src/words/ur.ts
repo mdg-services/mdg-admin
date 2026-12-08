@@ -4216,4 +4216,26 @@ export const words: Readonly<Record<string, string>> = {
   'Next check: {nextWords}': 'اگلی جانچ: {nextWords}',
   'FY {financialYear}': 'مالی سال {financialYear}',
   'In {fmtSeconds} (expected {fmtSeconds2})': '{fmtSeconds} میں (متوقع {fmtSeconds2})',
+  'Welcome to Dealer Kavach': 'Dealer Kavach میں خوش آمدید',
+  'Dealer Kavach: your code': 'Dealer Kavach: آپ کا کوڈ',
+  'Your Dealer Kavach code': 'آپ کا Dealer Kavach کوڈ',
+  'XtraMile diesel': 'XtraMile ڈیزل',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat میں خوش آمدید',
+  ' — IndianOil: "{reason}"': ' — IndianOil کی طرف سے: "{reason}"',
+  'IndianOil portal': 'IndianOil پورٹل',
+  'IndianOil says': 'IndianOil کہتا ہے',
+  'IndianOil reference {ref}': 'IndianOil ریفرنس {ref}',
+  'IndianOil reference ': 'IndianOil کا حوالہ ',
+  'IndianOil\'s reason: "{reason}"': 'IndianOil کی وجہ: "{reason}"',
+  'IndianOil\'s reason: "{notExecutedReason}"': 'IndianOil کی وجہ: "{notExecutedReason}"',
+  'Indian Oil portal': 'Indian Oil پورٹل',
+  'What Kavach is': 'Kavach کیا ہے',
+  'Khata Kavach Pump: Paytm’s own list (MID and Merchant Key)':
+    'Khata Kavach Pump: Paytm کی اپنی فہرست (MID اور Merchant Key)',
+  'Paytm’s own list (MID and Merchant Key)': 'Paytm کی اپنی فہرست (MID اور Merchant Key)',
+  'Khata Kavach Transporter: the pump’s link, the first time':
+    'Khata Kavach Transporter: پیٹرول پمپ کا لنک، پہلی بار',
+  'Khata Kavach Transporter: add a manager and trucks':
+    'Khata Kavach Transporter: مینیجر اور ٹرکس شامل کریں',
+  'With MDG Services': 'MDG Services کے ساتھ',
 };
