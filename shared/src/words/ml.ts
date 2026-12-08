@@ -4296,4 +4296,30 @@ export const words: Readonly<Record<string, string>> = {
     'കാലിബ്രേഷൻ സബ്സിഡി ക്ലെയിം {financialYear}: {fmtRs}',
   'Next: {nextDate}': 'അടുത്തത്: {nextDate}',
   'The tanker on {orderLabel} has changed.': '{orderLabel}-ലെ ടാങ്കർ മാറി.',
+  'Welcome to Dealer Kavach': 'Dealer Kavach-ലേക്ക് സ്വാഗതം',
+  'Welcome to the Dealer Kavach app': 'Dealer Kavach ആപ്പിലേക്ക് സ്വാഗതം',
+  'Indian Oil portal': 'Indian Oil പോർട്ടൽ',
+  'IndianOil portal': 'IndianOil പോർട്ടൽ',
+  'Dealer Kavach: your code': 'Dealer Kavach: നിങ്ങളുടെ കോഡ്',
+  'Your Dealer Kavach code': 'നിങ്ങളുടെ Dealer Kavach കോഡ്',
+  'IndianOil contractor': 'IndianOil കോൺട്രാക്ടർ',
+  'XtraMile diesel': 'XtraMile ഡീസൽ',
+  'IndianOil will do this itself': 'IndianOil ഇത് സ്വയം ചെയ്യും',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat-ലേക്ക് സ്വാഗതം',
+  'IndianOil says': 'IndianOil പറയുന്നത്',
+  'IndianOil invoice': 'IndianOil ഇൻവോയ്സ്',
+  'Darpan feedback': 'Darpan ഫീഡ്ബാക്ക്',
+  'IndianOil declarations': 'IndianOil ഡിക്ലറേഷനുകൾ',
+  "{0} DU OTP acknowledgements are pending on IndianOil's portal:":
+    'IndianOil-ന്റെ പോർട്ടലിൽ {0} DU OTP acknowledgement തീർപ്പാക്കാനുണ്ട്:',
+  "A DU OTP acknowledgement is pending on IndianOil's portal:":
+    'IndianOil-ന്റെ പോർട്ടലിൽ ഒരു DU OTP acknowledgement തീർപ്പാക്കാനുണ്ട്:',
+  'Getting started with Dealer Kavach': 'Dealer Kavach ഉപയോഗിച്ച് തുടങ്ങാം',
+  'Kavach photos': 'Kavach ഫോട്ടോകൾ',
+  'What Kavach is': 'Kavach എന്താണ്',
+  'The code from their WhatsApp': 'അവരുടെ WhatsApp-ലെ കോഡ്',
+  'Khata Kavach Transporter: the pump’s link, the first time':
+    'Khata Kavach Transporter: പെട്രോൾ പമ്പിന്റെ ലിങ്ക്, ആദ്യമായി',
+  'Khata Kavach Transporter: add a manager and trucks':
+    'Khata Kavach Transporter: ഒരു മാനേജരെയും ട്രക്കുകളെയും ചേർക്കൂ',
 };
