@@ -4201,4 +4201,50 @@ export const words: Readonly<Record<string, string>> = {
   'With MDG Services': 'MDG Services સાથે',
   'IndianOil reference ': 'IndianOil રેફરન્સ ',
   'IndianOil declarations': 'IndianOil ના ડિક્લેરેશન',
+  "In the Khata Kavach Pump app the owner adds a nozzle man with a name and a 6-digit PIN; he signs in on the pump phone, or his own phone joins with a code sent to the owner's WhatsApp, and he is switched off when he leaves.":
+    'Khata Kavach Pump એપમાં માલિક નોઝલ મેનને નામ અને 6 અંકના PIN સાથે ઉમેરે છે; તે પેટ્રોલ પંપના ફોન પર લૉગિન કરે છે, અથવા તેનો પોતાનો ફોન માલિકના WhatsApp પર મોકલેલા કોડથી જોડાય છે, અને તે છોડી દે ત્યારે તેને બંધ કરી દેવામાં આવે છે.',
+  'A 6-digit PIN, then Save': '6 અંકનો PIN, પછી સેવ કરો',
+  'The WhatsApp code, then his PIN': 'WhatsApp પરનો કોડ, પછી તેનો PIN',
+  'The nozzle man’s day: name and PIN, the truck number, the green card, typing the rupees, a photo and Done; red and amber cards; "My fills today"; then the owner’s day: total owed, bills and payments received.':
+    'નોઝલ મેનનો દિવસ: નામ અને PIN, ટ્રકનો નંબર, લીલું કાર્ડ, રૂપિયા લખવા, ફોટો અને "થઈ ગયું"; લાલ અને પીળા કાર્ડ; "આજે મારા ફિલ"; પછી માલિકનો દિવસ: કુલ બાકી, બિલ અને મળેલા પેમેન્ટ.',
+  'At the nozzle: green means fill; red means no request today (no credit, cash is fine); if the rupees pass the credit left a manager’s PIN is needed. A wrong fill is put right with "Fix" within two minutes.':
+    'નોઝલ પર: લીલું એટલે ફિલ કરો; લાલ એટલે આજે કોઈ વિનંતી નથી (ઉધાર નહીં, રોકડ ચાલશે); જો રૂપિયા બાકી રહેલા ઉધારથી વધી જાય તો મેનેજરનો PIN જોઈએ. બે મિનિટની અંદર "સુધારો" દબાવીને ખોટું ફિલ સુધારી શકાય છે.',
+  'Khata Kavach: a wrong or forgotten PIN (Pump app)':
+    'Khata Kavach: ખોટો અથવા ભૂલી ગયેલો PIN (પંપ એપ)',
+  'A wrong PIN shows how many tries are left; five wrong ones lock it for fifteen minutes. The owner changes a PIN from Staff, you change your own from the Menu, and if the primary owner is locked out, call MDG.':
+    'ખોટો PIN નાખો ત્યારે કેટલી કોશિશ બાકી છે તે દેખાય છે; પાંચ વાર ખોટો PIN નાખો તો તે પંદર મિનિટ માટે લૉક થઈ જાય છે. માલિક "સ્ટાફ" માંથી PIN બદલે છે, તમે તમારો પોતાનો PIN "મેનુ" માંથી બદલો છો, અને જો મુખ્ય માલિક લૉક થઈ જાય તો MDG ને ફોન કરો.',
+  'a wrong or forgotten PIN (Pump app)': 'ખોટો અથવા ભૂલી ગયેલો PIN (પંપ એપ)',
+  'A wrong PIN': 'ખોટો PIN',
+  'The owner changes the PIN': 'માલિક PIN બદલે છે',
+  'Changing your own PIN': 'તમારો પોતાનો PIN બદલવો',
+  'The primary owner’s PIN': 'મુખ્ય માલિકનો PIN',
+  'Joining a pump that is already on Khata Kavach: tap "Add this phone to a pump", type the primary owner’s number, the code goes to his WhatsApp, then your name and PIN. And what to do if you tapped the wrong button.':
+    'Khata Kavach પર પહેલેથી હોય એવા પેટ્રોલ પંપ સાથે જોડાવું: "આ ફોન પેટ્રોલ પંપમાં ઉમેરો" દબાવો, મુખ્ય માલિકનો નંબર લખો, કોડ તેના WhatsApp પર જાય છે, પછી તમારું નામ અને PIN. અને જો ખોટું બટન દબાવ્યું હોય તો શું કરવું.',
+  'Your name, your PIN': 'તમારું નામ, તમારો PIN',
+  'Your PIN, then their mobile': 'તમારો PIN, પછી તેમનો મોબાઇલ',
+  'For the owner: open Phones in the Menu, confirm your number the first time, send the four steps to the new person on WhatsApp, give the code only to him. A joined phone shows "PIN not entered yet", and a lost phone can be switched off.':
+    'માલિક માટે: "મેનુ" માં "ફોન" ખોલો, પહેલી વાર તમારો નંબર કન્ફર્મ કરો, નવી વ્યક્તિને WhatsApp પર ચાર સ્ટેપ મોકલો, કોડ ફક્ત તેને જ આપો. જોડાયેલા ફોનમાં "PIN હજી નાખ્યો નથી" દેખાય છે, અને ખોવાયેલો ફોન બંધ કરી શકાય છે.',
+  'His first PIN': 'તેનો પહેલો PIN',
+  'An alert says a payment was made; the bank confirms the money reached the account. Pick the bank of the account the pump’s online money goes to and type only its last four digits. Never the full account number, a password, PIN or OTP.':
+    'સૂચના કહે છે કે પેમેન્ટ થયું છે; બેંક ખાતરી કરે છે કે પૈસા ખાતામાં પહોંચ્યા. પેટ્રોલ પંપના ઓનલાઇન પૈસા જે ખાતામાં આવે છે તે ખાતાની બેંક પસંદ કરો અને તેના છેલ્લા ચાર અંક જ લખો. આખો ખાતા નંબર, પાસવર્ડ, PIN કે OTP ક્યારેય ન લખો.',
+  'Online payments in the Menu: every morning, yesterday’s online money and the cash the drawer should hold. The app only looks: no button sends money, and we never ask for a bank password, PIN or OTP. A one-time setup; only the first step is needed.':
+    'મેનુમાં ઓનલાઇન પેમેન્ટ: દરરોજ સવારે ગઈકાલના ઓનલાઇન પૈસા અને ગલ્લામાં જેટલી રોકડ હોવી જોઈએ. એપ ફક્ત જુએ છે: કોઈ બટન પૈસા મોકલતું નથી, અને અમે બેંકનો પાસવર્ડ, PIN કે OTP ક્યારેય માંગતા નથી. એક જ વારનું સેટઅપ; ફક્ત પહેલું સ્ટેપ જરૂરી છે.',
+  'Shown when your bank can be linked: approve once and the statement arrives every morning by itself. "Link bank", your PIN, then you type the login and OTP on the bank’s own page. Some banks take two or three days; we can only read.':
+    'જ્યારે તમારી બેંક જોડી શકાય ત્યારે દેખાય છે: એક વાર મંજૂરી આપો અને સ્ટેટમેન્ટ દરરોજ સવારે જાતે આવી જાય છે. "બેંક જોડો", તમારો PIN, પછી બેંકના પોતાના પેજ પર લૉગિન અને OTP લખો. કેટલીક બેંકને બે કે ત્રણ દિવસ લાગે છે; અમે ફક્ત વાંચી શકીએ છીએ.',
+  'With a Paytm QR or soundbox at the pump, Paytm’s own list comes in even when the phone is off. MID and Merchant Key from Paytm for Business: Developer Settings, API Keys, Production; enter them, "Check and add", your PIN. The key only reads the list.':
+    'પેટ્રોલ પંપ પર Paytm QR અથવા સાઉન્ડબોક્સ હોય તો ફોન બંધ હોય ત્યારે પણ Paytm ની પોતાની યાદી આવી જાય છે. Paytm for Business માંથી MID અને Merchant Key લો: Developer Settings, API Keys, Production; તે દાખલ કરો, "તપાસો અને ઉમેરો", તમારો PIN. કી ફક્ત યાદી વાંચે છે.',
+  'On the Android phone that gets the PhonePe, Paytm or bank app’s money-received alerts: "Switch on", your PIN, Khata Kavach Pump on in the phone’s settings, no battery restriction, and a one-rupee check. Only money-received alerts are read.':
+    'જે Android ફોનમાં PhonePe, Paytm કે બેંક એપની પૈસા મળ્યાની સૂચનાઓ આવે છે તેના પર: "ચાલુ કરો", તમારો PIN, ફોનના સેટિંગમાં Khata Kavach Pump ચાલુ, બેટરી પર કોઈ રોક નહીં, અને એક રૂપિયાની તપાસ. ફક્ત પૈસા મળ્યાની સૂચનાઓ જ વંચાય છે.',
+  'Your PIN': 'તમારો PIN',
+  'The person who started the pump is the primary owner; every new phone’s code goes to his WhatsApp. Other owners cannot change or switch him off. To hand it to another owner: your PIN, his number and the code on his WhatsApp.':
+    'જેણે પેટ્રોલ પંપ શરૂ કર્યો તે મુખ્ય માલિક છે; દરેક નવા ફોનનો કોડ તેના WhatsApp પર જાય છે. બીજા માલિકો તેને બદલી શકતા નથી કે બંધ કરી શકતા નથી. બીજા માલિકને સોંપવા માટે: તમારો PIN, તેનો નંબર અને તેના WhatsApp પરનો કોડ.',
+  'Khata Kavach Transporter: new phone, forgotten PIN, or a second pump’s link':
+    'Khata Kavach Transporter: નવો ફોન, ભૂલી ગયેલો PIN, અથવા બીજા પેટ્રોલ પંપની લિંક',
+  'For someone whose number is already on Khata Kavach: "Sign in to your account", your number and the WhatsApp code, then your PIN. If you forgot it, "Forgot your PIN?" makes a new one with the same code; your other phones are signed out.':
+    'જેનો નંબર Khata Kavach પર પહેલેથી છે તેમના માટે: "તમારા એકાઉન્ટમાં લૉગિન કરો", તમારો નંબર અને WhatsApp નો કોડ, પછી તમારો PIN. જો તમે ભૂલી ગયા હો, તો "PIN ભૂલી ગયા?" તે જ કોડથી નવો PIN બનાવે છે; તમારા બીજા ફોન લૉગ આઉટ થઈ જાય છે.',
+  'new phone, forgotten PIN, or a second pump’s link':
+    'નવો ફોન, ભૂલી ગયેલો PIN, અથવા બીજા પેટ્રોલ પંપની લિંક',
+  'Forgot your PIN?': 'PIN ભૂલી ગયા?',
+  'The pump sent a link on WhatsApp: open it, enter your name, confirm your mobile with the code on your own WhatsApp (the pump typed the number, you do not), make your PIN, and tap "I agree" on the pump’s terms.':
+    'પેટ્રોલ પંપે WhatsApp પર લિંક મોકલી છે: તે ખોલો, તમારું નામ લખો, તમારા પોતાના WhatsApp પરના કોડથી તમારો મોબાઇલ કન્ફર્મ કરો (નંબર પેટ્રોલ પંપે લખ્યો છે, તમારે લખવાનો નથી), તમારો PIN બનાવો, અને પેટ્રોલ પંપની શરતો પર "હું સંમત છું" દબાવો.',
 };
