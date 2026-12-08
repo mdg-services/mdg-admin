@@ -4228,4 +4228,42 @@ export const words: Readonly<Record<string, string>> = {
     '{no} ਪੋਰਟਲ ਉੱਤੇ ਹੈ ({what}){status}; ਹਾਲੇ ਕੋਈ ਟੈਂਕਰ ਨਹੀਂ ਹੈ{checked}',
   '{orderLabel} is not executed by IndianOil yet.':
     '{orderLabel} ਨੂੰ IndianOil ਨੇ ਹਾਲੇ ਪੂਰਾ ਨਹੀਂ ਕੀਤਾ ਹੈ।',
+  'Welcome to Dealer Kavach': 'Dealer Kavach ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ',
+  'Welcome to the Dealer Kavach app': 'Dealer Kavach ਐਪ ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ',
+  'IndianOil portal': 'IndianOil ਪੋਰਟਲ',
+  'IndianOil\'s reason: "{reason}"': 'IndianOil ਦਾ ਕਾਰਨ: "{reason}"',
+  'IndianOil\'s reason: "{notExecutedReason}"': 'IndianOil ਦਾ ਕਾਰਨ: "{notExecutedReason}"',
+  ' — IndianOil: "{reason}"': ' — IndianOil ਵੱਲੋਂ: "{reason}"',
+  'Dealer Kavach: your code': 'Dealer Kavach: ਤੁਹਾਡਾ ਕੋਡ',
+  'Your Dealer Kavach code': 'ਤੁਹਾਡਾ Dealer Kavach ਕੋਡ',
+  'IndianOil will do it itself': 'IndianOil ਆਪ ਹੀ ਕਰੇਗਾ',
+  'IndianOil contractor': 'IndianOil ਠੇਕੇਦਾਰ',
+  'XtraMile diesel': 'XtraMile ਡੀਜ਼ਲ',
+  'IndianOil will do this itself': 'IndianOil ਇਹ ਆਪ ਹੀ ਕਰੇਗਾ',
+  'The fee for Kavach Shuruaat has been removed': 'Kavach Shuruaat ਦੀ ਫ਼ੀਸ ਹਟਾ ਦਿੱਤੀ ਗਈ ਹੈ',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat ਵਿੱਚ ਜੀ ਆਇਆਂ ਨੂੰ',
+  'IndianOil says': 'IndianOil ਕਹਿੰਦਾ ਹੈ',
+  'From the IndianOil portal, via MDG.': 'IndianOil ਪੋਰਟਲ ਤੋਂ, MDG ਰਾਹੀਂ।',
+  "IndianOil's own words": 'IndianOil ਦੇ ਆਪਣੇ ਸ਼ਬਦ',
+  'From the IndianOil invoice.': 'IndianOil ਦੇ ਇਨਵੌਇਸ ਤੋਂ।',
+  'Darpan reports': 'Darpan ਰਿਪੋਰਟਾਂ',
+  'Send WhatsApp photos as required by MDG Services':
+    'MDG Services ਦੇ ਕਹਿਣ ਮੁਤਾਬਕ WhatsApp ਫੋਟੋਆਂ ਭੇਜੋ',
+  'Send WhatsApp photo to MDG': 'MDG ਨੂੰ WhatsApp ਫੋਟੋ ਭੇਜੋ',
+  'Darpan feedback': 'Darpan ਫੀਡਬੈਕ',
+  'IndianOil declarations': 'IndianOil ਦੀਆਂ ਡਿਕਲੇਰੇਸ਼ਨਾਂ',
+  'How Dealer Kavach works': 'Dealer Kavach ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ',
+  'Getting started with Dealer Kavach': 'Dealer Kavach ਸ਼ੁਰੂ ਕਰਨਾ',
+  'Kavach photos': 'Kavach ਦੀਆਂ ਫੋਟੋਆਂ',
+  'What Kavach is': 'Kavach ਕੀ ਹੈ',
+  'Khata Kavach: add a nozzle man': 'Khata Kavach: ਨੋਜ਼ਲ ਮੈਨ ਜੋੜੋ',
+  'Khata Kavach: a wrong or forgotten PIN (Pump app)':
+    'Khata Kavach: ਗ਼ਲਤ ਜਾਂ ਭੁੱਲਿਆ ਹੋਇਆ PIN (Pump ਐਪ)',
+  'Khata Kavach Transporter: the pump’s link, the first time':
+    'Khata Kavach Transporter: ਪੈਟਰੋਲ ਪੰਪ ਦਾ ਲਿੰਕ, ਪਹਿਲੀ ਵਾਰ',
+  'Khata Kavach Transporter: read your account, the bill and every fill':
+    'Khata Kavach Transporter: ਆਪਣਾ ਖਾਤਾ, ਬਿੱਲ ਅਤੇ ਹਰ ਫਿਲ ਵੇਖੋ',
+  'Khata Kavach Transporter: add a manager and trucks':
+    'Khata Kavach Transporter: ਮੈਨੇਜਰ ਅਤੇ ਟਰੱਕ ਜੋੜੋ',
+  'With MDG Services': 'MDG Services ਦੇ ਨਾਲ',
 };
