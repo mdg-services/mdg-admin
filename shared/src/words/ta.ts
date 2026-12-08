@@ -4347,4 +4347,31 @@ export const words: Readonly<Record<string, string>> = {
   'Next: {nextDate}': 'அடுத்தது: {nextDate}',
   '{orderLabel} is not executed by IndianOil yet.':
     '{orderLabel} ஐ IndianOil இன்னும் நிறைவேற்றவில்லை.',
+  'Welcome to Dealer Kavach': 'Dealer Kavach க்கு வரவேற்கிறோம்',
+  'IndianOil will do it itself': 'IndianOil தானே செய்யும்',
+  'IndianOil contractor': 'IndianOil ஒப்பந்ததாரர்',
+  'XtraMile diesel': 'XtraMile டீசல்',
+  'Welcome to Kavach Shuruaat': 'Kavach Shuruaat க்கு வரவேற்கிறோம்',
+  ' — IndianOil: "{reason}"': ' — IndianOil கூறியது: "{reason}"',
+  'IndianOil portal': 'IndianOil போர்ட்டல்',
+  'IndianOil invoice': 'IndianOil இன்வாய்ஸ்',
+  'Indian Oil portal': 'Indian Oil போர்ட்டல்',
+  'IndianOil\'s reason: "{reason}"': 'IndianOil இன் காரணம்: "{reason}"',
+  'IndianOil\'s reason: "{notExecutedReason}"': 'IndianOil இன் காரணம்: "{notExecutedReason}"',
+  'IndianOil says': 'IndianOil கூறுவது',
+  'IndianOil reference {ref}': 'IndianOil குறிப்பு எண் {ref}',
+  'IndianOil reference ': 'IndianOil குறிப்பு எண் ',
+  'Darpan feedback': 'Darpan கருத்து',
+  'How Dealer Kavach works': 'Dealer Kavach எப்படி வேலை செய்கிறது',
+  'Getting started with Dealer Kavach': 'Dealer Kavach ஐத் தொடங்குவது',
+  'Khata Kavach Pump: Paytm’s own list (MID and Merchant Key)':
+    'Khata Kavach Pump: Paytm இன் சொந்த பட்டியல் (MID மற்றும் Merchant Key)',
+  'Paytm’s own list (MID and Merchant Key)': 'Paytm இன் சொந்த பட்டியல் (MID மற்றும் Merchant Key)',
+  'Khata Kavach Pump: the morning rate, and when there is no signal':
+    'Khata Kavach Pump: காலை ரேட், சிக்னல் இல்லாதபோது',
+  'Khata Kavach Transporter: the pump’s link, the first time':
+    'Khata Kavach Transporter: பெட்ரோல் பங்க்கின் லிங்க், முதல் முறை',
+  'Khata Kavach Transporter: add a manager and trucks':
+    'Khata Kavach Transporter: மேனேஜரையும் லாரிகளையும் சேர்க்கவும்',
+  'With MDG Services': 'MDG Services உடன்',
 };
