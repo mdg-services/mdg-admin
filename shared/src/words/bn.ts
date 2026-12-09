@@ -4260,4 +4260,6 @@ export const words: Readonly<Record<string, string>> = {
     'IndianOil-এর পোর্টালে মালিকের হয়ে দিনের ট্যাঙ্কার রসিদ স্বীকার করা, গাড়ির অবস্থা চমৎকার লিখে এবং MDG পরিদর্শন করেনি জানিয়ে, আর পোর্টালের নিশ্চিতকরণ আপনাকে চ্যাটে জানানো এবং আপনার Today পেজে Done for you-এর নিচে তালিকায় রাখা',
   'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
     'ইনসুলেশন ম্যাট বৈদ্যুতিক প্যানেলের সামনে পাতা থাকে। ছবিতে ম্যাট আর প্যানেল দুটোই দেখা যায়।',
+  '1 ITEM NOT CLEAR': '1টি আইটেম স্পষ্ট নয়',
+  '{0} ITEMS NOT CLEAR': '{0}টি আইটেম স্পষ্ট নয়',
 };
