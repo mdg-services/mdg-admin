@@ -4421,4 +4421,8 @@ export const words: Readonly<Record<string, string>> = {
   'Per item — litres do not matter.': 'ஒரு பொருளுக்கு — லிட்டர் முக்கியமில்லை.',
   'Help when the price does not change in Automation (after dealer approval)':
     'Automation இல் விலை மாறாதபோது உதவி (டீலர் ஒப்புதலுக்குப் பிறகு)',
+  '1 ITEM NOT CLEAR': '1 பொருள் தெளிவாக இல்லை',
+  '{0} ITEMS NOT CLEAR': '{0} பொருட்கள் தெளிவாக இல்லை',
+  'HIGH SPEED DIESEL': 'ஹை ஸ்பீடு டீசல்',
+  'MOTOR SPIRIT': 'மோட்டார் ஸ்பிரிட்',
 };
