@@ -4271,4 +4271,6 @@ export const words: Readonly<Record<string, string>> = {
     'ఇన్సులేషన్ మ్యాట్ ఎలక్ట్రికల్ ప్యానెల్ ముందు ఉంటుంది. ఫోటోలో మ్యాట్, ప్యానెల్ రెండూ కనిపిస్తాయి.',
   "IndianOil's DU OTP acknowledgements, spotted and filed for the owner so supply is not stopped":
     'సరఫరా ఆగకుండా, యజమాని కోసం గుర్తించి ఫైల్ చేసిన IndianOil వారి DU OTP అక్నాలెడ్జ్మెంట్లు',
+  '1 ITEM NOT CLEAR': '1 అంశం స్పష్టంగా లేదు',
+  '{0} ITEMS NOT CLEAR': '{0} అంశాలు స్పష్టంగా లేవు',
 };
