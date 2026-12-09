@@ -4252,4 +4252,6 @@ export const words: Readonly<Record<string, string>> = {
   'Keep insulation mat in panel room': 'ઇન્સ્યુલેશન મેટ પેનલ રૂમમાં રાખો',
   'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
     'ઇન્સ્યુલેશન મેટ ઇલેક્ટ્રિકલ પેનલની સામે પડેલી છે. ફોટોમાં મેટ અને પેનલ દેખાય છે.',
+  '1 ITEM NOT CLEAR': '1 વસ્તુ સ્પષ્ટ નથી',
+  '{0} ITEMS NOT CLEAR': '{0} વસ્તુઓ સ્પષ્ટ નથી',
 };
