@@ -4348,4 +4348,8 @@ export const words: Readonly<Record<string, string>> = {
     'ഇൻസുലേഷൻ മാറ്റ് ഇലക്ട്രിക്കൽ പാനലിന്റെ മുന്നിൽ വിരിച്ചിരിക്കുന്നു. ഫോട്ടോയിൽ മാറ്റും പാനലും കാണിക്കുന്നു.',
   'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
     'പരിധിക്ക് അപ്പുറമുള്ള നെഗറ്റീവ് വ്യത്യാസം: പരിശോധനയ്ക്കായി സാമ്പിളുകൾ എടുക്കും, ഡീലറുടെ വിശദീകരണം ചോദിക്കും; തൃപ്തികരമല്ലെങ്കിൽ വിതരണം താൽക്കാലികമായി നിർത്തിവയ്ക്കും.',
+  'HIGH SPEED DIESEL': 'ഹൈ സ്പീഡ് ഡീസൽ',
+  'MOTOR SPIRIT': 'മോട്ടോർ സ്പിരിറ്റ്',
+  '1 ITEM NOT CLEAR': '1 ഇനം വ്യക്തമല്ല',
+  '{0} ITEMS NOT CLEAR': '{0} ഇനങ്ങൾ വ്യക്തമല്ല',
 };
