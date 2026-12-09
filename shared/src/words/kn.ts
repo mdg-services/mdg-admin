@@ -4260,4 +4260,51 @@ export const words: Readonly<Record<string, string>> = {
   'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ಆ್ಯಪ್‌ನ ಪರಿಚಯ',
   'With MDG Services': 'MDG Services ಜೊತೆ',
   'IndianOil reference ': 'IndianOil ರೆಫರೆನ್ಸ್ ',
+  'IndianOil has expired your SDMS password (it asks for a new one every few months). If you have already set a new one, enter it below. If not, tap "Forgot password?" — an OTP will come to the mobile registered with SDMS; type the OTP and your new password here, and we do the rest.':
+    'IndianOil ನಿಮ್ಮ SDMS ಪಾಸ್ವರ್ಡ್‌ನ ಅವಧಿ ಮುಗಿಸಿದೆ (ಅದು ಕೆಲವು ತಿಂಗಳಿಗೊಮ್ಮೆ ಹೊಸದನ್ನು ಕೇಳುತ್ತದೆ). ನೀವು ಈಗಾಗಲೇ ಹೊಸದನ್ನು ಮಾಡಿದ್ದರೆ, ಅದನ್ನು ಕೆಳಗೆ ಹಾಕಿ. ಇಲ್ಲದಿದ್ದರೆ "Forgot password?" ಒತ್ತಿ: SDMS ನಲ್ಲಿ ನೋಂದಾಯಿಸಿದ ಮೊಬೈಲ್‌ಗೆ OTP ಬರುತ್ತದೆ; OTP ಮತ್ತು ನಿಮ್ಮ ಹೊಸ ಪಾಸ್ವರ್ಡ್ ಅನ್ನು ಇಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ, ಉಳಿದದ್ದನ್ನು ನಾವು ಮಾಡುತ್ತೇವೆ.',
+  ' If you cannot find them, tap "Send the payment details again" in the app.':
+    ' ಅವು ನಿಮಗೆ ಸಿಗದಿದ್ದರೆ, ಆ್ಯಪ್‌ನಲ್ಲಿ "ಪಾವತಿ ವಿವರಗಳನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಿ" ಒತ್ತಿ.',
+  'A payment made in the last day or two may not appear here yet.':
+    'ಕಳೆದ ಒಂದು-ಎರಡು ದಿನಗಳಲ್ಲಿ ಮಾಡಿದ ಪಾವತಿ ಇಲ್ಲಿ ಇನ್ನೂ ಕಾಣಿಸದಿರಬಹುದು.',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — ಡೆಲಿವರಿ ದಿನಾಂಕ ಮುಗಿದುಹೋಗಿದೆ, ಮತ್ತು ಪೋರ್ಟಲ್ ಇನ್ನೂ "ORDER NOT EXECUTED" ಎಂದು ಹೇಳುತ್ತಿದೆ.',
+  'The last {n} {n2} on your account that were not fuel, not your deposit and not your card sales.':
+    'ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿರುವ, ಇಂಧನ ಅಲ್ಲದ, ನಿಮ್ಮ ಜಮಾ ಅಲ್ಲದ ಮತ್ತು ನಿಮ್ಮ ಕಾರ್ಡ್ ಮಾರಾಟ ಅಲ್ಲದ ಕೊನೆಯ {n} {n2}.',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ {p} ಇಂಧನ ಅಲ್ಲದ, ನಿಮ್ಮ ಜಮಾ ಅಲ್ಲದ ಮತ್ತು ನಿಮ್ಮ ಕಾರ್ಡ್ ಮಾರಾಟ ಅಲ್ಲದ ನಮೂದುಗಳು — ಒಟ್ಟು {all}.',
+  'If you did not ask for a code, ignore this email. Your password stays as it is.':
+    'ನೀವು ಕೋಡ್ ಕೇಳದಿದ್ದರೆ, ಈ ಇಮೇಲ್ ಅನ್ನು ನಿರ್ಲಕ್ಷಿಸಿ. ನಿಮ್ಮ ಪಾಸ್ವರ್ಡ್ ಹಾಗೆಯೇ ಇರುತ್ತದೆ.',
+  ' If it has not reached you, you can ask for it again from the app.':
+    ' ಅದು ನಿಮಗೆ ತಲುಪದಿದ್ದರೆ, ಆ್ಯಪ್‌ನಿಂದ ಮತ್ತೆ ಕೇಳಬಹುದು.',
+  'The portal answered in wording we could not read. Please check the portal yourself.':
+    'ಪೋರ್ಟಲ್ ನಮಗೆ ಓದಲಾಗದ ರೀತಿಯಲ್ಲಿ ಉತ್ತರಿಸಿತು. ದಯವಿಟ್ಟು ಪೋರ್ಟಲ್ ಅನ್ನು ನೀವೇ ಪರಿಶೀಲಿಸಿ.',
+  'Your payment may not be posted yet.': 'ನಿಮ್ಮ ಪಾವತಿ ಇನ್ನೂ ಜಮೆ ಆಗಿಲ್ಲದಿರಬಹುದು.',
+  'Position as of {day}, not today.': '{day} ರ ಸ್ಥಿತಿ, ಇಂದಿನದಲ್ಲ.',
+  'Payment may not be posted': 'ಪಾವತಿ ಜಮೆ ಆಗಿಲ್ಲದಿರಬಹುದು',
+  '{n} entries on your account that are not fuel and not your deposits.':
+    'ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಇಂಧನ ಅಲ್ಲದ ಮತ್ತು ನಿಮ್ಮ ಜಮಾ ಅಲ್ಲದ {n} ಎಂಟ್ರಿಗಳಿವೆ.',
+  '1 entry on your account that is not fuel and not your deposit.':
+    'ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಇಂಧನವೂ ಅಲ್ಲದ, ನಿಮ್ಮ ಜಮಾ ಕೂಡ ಅಲ್ಲದ 1 ಎಂಟ್ರಿ ಇದೆ.',
+  'Entry we do not know yet': 'ನಮಗೆ ಇನ್ನೂ ಗೊತ್ತಿಲ್ಲದ ಎಂಟ್ರಿ',
+  'Your Kavach Shuruaat plan is paused because the payment did not come.':
+    'ನಿಮ್ಮ Kavach Shuruaat ಪ್ಲಾನ್ ಪಾವತಿ ಬಾರದ ಕಾರಣ ತಾತ್ಕಾಲಿಕವಾಗಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ.',
+  'That is not one of the choices': 'ಅದು ಆಯ್ಕೆಗಳಲ್ಲಿ ಒಂದಲ್ಲ',
+  'Keep insulation mat in panel room': 'ಇನ್ಸುಲೇಷನ್ ಮ್ಯಾಟ್ ಅನ್ನು ಪ್ಯಾನಲ್ ರೂಮ್‌ನಲ್ಲಿ ಇಡಿ',
+  'Help when the price does not change in Automation (after dealer approval)':
+    'Automation ನಲ್ಲಿ ಬೆಲೆ ಬದಲಾಗದಿದ್ದಾಗ ಸಹಾಯ (ಡೀಲರ್ ಅನುಮೋದನೆಯ ನಂತರ)',
+  'Install from the Play Store, register your pump in the app (name, mobile, password, site type, SAP code, terms), what you see if the account does not open at once, signing in, a code if you forget the password, and allowing notifications.':
+    'Play Store ನಿಂದ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ, ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ (ಹೆಸರು, ಮೊಬೈಲ್, ಪಾಸ್ವರ್ಡ್, ಸೈಟ್ ಪ್ರಕಾರ, SAP ಕೋಡ್, ನಿಯಮಗಳು), ಖಾತೆ ತಕ್ಷಣ ತೆರೆಯದಿದ್ದರೆ ಏನು ಕಾಣುತ್ತದೆ, ಲಾಗಿನ್ ಆಗುವುದು, ಪಾಸ್ವರ್ಡ್ ಮರೆತರೆ ಕೋಡ್, ಮತ್ತು ಅಧಿಸೂಚನೆಗಳಿಗೆ ಅನುಮತಿ ನೀಡುವುದು.',
+  'If the account does not open at once': 'ಖಾತೆ ತಕ್ಷಣ ತೆರೆಯದಿದ್ದರೆ',
+  'Not clear? Send it again, then Received':
+    'ಸ್ಪಷ್ಟವಾಗಿಲ್ಲವೇ? ಮತ್ತೆ ಕಳುಹಿಸಿ, ನಂತರ ಸ್ವೀಕರಿಸಿದೆ ಒತ್ತಿ',
+  'Photo not clear? Send it again': 'ಫೋಟೋ ಸ್ಪಷ್ಟವಿಲ್ಲವೇ? ಮತ್ತೆ ಕಳುಹಿಸಿ',
+  'Order today or not': 'ಇಂದು ಆರ್ಡರ್ ಮಾಡಬೇಕೇ ಬೇಡವೇ',
+  'For the owner: open Phones in the Menu, confirm your number the first time, send the four steps to the new person on WhatsApp, give the code only to him. A joined phone shows "PIN not entered yet", and a lost phone can be switched off.':
+    'ಮಾಲೀಕರಿಗೆ: Menu ನಲ್ಲಿ Phones ತೆರೆಯಿರಿ, ಮೊದಲ ಬಾರಿ ನಿಮ್ಮ ನಂಬರ್ ಖಚಿತಪಡಿಸಿ, ಹೊಸ ವ್ಯಕ್ತಿಗೆ WhatsApp ನಲ್ಲಿ ನಾಲ್ಕು ಹಂತಗಳನ್ನು ಕಳುಹಿಸಿ, ಕೋಡ್ ಅನ್ನು ಅವನಿಗೆ ಮಾತ್ರ ಕೊಡಿ. ಸೇರಿದ ಫೋನ್‌ನಲ್ಲಿ "PIN not entered yet" ಎಂದು ಕಾಣುತ್ತದೆ, ಮತ್ತು ಕಳೆದುಹೋದ ಫೋನ್ ಅನ್ನು ಆಫ್ ಮಾಡಬಹುದು.',
+  'One percent is not small': 'ಒಂದು ಶೇಕಡಾ ಸಣ್ಣದಲ್ಲ',
+  'The lines that are not fuel': 'ಇಂಧನವಲ್ಲದ ಸಾಲುಗಳು',
+  'Send customer vehicles to the right nozzle so they don’t wait.':
+    'ಗ್ರಾಹಕರ ವಾಹನಗಳು ಕಾಯದಂತೆ ಅವನ್ನು ಸರಿಯಾದ ನಾಜಲ್‌ಗೆ ಕಳುಹಿಸಿ.',
+  'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
+    'ಮಿತಿ ಮೀರಿದ ಋಣಾತ್ಮಕ ವೇರಿಯೇಷನ್: ಪರೀಕ್ಷೆಗಾಗಿ ಮಾದರಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲಾಗುತ್ತದೆ ಮತ್ತು ಡೀಲರ್‌ನ ವಿವರಣೆಯನ್ನು ಕೇಳಲಾಗುತ್ತದೆ; ತೃಪ್ತಿಕರ ಎಂದು ಕಂಡುಬರದಿದ್ದರೆ ಪೂರೈಕೆಯನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಾಗುತ್ತದೆ.',
 };
