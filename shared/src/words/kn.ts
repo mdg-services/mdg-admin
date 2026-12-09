@@ -4307,4 +4307,8 @@ export const words: Readonly<Record<string, string>> = {
     'ಗ್ರಾಹಕರ ವಾಹನಗಳು ಕಾಯದಂತೆ ಅವನ್ನು ಸರಿಯಾದ ನಾಜಲ್‌ಗೆ ಕಳುಹಿಸಿ.',
   'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
     'ಮಿತಿ ಮೀರಿದ ಋಣಾತ್ಮಕ ವೇರಿಯೇಷನ್: ಪರೀಕ್ಷೆಗಾಗಿ ಮಾದರಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲಾಗುತ್ತದೆ ಮತ್ತು ಡೀಲರ್‌ನ ವಿವರಣೆಯನ್ನು ಕೇಳಲಾಗುತ್ತದೆ; ತೃಪ್ತಿಕರ ಎಂದು ಕಂಡುಬರದಿದ್ದರೆ ಪೂರೈಕೆಯನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಾಗುತ್ತದೆ.',
+  'HIGH SPEED DIESEL': 'ಹೈ ಸ್ಪೀಡ್ ಡೀಸೆಲ್',
+  'MOTOR SPIRIT': 'ಮೋಟಾರ್ ಸ್ಪಿರಿಟ್',
+  '1 ITEM NOT CLEAR': '1 ಐಟಂ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ',
+  '{0} ITEMS NOT CLEAR': '{0} ಐಟಂಗಳು ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ',
 };
