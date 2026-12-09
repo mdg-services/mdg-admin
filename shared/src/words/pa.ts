@@ -4266,4 +4266,11 @@ export const words: Readonly<Record<string, string>> = {
   'Khata Kavach Transporter: add a manager and trucks':
     'Khata Kavach Transporter: ਮੈਨੇਜਰ ਅਤੇ ਟਰੱਕ ਜੋੜੋ',
   'With MDG Services': 'MDG Services ਦੇ ਨਾਲ',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — ਡਿਲੀਵਰੀ ਦੀ ਤਾਰੀਖ਼ ਲੰਘ ਚੁੱਕੀ ਹੈ, ਅਤੇ ਪੋਰਟਲ ਹਾਲੇ ਵੀ "ORDER NOT EXECUTED" ਕਹਿ ਰਿਹਾ ਹੈ।',
+  'Keep insulation mat in panel room': 'ਇਨਸੂਲੇਸ਼ਨ ਮੈਟ ਪੈਨਲ ਰੂਮ ਵਿੱਚ ਰੱਖੋ',
+  'For the owner: open Phones in the Menu, confirm your number the first time, send the four steps to the new person on WhatsApp, give the code only to him. A joined phone shows "PIN not entered yet", and a lost phone can be switched off.':
+    'ਮਾਲਕ ਲਈ: Menu ਵਿੱਚ Phones ਖੋਲ੍ਹੋ, ਪਹਿਲੀ ਵਾਰ ਆਪਣਾ ਨੰਬਰ ਪੱਕਾ ਕਰੋ, ਨਵੇਂ ਵਿਅਕਤੀ ਨੂੰ WhatsApp \'ਤੇ ਚਾਰ ਕਦਮ ਭੇਜੋ, ਕੋਡ ਸਿਰਫ਼ ਉਸੇ ਨੂੰ ਦਿਓ। ਜੁੜੇ ਹੋਏ ਫ਼ੋਨ \'ਤੇ "PIN not entered yet" ਦਿਖਦਾ ਹੈ, ਅਤੇ ਗੁਆਚਿਆ ਫ਼ੋਨ ਬੰਦ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'ਇਨਸੂਲੇਸ਼ਨ ਮੈਟ ਇਲੈਕਟ੍ਰੀਕਲ ਪੈਨਲ ਦੇ ਸਾਹਮਣੇ ਪਿਆ ਹੈ। ਫੋਟੋ ਵਿੱਚ ਮੈਟ ਅਤੇ ਪੈਨਲ ਦਿਸਦੇ ਹਨ।',
 };
