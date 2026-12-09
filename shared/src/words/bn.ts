@@ -4230,4 +4230,34 @@ export const words: Readonly<Record<string, string>> = {
   'Forgot your PIN?': 'PIN ভুলে গেছেন?',
   'The pump sent a link on WhatsApp: open it, enter your name, confirm your mobile with the code on your own WhatsApp (the pump typed the number, you do not), make your PIN, and tap "I agree" on the pump’s terms.':
     'পাম্প WhatsApp-এ একটি লিংক পাঠিয়েছে: সেটি খুলুন, আপনার নাম লিখুন, নিজের WhatsApp-এ আসা কোড দিয়ে আপনার মোবাইল নিশ্চিত করুন (নম্বরটি পাম্প লিখেছে, আপনি লিখবেন না), আপনার PIN বানান, আর পাম্পের শর্তে "আমি রাজি" চাপুন।',
+  "We have saved your new SDMS password. IndianOil's website did not confirm the change, so it will be checked the next time your services run.":
+    'আমরা আপনার নতুন SDMS পাসওয়ার্ড সেভ করেছি। IndianOil-এর ওয়েবসাইট পরিবর্তনটা নিশ্চিত করেনি, তাই আপনার সার্ভিস পরের বার চলার সময় এটা যাচাই করা হবে।',
+  'That OTP did not match. Type the latest OTP again.':
+    'ওই OTP মেলেনি। সবচেয়ে নতুন OTP আবার লিখুন।',
+  'the portal did not open in the 30 minutes after your "yes"':
+    'আপনার "হ্যাঁ"-র পরের 30 মিনিটে পোর্টাল খোলেনি',
+  'That answer did not work. Please try again.': 'ওই উত্তরটি কাজ করেনি। দয়া করে আবার চেষ্টা করুন।',
+  'That day has not come yet': 'ওই দিন এখনও আসেনি',
+  'The portal did not cancel order {0}.': 'পোর্টাল অর্ডার {0} বাতিল করেনি।',
+  'The portal did not cancel your order.': 'পোর্টাল আপনার অর্ডারটি বাতিল করেনি।',
+  'Your {name} login did not work. Please check the ID and password and enter them again.':
+    'আপনার {name} লগইন কাজ করেনি। দয়া করে ID আর পাসওয়ার্ড যাচাই করে আবার লিখুন।',
+  'Your {name} login did not work': 'আপনার {name} লগইন কাজ করেনি',
+  'IndianOil did not recognise that {name} user ID. Check the ID (your vendor SAP code) in the login box and try again.':
+    'IndianOil ওই {name} ইউজার ID চিনতে পারেনি। লগইন বক্সে ID (আপনার ভেন্ডর SAP কোড) যাচাই করে আবার চেষ্টা করুন।',
+  '{orderLabel} is not executed by IndianOil yet.': 'IndianOil এখনও {orderLabel} কার্যকর করেনি।',
+  'Photo did not open': 'ছবি খোলেনি',
+  'Last time the portal did not cancel it: "{earlier}"':
+    'আগের বার পোর্টাল এটা বাতিল করেনি: "{earlier}"',
+  'The portal did not cancel {no}.': 'পোর্টাল {no} বাতিল করেনি।',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — ডেলিভারির তারিখ পেরিয়ে গেছে, আর পোর্টালে এখনও "ORDER NOT EXECUTED" লেখা আছে।',
+  'The portal did not open just now{n1}.': 'পোর্টাল এইমাত্র খোলেনি{n1}।',
+  'That photo did not work ({n1}). Please send it again.':
+    'ছবিটি কাজ করেনি ({n1})। দয়া করে আবার পাঠান।',
+  'Keep insulation mat in panel room': 'ইনসুলেশন ম্যাট প্যানেল রুমে রাখুন',
+  "the day's tanker receipts acknowledged on IndianOil's portal for the owner, with the vehicle condition entered as excellent and not inspected by MDG, and the portal's confirmation told to you in the chat and listed on your Today page under Done for you":
+    'IndianOil-এর পোর্টালে মালিকের হয়ে দিনের ট্যাঙ্কার রসিদ স্বীকার করা, গাড়ির অবস্থা চমৎকার লিখে এবং MDG পরিদর্শন করেনি জানিয়ে, আর পোর্টালের নিশ্চিতকরণ আপনাকে চ্যাটে জানানো এবং আপনার Today পেজে Done for you-এর নিচে তালিকায় রাখা',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'ইনসুলেশন ম্যাট বৈদ্যুতিক প্যানেলের সামনে পাতা থাকে। ছবিতে ম্যাট আর প্যানেল দুটোই দেখা যায়।',
 };
