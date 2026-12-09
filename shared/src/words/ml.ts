@@ -4322,4 +4322,30 @@ export const words: Readonly<Record<string, string>> = {
     'Khata Kavach Transporter: പെട്രോൾ പമ്പിന്റെ ലിങ്ക്, ആദ്യമായി',
   'Khata Kavach Transporter: add a manager and trucks':
     'Khata Kavach Transporter: ഒരു മാനേജരെയും ട്രക്കുകളെയും ചേർക്കൂ',
+  "Invoice {n} was not in the portal's list.": 'ഇൻവോയ്സ് {n} പോർട്ടലിന്റെ ലിസ്റ്റിൽ ഇല്ലായിരുന്നു.',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — ഡെലിവറി തീയതി കഴിഞ്ഞു, പോർട്ടൽ ഇപ്പോഴും "ORDER NOT EXECUTED" എന്ന് പറയുന്നു.',
+  'Keep insulation mat in panel room': 'ഇൻസുലേഷൻ മാറ്റ് പാനൽ റൂമിൽ സൂക്ഷിക്കുക',
+  'Help when the price does not change in Automation (after dealer approval)':
+    'Automation-ൽ വില മാറാത്തപ്പോഴുള്ള സഹായം (ഡീലർ അംഗീകാരത്തിന് ശേഷം)',
+  'Install from the Play Store, register your pump in the app (name, mobile, password, site type, SAP code, terms), what you see if the account does not open at once, signing in, a code if you forget the password, and allowing notifications.':
+    'Play Store-ൽ നിന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ, ആപ്പിൽ നിങ്ങളുടെ പെട്രോൾ പമ്പ് രജിസ്റ്റർ ചെയ്യൂ (പേര്, മൊബൈൽ, പാസ്വേഡ്, സൈറ്റ് തരം, SAP കോഡ്, നിബന്ധനകൾ), അക്കൗണ്ട് ഉടൻ തുറന്നില്ലെങ്കിൽ എന്ത് കാണും, ലോഗിൻ ചെയ്യുന്നത്, പാസ്വേഡ് മറന്നാൽ കിട്ടുന്ന കോഡ്, അറിയിപ്പുകൾ അനുവദിക്കുന്നത്.',
+  'If the account does not open at once': 'അക്കൗണ്ട് ഉടനെ തുറന്നില്ലെങ്കിൽ',
+  'Not clear? Send it again, then Received':
+    'വ്യക്തമല്ലേ? വീണ്ടും അയയ്ക്കൂ, എന്നിട്ട് Received അമർത്തൂ',
+  'Photo not clear? Send it again': 'ഫോട്ടോ വ്യക്തമല്ലേ? വീണ്ടും അയയ്ക്കൂ',
+  'Order today or not': 'ഇന്ന് ഓർഡർ ചെയ്യണോ വേണ്ടയോ',
+  'Is supply open or not': 'സപ്ലൈ തുറന്നിട്ടുണ്ടോ ഇല്ലയോ',
+  'For the owner: open Phones in the Menu, confirm your number the first time, send the four steps to the new person on WhatsApp, give the code only to him. A joined phone shows "PIN not entered yet", and a lost phone can be switched off.':
+    'ഉടമയ്ക്ക്: Menu-വിൽ Phones തുറക്കൂ, ആദ്യ തവണ നിങ്ങളുടെ നമ്പർ സ്ഥിരീകരിക്കൂ, നാല് ഘട്ടങ്ങൾ പുതിയ ആൾക്ക് WhatsApp-ൽ അയയ്ക്കൂ, കോഡ് അദ്ദേഹത്തിന് മാത്രം നൽകൂ. ചേർന്ന ഫോണിൽ "PIN not entered yet" എന്ന് കാണും, നഷ്ടപ്പെട്ട ഫോൺ ഓഫ് ചെയ്യാം.',
+  'What does not change': 'മാറാത്തത് എന്തൊക്കെ',
+  'The lines that are not fuel': 'ഇന്ധനമല്ലാത്ത വരികൾ',
+  'The water check, and why it cannot be filled in later':
+    'വെള്ളത്തിന്റെ പരിശോധന, അത് പിന്നീട് പൂരിപ്പിക്കാൻ പറ്റാത്തത് എന്തുകൊണ്ട്',
+  'Your payment may not be posted yet.': 'നിങ്ങളുടെ പേയ്മെന്റ് ഇതുവരെ ചേർന്നിട്ടുണ്ടാവില്ല.',
+  'Payment may not be posted': 'പേയ്മെന്റ് ചേർന്നിട്ടുണ്ടാവില്ല',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'ഇൻസുലേഷൻ മാറ്റ് ഇലക്ട്രിക്കൽ പാനലിന്റെ മുന്നിൽ വിരിച്ചിരിക്കുന്നു. ഫോട്ടോയിൽ മാറ്റും പാനലും കാണിക്കുന്നു.',
+  'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
+    'പരിധിക്ക് അപ്പുറമുള്ള നെഗറ്റീവ് വ്യത്യാസം: പരിശോധനയ്ക്കായി സാമ്പിളുകൾ എടുക്കും, ഡീലറുടെ വിശദീകരണം ചോദിക്കും; തൃപ്തികരമല്ലെങ്കിൽ വിതരണം താൽക്കാലികമായി നിർത്തിവയ്ക്കും.',
 };
