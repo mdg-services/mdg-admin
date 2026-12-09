@@ -4252,4 +4252,8 @@ export const words: Readonly<Record<string, string>> = {
   'A shortage that was never there': 'कधीच नसलेली तूट',
   'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
     'इन्सुलेशन मॅट इलेक्ट्रिकल पॅनलसमोर असते. फोटोत मॅट आणि पॅनल दिसतात.',
+  'HIGH SPEED DIESEL': 'हाय स्पीड डिझेल',
+  'MOTOR SPIRIT': 'मोटर स्पिरिट',
+  '1 ITEM NOT CLEAR': '1 आयटम स्पष्ट नाही',
+  '{0} ITEMS NOT CLEAR': '{0} आयटम स्पष्ट नाहीत',
 };
