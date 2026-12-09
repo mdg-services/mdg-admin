@@ -4238,4 +4238,9 @@ export const words: Readonly<Record<string, string>> = {
   'Khata Kavach Transporter: add a manager and trucks':
     'Khata Kavach Transporter: مینیجر اور ٹرکس شامل کریں',
   'With MDG Services': 'MDG Services کے ساتھ',
+  'Keep insulation mat in panel room': 'پینل روم میں انسولیشن میٹ رکھیں',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — ڈیلیوری کی تاریخ گزر چکی ہے، اور پورٹل پر اب بھی "ORDER NOT EXECUTED" ہے۔',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'انسولیشن میٹ بجلی کے پینل کے سامنے بچھی ہے۔ تصویر میں میٹ اور پینل دونوں نظر آتے ہیں۔',
 };
