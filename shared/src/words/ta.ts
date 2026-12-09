@@ -4374,4 +4374,51 @@ export const words: Readonly<Record<string, string>> = {
   'Khata Kavach Transporter: add a manager and trucks':
     'Khata Kavach Transporter: மேனேஜரையும் லாரிகளையும் சேர்க்கவும்',
   'With MDG Services': 'MDG Services உடன்',
+  'IndianOil has expired your SDMS password (it asks for a new one every few months). If you have already set a new one, enter it below. If not, tap "Forgot password?" — an OTP will come to the mobile registered with SDMS; type the OTP and your new password here, and we do the rest.':
+    'IndianOil உங்கள் SDMS பாஸ்வேர்டை காலாவதியாக்கிவிட்டது (சில மாதங்களுக்கு ஒரு முறை அது புதிய பாஸ்வேர்டு கேட்கும்). நீங்கள் ஏற்கனவே புதியதை அமைத்திருந்தால், அதை கீழே உள்ளிடுங்கள். இல்லையென்றால், "Forgot password?" ஐ அழுத்துங்கள் — SDMS இல் பதிவு செய்த மொபைலுக்கு ஒரு OTP வரும்; அந்த OTP ஐயும் உங்கள் புதிய பாஸ்வேர்டையும் இங்கே உள்ளிடுங்கள், மீதியை நாங்கள் பார்த்துக் கொள்கிறோம்.',
+  'A payment made in the last day or two may not appear here yet.':
+    'கடந்த ஒரு அல்லது இரண்டு நாட்களில் செலுத்திய பேமெண்ட் இங்கே இன்னும் தெரியாமல் இருக்கலாம்.',
+  'this fuel is on a contract at your pump; we do not order contract fuels':
+    'இந்த எரிபொருள் உங்கள் பெட்ரோல் பங்க்கில் ஒப்பந்தத்தில் உள்ளது; ஒப்பந்த எரிபொருள்களுக்கு நாங்கள் ஆர்டர் செய்வதில்லை',
+  'Your payment may not be posted yet.': 'உங்கள் பேமெண்ட் இன்னும் பதிவாகாமல் இருக்கலாம்.',
+  'Payment may not be posted': 'பேமெண்ட் பதிவாகாமல் இருக்கலாம்',
+  'The portal answered in wording we could not read. Please check the portal yourself.':
+    'போர்ட்டல் எங்களுக்குப் படிக்க முடியாத வார்த்தைகளில் பதிலளித்தது. தயவுசெய்து போர்ட்டலை நீங்களே சரிபார்த்துக் கொள்ளுங்கள்.',
+  'Your Kavach Shuruaat plan is paused because the payment did not come.':
+    'பேமெண்ட் வராததால் உங்கள் Kavach Shuruaat திட்டம் நிறுத்தி வைக்கப்பட்டுள்ளது.',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — டெலிவரி தேதி கடந்துவிட்டது, போர்ட்டல் இன்னும் "ORDER NOT EXECUTED" என்று காட்டுகிறது.',
+  'The last {n} {n2} on your account that were not fuel, not your deposit and not your card sales.':
+    'உங்கள் கணக்கில் எரிபொருள், உங்கள் டெபாசிட் மற்றும் உங்கள் கார்டு விற்பனை அல்லாத கடைசி {n} {n2}.',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'உங்கள் கணக்கில் {p} எரிபொருளும் இல்லாத, உங்கள் டெபாசிட்டும் இல்லாத, உங்கள் கார்டு விற்பனையும் இல்லாத பதிவுகள் — மொத்தம் {all}.',
+  'We are looking into it. You do not need to do anything yet.':
+    'நாங்கள் பார்த்துக் கொண்டிருக்கிறோம். நீங்கள் இப்போதைக்கு எதுவும் செய்ய வேண்டியதில்லை.',
+  '{n} entries on your account that are not fuel and not your deposits.':
+    'உங்கள் கணக்கில் எரிபொருளும் இல்லாத, உங்கள் டெபாசிட்டுகளும் இல்லாத {n} பதிவுகள் உள்ளன.',
+  '1 entry on your account that is not fuel and not your deposit.':
+    'உங்கள் கணக்கில் எரிபொருளும் அல்லாத, உங்கள் டெபாசிட்டும் அல்லாத 1 பதிவு உள்ளது.',
+  'Entry we do not know yet': 'எங்களுக்கு இன்னும் தெரியாத பதிவு',
+  'Keep insulation mat in panel room': 'இன்சுலேஷன் மேட்டை பேனல் அறையில் வைத்திருங்கள்',
+  'Send customer vehicles to the right nozzle so they don’t wait.':
+    'வாடிக்கையாளர் வாகனங்களைச் சரியான நோசிலுக்கு அனுப்புங்கள், அப்போது அவர்கள் காத்திருக்க வேண்டியதில்லை.',
+  'A negative variation beyond the limit: samples are drawn for testing and the dealer’s explanation is called for; supply is suspended if it is not found satisfactory.':
+    'வரம்பைத் தாண்டிய எதிர்மறை மாறுபாடு: சோதனைக்காக மாதிரிகள் எடுக்கப்படும், டீலரின் விளக்கம் கேட்கப்படும்; திருப்திகரமாக இல்லையென்றால் சப்ளை நிறுத்தப்படும்.',
+  "IndianOil's DU OTP acknowledgements, spotted and filed for the owner so supply is not stopped":
+    'IndianOil இன் DU OTP ஒப்புகைகள், சப்ளை நிறுத்தப்படாமல் இருக்க உரிமையாளருக்காகக் கண்டறிந்து தாக்கல் செய்யப்பட்டன',
+  'Not clear? Send it again, then Received':
+    'தெளிவாக இல்லையா? மீண்டும் அனுப்புங்கள், பிறகு பெறப்பட்டது',
+  'Photo not clear? Send it again': 'போட்டோ தெளிவாக இல்லையா? மீண்டும் அனுப்புங்கள்',
+  'Order today or not': 'இன்று ஆர்டர் செய்யலாமா வேண்டாமா',
+  'Is supply open or not': 'சப்ளை திறந்துள்ளதா இல்லையா',
+  'Not happy: the first month back in full':
+    'திருப்தி இல்லையா: முதல் மாதம் முழுவதும் திரும்பக் கிடைக்கும்',
+  'A shortage that was never there': 'இல்லாத ஒரு பற்றாக்குறை',
+  'Staff rewards worked out, not guessed at':
+    'ஊழியர் வெகுமதிகள் கணக்கிடப்படுகின்றன, ஊகிக்கப்படுவதில்லை',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'இன்சுலேஷன் மேட் மின் பேனலுக்கு முன்னால் கிடக்கிறது. போட்டோவில் மேட்டும் பேனலும் தெரிகின்றன.',
+  'Per item — litres do not matter.': 'ஒரு பொருளுக்கு — லிட்டர் முக்கியமில்லை.',
+  'Help when the price does not change in Automation (after dealer approval)':
+    'Automation இல் விலை மாறாதபோது உதவி (டீலர் ஒப்புதலுக்குப் பிறகு)',
 };
