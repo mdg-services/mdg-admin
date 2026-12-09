@@ -4273,4 +4273,8 @@ export const words: Readonly<Record<string, string>> = {
     'ਮਾਲਕ ਲਈ: Menu ਵਿੱਚ Phones ਖੋਲ੍ਹੋ, ਪਹਿਲੀ ਵਾਰ ਆਪਣਾ ਨੰਬਰ ਪੱਕਾ ਕਰੋ, ਨਵੇਂ ਵਿਅਕਤੀ ਨੂੰ WhatsApp \'ਤੇ ਚਾਰ ਕਦਮ ਭੇਜੋ, ਕੋਡ ਸਿਰਫ਼ ਉਸੇ ਨੂੰ ਦਿਓ। ਜੁੜੇ ਹੋਏ ਫ਼ੋਨ \'ਤੇ "PIN not entered yet" ਦਿਖਦਾ ਹੈ, ਅਤੇ ਗੁਆਚਿਆ ਫ਼ੋਨ ਬੰਦ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।',
   'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
     'ਇਨਸੂਲੇਸ਼ਨ ਮੈਟ ਇਲੈਕਟ੍ਰੀਕਲ ਪੈਨਲ ਦੇ ਸਾਹਮਣੇ ਪਿਆ ਹੈ। ਫੋਟੋ ਵਿੱਚ ਮੈਟ ਅਤੇ ਪੈਨਲ ਦਿਸਦੇ ਹਨ।',
+  'HIGH SPEED DIESEL': 'ਹਾਈ ਸਪੀਡ ਡੀਜ਼ਲ',
+  'MOTOR SPIRIT': 'ਮੋਟਰ ਸਪਿਰਿਟ',
+  '1 ITEM NOT CLEAR': '1 ਆਈਟਮ ਸਾਫ਼ ਨਹੀਂ ਹੈ',
+  '{0} ITEMS NOT CLEAR': '{0} ਆਈਟਮਾਂ ਸਾਫ਼ ਨਹੀਂ ਹਨ',
 };
