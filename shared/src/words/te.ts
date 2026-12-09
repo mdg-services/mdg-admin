@@ -4196,4 +4196,79 @@ export const words: Readonly<Record<string, string>> = {
   'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: యాప్ పరిచయం',
   'With MDG Services': 'MDG Services తో',
   'Darpan reports': 'Darpan రిపోర్ట్‌లు',
+  'Done — the order is stopped. It will not be placed on the portal. Please say the changed order once more in full.':
+    'అయింది — ఆర్డర్ ఆపాము. ఇది పోర్టల్ లో పెట్టబడదు. దయచేసి మార్చిన ఆర్డర్ ను మళ్ళీ ఒకసారి పూర్తిగా చెప్పండి.',
+  'Done — the order is stopped. It will not be placed on the portal.':
+    'అయింది — ఆర్డర్ ఆపాము. ఇది పోర్టల్ లో పెట్టబడదు.',
+  'A payment made in the last day or two may not appear here yet.':
+    'గత ఒకటి రెండు రోజుల్లో చేసిన పేమెంట్ ఇక్కడ ఇంకా కనిపించకపోవచ్చు.',
+  'The depot does not take a load this small. Increase it.':
+    'ఇంత చిన్న లోడ్‌ను డిపో తీసుకోదు. పరిమాణం పెంచండి.',
+  'IndianOil checks the funds; if they are short, the order is not taken':
+    'IndianOil నిధులను పరిశీలిస్తుంది; అవి తక్కువగా ఉంటే, ఆర్డర్ తీసుకోదు',
+  'this fuel is on a contract at your pump; we do not order contract fuels':
+    'ఈ ఫ్యూయల్ మీ పెట్రోల్ బంక్ లో కాంట్రాక్ట్ పై ఉంది; మేము కాంట్రాక్ట్ ఫ్యూయల్స్ ఆర్డర్ చేయము',
+  'The tanker told earlier will not come on this order.':
+    'ముందు చెప్పిన ట్యాంకర్ ఈ ఆర్డర్ పై రాదు.',
+  'Checking the fuel orders is paused for this pump on our side, so you will not hear about tankers for now.':
+    'ఈ పెట్రోల్ బంక్ కి ఫ్యూయల్ ఆర్డర్ల పరిశీలన మా వైపు తాత్కాలికంగా ఆపి ఉంచాము, అందుకే ప్రస్తుతానికి ట్యాంకర్ల గురించి మీకు ఏ సమాచారం రాదు.',
+  'IndianOil will be told it is not fixed': 'ఇది సరి కాలేదని IndianOil కి తెలియజేస్తాము',
+  ' If it has not reached you, you can ask for it again from the app.':
+    ' అది మీకు చేరకపోతే, యాప్ నుండి మళ్లీ అడగవచ్చు.',
+  "The permit was sent but SDMS's answer was lost. The team will check — it will not be sent twice.":
+    'పర్మిట్ పంపాము కానీ SDMS నుండి వచ్చిన సమాధానం పోయింది. టీమ్ పరిశీలిస్తుంది — రెండోసారి పంపడం జరగదు.',
+  'That photo is larger than 5 MB, which IndianOil’s page does not take. Send a smaller one.':
+    'ఆ ఫోటో 5 MB కంటే పెద్దది, IndianOil పేజీ దాన్ని తీసుకోదు. చిన్నది పంపండి.',
+  'That photo is larger than 500 KB, which IndianOil’s page does not take. Send a smaller one, or take it again with the camera.':
+    'ఆ ఫోటో 500 KB కంటే పెద్దది, IndianOil పేజీ దాన్ని తీసుకోదు. చిన్నది పంపండి, లేదా కెమెరాతో మళ్లీ తీయండి.',
+  "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
+    'మీ ట్యాంకర్ చాంబర్లు ({ch} KL) పూర్తిగా నిండవు — దయచేసి పరిమాణాలను చూడండి',
+  'Enter the new {en} password in the box below — it is never shown in the chat.':
+    'కింది బాక్స్ లో కొత్త {en} పాస్వర్డ్ రాయండి — అది చాట్ లో ఎప్పుడూ కనిపించదు.',
+  'To run your services we need your {en} login. Fill it in the box below — it is never shown in the chat.':
+    'మీ సర్వీసులను నడపడానికి మాకు మీ {en} లాగిన్ కావాలి. దాన్ని కింది బాక్స్ లో నింపండి — అది చాట్ లో ఎప్పుడూ కనిపించదు.',
+  'Your payment may not be posted yet.': 'మీ పేమెంట్ ఇంకా నమోదు కాకపోవచ్చు.',
+  'Payment may not be posted': 'పేమెంట్ నమోదు కాకపోవచ్చు',
+  'The portal removes an unexecuted order from the list once it is cancelled or withdrawn — it does not show it as "Cancelled". If you still need fuel for that day, ask for a new order.':
+    'అమలు కాని ఆర్డర్‌ను రద్దు చేసినా లేదా వెనక్కి తీసుకున్నా పోర్టల్ దాన్ని జాబితా నుండి తీసివేస్తుంది — దాన్ని "Cancelled" అని చూపించదు. ఆ రోజుకు మీకు ఇంకా ఫ్యూయల్ కావాలంటే, కొత్త ఆర్డర్ అడగండి.',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — డెలివరీ తేదీ దాటిపోయింది, పోర్టల్ లో ఇంకా "ORDER NOT EXECUTED" అని ఉంది.',
+  'We will keep trying until {n1} and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    '{n1} వరకు మేము ప్రయత్నిస్తూనే ఉంటాము, ఇక్కడ మీకు చెబుతాము. అత్యవసరం అయితే, మీరే పోర్టల్ లో ఆర్డర్ ఇవ్వవచ్చు — తర్వాత ఇక్కడ మాకు చెప్పండి, అప్పుడు రెండుసార్లు ఆర్డర్ అవ్వదు.',
+  'The last {n} {n2} on your account that were not fuel, not your deposit and not your card sales.':
+    'మీ ఖాతాలో ఫ్యూయల్ కానివి, మీ డిపాజిట్ కానివి, మీ కార్డ్ అమ్మకాలు కానివి అయిన చివరి {n} {n2}.',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'మీ ఖాతాలో {p} ఫ్యూయల్ కానివి, మీ డిపాజిట్ కానివి, మీ కార్డ్ అమ్మకాలు కానివి అయిన ఎంట్రీలు — మొత్తం {all}.',
+  '{n} entries on your account that are not fuel and not your deposits.':
+    'మీ ఖాతాలో ఫ్యూయల్ కానివి, మీ డిపాజిట్లు కానివి {n} ఎంట్రీలు ఉన్నాయి.',
+  '1 entry on your account that is not fuel and not your deposit.':
+    'మీ ఖాతాలో ఫ్యూయల్ కానిది, మీ డిపాజిట్ కానిది 1 ఎంట్రీ ఉంది.',
+  'Entry we do not know yet': 'మాకు ఇంకా తెలియని ఎంట్రీ',
+  'Keep insulation mat in panel room': 'ప్యానెల్ గదిలో ఇన్సులేషన్ మ్యాట్ ఉంచండి',
+  'Send customer vehicles to the right nozzle so they don’t wait.':
+    'కస్టమర్ వాహనాలను సరైన నాజిల్ కి పంపండి, అప్పుడు వారు వేచి ఉండరు.',
+  'Help when the price does not change in Automation (after dealer approval)':
+    'డీలర్ ఆమోదం తర్వాత ఆటోమేషన్ లో ధర మారకపోతే సహాయం',
+  'Install from the Play Store, register your pump in the app (name, mobile, password, site type, SAP code, terms), what you see if the account does not open at once, signing in, a code if you forget the password, and allowing notifications.':
+    'Play Store నుండి ఇన్‌స్టాల్ చేయండి, యాప్‌లో మీ పెట్రోల్ బంక్‌ను నమోదు చేయండి (పేరు, మొబైల్, పాస్వర్డ్, సైట్ రకం, SAP కోడ్, నిబంధనలు), ఖాతా వెంటనే తెరుచుకోకపోతే ఏం కనిపిస్తుంది, లాగిన్ అవ్వడం, పాస్వర్డ్ మర్చిపోతే వచ్చే కోడ్, నోటిఫికేషన్‌లను అనుమతించడం.',
+  'If the account does not open at once': 'అకౌంట్ వెంటనే తెరుచుకోకపోతే',
+  'Kept safe, never shown in the chat': 'భద్రంగా ఉంచుతాము, చాట్ లో ఎప్పుడూ చూపించము',
+  'Order today or not': 'ఈ రోజు ఆర్డర్ ఇవ్వాలా వద్దా',
+  'For the owner: open Phones in the Menu, confirm your number the first time, send the four steps to the new person on WhatsApp, give the code only to him. A joined phone shows "PIN not entered yet", and a lost phone can be switched off.':
+    'యజమాని కోసం: Menu లో Phones తెరవండి, మొదటిసారి మీ నంబర్‌ను నిర్ధారించండి, నాలుగు దశలను కొత్త వ్యక్తికి WhatsApp లో పంపండి, కోడ్‌ను అతనికి మాత్రమే ఇవ్వండి. చేరిన ఫోన్‌లో "PIN not entered yet" కనిపిస్తుంది, పోయిన ఫోన్‌ను ఆపివేయవచ్చు.',
+  'Read missing fuel in rupees, not in litres':
+    'తక్కువైన ఫ్యూయల్ ను లీటర్లలో కాకుండా రూపాయలలో చదవండి',
+  'Both numbers are right, and they never agree': 'రెండు సంఖ్యలూ సరైనవే, అయినా అవి ఎప్పుడూ కలవవు',
+  'A shortage that was never there': 'అసలు లేని కొరత',
+  'The indent will not open': 'ఇండెంట్ తెరుచుకోదు',
+  'And today can never read lower than yesterday':
+    'అలాగే ఈ రోజు రీడింగ్ నిన్నటి కంటే ఎప్పుడూ తక్కువ ఉండదు',
+  'The band is not the same both ways': 'రెండు వైపులా పరిమితి ఒకేలా ఉండదు',
+  'You will not see it. It goes out anyway.': 'మీకు అది కనిపించదు. అయినా అది బయటకు వెళ్తుంది.',
+  'The water check, and why it cannot be filled in later':
+    'నీటి తనిఖీ, దాన్ని తర్వాత నింపడం ఎందుకు కుదరదు',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'ఇన్సులేషన్ మ్యాట్ ఎలక్ట్రికల్ ప్యానెల్ ముందు ఉంటుంది. ఫోటోలో మ్యాట్, ప్యానెల్ రెండూ కనిపిస్తాయి.',
+  "IndianOil's DU OTP acknowledgements, spotted and filed for the owner so supply is not stopped":
+    'సరఫరా ఆగకుండా, యజమాని కోసం గుర్తించి ఫైల్ చేసిన IndianOil వారి DU OTP అక్నాలెడ్జ్మెంట్లు',
 };
