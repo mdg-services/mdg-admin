@@ -4243,4 +4243,6 @@ export const words: Readonly<Record<string, string>> = {
     '{orderLabel} — ڈیلیوری کی تاریخ گزر چکی ہے، اور پورٹل پر اب بھی "ORDER NOT EXECUTED" ہے۔',
   'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
     'انسولیشن میٹ بجلی کے پینل کے سامنے بچھی ہے۔ تصویر میں میٹ اور پینل دونوں نظر آتے ہیں۔',
+  '1 ITEM NOT CLEAR': '1 چیز واضح نہیں',
+  '{0} ITEMS NOT CLEAR': '{0} چیزیں واضح نہیں',
 };
