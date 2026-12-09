@@ -4240,4 +4240,16 @@ export const words: Readonly<Record<string, string>> = {
   'With a Paytm QR or soundbox at the pump, Paytm’s own list comes in even when the phone is off. MID and Merchant Key from Paytm for Business: Developer Settings, API Keys, Production; enter them, "Check and add", your PIN. The key only reads the list.':
     'पंपावर Paytm QR किंवा साउंडबॉक्स असेल तर फोन बंद असतानाही Paytm ची स्वतःची यादी येते. Paytm for Business मधून MID आणि Merchant Key घ्या: Developer Settings, API Keys, Production; ते टाका, "तपासा आणि जोडा", तुमचा PIN. ही की फक्त यादी वाचते.',
   'With MDG Services': 'MDG Services सोबत',
+  'The lines that are not fuel': 'इंधन नसलेल्या ओळी',
+  'Keep insulation mat in panel room': 'इन्सुलेशन मॅट पॅनल रूममध्ये ठेवा',
+  'The last {n} {n2} on your account that were not fuel, not your deposit and not your card sales.':
+    'तुमच्या खात्यावरील शेवटच्या {n} {n2}, ज्या इंधन, तुमची जमा रक्कम किंवा तुमची कार्ड विक्री नव्हत्या.',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'तुमच्या खात्यावर {p} अशा नोंदी, ज्या इंधन, तुमची जमा रक्कम किंवा तुमची कार्ड विक्री नव्हत्या — एकूण {all}.',
+  'Entry we do not know yet': 'आम्हाला अजून माहीत नसलेली नोंद',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — डिलिव्हरीची तारीख निघून गेली आहे, आणि पोर्टलवर अजूनही "ORDER NOT EXECUTED" असे दिसते.',
+  'A shortage that was never there': 'कधीच नसलेली तूट',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'इन्सुलेशन मॅट इलेक्ट्रिकल पॅनलसमोर असते. फोटोत मॅट आणि पॅनल दिसतात.',
 };
