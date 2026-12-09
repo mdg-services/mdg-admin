@@ -4247,4 +4247,9 @@ export const words: Readonly<Record<string, string>> = {
   'Forgot your PIN?': 'PIN ભૂલી ગયા?',
   'The pump sent a link on WhatsApp: open it, enter your name, confirm your mobile with the code on your own WhatsApp (the pump typed the number, you do not), make your PIN, and tap "I agree" on the pump’s terms.':
     'પેટ્રોલ પંપે WhatsApp પર લિંક મોકલી છે: તે ખોલો, તમારું નામ લખો, તમારા પોતાના WhatsApp પરના કોડથી તમારો મોબાઇલ કન્ફર્મ કરો (નંબર પેટ્રોલ પંપે લખ્યો છે, તમારે લખવાનો નથી), તમારો PIN બનાવો, અને પેટ્રોલ પંપની શરતો પર "હું સંમત છું" દબાવો.',
+  '{orderLabel} — the delivery date has passed, and the portal still says "ORDER NOT EXECUTED".':
+    '{orderLabel} — ડિલિવરીની તારીખ વીતી ગઈ છે, અને પોર્ટલ હજી "ORDER NOT EXECUTED" કહે છે.',
+  'Keep insulation mat in panel room': 'ઇન્સ્યુલેશન મેટ પેનલ રૂમમાં રાખો',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'ઇન્સ્યુલેશન મેટ ઇલેક્ટ્રિકલ પેનલની સામે પડેલી છે. ફોટોમાં મેટ અને પેનલ દેખાય છે.',
 };
