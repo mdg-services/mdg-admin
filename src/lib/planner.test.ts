@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 
 import type { PlannerView } from '@dk/shared';
 
+import { formatYmd } from './format';
+
 import {
   convertErrorSentence,
   convertFormDefaults,
@@ -114,7 +116,7 @@ describe('planStateWords', () => {
     );
     expect(w.label).toBe('Paid');
     expect(w.intent).toBe('success');
-    expect(w.detail).toContain('25 Dec 2026');
+    expect(w.detail).toContain(formatYmd('2026-12-25'));
     expect(w.detail).toContain('Autopay is on');
   });
 
@@ -123,7 +125,7 @@ describe('planStateWords', () => {
       view({ active: true, paidThrough: '2026-12-25', bill: { state: 'stopped', amountPaise: 23482, autopay: false } }),
     );
     expect(w.label).toBe('Paid · autopay stopped');
-    expect(w.detail).toContain('25 Dec 2026');
+    expect(w.detail).toContain(formatYmd('2026-12-25'));
   });
 
   it('stopped and ended', () => {
@@ -132,7 +134,7 @@ describe('planStateWords', () => {
     );
     expect(w.label).toBe('Stopped');
     expect(w.intent).toBe('danger');
-    expect(w.detail).toContain('20 Nov 2026');
+    expect(w.detail).toContain(formatYmd('2026-11-20'));
   });
 
   it('a paid month that ran out', () => {
