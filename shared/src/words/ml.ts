@@ -4352,4 +4352,12 @@ export const words: Readonly<Record<string, string>> = {
   'MOTOR SPIRIT': 'മോട്ടോർ സ്പിരിറ്റ്',
   '1 ITEM NOT CLEAR': '1 ഇനം വ്യക്തമല്ല',
   '{0} ITEMS NOT CLEAR': '{0} ഇനങ്ങൾ വ്യക്തമല്ല',
+  'Good news: the fee for Kavach Shuruaat has been removed, and you can use our services. It is a special sale for a limited time, so ask your questions here as you like. There is nothing to pay.':
+    'സന്തോഷവാർത്ത: Kavach Shuruaat-ന്റെ ഫീസ് നീക്കം ചെയ്തു, നിങ്ങൾക്ക് ഞങ്ങളുടെ സേവനങ്ങൾ ഉപയോഗിക്കാം. ഇത് കുറച്ച് കാലത്തേക്കുള്ള പ്രത്യേക സെയിൽ ആണ്, അതിനാൽ ഇവിടെ നിങ്ങളുടെ ചോദ്യങ്ങൾ ഇഷ്ടം പോലെ ചോദിക്കൂ. അടയ്ക്കാൻ ഒന്നും ഇല്ല.',
+  'The fee for Kavach Shuruaat has been removed':
+    'Kavach Shuruaat-ന്റെ ഫീസ് നീക്കം ചെയ്തിരിക്കുന്നു',
+  '{kl} KL in all': 'ആകെ {kl} KL',
+  'by {day}': '{day}-നകം',
+  'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ആപ്പിന്റെ പരിചയം',
+  'With MDG Services': 'MDG Services ഉപയോഗിക്കുമ്പോൾ',
 };

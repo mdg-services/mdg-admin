@@ -4311,4 +4311,21 @@ export const words: Readonly<Record<string, string>> = {
   'MOTOR SPIRIT': 'ಮೋಟಾರ್ ಸ್ಪಿರಿಟ್',
   '1 ITEM NOT CLEAR': '1 ಐಟಂ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ',
   '{0} ITEMS NOT CLEAR': '{0} ಐಟಂಗಳು ಸ್ಪಷ್ಟವಾಗಿಲ್ಲ',
+  ' {eta} hours promised.': ' {eta} ಗಂಟೆಗಳ ಮಾತು ಕೊಡಲಾಗಿದೆ.',
+  'Fuel taken on credit, and the day it must be paid back':
+    'ಕ್ರೆಡಿಟ್‌ನಲ್ಲಿ ತೆಗೆದುಕೊಂಡ ಇಂಧನ, ಮತ್ತು ಅದನ್ನು ಪಾವತಿಸಬೇಕಾದ ದಿನ',
+  'For {date}, {recorded} of {expected} checks are recorded.':
+    '{date} ರಂದು {expected} ಪರಿಶೀಲನೆಗಳಲ್ಲಿ {recorded} ದಾಖಲಾಗಿವೆ.',
+  'Your {paper} — valid till {expiry}.': 'ನಿಮ್ಮ {paper} — {expiry} ರವರೆಗೆ ಮಾನ್ಯ.',
+  '{kl} KL in all': 'ಒಟ್ಟು {kl} KL',
+  'As of {day}': '{day} ರಂತೆ',
+  '{streak} days in a row': 'ಸತತ {streak} ದಿನ',
+  'DU {name}': 'ಡಿಯು {name}',
+  'As of {when}': '{when} ರಂತೆ',
+  'Read from the IndianOil portal: {when}': 'IndianOil ಪೋರ್ಟಲ್‌ನಿಂದ ಓದಿದ್ದು: {when}',
+  'IndianOil declarations': 'IndianOil ಘೋಷಣಾ ಪತ್ರಗಳು',
+  'The insulation mat lies in front of the electrical panel. Photo shows the mat and the panel.':
+    'ಇನ್ಸುಲೇಶನ್ ಮ್ಯಾಟ್ ವಿದ್ಯುತ್ ಪ್ಯಾನಲ್‌ನ ಮುಂದೆ ಹಾಸಿರಬೇಕು. ಫೋಟೋದಲ್ಲಿ ಮ್ಯಾಟ್ ಮತ್ತು ಪ್ಯಾನಲ್ ಎರಡೂ ಕಾಣಬೇಕು.',
+  'A shortage that was never there': 'ಇರಲೇ ಇಲ್ಲದ ಕೊರತೆ',
+  'Two allowances, not one': 'ಒಂದಲ್ಲ, ಎರಡು ಅನುಮತಿಸಲಾದ ಕೊರತೆಗಳು',
 };

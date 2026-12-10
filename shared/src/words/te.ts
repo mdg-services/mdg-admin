@@ -4273,4 +4273,23 @@ export const words: Readonly<Record<string, string>> = {
     'సరఫరా ఆగకుండా, యజమాని కోసం గుర్తించి ఫైల్ చేసిన IndianOil వారి DU OTP అక్నాలెడ్జ్మెంట్లు',
   '1 ITEM NOT CLEAR': '1 అంశం స్పష్టంగా లేదు',
   '{0} ITEMS NOT CLEAR': '{0} అంశాలు స్పష్టంగా లేవు',
+  'Fuel taken on credit, and the day it must be paid back':
+    'క్రెడిట్ పై తీసుకున్న ఫ్యూయల్, చెల్లించాల్సిన రోజు',
+  'For {date}, {recorded} of {expected} checks are recorded.':
+    '{date} కి, {expected} తనిఖీలలో {recorded} నమోదయ్యాయి.',
+  'For {date}, {recorded} of {expected} checks are recorded. The {window} one is open right now.':
+    '{date} కి, {expected} తనిఖీలలో {recorded} నమోదయ్యాయి. {window} తనిఖీ ఇప్పుడు తెరిచి ఉంది.',
+  'Your outlet’s {field}: {value}': 'మీ పెట్రోల్ బంక్ {field}: {value}',
+  'Your outlet’s {field}: {value} — valid till {expiry}.':
+    'మీ పెట్రోల్ బంక్ {field}: {value} — {expiry} వరకు చెల్లుతుంది.',
+  '{name} has {points} points for {month}.': '{month} కి {name} కి {points} పాయింట్లు ఉన్నాయి.',
+  'Your {paper} — valid till {expiry}.': 'మీ {paper} — {expiry} వరకు చెల్లుతుంది.',
+  'Your {paper} — it expired on {expiry}.': 'మీ {paper} — అది {expiry} న ముగిసిపోయింది.',
+  "the day's tanker receipts acknowledged on IndianOil's portal for the owner, with the vehicle condition entered as excellent and not inspected by MDG, and the portal's confirmation told to you in the chat and listed on your Today page under Done for you":
+    'ఆ రోజు ట్యాంకర్ రసీదులను యజమాని తరపున IndianOil పోర్టల్‌లో అందినట్లు నిర్ధారించడం, వాహన పరిస్థితిని “అత్యుత్తమం”గా నమోదు చేయడం (MDG తనిఖీ చేయలేదు), పోర్టల్ నిర్ధారణను చాట్‌లో మీకు తెలియజేయడం, మీ Today పేజీలో Done for you కింద చూపడం',
+  'What does not change': 'ఏది మారదు',
+  '{kl} KL in all': 'మొత్తం {kl} KL',
+  'As of {when}': '{when} నాటికి',
+  'Read from the IndianOil portal: {when}': 'IndianOil పోర్టల్ నుండి చదివినది: {when}',
+  'Outlet {code}': 'బంక్ {code}',
 };

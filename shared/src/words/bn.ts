@@ -4262,4 +4262,11 @@ export const words: Readonly<Record<string, string>> = {
     'ইনসুলেশন ম্যাট বৈদ্যুতিক প্যানেলের সামনে পাতা থাকে। ছবিতে ম্যাট আর প্যানেল দুটোই দেখা যায়।',
   '1 ITEM NOT CLEAR': '1টি আইটেম স্পষ্ট নয়',
   '{0} ITEMS NOT CLEAR': '{0}টি আইটেম স্পষ্ট নয়',
+  'Two allowances, not one': 'একটা নয়, দুটো অনুমোদিত ঘাটতি',
+  'The evaporation and handling allowance': 'বাষ্পীভবন আর হ্যান্ডলিংয়ের অনুমোদিত ঘাটতি',
+  '{name} has {points} points for {month}.': '{month}-এর জন্য {name}-এর {points} পয়েন্ট আছে।',
+  'The code from their WhatsApp': 'তাদের WhatsApp-এর কোড',
+  '{kl} KL in all': 'মোট {kl} KL',
+  '{streak} days in a row': 'টানা {streak} দিন',
+  'Read from the IndianOil portal: {when}': 'IndianOil পোর্টাল থেকে পড়া হয়েছে: {when}',
 };

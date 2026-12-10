@@ -4277,4 +4277,13 @@ export const words: Readonly<Record<string, string>> = {
   'MOTOR SPIRIT': 'ਮੋਟਰ ਸਪਿਰਿਟ',
   '1 ITEM NOT CLEAR': '1 ਆਈਟਮ ਸਾਫ਼ ਨਹੀਂ ਹੈ',
   '{0} ITEMS NOT CLEAR': '{0} ਆਈਟਮਾਂ ਸਾਫ਼ ਨਹੀਂ ਹਨ',
+  'For {date}, {recorded} of {expected} checks are recorded.':
+    '{date} ਲਈ {expected} ਵਿੱਚੋਂ {recorded} ਜਾਂਚ ਦਰਜ ਹਨ।',
+  '{kl} KL in all': 'ਕੁੱਲ {kl} KL',
+  'IndianOil reference ': 'IndianOil ਦਾ ਹਵਾਲਾ ਨੰਬਰ',
+  'by {day}': '{day} ਤੱਕ',
+  'IndianOil holds {n} for you': 'IndianOil ਕੋਲ ਤੁਹਾਡੇ {n} ਹਨ',
+  'Read from the IndianOil portal: {when}': 'IndianOil ਦੇ ਪੋਰਟਲ ਤੋਂ ਪੜ੍ਹਿਆ ਗਿਆ: {when}',
+  'total short {total}, claim short {claim}': 'ਕੁੱਲ ਘਾਟ {total}, ਕਲੇਮ ਘਾਟ {claim}',
+  'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ਐਪ ਦੀ ਝਲਕ',
 };

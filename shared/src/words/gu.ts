@@ -4254,4 +4254,22 @@ export const words: Readonly<Record<string, string>> = {
     'ઇન્સ્યુલેશન મેટ ઇલેક્ટ્રિકલ પેનલની સામે પડેલી છે. ફોટોમાં મેટ અને પેનલ દેખાય છે.',
   '1 ITEM NOT CLEAR': '1 વસ્તુ સ્પષ્ટ નથી',
   '{0} ITEMS NOT CLEAR': '{0} વસ્તુઓ સ્પષ્ટ નથી',
+  'Guideline {ref} — {rate} of tank stock plus the evaporation/handling allowance on sales':
+    'માર્ગદર્શિકા {ref} — ટાંકીના સ્ટોકના {rate} વત્તા વેચાણ પર બાષ્પીભવન/હેન્ડલિંગની માન્ય ઘટ',
+  'Two allowances, not one': 'બે માન્ય ઘટ, એક નહીં',
+  'allowed on the stock in the tank': 'ટાંકીમાંના સ્ટોક પર માન્ય',
+  'The evaporation and handling allowance': 'બાષ્પીભવન અને હેન્ડલિંગની માન્ય ઘટ',
+  'When the second one applies': 'બીજી ઘટ ક્યારે લાગુ પડે છે',
+  'For {date}, {recorded} of {expected} checks are recorded.':
+    '{date} માટે {expected} માંથી {recorded} તપાસ નોંધાયેલી છે.',
+  'For {date}, {recorded} of {expected} checks are recorded. The {window} one is open right now.':
+    '{date} માટે {expected} માંથી {recorded} તપાસ નોંધાયેલી છે. {window} ની તપાસ હમણાં ખુલ્લી છે.',
+  'Your outlet’s {field}: {value} — valid till {expiry}.':
+    'તમારા પેટ્રોલ પંપનું {field}: {value} — {expiry} સુધી માન્ય.',
+  '{name} has {points} points for {month}.': '{name} ના {month} માટે {points} પોઇન્ટ છે.',
+  'Your {paper} — valid till {expiry}.': 'તમારો {paper} — {expiry} સુધી માન્ય.',
+  'As of {when}': '{when} મુજબ',
+  '{a} to {b}': '{a} થી {b}',
+  'Read from the IndianOil portal: {when}': 'IndianOil પોર્ટલ પરથી વાંચ્યું: {when}',
+  'total short {total}, claim short {claim}': 'કુલ ઘટ {total}, ક્લેમ ઘટ {claim}',
 };

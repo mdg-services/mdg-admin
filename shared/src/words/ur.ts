@@ -4245,4 +4245,12 @@ export const words: Readonly<Record<string, string>> = {
     'انسولیشن میٹ بجلی کے پینل کے سامنے بچھی ہے۔ تصویر میں میٹ اور پینل دونوں نظر آتے ہیں۔',
   '1 ITEM NOT CLEAR': '1 چیز واضح نہیں',
   '{0} ITEMS NOT CLEAR': '{0} چیزیں واضح نہیں',
+  'The water check report for {en} is ready. {recordedSlots} of {totalSlots} windows were recorded and the rest were missed. Please open the report to see which.':
+    '{en} کی پانی کی جانچ کی رپورٹ تیار ہے۔ {totalSlots} میں سے {recordedSlots} وقفے درج ہوئے اور باقی درج نہیں ہو سکے۔ کون سے درج نہیں ہوئے، یہ دیکھنے کے لیے براہ کرم رپورٹ کھولیں۔',
+  '{enWindows} missed': '{enWindows} درج نہیں ہوئے',
+  MISSED: 'درج نہیں ہوئے',
+  Missed: 'درج نہیں ہوا',
+  'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ایپ کا تعارف',
+  'by {day}': '{day} تک',
+  '{kl} KL in all': 'کل ملا کر {kl} KL',
 };

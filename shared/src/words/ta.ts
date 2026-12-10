@@ -4425,4 +4425,10 @@ export const words: Readonly<Record<string, string>> = {
   '{0} ITEMS NOT CLEAR': '{0} பொருட்கள் தெளிவாக இல்லை',
   'HIGH SPEED DIESEL': 'ஹை ஸ்பீடு டீசல்',
   'MOTOR SPIRIT': 'மோட்டார் ஸ்பிரிட்',
+  'Fuel taken on credit, and the day it must be paid back':
+    'கடனில் எடுத்த எரிபொருள், மற்றும் அதைச் செலுத்த வேண்டிய நாள்',
+  'Dealer Kavach: your code': 'Dealer Kavach: உங்கள் குறியீடு',
+  'Your Dealer Kavach code': 'உங்கள் Dealer Kavach குறியீடு',
+  'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ஆப்பின் அறிமுகம்',
+  'The lines that are not fuel': 'எரிபொருள் அல்லாத உருப்படிகள்',
 };

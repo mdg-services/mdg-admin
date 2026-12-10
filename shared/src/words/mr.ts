@@ -4256,4 +4256,12 @@ export const words: Readonly<Record<string, string>> = {
   'MOTOR SPIRIT': 'मोटर स्पिरिट',
   '1 ITEM NOT CLEAR': '1 आयटम स्पष्ट नाही',
   '{0} ITEMS NOT CLEAR': '{0} आयटम स्पष्ट नाहीत',
+  '{name} has {points} points for {month}.': '{month} साठी {name} चे {points} पॉइंट आहेत.',
+  'Your {paper} — valid till {expiry}.': 'तुमचे {paper} — {expiry} पर्यंत वैध.',
+  'IndianOil holds {n} for you': 'IndianOil तुमच्यासाठी {n} ठेवते',
+  'As of {when}': '{when} नुसार',
+  '{a} to {b}': '{a} ते {b}',
+  'Read from the IndianOil portal: {when}': 'IndianOil पोर्टलवरून घेतले: {when}',
+  '{n} other entries: {money}': '{n} इतर नोंदी: {money}',
+  '{kl} KL in all': 'एकूण {kl} KL',
 };
