@@ -4328,4 +4328,8 @@ export const words: Readonly<Record<string, string>> = {
     'ಇನ್ಸುಲೇಶನ್ ಮ್ಯಾಟ್ ವಿದ್ಯುತ್ ಪ್ಯಾನಲ್‌ನ ಮುಂದೆ ಹಾಸಿರಬೇಕು. ಫೋಟೋದಲ್ಲಿ ಮ್ಯಾಟ್ ಮತ್ತು ಪ್ಯಾನಲ್ ಎರಡೂ ಕಾಣಬೇಕು.',
   'A shortage that was never there': 'ಇರಲೇ ಇಲ್ಲದ ಕೊರತೆ',
   'Two allowances, not one': 'ಒಂದಲ್ಲ, ಎರಡು ಅನುಮತಿಸಲಾದ ಕೊರತೆಗಳು',
+  'Five wrong PINs': 'ಐದು ತಪ್ಪು PIN ಗಳು',
+  'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
+    'ಬಿಲ್ ಯಾವುದಕ್ಕಾಗಿ, ಒಂದು ಲಿಂಕ್ ಮತ್ತು ಒಂದು ಅನುಮೋದನೆ, ನಂತರ ಪ್ರತಿ ತಿಂಗಳು ಅದೇ ದಿನಾಂಕದಂದು; ರಸೀದಿ ಮತ್ತು GST ಇನ್ವಾಯ್ಸ್ ಆ್ಯಪ್‌ನಲ್ಲಿ; ಆಟೋಪೇ ಯಾವಾಗ ಬೇಕಾದರೂ ನಿಲ್ಲಿಸಿ; ನಿಮಗೆ ತೃಪ್ತಿ ಇಲ್ಲದಿದ್ದರೆ ಮೊದಲ ತಿಂಗಳ ಹಣ ಪೂರ್ಣವಾಗಿ ಮರುಪಾವತಿ ಆಗುತ್ತದೆ',
+  'Not happy: the first month back in full': 'ತೃಪ್ತಿ ಇಲ್ಲದಿದ್ದರೆ: ಮೊದಲ ತಿಂಗಳ ಹಣ ಪೂರ್ತಿ ಮರುಪಾವತಿ',
 };

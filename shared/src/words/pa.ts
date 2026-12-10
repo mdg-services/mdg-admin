@@ -4286,4 +4286,8 @@ export const words: Readonly<Record<string, string>> = {
   'Read from the IndianOil portal: {when}': 'IndianOil ਦੇ ਪੋਰਟਲ ਤੋਂ ਪੜ੍ਹਿਆ ਗਿਆ: {when}',
   'total short {total}, claim short {claim}': 'ਕੁੱਲ ਘਾਟ {total}, ਕਲੇਮ ਘਾਟ {claim}',
   'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ਐਪ ਦੀ ਝਲਕ',
+  'Five wrong PINs': 'ਪੰਜ ਗ਼ਲਤ PIN',
+  'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
+    'ਬਿੱਲ ਕਿਸ ਲਈ ਹੈ, ਇੱਕ ਲਿੰਕ ਅਤੇ ਇੱਕ ਮਨਜ਼ੂਰੀ, ਫਿਰ ਹਰ ਮਹੀਨੇ ਉਸੇ ਤਾਰੀਖ਼ ਨੂੰ; ਰਸੀਦ ਅਤੇ GST ਇਨਵੌਇਸ ਐਪ ਵਿੱਚ; Autopay ਕਦੇ ਵੀ ਬੰਦ ਕਰੋ; ਜੇ ਤੁਸੀਂ ਸੰਤੁਸ਼ਟ ਨਹੀਂ ਹੋ ਤਾਂ ਪਹਿਲੇ ਮਹੀਨੇ ਦੇ ਪੂਰੇ ਪੈਸੇ ਵਾਪਸ ਮਿਲਦੇ ਹਨ',
+  'Not happy: the first month back in full': 'ਸੰਤੁਸ਼ਟ ਨਹੀਂ: ਪਹਿਲੇ ਮਹੀਨੇ ਦੇ ਪੂਰੇ ਪੈਸੇ ਵਾਪਸ',
 };

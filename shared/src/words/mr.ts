@@ -4264,4 +4264,17 @@ export const words: Readonly<Record<string, string>> = {
   'Read from the IndianOil portal: {when}': 'IndianOil पोर्टलवरून घेतले: {when}',
   '{n} other entries: {money}': '{n} इतर नोंदी: {money}',
   '{kl} KL in all': 'एकूण {kl} KL',
+  'Several logins use this mobile. Pick the one for your pump.':
+    'या मोबाइलवर अनेक लॉगिन आहेत. तुमच्या पंपाचे निवडा.',
+  'Add your portal logins': 'तुमचे पोर्टल लॉगिन जोडा',
+  'Give your portal logins': 'तुमचे पोर्टल लॉगिन द्या',
+  'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
+    'बिल कशासाठी आहे, एक लिंक आणि एक मंजुरी, मग दर महिन्याला त्याच तारखेला; पावती आणि GST इन्व्हॉइस ॲपमध्ये; ऑटोपे कधीही थांबवा; तुम्ही समाधानी नसाल तर पहिल्या महिन्याचे पैसे पूर्ण परत येतात',
+  'The five setup steps in this chat: company, bill address, payment, logins, start. The bill arrives once the bill address is saved, and nothing waits for the payment: the logins step opens at once. Stuck? The team fills a step in with you on the phone.':
+    'या चॅटमधील पाच सेटअप पायऱ्या: कंपनी, बिलाचा पत्ता, पेमेंट, लॉगिन, सुरुवात. बिलाचा पत्ता सेव्ह झाला की बिल येते, आणि कशालाच पेमेंटची वाट पाहावी लागत नाही: लॉगिन पायरी लगेच उघडते. अडकलात? टीम फोनवर तुमच्यासोबत पायरी भरते.',
+  'Both portal logins': 'दोन्ही पोर्टल लॉगिन',
+  'All logins in: the strip moves on': 'सर्व लॉगिन आले: पट्टी पुढे सरकते',
+  'Step 4: Logins': 'पायरी 4: लॉगिन',
+  'Five wrong PINs': 'पाच वेळा चुकीचा PIN',
+  'Not happy: the first month back in full': 'समाधानी नसाल तर: पहिल्या महिन्याचे पूर्ण पैसे परत',
 };

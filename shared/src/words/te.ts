@@ -4292,4 +4292,7 @@ export const words: Readonly<Record<string, string>> = {
   'As of {when}': '{when} నాటికి',
   'Read from the IndianOil portal: {when}': 'IndianOil పోర్టల్ నుండి చదివినది: {when}',
   'Outlet {code}': 'బంక్ {code}',
+  'Five wrong PINs': 'ఐదు తప్పు PIN లు',
+  'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
+    'బిల్లు దేనికి, ఒక లింక్, ఒక ఆమోదం, ఆ తర్వాత ప్రతి నెల అదే తేదీన; యాప్ లో రసీదు, GST ఇన్వాయిస్; ఆటోపేను ఎప్పుడైనా ఆపవచ్చు; మీకు నచ్చకపోతే, మొదటి నెల డబ్బు పూర్తిగా తిరిగి వస్తుంది',
 };

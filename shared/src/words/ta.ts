@@ -4431,4 +4431,7 @@ export const words: Readonly<Record<string, string>> = {
   'Your Dealer Kavach code': 'உங்கள் Dealer Kavach குறியீடு',
   'Khata Kavach Transporter: a tour of the app': 'Khata Kavach Transporter: ஆப்பின் அறிமுகம்',
   'The lines that are not fuel': 'எரிபொருள் அல்லாத உருப்படிகள்',
+  'Five wrong PINs': 'ஐந்து தவறான PIN',
+  'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
+    'பில் எதற்காக, ஒரு லிங்க் மற்றும் ஒரு ஒப்புதல், பிறகு ஒவ்வொரு மாதமும் அதே தேதியில்; ரசீது மற்றும் GST இன்வாய்ஸ் ஆப்பில்; autopay ஐ எந்த நேரத்திலும் நிறுத்தலாம்; உங்களுக்குத் திருப்தி இல்லையென்றால், முதல் மாதத் தொகை முழுமையாகத் திரும்ப வரும்',
 };

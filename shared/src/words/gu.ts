@@ -4272,4 +4272,5 @@ export const words: Readonly<Record<string, string>> = {
   '{a} to {b}': '{a} થી {b}',
   'Read from the IndianOil portal: {when}': 'IndianOil પોર્ટલ પરથી વાંચ્યું: {when}',
   'total short {total}, claim short {claim}': 'કુલ ઘટ {total}, ક્લેમ ઘટ {claim}',
+  'Five wrong PINs': 'પાંચ વાર ખોટો PIN',
 };
