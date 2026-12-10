@@ -1296,4 +1296,29 @@ export const words: Readonly<Record<string, string>> = {
     '{label} ର ସୁରକ୍ଷା ଘୋଷଣାପତ୍ର ଦାଖଲ ହୋଇପାରିଲା ନାହିଁ । MDG ଏହାକୁ ଯାଞ୍ଚ କରୁଛି ।',
   ' — IndianOil: "{reason}"': ' — IndianOil ର ଉତ୍ତର: "{reason}"',
   'Give your portal logins': 'ଆପଣଙ୍କ ପୋର୍ଟାଲ ଲଗଇନ୍‌ଗୁଡ଼ିକ ଦିଅନ୍ତୁ',
+  "Got the photo. Several things are waiting — {items} — so we can't be sure which one it's for. Tap “Send photo” on our message for the one it's for. We'll look at it too.":
+    'ଫଟୋ ପାଇଲୁ । ଅନେକ ଜିନିଷ ଅପେକ୍ଷା କରିଛି — {items} — ତେଣୁ ଏହା କେଉଁଟି ପାଇଁ ତାହା ଆମେ ନିଶ୍ଚିତ ହୋଇପାରୁନାହୁଁ । ଯେଉଁଟି ପାଇଁ ଏହା, ଆମ ମେସେଜ୍ ରେ ଥିବା “Send photo” ଦବାନ୍ତୁ । ଆମେ ମଧ୍ୟ ଏହାକୁ ଦେଖିବୁ ।',
+  ' If you cannot find them, tap "Send the payment details again" in the app.':
+    ' ଯଦି ଆପଣ ଏହାକୁ ଖୋଜି ପାଉ ନାହାଁନ୍ତି, ଆପ୍ ରେ "ପେମେଣ୍ଟ ବିବରଣୀ ପୁଣି ପଠାନ୍ତୁ" ଦବାନ୍ତୁ ।',
+  'Your Kavach Shuruaat plan is paused because the payment did not come.':
+    'ପେମେଣ୍ଟ ନ ଆସିବାରୁ ଆପଣଙ୍କ Kavach Shuruaat ପ୍ଲାନ୍ ସାମୟିକ ଭାବେ ବନ୍ଦ ଅଛି ।',
+  'We are not waiting for washroom photos from this outlet right now.':
+    'ଆମେ ଏବେ ଏହି ପେଟ୍ରୋଲ ପମ୍ପରୁ ୱାଶରୁମ୍ ଫଟୋ ପାଇଁ ଅପେକ୍ଷା କରୁନାହୁଁ ।',
+  'this fuel is on a contract at your pump; we do not order contract fuels':
+    'ଏହି ଇନ୍ଧନ ଆପଣଙ୍କ ପେଟ୍ରୋଲ ପମ୍ପରେ କଣ୍ଟ୍ରାକ୍ଟରେ ଅଛି; ଆମେ କଣ୍ଟ୍ରାକ୍ଟ ଇନ୍ଧନ ଅର୍ଡର କରୁ ନାହୁଁ',
+  'Not fixed, so it was filed again': 'ଠିକ୍ ହୋଇନଥିଲା, ତେଣୁ ପୁଣି ଫାଇଲ୍ କରାଗଲା',
+  'We have entered the acknowledgement for tanker {0} on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ଆମେ ଆପଣଙ୍କ ତରଫରୁ ଟ୍ୟାଙ୍କର {0} ପାଇଁ ସ୍ୱୀକୃତି ଲେଖିଛୁ । ଗାଡ଼ିର ଅବସ୍ଥା {1} ବୋଲି ଲେଖାଯାଇଛି; ଆମେ ଗାଡ଼ି ଯାଞ୍ଚ କରିନାହୁଁ ।',
+  'We have entered the acknowledgement for tanker {0} ({1} invoices) on your behalf. The vehicle condition is entered as {2}; we have not inspected the vehicle.':
+    'ଆମେ ଆପଣଙ୍କ ତରଫରୁ ଟ୍ୟାଙ୍କର {0} ({1} ଇନଭଏସ୍) ପାଇଁ ସ୍ୱୀକୃତି ଲେଖିଛୁ । ଗାଡ଼ିର ଅବସ୍ଥା {2} ବୋଲି ଲେଖାଯାଇଛି; ଆମେ ଗାଡ଼ି ଯାଞ୍ଚ କରିନାହୁଁ ।',
+  'We have entered the acknowledgement for tanker on your behalf. The vehicle condition is entered as {0}; we have not inspected the vehicle.':
+    'ଆମେ ଆପଣଙ୍କ ତରଫରୁ ଟ୍ୟାଙ୍କର ପାଇଁ ସ୍ୱୀକୃତି ଲେଖିଛୁ । ଗାଡ଼ିର ଅବସ୍ଥା {0} ବୋଲି ଲେଖାଯାଇଛି; ଆମେ ଗାଡ଼ି ଯାଞ୍ଚ କରିନାହୁଁ ।',
+  'We have entered the acknowledgement for tanker ({0} invoices) on your behalf. The vehicle condition is entered as {1}; we have not inspected the vehicle.':
+    'ଆମେ ଆପଣଙ୍କ ତରଫରୁ ଟ୍ୟାଙ୍କର ({0} ଇନଭଏସ୍) ପାଇଁ ସ୍ୱୀକୃତି ଲେଖିଛୁ । ଗାଡ଼ିର ଅବସ୍ଥା {1} ବୋଲି ଲେଖାଯାଇଛି; ଆମେ ଗାଡ଼ି ଯାଞ୍ଚ କରିନାହୁଁ ।',
+  '{no} is closed on the portal{status} — we did not cancel it ({what}){checked}':
+    '{no} ପୋର୍ଟାଲରେ ବନ୍ଦ ହୋଇଯାଇଛି{status} — ଆମେ ଏହାକୁ ବାତିଲ୍ କରିନାହୁଁ ({what}){checked}',
+  '{orderLabel} was closed on the portal — we did not cancel it.':
+    '{orderLabel} ପୋର୍ଟାଲରେ ବନ୍ଦ ହୋଇଯାଇଛି — ଆମେ ଏହାକୁ ବାତିଲ୍ କରିନାହୁଁ ।',
+  'Your payment may not be posted yet.': 'ଆପଣଙ୍କ ପେମେଣ୍ଟ ଏପର୍ଯ୍ୟନ୍ତ ହିସାବରେ ଯୋଡ଼ା ହୋଇ ନ ଥାଇପାରେ ।',
+  'Payment may not be posted': 'ପେମେଣ୍ଟ ହିସାବରେ ଯୋଡ଼ା ହୋଇ ନ ଥାଇପାରେ',
 };
