@@ -4446,4 +4446,5 @@ export const words: Readonly<Record<string, string>> = {
   'afternoon {time}': 'மதியம் {time}',
   'evening {time}': 'மாலை {time}',
   'night {time}': 'இரவு {time}',
+  'for {fmtNozzles} ({each} each)': '{fmtNozzles} க்கு (ஒவ்வொன்றுக்கும் {each})',
 };

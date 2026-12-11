@@ -4302,4 +4302,7 @@ export const words: Readonly<Record<string, string>> = {
   'afternoon {time}': 'ਦੁਪਹਿਰ {time}',
   'evening {time}': 'ਸ਼ਾਮ {time}',
   'night {time}': 'ਰਾਤ {time}',
+  'for {fmtNozzles} ({each} each)': '{fmtNozzles} ਲਈ (ਹਰੇਕ {each})',
+  'Subsidy claim filed {fmtRs}, {fmtNozzles}':
+    'ਸਬਸਿਡੀ ਦਾ ਦਾਅਵਾ ਦਾਖ਼ਲ ਕੀਤਾ ਗਿਆ {fmtRs}, {fmtNozzles}',
 };

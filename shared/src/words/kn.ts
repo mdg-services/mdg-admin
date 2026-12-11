@@ -4344,4 +4344,6 @@ export const words: Readonly<Record<string, string>> = {
   'afternoon {time}': 'ಮಧ್ಯಾಹ್ನ {time}',
   'evening {time}': 'ಸಂಜೆ {time}',
   'night {time}': 'ರಾತ್ರಿ {time}',
+  'for {fmtNozzles} ({each} each)': '{fmtNozzles} ಗೆ ({each} ಪ್ರತಿಯೊಂದಕ್ಕೆ)',
+  'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'ಸಬ್ಸಿಡಿ ಕ್ಲೈಮ್ ಸಲ್ಲಿಸಲಾಗಿದೆ {fmtRs}, {fmtNozzles}',
 };

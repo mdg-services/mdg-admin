@@ -4269,4 +4269,5 @@ export const words: Readonly<Record<string, string>> = {
   'afternoon {time}': 'دوپہر {time}',
   'evening {time}': 'شام {time}',
   'night {time}': 'رات {time}',
+  'for {fmtNozzles} ({each} each)': '{fmtNozzles} کے لیے ({each} فی کس)',
 };
