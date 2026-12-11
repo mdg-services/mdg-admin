@@ -12,11 +12,12 @@
  *
  *  - SETUP. While the outlet is on its way to live service the chips are about that
  *    step, and only about it: what to do now, where the setup is, when services start.
- *  - LIVE. Once services run, the chips are the three things a pump asks the chat for
- *    every day, always in the same order: the current stock, "acknowledge my TT" and
- *    a fuel order (30 Nov 2026, owner's wording). A chip shows only if the outlet really
- *    has that service running; any room left is filled with other things the outlet
- *    can ask for, the ones it has NOT asked for yet first.
+ *  - LIVE. Once services run, the chips are the things a pump asks the chat for every
+ *    day, always in the same order: a fuel order, the current balance, the current stock
+ *    and "acknowledge my TT" (12 Dec 2026, owner's wording; the first three are the ones
+ *    the owner named, the TT chip stays as the fourth). A chip shows only if the outlet
+ *    really has that service running; any room left is filled with other things the
+ *    outlet can ask for, the ones it has NOT asked for yet first.
  *
  * THE SENTENCES. A live chip is never newly written: it is one of the sentences in
  * `YOUR_VIDEOS`, the list that `yourVideos.examples.test.ts` runs through the very
@@ -47,6 +48,12 @@ export interface ChatSuggestions {
 
 /** Chips scroll sideways on a 360 px phone: three is what fits before it feels like a menu. */
 export const MAX_SUGGESTIONS = 3;
+
+/**
+ * A live outlet sees up to four: the owner's three (order, balance, stock) and the TT chip.
+ * Setup and the pump planner stay at {@link MAX_SUGGESTIONS}.
+ */
+export const MAX_LIVE_SUGGESTIONS = 4;
 
 // ── Setup ──────────────────────────────────────────────────────────────────
 
@@ -117,20 +124,74 @@ const LIVE_PRIORITY: readonly string[] = [
 const OPENER_AT: Readonly<Record<string, number>> = { 'dsr-report': 1 };
 
 /**
- * The three chips every live outlet sees first, in this order, each only when the outlet
- * has the service running. The owner chose the words (30 Nov 2026): English "Create
- * indent", and for a Hinglish or Hindi dealer the way they say it, "Order laga do". The
- * stock and fuel-order sentences are read by the same readers as the `YOUR_VIDEOS` ones;
- * "acknowledge my TT" goes to the TT acknowledgement reader (`ttAckRequest.ts`). The
+ * The chips every live outlet sees first, in this order, each only when the outlet has
+ * the service running: a fuel order, the current balance, the current stock, then
+ * "acknowledge my TT". The owner chose the words (12 Dec 2026): a Hinglish dealer reads
+ * "Order laga dijiye", "Current balance kya hai?", "Current stock kya hai?". English
+ * keeps "Create indent" (owner, 30 Nov 2026).
+ *
+ * Every chip carries its own line in ALL thirteen dealer languages, written here and not
+ * looked up in the words overlay, so the server sends them and a dealer on any language
+ * sees the chip in it without a new release of the app. The balance and stock sentences
+ * are read by the credit and stock readers, the order one by the fuel-order reader and
+ * "acknowledge my TT" by the TT acknowledgement reader (`ttAckRequest.ts`); the
  * readers are checked against these exact words in `chatSuggestions.test.ts`.
+ * None of the lines in the ten non-base languages has had a native reader's review yet,
+ * like the rest of those languages' words.
  */
 export const LIVE_CORE_CHIPS: ReadonlyArray<{ service: string; words: SomeDealerWords }> = [
   {
+    service: 'fuel-indent',
+    words: {
+      hl: 'Order laga dijiye',
+      hi: 'ऑर्डर लगा दीजिए',
+      en: 'Create indent',
+      bn: 'ইন্ডেন্ট তৈরি করুন',
+      mr: 'इंडेंट तयार करा',
+      te: 'ఇండెంట్ రూపొందించండి',
+      ta: 'இன்டென்ட் உருவாக்குங்கள்',
+      gu: 'ઇન્ડેન્ટ બનાવો',
+      ur: 'انڈینٹ بنائیں',
+      kn: 'ಇಂಡೆಂಟ್ ರಚಿಸಿ',
+      or: 'ଅର୍ଡର ଲଗାନ୍ତୁ',
+      ml: 'ഇൻഡെന്റ് ഉണ്ടാക്കൂ',
+      pa: 'ਇੰਡੈਂਟ ਬਣਾਓ',
+    },
+  },
+  {
+    service: 'credit-dod-monitoring',
+    words: {
+      hl: 'Current balance kya hai?',
+      hi: 'करंट बैलेंस क्या है?',
+      en: 'What is the current balance?',
+      bn: 'এখন ব্যালেন্স কত?',
+      mr: 'सध्याचा बॅलन्स किती आहे?',
+      te: 'ప్రస్తుత బ్యాలెన్స్ ఎంత ఉంది?',
+      ta: 'தற்போதைய பேலன்ஸ் எவ்வளவு?',
+      gu: 'અત્યારે બેલેન્સ કેટલું છે?',
+      ur: 'اس وقت بیلنس کتنا ہے؟',
+      kn: 'ಈಗಿನ ಬ್ಯಾಲೆನ್ಸ್ ಎಷ್ಟಿದೆ?',
+      or: 'ବର୍ତ୍ତମାନ ବାଲାନ୍ସ କେତେ?',
+      ml: 'ഇപ്പോഴത്തെ ബാലൻസ് എത്രയാണ്?',
+      pa: 'ਮੌਜੂਦਾ ਬੈਲੇਂਸ ਕਿੰਨਾ ਹੈ?',
+    },
+  },
+  {
     service: 'stock-check',
     words: {
-      hl: 'Abhi stock kitna hai?',
-      hi: 'अभी स्टॉक कितना है?',
+      hl: 'Current stock kya hai?',
+      hi: 'करंट स्टॉक क्या है?',
       en: 'What is the current stock?',
+      bn: 'এখন স্টক কত?',
+      mr: 'सध्याचा स्टॉक किती आहे?',
+      te: 'ప్రస్తుత స్టాక్ ఎంత ఉంది?',
+      ta: 'தற்போதைய ஸ்டாக் எவ்வளவு?',
+      gu: 'અત્યારે સ્ટોક કેટલો છે?',
+      ur: 'اسٹاک اس وقت کتنا ہے؟',
+      kn: 'ಈಗಿನ ಸ್ಟಾಕ್ ಎಷ್ಟಿದೆ?',
+      or: 'ବର୍ତ୍ତମାନ ଷ୍ଟକ୍ କେତେ?',
+      ml: 'ഇപ്പോഴത്തെ സ്റ്റോക്ക് എത്രയാണ്?',
+      pa: 'ਮੌਜੂਦਾ ਸਟਾਕ ਕਿੰਨਾ ਹੈ?',
     },
   },
   {
@@ -139,14 +200,16 @@ export const LIVE_CORE_CHIPS: ReadonlyArray<{ service: string; words: SomeDealer
       hl: 'Mera TT acknowledge kar do',
       hi: 'मेरा TT acknowledge कर दो',
       en: 'Acknowledge my TT',
-    },
-  },
-  {
-    service: 'fuel-indent',
-    words: {
-      hl: 'Order laga do',
-      hi: 'ऑर्डर लगा दो',
-      en: 'Create indent',
+      bn: 'আমার TT অ্যাকনলেজ করুন',
+      mr: 'माझ्या TT ची पोचपावती द्या',
+      te: 'నా TT ని అక్నాలెడ్జ్ చేయండి',
+      ta: 'என் TT ஐ ஒப்புதல் செய்யுங்கள்',
+      gu: 'મારી TT સ્વીકારો',
+      ur: 'میرے TT کا اکنالجمنٹ کریں',
+      kn: 'ನನ್ನ TT ಅನ್ನು ಅಂಗೀಕರಿಸಿ',
+      or: 'ମୋ TT ର ପ୍ରାପ୍ତି ସ୍ୱୀକାର କରନ୍ତୁ',
+      ml: 'എന്റെ TT അക്നോളജ് ചെയ്യൂ',
+      pa: 'ਮੇਰੀ TT ਦੀ ਪ੍ਰਾਪਤੀ-ਪੁਸ਼ਟੀ ਕਰੋ',
     },
   },
 ];
@@ -269,7 +332,9 @@ export function chatSuggestions(input: ChatSuggestionsInput): ChatSuggestions {
     ...mine.filter((c) => !used.has(c.service)),
     ...mine.filter((c) => used.has(c.service)),
   ];
-  const items = [...core, ...ranked].slice(0, MAX_SUGGESTIONS).map((c) => c.words);
+  // The core chips all stay (up to four); other questions only fill the row up to three.
+  const room = Math.min(MAX_LIVE_SUGGESTIONS, Math.max(core.length, MAX_SUGGESTIONS));
+  const items = [...core, ...ranked].slice(0, room).map((c) => c.words);
   if (items.length < MAX_SUGGESTIONS) items.push(ASK_SERVICES);
   if (items.length < MAX_SUGGESTIONS) items.unshift(ASK_NEXT);
   return { mode: 'live', items };
