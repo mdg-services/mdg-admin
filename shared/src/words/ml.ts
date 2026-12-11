@@ -4364,4 +4364,16 @@ export const words: Readonly<Record<string, string>> = {
   'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
     'ബിൽ എന്തിനാണ്, ഒരു ലിങ്ക്, ഒരു അംഗീകാരം, പിന്നെ എല്ലാ മാസവും ഒരേ തീയതിയിൽ; ആപ്പിൽ രസീതും GST ഇൻവോയ്സും; Autopay എപ്പോൾ വേണമെങ്കിലും നിർത്താം; നിങ്ങൾക്ക് തൃപ്തിയില്ലെങ്കിൽ ആദ്യ മാസത്തെ തുക പൂർണമായി തിരികെ ലഭിക്കും',
   'Not happy: the first month back in full': 'തൃപ്തിയില്ലെങ്കിൽ: ആദ്യ മാസത്തെ തുക മുഴുവനായി തിരികെ',
+  '{n} day': '{n} ദിവസം',
+  '{n} days': '{n} ദിവസം',
+  '{n} nozzle': '{n} നോസിൽ',
+  '{n} nozzles': '{n} നോസിലുകൾ',
+  '{n} point': '{n} പോയിന്റ്',
+  '{n} points': '{n} പോയിന്റുകൾ',
+  '{n} min': '{n} മിനിറ്റ്',
+  '{n} s': '{n} സെക്കൻഡ്',
+  'morning {time}': 'രാവിലെ {time}',
+  'afternoon {time}': 'ഉച്ചയ്ക്ക് {time}',
+  'evening {time}': 'വൈകുന്നേരം {time}',
+  'night {time}': 'രാത്രി {time}',
 };

@@ -4273,4 +4273,16 @@ export const words: Readonly<Record<string, string>> = {
   'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
     'বিলটা কীসের জন্য, একটা লিংক আর একটা অনুমোদন, তারপর প্রতি মাসে একই তারিখে; অ্যাপে রসিদ আর GST ইনভয়েস; যেকোনো সময় অটোপে বন্ধ করুন; আপনি খুশি না হলে প্রথম মাসের টাকা পুরোটা ফেরত আসে',
   'Not happy: the first month back in full': 'খুশি না হলে: প্রথম মাসের পুরো টাকা ফেরত',
+  '{n} day': '{n} দিন',
+  '{n} days': '{n} দিন',
+  '{n} nozzle': '{n}টি নজল',
+  '{n} nozzles': '{n}টি নজল',
+  '{n} point': '{n}টি পয়েন্ট',
+  '{n} points': '{n}টি পয়েন্ট',
+  '{n} min': '{n} মিনিট',
+  '{n} s': '{n} সেকেন্ড',
+  'morning {time}': 'সকাল {time}',
+  'afternoon {time}': 'দুপুর {time}',
+  'evening {time}': 'সন্ধ্যা {time}',
+  'night {time}': 'রাত {time}',
 };

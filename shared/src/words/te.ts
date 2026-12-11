@@ -4295,4 +4295,16 @@ export const words: Readonly<Record<string, string>> = {
   'Five wrong PINs': 'ఐదు తప్పు PIN లు',
   'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
     'బిల్లు దేనికి, ఒక లింక్, ఒక ఆమోదం, ఆ తర్వాత ప్రతి నెల అదే తేదీన; యాప్ లో రసీదు, GST ఇన్వాయిస్; ఆటోపేను ఎప్పుడైనా ఆపవచ్చు; మీకు నచ్చకపోతే, మొదటి నెల డబ్బు పూర్తిగా తిరిగి వస్తుంది',
+  '{n} day': '{n} రోజు',
+  '{n} days': '{n} రోజులు',
+  '{n} nozzle': '{n} నాజిల్',
+  '{n} nozzles': '{n} నాజిల్స్',
+  '{n} point': '{n} పాయింట్',
+  '{n} points': '{n} పాయింట్లు',
+  '{n} min': '{n} నిమిషాలు',
+  '{n} s': '{n} సెకన్లు',
+  'morning {time}': 'ఉదయం {time}',
+  'afternoon {time}': 'మధ్యాహ్నం {time}',
+  'evening {time}': 'సాయంత్రం {time}',
+  'night {time}': 'రాత్రి {time}',
 };

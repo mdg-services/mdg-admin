@@ -4434,4 +4434,16 @@ export const words: Readonly<Record<string, string>> = {
   'Five wrong PINs': 'ஐந்து தவறான PIN',
   'What the bill is for, one link and one approval, then every month on the same date; the receipt and GST invoice in the app; stop autopay any time; if you are not happy, the first month comes back in full':
     'பில் எதற்காக, ஒரு லிங்க் மற்றும் ஒரு ஒப்புதல், பிறகு ஒவ்வொரு மாதமும் அதே தேதியில்; ரசீது மற்றும் GST இன்வாய்ஸ் ஆப்பில்; autopay ஐ எந்த நேரத்திலும் நிறுத்தலாம்; உங்களுக்குத் திருப்தி இல்லையென்றால், முதல் மாதத் தொகை முழுமையாகத் திரும்ப வரும்',
+  '{n} day': '{n} நாள்',
+  '{n} days': '{n} நாட்கள்',
+  '{n} nozzle': '{n} நோசில்',
+  '{n} nozzles': '{n} நோசில்கள்',
+  '{n} point': '{n} புள்ளி',
+  '{n} points': '{n} புள்ளிகள்',
+  '{n} min': '{n} நிமிடம்',
+  '{n} s': '{n} விநாடி',
+  'morning {time}': 'காலை {time}',
+  'afternoon {time}': 'மதியம் {time}',
+  'evening {time}': 'மாலை {time}',
+  'night {time}': 'இரவு {time}',
 };
