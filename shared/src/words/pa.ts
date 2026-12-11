@@ -4305,4 +4305,9 @@ export const words: Readonly<Record<string, string>> = {
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} ਲਈ (ਹਰੇਕ {each})',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}':
     'ਸਬਸਿਡੀ ਦਾ ਦਾਅਵਾ ਦਾਖ਼ਲ ਕੀਤਾ ਗਿਆ {fmtRs}, {fmtNozzles}',
+  'Suggestion from the load plan ({planDay}){n2}: {linesText}':
+    'ਲੋਡ ਪਲਾਨ ਤੋਂ ਸੁਝਾਅ ({planDay}){n2}: {linesText}',
+  'How many KL of {en}?': '{en} ਦੇ ਕਿੰਨੇ KL?',
+  'MDG guideline {GUIDELINE_REF}': 'MDG ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ {GUIDELINE_REF}',
+  'IndianOil reference {ref}': 'IndianOil ਦਾ ਹਵਾਲਾ ਨੰਬਰ {ref}',
 };

@@ -4287,4 +4287,7 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'રાત્રે {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} માટે ({each} પ્રત્યેક)',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'સબસિડી દાવો દાખલ કર્યો {fmtRs}, {fmtNozzles}',
+  'between {from} and {to}': '{from} અને {to} ની વચ્ચે',
+  'Page from {portal}': '{portal} નું પેજ',
+  'MDG guideline {GUIDELINE_REF}': 'MDG માર્ગદર્શિકા {GUIDELINE_REF}',
 };

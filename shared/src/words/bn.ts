@@ -4287,4 +4287,11 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'রাত {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles}-এর জন্য (প্রতিটি {each})',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'ভর্তুকির দাবি জমা হয়েছে {fmtRs}, {fmtNozzles}',
+  'Suggestion from the load plan ({planDay}){n2}: {linesText}':
+    'লোড প্ল্যান থেকে পরামর্শ ({planDay}){n2}: {linesText}',
+  'How many KL of {en}?': '{en}-এর কত KL লাগবে?',
+  'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
+    'দয়া করে ক্যালিব্রেশন ক্লেমের সই করা চিঠিটি ({en}) আবার পাঠান। {reason}\n{en2}',
+  'Page from {portal}': '{portal} থেকে পাতা',
+  'MDG guideline {GUIDELINE_REF}': 'MDG নির্দেশিকা {GUIDELINE_REF}',
 };

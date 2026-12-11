@@ -4346,4 +4346,9 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'ರಾತ್ರಿ {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} ಗೆ ({each} ಪ್ರತಿಯೊಂದಕ್ಕೆ)',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'ಸಬ್ಸಿಡಿ ಕ್ಲೈಮ್ ಸಲ್ಲಿಸಲಾಗಿದೆ {fmtRs}, {fmtNozzles}',
+  'Suggestion from the load plan ({planDay}){n2}: {linesText}':
+    'ಲೋಡ್ ಪ್ಲಾನ್‌ನಿಂದ ಸಲಹೆ ({planDay}){n2}: {linesText}',
+  'How many KL of {en}?': '{en} ಎಷ್ಟು KL ಬೇಕು?',
+  'Page from {portal}': '{portal} ನ ಪುಟ',
+  'MDG guideline {GUIDELINE_REF}': 'MDG ಮಾರ್ಗಸೂಚಿ {GUIDELINE_REF}',
 };

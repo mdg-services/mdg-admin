@@ -4447,4 +4447,10 @@ export const words: Readonly<Record<string, string>> = {
   'evening {time}': 'மாலை {time}',
   'night {time}': 'இரவு {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} க்கு (ஒவ்வொன்றுக்கும் {each})',
+  'between {from} and {to}': '{from} முதல் {to} வரை',
+  'A reminder — we have not received your last inspection report yet. Your stock variation sheet cannot be made without it, and your services start only after it.\n{en}\n{en2}':
+    'நினைவூட்டல் — உங்கள் கடைசி ஆய்வு ரிப்போர்ட் எங்களுக்கு இன்னும் கிடைக்கவில்லை. அது இல்லாமல் உங்கள் ஸ்டாக் வேரியேஷன் ஷீட்டை உருவாக்க முடியாது, உங்கள் சேவைகள் அது வந்த பிறகுதான் தொடங்கும்.\n{en}\n{en2}',
+  "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
+    'உங்கள் ஸ்டாக் வேரியேஷன் ஷீட்டை உருவாக்க, உங்கள் கடைசி ஆய்வு ரிப்போர்ட் எங்களுக்குத் தேவை — பெட்ரோல் பங்கின் கடைசி ஆய்வுக்குப் பிறகு HPCL அதிகாரி உங்களுக்குக் கொடுத்த தாள்.\n{en}\n{en2}\nரிப்போர்ட் வந்த பிறகுதான் உங்கள் சேவைகள் தொடங்கும்.',
+  'MDG guideline {GUIDELINE_REF}': 'MDG வழிகாட்டுதல் {GUIDELINE_REF}',
 };

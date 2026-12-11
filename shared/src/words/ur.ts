@@ -4270,4 +4270,8 @@ export const words: Readonly<Record<string, string>> = {
   'evening {time}': 'شام {time}',
   'night {time}': 'رات {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} کے لیے ({each} فی کس)',
+  'Suggestion from the load plan ({planDay}){n2}: {linesText}':
+    'لوڈ پلان کی تجویز ({planDay}){n2}: {linesText}',
+  'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
+    'براہ کرم کیلیبریشن کلیم کا دستخط شدہ خط ({en}) دوبارہ بھیجیں۔ {reason}\n{en2}',
 };

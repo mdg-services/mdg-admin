@@ -4378,4 +4378,7 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'രാത്രി {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles}-ന് ({each} വീതം)',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'സബ്സിഡി ക്ലെയിം സമർപ്പിച്ചു {fmtRs}, {fmtNozzles}',
+  'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
+    'നിങ്ങളുടെ അക്കൗണ്ടിൽ {p} ഇന്ധനമല്ലാത്ത, നിങ്ങളുടെ നിക്ഷേപമല്ലാത്ത, കാർഡ് വിൽപ്പനയല്ലാത്ത എൻട്രികൾ — ആകെ {all}.',
+  'IndianOil reference {ref}': 'IndianOil റഫറൻസ് {ref}',
 };

@@ -4291,4 +4291,14 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'रात्री {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} साठी (प्रत्येकी {each})',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'सबसिडी क्लेम भरला {fmtRs}, {fmtNozzles}',
+  'Suggestion from the load plan ({planDay}){n2}: {linesText}':
+    'लोड प्लॅननुसार सुचवलेले ({planDay}){n2}: {linesText}',
+  'How many KL of {en}?': '{en} चे किती KL हवे आहेत?',
+  'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
+    'कृपया सही केलेले कॅलिब्रेशन क्लेम पत्र ({en}) पुन्हा पाठवा. {reason}\n{en2}',
+  'Page from {portal}': '{portal} चे पेज',
+  'A reminder — we have not received your last inspection report yet. Your stock variation sheet cannot be made without it, and your services start only after it.\n{en}\n{en2}':
+    'एक आठवण — तुमचा शेवटचा निरीक्षण रिपोर्ट आम्हाला अजून मिळालेला नाही. त्याशिवाय तुमची स्टॉक व्हेरिएशन शीट बनवता येत नाही, आणि तुमच्या सेवा त्यानंतरच सुरू होतात.\n{en}\n{en2}',
+  "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
+    'तुमची स्टॉक व्हेरिएशन शीट बनवण्यासाठी आम्हाला तुमचा शेवटचा निरीक्षण रिपोर्ट हवा आहे — पंपाच्या शेवटच्या निरीक्षणानंतर HPCL अधिकाऱ्याने तुम्हाला दिलेला कागद.\n{en}\n{en2}\nरिपोर्ट आल्यानंतरच तुमच्या सेवा सुरू होतात.',
 };
