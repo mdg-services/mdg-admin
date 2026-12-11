@@ -1333,8 +1333,6 @@ export const words: Readonly<Record<string, string>> = {
   'afternoon {time}': 'ଅପରାହ୍ନ {time}',
   'evening {time}': 'ସନ୍ଧ୍ୟା {time}',
   'night {time}': 'ରାତି {time}',
-  'ends in {fmtDays}': '{fmtDays} ରେ ଶେଷ ହେବ',
-  'ran out {fmtDays} ago': '{fmtDays} ପୂର୍ବରୁ ଶେଷ ହୋଇଯାଇଛି',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} ପାଇଁ (ପ୍ରତ୍ୟେକ {each})',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'ସବସିଡି ଦାବି ଦାଖଲ ହୋଇଛି {fmtRs}, {fmtNozzles}',
 };
