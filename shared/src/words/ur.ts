@@ -4309,5 +4309,4 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'اور {more} مزید کاغذ',
   'and {more} more papers': 'اور {more} مزید کاغذات',
   'and {moreCount} more': 'اور {moreCount} مزید',
-  'Kavach: {titleEn}': 'Kavach: {titleEn}',
 };

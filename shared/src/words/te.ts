@@ -4355,7 +4355,6 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'ఇంకా {more} పత్రం',
   'and {more} more papers': 'ఇంకా {more} పత్రాలు',
   'and {moreCount} more': 'ఇంకా {moreCount} పత్రాలు',
-  'Kavach: {titleEn}': 'Kavach: {titleEn}',
   'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
     'మీ ఖాతాలో చివరి {0} ఎంట్రీ — ఇది ఫ్యూయల్ కాదు, మీ డిపాజిట్ కాదు, మీ కార్డ్ అమ్మకాలు కాదు.',
 };

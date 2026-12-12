@@ -4493,5 +4493,4 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'மேலும் {more} ஆவணம் உள்ளது',
   'and {more} more papers': 'மேலும் {more} ஆவணங்கள் உள்ளன',
   'and {moreCount} more': 'மேலும் {moreCount} உள்ளன',
-  'Kavach: {titleEn}': 'Kavach: {titleEn}',
 };

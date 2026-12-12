@@ -4415,7 +4415,6 @@ export const words: Readonly<Record<string, string>> = {
   '{a} and {b}': '{a} കൂടാതെ {b}',
   '{a}, {b} and {c}': '{a}, {b} കൂടാതെ {c}',
   '{a}, {b}, {c} and {d}': '{a}, {b}, {c} കൂടാതെ {d}',
-  'Kavach: {titleEn}': 'Kavach: {titleEn}',
   'We will keep trying until {n1} and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
     '{n1} വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
   'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
