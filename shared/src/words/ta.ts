@@ -4453,4 +4453,45 @@ export const words: Readonly<Record<string, string>> = {
   "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
     'உங்கள் ஸ்டாக் வேரியேஷன் ஷீட்டை உருவாக்க, உங்கள் கடைசி ஆய்வு ரிப்போர்ட் எங்களுக்குத் தேவை — பெட்ரோல் பங்கின் கடைசி ஆய்வுக்குப் பிறகு HPCL அதிகாரி உங்களுக்குக் கொடுத்த தாள்.\n{en}\n{en2}\nரிப்போர்ட் வந்த பிறகுதான் உங்கள் சேவைகள் தொடங்கும்.',
   'MDG guideline {GUIDELINE_REF}': 'MDG வழிகாட்டுதல் {GUIDELINE_REF}',
+  'That is: {fuels}': 'அதாவது: {fuels}',
+  ', for {when}': ', {when} க்கு',
+  'The earlier order{n1}{n2}: {linesText}': 'முந்தைய ஆர்டர்{n1}{n2}: {linesText}',
+  'A full tanker': 'முழு டேங்கர்',
+  'Half a tanker': 'அரை டேங்கர்',
+  '{a} or {b}': '{a} அல்லது {b}',
+  '{no} has a tanker{n2} ({what}){checked}': '{no} க்கு ஒரு டேங்கர் உள்ளது{n2} ({what}){checked}',
+  'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    'நீங்கள் ஆம் என்று சொன்ன பிறகு அரை மணி நேரம் வரை தொடர்ந்து முயற்சிப்போம், இங்கே உங்களுக்குச் சொல்வோம். அவசரமாக இருந்தால், நீங்களே போர்ட்டலில் ஆர்டர் செய்யலாம் — அதையும் இங்கே எங்களிடம் சொல்லுங்கள், இதனால் இரண்டு முறை ஆர்டர் செய்யப்படாது.',
+  'The last {0} entries on your account that were not fuel, not your deposit and not your card sales.':
+    'உங்கள் கணக்கில் எரிபொருள், உங்கள் டெபாசிட் மற்றும் உங்கள் கார்டு விற்பனை அல்லாத கடைசி {0} பதிவுகள்.',
+  'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
+    'உங்கள் கணக்கில் எரிபொருள், உங்கள் டெபாசிட் மற்றும் உங்கள் கார்டு விற்பனை அல்லாத கடைசி {0} பதிவு.',
+  'Reference: {ref}.': 'குறிப்பு எண்: {ref}.',
+  'Kavach: MDG noticed this on "{titleEn}":\n{note}':
+    'Kavach: MDG இதை "{titleEn}" இல் கவனித்தது:\n{note}',
+  'Order a tanker today': 'இன்று ஒரு டேங்கர் ஆர்டர் செய்யுங்கள்',
+  'Order {0} tankers today': 'இன்று {0} டேங்கர்கள் ஆர்டர் செய்யுங்கள்',
+  '{fuels} is running out': '{fuels} தீரப்போகிறது',
+  '{fuels} are running out': '{fuels} தீரப்போகின்றன',
+  '{a} and {b}': '{a} மற்றும் {b}',
+  '{a}, {b} and {c}': '{a}, {b} மற்றும் {c}',
+  '{a}, {b}, {c} and {d}': '{a}, {b}, {c} மற்றும் {d}',
+  'the depot is closed on {days}': '{days} அன்று டிப்போ மூடப்பட்டுள்ளது',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nA special sale is on: Kavach Shuruaat is free for a limited time. There is nothing to pay, and you can start asking now.':
+    '{n1}, Kavach Shuruaat க்கு வரவேற்கிறோம்.\n\nபுதிய பெட்ரோல் பங்க் தொடங்குவது பற்றி எந்தக் கேள்வியையும் இங்கே கேளுங்கள்: நிலம், தூர விதிகள், உரிமங்கள், டீலர் தேர்வு, கட்டுமானம் மற்றும் செயல்பாட்டைத் தொடங்குதல். பதில்கள் எண்ணெய் நிறுவனங்கள் மற்றும் அரசாங்கத்தின் அதிகாரப்பூர்வ விதிப் புத்தகங்களிலிருந்து வருகின்றன. இவை பொதுவான வழிகாட்டுதல் மட்டுமே, அனுமதி அல்ல: எண்ணெய் நிறுவனம், PESO மற்றும் நெடுஞ்சாலைத் துறை முடிவு செய்யும்.\n\nசிறப்பு விற்பனை நடைபெறுகிறது: Kavach Shuruaat குறிப்பிட்ட காலத்திற்கு இலவசம். நீங்கள் எதுவும் செலுத்த வேண்டியதில்லை, இப்போதே கேட்கத் தொடங்கலாம்.',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nThe plan is monthly, and it starts as soon as the first payment is done. The payment details have been sent to your WhatsApp and SMS.{en}':
+    '{n1}, Kavach Shuruaat க்கு வரவேற்கிறோம்.\n\nபுதிய பெட்ரோல் பங்க் தொடங்குவது பற்றி எந்தக் கேள்வியையும் இங்கே கேளுங்கள்: நிலம், தூர விதிகள், உரிமங்கள், டீலர் தேர்வு, கட்டுமானம் மற்றும் செயல்பாட்டைத் தொடங்குதல். பதில்கள் எண்ணெய் நிறுவனங்கள் மற்றும் அரசாங்கத்தின் அதிகாரப்பூர்வ விதிப் புத்தகங்களிலிருந்து வருகின்றன. இவை பொதுவான வழிகாட்டுதல் மட்டுமே, அனுமதி அல்ல: எண்ணெய் நிறுவனம், PESO மற்றும் நெடுஞ்சாலைத் துறை முடிவு செய்யும்.\n\nதிட்டம் மாதாந்திரமானது, முதல் பேமெண்ட் முடிந்தவுடன் தொடங்கும். பேமெண்ட் விவரங்கள் உங்கள் WhatsApp மற்றும் SMS க்கு அனுப்பப்பட்டுள்ளன.{en}',
+  '{0} windows missed': '{0} நேர இடைவெளிகள் தவறவிடப்பட்டன',
+  '{0} window missed': '{0} நேர இடைவெளி தவறவிடப்பட்டது',
+  'for {nozzlesIncluded} of {nozzleCount} nozzles ({each} each)':
+    '{nozzleCount} நோசில்களில் {nozzlesIncluded} க்கு (ஒவ்வொன்றுக்கும் {each})',
+  '{fmtNum} rupees': '{fmtNum} ரூபாய்',
+  'People present {present}.': 'இருந்தவர்கள் {present}.',
+  'Head count short {short}.': 'ஆள் எண்ணிக்கை {short} குறைவாக இருந்தது.',
+  '{name} of {vehicleReg} {when}.': '{vehicleReg} இன் {name} {when}.',
+  'Until {fmtDay}': '{fmtDay} வரை',
+  'and {more} more paper': 'மேலும் {more} ஆவணம் உள்ளது',
+  'and {more} more papers': 'மேலும் {more} ஆவணங்கள் உள்ளன',
+  'and {moreCount} more': 'மேலும் {moreCount} உள்ளன',
+  'Kavach: {titleEn}': 'Kavach: {titleEn}',
 };

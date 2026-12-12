@@ -4274,4 +4274,40 @@ export const words: Readonly<Record<string, string>> = {
     'لوڈ پلان کی تجویز ({planDay}){n2}: {linesText}',
   'Please send the signed calibration claim letter ({en}) again. {reason}\n{en2}':
     'براہ کرم کیلیبریشن کلیم کا دستخط شدہ خط ({en}) دوبارہ بھیجیں۔ {reason}\n{en2}',
+  'That is: {fuels}': 'یعنی: {fuels}',
+  ', for {when}': '، {when} کے لیے',
+  'A full tanker': 'پورا ٹینکر',
+  'Half a tanker': 'آدھا ٹینکر',
+  '{a} or {b}': '{a} یا {b}',
+  '{no} has a tanker{n2} ({what}){checked}': '{no} کے لیے ٹینکر ہے{n2} ({what}){checked}',
+  'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    'ہم آپ کے جی ہاں کے آدھے گھنٹے بعد تک کوشش کرتے رہیں گے اور آپ کو یہیں بتائیں گے۔ اگر جلدی ہے تو آپ خود پورٹل پر لگا سکتے ہیں — پھر ہمیں یہیں بتا دیں، تاکہ دو بار نہ لگے۔',
+  'The last {0} entries on your account that were not fuel, not your deposit and not your card sales.':
+    'آپ کے کھاتے کے آخری {0} اندراجات، جو نہ ایندھن تھے، نہ آپ کی جمع اور نہ آپ کی کارڈ فروخت۔',
+  'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
+    'آپ کے کھاتے کا آخری {0} اندراج، جو نہ ایندھن تھا، نہ آپ کی جمع اور نہ آپ کی کارڈ فروخت۔',
+  'Reference: {ref}.': 'ریفرنس: {ref}۔',
+  'Kavach: MDG noticed this on "{titleEn}":\n{note}':
+    'Kavach: MDG نے "{titleEn}" پر یہ دیکھا:\n{note}',
+  'Order a tanker today': 'آج ٹینکر کا آرڈر دیں',
+  'Order {0} tankers today': 'آج {0} ٹینکروں کا آرڈر دیں',
+  '{fuels} is running out': '{fuels} ختم ہو رہا ہے',
+  '{fuels} are running out': '{fuels} ختم ہو رہے ہیں',
+  '{a} and {b}': '{a} اور {b}',
+  '{a}, {b} and {c}': '{a}، {b} اور {c}',
+  '{a}, {b}, {c} and {d}': '{a}، {b}، {c} اور {d}',
+  'the depot is closed on {days}': 'ڈپو {days} کو بند ہے',
+  '{0} windows missed': '{0} ونڈو درج نہیں ہوئیں',
+  '{0} window missed': '{0} ونڈو درج نہیں ہوئی',
+  'for {nozzlesIncluded} of {nozzleCount} nozzles ({each} each)':
+    '{nozzleCount} میں سے {nozzlesIncluded} نوزل کے لیے ({each} فی کس)',
+  '{fmtNum} rupees': '{fmtNum} روپے',
+  'People present {present}.': 'موجود لوگ {present}۔',
+  'Head count short {short}.': 'گنتی میں {short} کی کمی رہی۔',
+  '{name} of {vehicleReg} {when}.': '{vehicleReg} کا {name} {when}۔',
+  'Until {fmtDay}': '{fmtDay} تک',
+  'and {more} more paper': 'اور {more} مزید کاغذ',
+  'and {more} more papers': 'اور {more} مزید کاغذات',
+  'and {moreCount} more': 'اور {moreCount} مزید',
+  'Kavach: {titleEn}': 'Kavach: {titleEn}',
 };

@@ -4301,4 +4301,47 @@ export const words: Readonly<Record<string, string>> = {
     'एक आठवण — तुमचा शेवटचा निरीक्षण रिपोर्ट आम्हाला अजून मिळालेला नाही. त्याशिवाय तुमची स्टॉक व्हेरिएशन शीट बनवता येत नाही, आणि तुमच्या सेवा त्यानंतरच सुरू होतात.\n{en}\n{en2}',
   "To make your stock variation sheet we need your last inspection report — the paper the HPCL officer gave you after the pump's last inspection.\n{en}\n{en2}\nYour services start only after the report arrives.":
     'तुमची स्टॉक व्हेरिएशन शीट बनवण्यासाठी आम्हाला तुमचा शेवटचा निरीक्षण रिपोर्ट हवा आहे — पंपाच्या शेवटच्या निरीक्षणानंतर HPCL अधिकाऱ्याने तुम्हाला दिलेला कागद.\n{en}\n{en2}\nरिपोर्ट आल्यानंतरच तुमच्या सेवा सुरू होतात.',
+  'That is: {fuels}': 'म्हणजे: {fuels}',
+  ', for {when}': ', {when} साठी',
+  'The earlier order{n1}{n2}: {linesText}': 'आधीची ऑर्डर{n1}{n2}: {linesText}',
+  'A full tanker': 'पूर्ण टँकर',
+  'Half a tanker': 'अर्धा टँकर',
+  '{a} or {b}': '{a} किंवा {b}',
+  '{no} has a tanker{n2} ({what}){checked}': '{no} साठी टँकर आहे{n2} ({what}){checked}',
+  'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    'आम्ही तुमच्या हो नंतर अर्ध्या तासापर्यंत प्रयत्न करत राहू आणि तुम्हाला इथे सांगू. तातडीचे असेल तर तुम्ही स्वतः पोर्टलवर ऑर्डर लावू शकता — मग आम्हाला इथे सांगा, म्हणजे ती दोनदा लावली जाणार नाही.',
+  'The last {0} entries on your account that were not fuel, not your deposit and not your card sales.':
+    'तुमच्या खात्यावरील शेवटच्या {0} नोंदी, ज्या इंधन, तुमची जमा रक्कम किंवा तुमची कार्ड विक्री नव्हत्या.',
+  'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
+    'तुमच्या खात्यावरील शेवटची {0} नोंद, जी इंधन, तुमची जमा रक्कम किंवा तुमची कार्ड विक्री नव्हती.',
+  'Reference: {ref}.': 'संदर्भ: {ref}.',
+  'Kavach: MDG noticed this on "{titleEn}":\n{note}':
+    'Kavach: MDG च्या लक्षात आले, "{titleEn}" बाबत:\n{note}',
+  'Order a tanker today': 'आज टँकर ऑर्डर करा',
+  'Order {0} tankers today': 'आज {0} टँकर ऑर्डर करा',
+  '{fuels} is running out': '{fuels} संपत आले आहे',
+  '{fuels} are running out': '{fuels} संपत आले आहे',
+  '{a} and {b}': '{a} आणि {b}',
+  '{a}, {b} and {c}': '{a}, {b} आणि {c}',
+  '{a}, {b}, {c} and {d}': '{a}, {b}, {c} आणि {d}',
+  'the depot is closed on {days}': 'डेपो {days} रोजी बंद आहे',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nA special sale is on: Kavach Shuruaat is free for a limited time. There is nothing to pay, and you can start asking now.':
+    '{n1}, Kavach Shuruaat मध्ये तुमचे स्वागत आहे.\n\nपेट्रोल पंप सुरू करण्याबद्दल कोणताही प्रश्न इथे विचारा: जमीन, अंतराचे नियम, परवाने, डीलर निवड, बांधकाम आणि सुरू करणे. उत्तरे तेल कंपन्या आणि सरकारच्या अधिकृत नियमपुस्तिकांमधून येतात. हे सामान्य मार्गदर्शन आहे, मंजुरी नाही: तेल कंपनी, PESO आणि महामार्ग प्राधिकरण निर्णय घेतात.\n\nसध्या एक खास सेल सुरू आहे: Kavach Shuruaat मर्यादित काळासाठी मोफत आहे. काहीही भरायचे नाही, आणि तुम्ही आताच प्रश्न विचारायला सुरुवात करू शकता.',
+  '{n1}, welcome to Kavach Shuruaat.\n\nAsk any question here about opening a petrol pump: land, distance rules, licences, dealer selection, building and commissioning. Answers come from the official rule books of the oil companies and the government. They are general guidance, not an approval: the oil company, PESO and the highway authority decide.\n\nThe plan is monthly, and it starts as soon as the first payment is done. The payment details have been sent to your WhatsApp and SMS.{en}':
+    '{n1}, Kavach Shuruaat मध्ये तुमचे स्वागत आहे.\n\nपेट्रोल पंप सुरू करण्याबद्दल कोणताही प्रश्न इथे विचारा: जमीन, अंतराचे नियम, परवाने, डीलर निवड, बांधकाम आणि सुरू करणे. उत्तरे तेल कंपन्या आणि सरकारच्या अधिकृत नियमपुस्तिकांमधून येतात. हे सामान्य मार्गदर्शन आहे, मंजुरी नाही: तेल कंपनी, PESO आणि महामार्ग प्राधिकरण निर्णय घेतात.\n\nप्लॅन मासिक आहे, आणि पहिले पेमेंट झाल्यावर लगेच सुरू होतो. पेमेंटचे तपशील तुमच्या WhatsApp आणि SMS वर पाठवले आहेत.{en}',
+  '{0} windows missed': '{0} वेळा चुकल्या',
+  '{0} window missed': '{0} वेळ चुकली',
+  'for {nozzlesIncluded} of {nozzleCount} nozzles ({each} each)':
+    '{nozzleCount} पैकी {nozzlesIncluded} नोझलसाठी (प्रत्येकी {each})',
+  '{fmtNum} rupees': '{fmtNum} रुपये',
+  'People present {present}.': 'उपस्थित लोक {present}.',
+  'Head count short {short}.': 'गणनेत {short} कमी.',
+  'ran out {fmtDays} ago': '{fmtDays} पूर्वी संपले',
+  'ends in {fmtDays}': '{fmtDays} नंतर संपते',
+  '{name} of {vehicleReg} {when}.': '{vehicleReg} चे {name} {when}.',
+  'Until {fmtDay}': '{fmtDay} पर्यंत',
+  'and {more} more paper': 'आणि आणखी {more} कागदपत्र',
+  'and {more} more papers': 'आणि आणखी {more} कागदपत्रे',
+  'and {moreCount} more': 'आणि आणखी {moreCount}',
+  'Kavach: {titleEn}': 'Kavach: {titleEn}',
 };

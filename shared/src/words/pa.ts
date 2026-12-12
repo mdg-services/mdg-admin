@@ -4310,4 +4310,43 @@ export const words: Readonly<Record<string, string>> = {
   'How many KL of {en}?': '{en} ਦੇ ਕਿੰਨੇ KL?',
   'MDG guideline {GUIDELINE_REF}': 'MDG ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ {GUIDELINE_REF}',
   'IndianOil reference {ref}': 'IndianOil ਦਾ ਹਵਾਲਾ ਨੰਬਰ {ref}',
+  'That is: {fuels}': 'ਮਤਲਬ: {fuels}',
+  ', for {when}': ', {when} ਲਈ',
+  'A full tanker': 'ਪੂਰਾ ਟੈਂਕਰ',
+  'Half a tanker': 'ਅੱਧਾ ਟੈਂਕਰ',
+  '{n1}: {linesText} (from your usual tanker of {klText} KL)':
+    '{n1}: {linesText} (ਤੁਹਾਡੇ ਆਮ {klText} KL ਦੇ ਟੈਂਕਰ ਮੁਤਾਬਕ)',
+  '{a} or {b}': '{a} ਜਾਂ {b}',
+  '{klText} KL for which fuel — {n2}?': '{klText} KL ਕਿਹੜੇ ਬਾਲਣ ਲਈ — {n2}?',
+  '{no} has a tanker{n2} ({what}){checked}': '{no} ਕੋਲ ਇੱਕ ਟੈਂਕਰ ਹੈ{n2} ({what}){checked}',
+  'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    "ਅਸੀਂ ਤੁਹਾਡੀ ਹਾਂ ਤੋਂ ਅੱਧੇ ਘੰਟੇ ਬਾਅਦ ਤੱਕ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਰਹਾਂਗੇ ਅਤੇ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ। ਜੇ ਜ਼ਰੂਰੀ ਹੈ ਤਾਂ ਤੁਸੀਂ ਆਪ ਪੋਰਟਲ 'ਤੇ ਦੇ ਸਕਦੇ ਹੋ — ਫਿਰ ਸਾਨੂੰ ਇੱਥੇ ਦੱਸੋ, ਤਾਂ ਜੋ ਇਹ ਦੋ ਵਾਰ ਨਾ ਲੱਗੇ।",
+  'The last {0} entries on your account that were not fuel, not your deposit and not your card sales.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਦੀਆਂ ਆਖ਼ਰੀ {0} ਐਂਟਰੀਆਂ ਜੋ ਨਾ ਬਾਲਣ ਸਨ, ਨਾ ਤੁਹਾਡੀ ਜਮ੍ਹਾਂ ਰਕਮ ਅਤੇ ਨਾ ਹੀ ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ।',
+  'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
+    'ਤੁਹਾਡੇ ਖਾਤੇ ਦੀ ਆਖ਼ਰੀ {0} ਐਂਟਰੀ ਜੋ ਨਾ ਬਾਲਣ ਸੀ, ਨਾ ਤੁਹਾਡੀ ਜਮ੍ਹਾਂ ਰਕਮ ਅਤੇ ਨਾ ਹੀ ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਵਿਕਰੀ।',
+  'Reference: {ref}.': 'ਹਵਾਲਾ ਨੰਬਰ: {ref}।',
+  'Kavach: MDG noticed this on "{titleEn}":\n{note}':
+    'Kavach: MDG ਨੇ "{titleEn}" ਉੱਤੇ ਇਹ ਵੇਖਿਆ:\n{note}',
+  'Order a tanker today': 'ਅੱਜ ਟੈਂਕਰ ਦਾ ਆਰਡਰ ਕਰੋ',
+  'Order {0} tankers today': 'ਅੱਜ {0} ਟੈਂਕਰਾਂ ਦਾ ਆਰਡਰ ਕਰੋ',
+  '{fuels} is running out': '{fuels} ਮੁੱਕਣ ਵਾਲਾ ਹੈ',
+  '{fuels} are running out': '{fuels} ਮੁੱਕਣ ਵਾਲੇ ਹਨ',
+  '{a} and {b}': '{a} ਅਤੇ {b}',
+  '{a}, {b} and {c}': '{a}, {b} ਅਤੇ {c}',
+  '{a}, {b}, {c} and {d}': '{a}, {b}, {c} ਅਤੇ {d}',
+  'the depot is closed on {days}': '{days} ਨੂੰ ਡਿਪੂ ਬੰਦ ਹੈ',
+  '{0} windows missed': '{0} ਵਿੰਡੋ ਛੁੱਟ ਗਈਆਂ',
+  '{0} window missed': '{0} ਵਿੰਡੋ ਛੁੱਟ ਗਈ',
+  'for {nozzlesIncluded} of {nozzleCount} nozzles ({each} each)':
+    '{nozzleCount} ਵਿੱਚੋਂ {nozzlesIncluded} ਨੋਜ਼ਲ ਲਈ (ਹਰੇਕ {each})',
+  '{fmtNum} rupees': '{fmtNum} ਰੁਪਏ',
+  'People present {present}.': 'ਹਾਜ਼ਰ ਲੋਕ {present}।',
+  'Head count short {short}.': 'ਗਿਣਤੀ ਵਿੱਚ {short} ਦੀ ਕਮੀ ਰਹੀ।',
+  '{name} of {vehicleReg} {when}.': '{vehicleReg} ਦਾ {name} {when}।',
+  'Until {fmtDay}': '{fmtDay} ਤੱਕ',
+  'and {more} more paper': 'ਅਤੇ {more} ਹੋਰ ਕਾਗਜ਼',
+  'and {more} more papers': 'ਅਤੇ {more} ਹੋਰ ਕਾਗਜ਼ਾਤ',
+  'and {moreCount} more': 'ਅਤੇ {moreCount} ਹੋਰ',
+  'Kavach: {titleEn}': 'Kavach: {titleEn}',
 };

@@ -4381,4 +4381,43 @@ export const words: Readonly<Record<string, string>> = {
   'The entries on your account {p} that were not fuel, not your deposit and not your card sales — {all} in all.':
     'നിങ്ങളുടെ അക്കൗണ്ടിൽ {p} ഇന്ധനമല്ലാത്ത, നിങ്ങളുടെ നിക്ഷേപമല്ലാത്ത, കാർഡ് വിൽപ്പനയല്ലാത്ത എൻട്രികൾ — ആകെ {all}.',
   'IndianOil reference {ref}': 'IndianOil റഫറൻസ് {ref}',
+  'That is: {fuels}': 'അതായത്: {fuels}',
+  ', for {when}': ', {when}-ന്',
+  'A full tanker': 'മുഴുവൻ ടാങ്കർ',
+  'Half a tanker': 'പകുതി ടാങ്കർ',
+  '{a} or {b}': '{a} അല്ലെങ്കിൽ {b}',
+  '{no} has a tanker{n2} ({what}){checked}': '{no}-ന് ഒരു ടാങ്കർ ഉണ്ട്{n2} ({what}){checked}',
+  'The last {0} entries on your account that were not fuel, not your deposit and not your card sales.':
+    'ഇന്ധനമല്ലാത്ത, നിങ്ങളുടെ നിക്ഷേപമല്ലാത്ത, കാർഡ് വിൽപ്പനയല്ലാത്ത നിങ്ങളുടെ അക്കൗണ്ടിലെ അവസാന {0} എൻട്രികൾ.',
+  'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
+    'ഇന്ധനമല്ലാത്ത, നിങ്ങളുടെ നിക്ഷേപമല്ലാത്ത, കാർഡ് വിൽപ്പനയല്ലാത്ത നിങ്ങളുടെ അക്കൗണ്ടിലെ അവസാന {0} എൻട്രി.',
+  'Reference: {ref}.': 'റഫറൻസ്: {ref}.',
+  'Kavach: MDG noticed this on "{titleEn}":\n{note}':
+    'Kavach: "{titleEn}" എന്നതിൽ MDG ഇത് ശ്രദ്ധിച്ചു:\n{note}',
+  'Order a tanker today': 'ഇന്ന് ഒരു ടാങ്കർ ഓർഡർ ചെയ്യൂ',
+  'Order {0} tankers today': 'ഇന്ന് {0} ടാങ്കറുകൾ ഓർഡർ ചെയ്യൂ',
+  '{fuels} is running out': '{fuels} തീരാറായി',
+  '{fuels} are running out': '{fuels} തീരാറായി',
+  'the depot is closed on {days}': '{days}-ന് ഡിപ്പോ അടച്ചിരിക്കുന്നു',
+  '{0} windows missed': '{0} വിൻഡോ വിട്ടുപോയി',
+  '{0} window missed': '{0} വിൻഡോ വിട്ടുപോയി',
+  'for {nozzlesIncluded} of {nozzleCount} nozzles ({each} each)':
+    '{nozzleCount} നോസിലുകളിൽ {nozzlesIncluded} എണ്ണത്തിന് ({each} വീതം)',
+  '{fmtNum} rupees': '{fmtNum} രൂപ',
+  'People present {present}.': 'ഹാജരായ ആളുകൾ {present}.',
+  'Head count short {short}.': 'ആളുകളുടെ എണ്ണത്തിൽ കുറവ് {short}.',
+  'ends in {fmtDays}': '{fmtDays} കഴിഞ്ഞാൽ തീരും',
+  '{name} of {vehicleReg} {when}.': '{vehicleReg}-ന്റെ {name} {when}.',
+  'Until {fmtDay}': '{fmtDay} വരെ',
+  'and {more} more paper': 'കൂടാതെ {more} രേഖ കൂടി',
+  'and {more} more papers': 'കൂടാതെ {more} രേഖകൾ കൂടി',
+  'and {moreCount} more': 'കൂടാതെ {moreCount} എണ്ണം കൂടി',
+  '{a} and {b}': '{a} കൂടാതെ {b}',
+  '{a}, {b} and {c}': '{a}, {b} കൂടാതെ {c}',
+  '{a}, {b}, {c} and {d}': '{a}, {b}, {c} കൂടാതെ {d}',
+  'Kavach: {titleEn}': 'Kavach: {titleEn}',
+  'We will keep trying until {n1} and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    '{n1} വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
+  'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
+    'നിങ്ങൾ അതെ എന്ന് പറഞ്ഞതിന് ശേഷം അര മണിക്കൂർ വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
 };
