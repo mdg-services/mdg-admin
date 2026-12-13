@@ -206,6 +206,8 @@ export interface GuideVideoListItem {
   service: string | null;
   /** False until the video is uploaded: the list shows it greyed, or not at all. */
   available: boolean;
+  /** Real preview image, supplied when the Help library asks for posters. */
+  posterUrl?: string | null;
   /** The languages this video has its own narrated cut in (Hindi, the default, is always implied). */
   langs?: DealerLang[];
 }
