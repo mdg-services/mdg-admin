@@ -305,6 +305,12 @@ export interface KavachDealerItem {
   validUntil: string | null;
   /** When a longer point opens next (Coming up). */
   opensAt: string | null;
+  /**
+   * A longer point being sent again: when the last approved one stops counting (a future day, while the renewal
+   * window is open) or stopped (a past day, once it has run out). Absent or null for a first-time point and for
+   * daily ones. Additive: an older server sends none and the row reads as a plain to-do.
+   */
+  lastValidUntil?: string | null;
   sentAt: string | null;
   sentBack: { reason: KavachSendBackReason; note: string | null; at: string } | null;
   /** For data points: why it is not done yet, both languages. */
