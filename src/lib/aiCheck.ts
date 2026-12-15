@@ -83,19 +83,22 @@ export function productWords(code: string | undefined): string | null {
 
 /** "Diesel · 3 Nov · Tank 2" for a problem's scope line. */
 export function scopeWords(p: AiProblem): string | null {
+  // A problem raised by a rule check has an empty scope, and the database drops
+  // an empty object when it saves — so the API can send no scope at all.
+  const scope = p.scope ?? {};
   const parts: string[] = [];
-  const product = productWords(p.scope.product);
+  const product = productWords(scope.product);
   if (product) parts.push(product);
-  if (p.scope.date) {
-    const t = Date.parse(`${p.scope.date}T00:00:00Z`);
+  if (scope.date) {
+    const t = Date.parse(`${scope.date}T00:00:00Z`);
     parts.push(
       Number.isFinite(t)
         ? new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' })
-        : p.scope.date,
+        : scope.date,
     );
   }
-  if (p.scope.tankNo) parts.push(`Tank ${p.scope.tankNo}`);
-  if (p.scope.nozzleNo) parts.push(`Nozzle ${p.scope.nozzleNo}`);
+  if (scope.tankNo) parts.push(`Tank ${scope.tankNo}`);
+  if (scope.nozzleNo) parts.push(`Nozzle ${scope.nozzleNo}`);
   return parts.length ? parts.join(' · ') : null;
 }
 
