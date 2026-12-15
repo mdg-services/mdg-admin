@@ -91,7 +91,7 @@ export const SERVICE_LABELS: Record<string, ServiceLabel> = {
    * so no admin screen or alert title changes.
    */
   'load-planner': { en: 'Load planner', hi: 'टैंकर मंगाने की योजना', or: 'ଟ୍ୟାଙ୍କର ମଗାଇବାର ଯୋଜନା' },
-  'darpan': { en: 'Darpan feedback', hi: 'दर्पण फीडबैक', or: 'ଦର୍ପଣ ଫିଡ୍‌ବ୍ୟାକ୍' },
+  'darpan': { en: 'Darpan feedback', hi: 'दर्पण फीडबैक', or: 'ଦର୍ପଣ ଫିଡବ୍ୟାକ' },
   /** Missing until now too. The dealer's question is simply whether supply is open. */
   'ro-supply-status': { en: 'RO supply status', hi: 'सप्लाई की स्थिति', or: 'ସପ୍ଲାଇର ସ୍ଥିତି' },
   /**
@@ -207,7 +207,7 @@ export const SERVICE_ABOUT: Readonly<Record<string, { en: string; hi: string; or
   'darpan': {
     en: 'Satisfactory Darpan responses for consenting visitors, submitted to the mapped outlet page',
     hi: 'सहमति देने वाले ग्राहकों के लिए संतोषजनक दर्पण प्रतिक्रिया, मैप किए गए पंप पेज पर जमा',
-    or: 'ସମ୍ମତି ଦେଇଥିବା ଗ୍ରାହକଙ୍କ ପାଇଁ ସନ୍ତୋଷଜନକ ଦର୍ପଣ ପ୍ରତିକ୍ରିୟା, ମ୍ୟାପ୍ ହୋଇଥିବା ପମ୍ପ ପେଜ୍‌ରେ ଜମା',
+    or: 'ସମ୍ମତି ଦେଇଥିବା ଗ୍ରାହକଙ୍କ ପାଇଁ ସନ୍ତୋଷଜନକ ଦର୍ପଣ ପ୍ରତିକ୍ରିୟା, ମ୍ୟାପ୍ ହୋଇଥିବା ପମ୍ପ ପେଜରେ ଜମା',
   },
   'iras-shift-data': {
     en: 'the readings of every shift, which the daily sales report is built from',
