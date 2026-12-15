@@ -43,7 +43,8 @@ import { useAuthStore } from '@/store/auth';
 import { ErrorBoundary } from './ErrorBoundary';
 import { LiveCaptchaPrompts } from './LiveCaptchaPrompts';
 import { MobileTabBar } from './MobileTabBar';
-import { NAV_ITEMS, type NavItem } from './navItems';
+import { NAV_ITEMS, activeProduct, type NavItem } from './navItems';
+import { ProductSwitcher } from './ProductSwitcher';
 import { moveItem } from './navOrder';
 import { useNavOrder } from './useNavOrder';
 import { useSortableRows } from './useSortableRows';
@@ -186,9 +187,15 @@ export function AppShell() {
   const location = useLocation();
   const [searchParams] = useSearchParams();
   const isSuperAdmin = useIsSuperAdmin();
+  // Khata Kavach is the second product on this site. The address says which one is open (`/khata/...`), and the
+  // sidebar shows only that product's links. Only a super-admin can be in Khata Kavach.
+  const product = activeProduct(location.pathname, isSuperAdmin);
   const visibleItems = React.useMemo(
-    () => NAV_ITEMS.filter((item) => !item.superAdminOnly || isSuperAdmin),
-    [isSuperAdmin],
+    () =>
+      NAV_ITEMS.filter(
+        (item) => (item.product ?? 'dk') === product && (!item.superAdminOnly || isSuperAdmin),
+      ),
+    [isSuperAdmin, product],
   );
   // ...in the order this browser's admin dragged them into.
   const navOrder = useNavOrder(visibleItems);
@@ -209,7 +216,8 @@ export function AppShell() {
   // The Kavach review run is a drill-in too: it carries its own Back and a
   // pinned action bar, and the tab bar under it would cost the photo 56px.
   const isKavachRun = location.pathname === '/kavach/review';
-  const showTabBar = !isDealerDetail && !inThread && !isKavachRun;
+  // Khata Kavach has one link for now: no bottom bar, the switcher in the header is the way back.
+  const showTabBar = !isDealerDetail && !inThread && !isKavachRun && product === 'dk';
   // ...and while the on-screen keyboard is up. Navigation cannot be used
   // mid-entry, and on the shift sheet at 360×420 the bar was 65px of the 226px
   // left for the form. It comes back when the field loses focus.
@@ -251,7 +259,7 @@ export function AppShell() {
           per-dealer Data Vault's wide ledgers especially — keep their width. */}
       <aside className="hidden w-52 shrink-0 flex-col border-r border-border bg-surface md:flex">
         <div className="flex h-14 items-center gap-2 border-b border-border px-4">
-          <BrandMark />
+          {isSuperAdmin ? <ProductSwitcher /> : <BrandMark />}
         </div>
         <nav className="flex-1 overflow-y-auto px-2 py-3">
           <NavList items={navOrder.items} badges={navBadges} onReorder={navOrder.save} />
@@ -299,9 +307,7 @@ export function AppShell() {
               <ChevronLeft width={22} height={22} strokeWidth={1.75} />
             </button>
           ) : (
-            <div className="md:hidden">
-              <BrandMark />
-            </div>
+            <div className="md:hidden">{isSuperAdmin ? <ProductSwitcher /> : <BrandMark />}</div>
           )}
 
           {/* Desktop: search (hidden on mobile — it is a disabled placeholder) */}

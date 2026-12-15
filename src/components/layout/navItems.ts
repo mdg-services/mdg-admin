@@ -32,6 +32,7 @@ import {
   Siren,
   Target,
   ToggleRight,
+  Wallet,
   UserCog,
   Users,
   Wrench,
@@ -53,6 +54,24 @@ export interface NavItem {
    * link, it does not guard the URL.
    */
   superAdminOnly?: boolean;
+  /**
+   * Which product's sidebar the link belongs to. Absent is Dealer Kavach. Khata Kavach links live under `/khata/...`
+   * and are super-admin only for now (the switcher in `ProductSwitcher` is, too).
+   */
+  product?: Product;
+}
+
+export type Product = 'dk' | 'kk';
+
+/** Where each product opens. */
+export const PRODUCT_HOME: Record<Product, string> = { dk: '/inbox', kk: '/khata/payments' };
+
+/**
+ * The open product, from the address alone, so a pasted link never lands on the wrong sidebar. Only a super-admin can be
+ * in Khata Kavach: for anyone else `/khata/...` is just an unknown address and the Dealer Kavach sidebar stays.
+ */
+export function activeProduct(pathname: string, isSuperAdmin: boolean): Product {
+  return isSuperAdmin && (pathname === '/khata' || pathname.startsWith('/khata/')) ? 'kk' : 'dk';
 }
 
 /**
@@ -61,6 +80,10 @@ export interface NavItem {
  * can import it without a circular dependency.
  */
 export const NAV_ITEMS: NavItem[] = [
+  // Khata Kavach (the second product on this site; decision D125 in its log). One link for now: what used to arrive
+  // by email about its digital payments — a statement that would not read, a silent phone, a missing day of sales —
+  // and each pump's payments health. Super-admin only, with the route in `App.tsx` wrapped to match.
+  { to: '/khata/payments', label: 'Payments health', icon: Wallet, superAdminOnly: true, product: 'kk' },
   // Leads sits above everything, by the owner's request (24 Oct 2026): everyone
   // who wrote to us on WhatsApp, asked for a call or was added by the team,
   // kept on one list until they say no, ask us to

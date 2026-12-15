@@ -188,6 +188,13 @@ const MockDrillsPage = React.lazy(
     })),
   ),
 );
+const KhataPaymentsPage = React.lazy(
+  retryImport(() =>
+    import('@/pages/khata/KhataPaymentsPage').then((m) => ({
+      default: m.KhataPaymentsPage,
+    })),
+  ),
+);
 const KkSigninsPage = React.lazy(
   retryImport(() =>
     import('@/pages/kkSignins/KkSigninsPage').then((m) => ({
@@ -745,6 +752,18 @@ export default function App() {
           {/* Every ask for a Khata Kavach WhatsApp code and what became of it, behind the
               `kk_code_not_delivered` alert. Super-admin: it shows pump owners' numbers.
               Keep in step with `superAdminOnly` in navItems.ts. */}
+          {/* The second product on this site: Khata Kavach's digital-payments health (what used to be emailed).
+              Super-admin only; keep in step with `superAdminOnly` and `product: 'kk'` in navItems.ts. */}
+          <Route
+            path="khata/payments"
+            element={
+              <RequireSuperAdmin>
+                <LazyPage>
+                  <KhataPaymentsPage />
+                </LazyPage>
+              </RequireSuperAdmin>
+            }
+          />
           <Route
             path="kk-signins"
             element={
