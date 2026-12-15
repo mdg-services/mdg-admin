@@ -242,6 +242,13 @@ export function dealerReceives(action: MoneyAction): DealerReceivesPreview {
           words: action.resend ? `${RAZORPAY_LINK_TEXT} This is a second send.` : RAZORPAY_LINK_TEXT,
         });
         lines.push({ channel: 'whatsapp', words: WHATSAPP_BILL_TEXT });
+        if (action.resend) {
+          lines.push({
+            channel: 'app_chat',
+            words:
+              'When the bill goes by the WhatsApp template, one quiet line in the app\'s chat: "We have sent your bill again. Please check WhatsApp." No notification.',
+          });
+        }
         notes.push(RAZORPAY_REMINDERS);
       } else {
         charged = `Nothing is taken. They pay ${amount} by UPI or bank, and you record it when it comes.`;
@@ -254,7 +261,8 @@ export function dealerReceives(action: MoneyAction): DealerReceivesPreview {
       if (action.firstEver) {
         lines.push({
           channel: 'app_chat',
-          words: 'One quiet line in the app\'s chat: "Your bill has been sent." No notification.',
+          words:
+            'One quiet line in the app\'s chat: "Your bill has been sent." If portal logins are missing, the login box follows it there. No notification for either.',
         });
       }
       if (!action.resend) {
