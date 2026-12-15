@@ -13,7 +13,6 @@ import {
   useToast,
 } from '@/components/ui';
 import { useLoginMutation } from '@/hooks/api/useAuth';
-import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { ApiError } from '@/lib/api';
 import { useAuthStore } from '@/store/auth';
 import { loginSchema, type LoginInput } from '@dk/shared/schemas';
@@ -29,11 +28,7 @@ export function LoginPage() {
   // The server's refusal, held so it can sit under the button on a phone. See
   // the `role="alert"` line below the form.
   const [signInError, setSignInError] = React.useState<string | null>(null);
-  // The reveal is a phone affordance and is hidden at md. Reading the
-  // breakpoint here too means a rotation to landscape (852x393 is already
-  // `md`) cannot strand the field in plain text with no control to undo it.
-  const isMd = useMediaQuery('(min-width: 768px)');
-  const revealed = showPassword && !isMd;
+  const revealed = showPassword;
 
   const {
     register,
@@ -115,21 +110,20 @@ export function LoginPage() {
                 (`generatePassword(14)`), typed blind on a phone keyboard with
                 no pinch-zoom to check what landed — so a typo and a wrong
                 password produce the same "Sign-in failed" toast. The reveal is
-                below md only, and the field's padding goes back to `px-3` at
-                md, so a desktop sign-in is untouched. */}
+                shown at every width. */}
             <div className="relative">
               <Input
                 id="password"
                 type={revealed ? 'text' : 'password'}
                 autoComplete="current-password"
-                className="pr-12 md:pr-3"
+                className="pr-12"
                 invalid={!!errors.password}
                 {...register('password')}
               />
               <IconButton
                 aria-label={revealed ? 'Hide password' : 'Show password'}
                 size="sm"
-                className="absolute right-0.5 top-1/2 -translate-y-1/2 md:hidden"
+                className="absolute right-0.5 top-1/2 -translate-y-1/2"
                 onClick={() => setShowPassword((v) => !v)}
               >
                 {revealed ? (
