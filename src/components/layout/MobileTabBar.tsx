@@ -41,7 +41,8 @@ export function MobileTabBar({ className }: { className?: string }) {
   ).filter((i): i is (typeof NAV_ITEMS)[number] => Boolean(i));
 
   const moreItems = NAV_ITEMS.filter(
-    (i) => !BOTTOM_TAB_ROUTES.includes(i.to) && (!i.superAdminOnly || isSuperAdmin),
+    (i) =>
+      (i.product ?? 'dk') === 'dk' && !BOTTOM_TAB_ROUTES.includes(i.to) && (!i.superAdminOnly || isSuperAdmin),
   );
 
   // Two sections in the sheet: what is opened every day, and the super-admin
