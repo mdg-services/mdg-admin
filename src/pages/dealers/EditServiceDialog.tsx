@@ -146,6 +146,14 @@ export function EditServiceDialog({
   const hasChanges = Object.keys(patch).length > 0;
   const reschedules =
     patch.cadence !== undefined || patch.customCron !== undefined;
+  // A new shift time also moves this outlet's data pull and its DSR to follow
+  // the close (the server does it), so the note below must not say they stay.
+  const movesTimers =
+    !reschedules &&
+    service?.serviceId === 'iras-shift-data' &&
+    patch.config?.shiftTime !==
+      (baselineConfig as Record<string, unknown>).shiftTime &&
+    patch.config !== undefined;
 
   async function handleSubmit() {
     if (!service || !hasChanges || cronError) return;
@@ -274,7 +282,9 @@ export function EditServiceDialog({
           <p className="text-xs text-text-subtle" aria-live="polite">
             {!hasChanges
               ? 'Nothing changed yet.'
-              : !reschedules
+              : movesTimers
+                ? 'Saving a new shift time also moves this outlet’s data pull and its Daily Sales Report to follow the close.'
+                : !reschedules
                 ? 'Saving updates the config only; the schedule and next run stay as they are.'
                 : service.status !== 'ACTIVE'
                   ? 'Saving updates the schedule, but a paused service gets no next run until you resume it.'
