@@ -119,6 +119,7 @@ export const STATE_WORDS: Record<FuelOrderView['state'], { label: string; intent
 const SUBMIT_REASON_WORDS: Record<string, string> = {
   min_tt_capacity: 'Less than the smallest tanker the plant sends.',
   shortage_of_funds: 'Not enough money in the outlet’s account with IndianOil.',
+  credit_hold: 'IndianOil is holding the outlet’s credit: the limit’s review date has passed. Only the sales officer or area office can lift it; the owner was told.',
   other: 'The portal gave another reason (its words are below).',
   form_mismatch: 'The filled form did not match the order, so Submit was not pressed.',
   product_not_on_portal: 'A fuel in the order is not on this outlet’s list on the portal.',
