@@ -1151,7 +1151,7 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'రద్దు చేసిన తర్వాత దాన్ని వెనక్కి తీసుకోలేము.',
   'Reply "yes" to cancel it': 'దీన్ని రద్దు చేయడానికి "అవును" అని బదులివ్వండి',
   '{length} orders went on the portal{n2}': '{length} ఆర్డర్లు పోర్టల్ లో పెట్టబడ్డాయి{n2}',
-  'Orders already there are taken off: {n1}': 'ఇప్పటికే ఉన్న ఆర్డర్లు తీసివేయబడ్డాయి: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'ఇప్పటికే ఇచ్చిన ఆర్డర్ల పరిమాణాన్ని దీని నుండి తగ్గించి లెక్కించాం: {n1}',
   'The portal said: "{how}"': 'పోర్టల్ ఇలా చెప్పింది: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
     '⚠ గత సారి డబ్బు సరిపోలేదు — డబ్బు ఉంటేనే ఇది వెళ్తుంది',

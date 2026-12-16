@@ -486,7 +486,7 @@ export const words: Readonly<Record<string, string>> = {
   '{length} orders went on the portal{n2}': '{length} ഓർഡറുകൾ പോർട്ടലിൽ പോയി{n2}',
   'Suggestion from the load plan ({planDay}){n2}: {linesText}':
     'ലോഡ് പ്ലാനിൽ നിന്നുള്ള നിർദ്ദേശം ({planDay}){n2}: {linesText}',
-  'Orders already there are taken off: {n1}': 'ഇതിനകം ഉള്ള ഓർഡറുകൾ എടുത്തുമാറ്റുന്നു: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'ഇതിനകം നൽകിയ ഓർഡറുകളുടെ അളവ് ഇതിൽ നിന്ന് കുറച്ചിരിക്കുന്നു: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'മുൻപത്തെ ഓർഡർ{n1}{n2}: {linesText}',
   'The portal said: "{how}"': 'പോർട്ടൽ പറഞ്ഞത്: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':

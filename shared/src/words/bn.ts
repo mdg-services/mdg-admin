@@ -1159,7 +1159,7 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'একবার বাতিল করলে আর ফেরানো যায় না।',
   'Reply "yes" to cancel it': 'বাতিল করতে "হ্যাঁ" লিখে উত্তর দিন',
   '{length} orders went on the portal{n2}': 'পোর্টালে {length}টা অর্ডার গেছে{n2}',
-  'Orders already there are taken off: {n1}': 'আগে থেকে থাকা অর্ডার সরিয়ে দেওয়া হয়েছে: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'আগে থেকে দেওয়া অর্ডারের পরিমাণ এখান থেকে কমিয়ে ধরা হয়েছে: {n1}',
   'The portal said: "{how}"': 'পোর্টাল বলেছে: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
     '⚠ গতবার টাকা কম পড়েছিল — টাকা থাকলেই তবে এটা যাবে',

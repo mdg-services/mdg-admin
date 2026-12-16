@@ -1199,7 +1199,7 @@ export const words: Readonly<Record<string, string>> = {
   '{length} orders went on the portal{n2}': '{length} ஆர்டர்கள் போர்ட்டலில் போடப்பட்டன{n2}',
   'Suggestion from the load plan ({planDay}){n2}: {linesText}':
     'லோடு திட்டத்திலிருந்து பரிந்துரை ({planDay}){n2}: {linesText}',
-  'Orders already there are taken off: {n1}': 'ஏற்கனவே உள்ள ஆர்டர்கள் நீக்கப்பட்டுள்ளன: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'ஏற்கனவே கொடுத்த ஆர்டர்களின் அளவு இதிலிருந்து கழிக்கப்பட்டுள்ளது: {n1}',
   'The portal said: "{how}"': 'போர்ட்டல் சொன்னது: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
     '⚠ கடந்த முறை பணம் போதவில்லை — பணம் இருந்தால் மட்டுமே இது நடக்கும்',

@@ -486,7 +486,7 @@ export const words: Readonly<Record<string, string>> = {
   '{length} orders went on the portal{n2}': 'પોર્ટલ પર {length} ઓર્ડર ગયા{n2}',
   'Suggestion from the load plan ({planDay}){n2}: {linesText}':
     'લોડ પ્લાન પરથી આવેલો સુઝાવ આ મુજબ છે ({planDay}){n2}: {linesText}',
-  'Orders already there are taken off: {n1}': 'પહેલેથી રહેલા ઓર્ડર કાઢી નાખવામાં આવે છે: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'પહેલેથી આપેલા ઓર્ડરનો જથ્થો આમાંથી ઓછો ગણ્યો છે: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'અગાઉનો ઓર્ડર{n1}{n2} આ મુજબ હતો: {linesText}',
   'The portal said: "{how}"': 'પોર્ટલે કહ્યું: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':

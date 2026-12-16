@@ -2092,7 +2092,7 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'ایک بار منسوخ ہونے کے بعد اسے واپس نہیں کیا جا سکتا۔',
   'Reply "yes" to cancel it': 'اسے منسوخ کرنے کے لیے "جی ہاں" لکھیں',
   '{length} orders went on the portal{n2}': '{length} آرڈر پورٹل پر لگ گئے{n2}',
-  'Orders already there are taken off: {n1}': 'پہلے سے موجود آرڈر ہٹا دیے جاتے ہیں: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'پہلے سے دیے گئے آرڈرز کی مقدار اس میں سے کم کر دی گئی ہے: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'پہلے کا آرڈر{n1}{n2}: {linesText}',
   'The portal said: "{how}"': 'پورٹل نے کہا: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':

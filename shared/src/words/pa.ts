@@ -487,7 +487,7 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'ਇੱਕ ਵਾਰ ਰੱਦ ਹੋ ਗਿਆ ਤਾਂ ਇਹ ਪਹਿਲਾਂ ਵਾਂਗ ਨਹੀਂ ਹੋ ਸਕਦਾ।',
   'Reply "yes" to cancel it': 'ਰੱਦ ਕਰਨ ਲਈ "ਹਾਂ" ਲਿਖੋ',
   '{length} orders went on the portal{n2}': "{length} ਆਰਡਰ ਪੋਰਟਲ 'ਤੇ ਗਏ{n2}",
-  'Orders already there are taken off: {n1}': 'ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਆਰਡਰ ਹਟਾ ਦਿੱਤੇ ਗਏ ਹਨ: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'ਪਹਿਲਾਂ ਦਿੱਤੇ ਆਰਡਰਾਂ ਦੀ ਮਾਤਰਾ ਇਸ ਵਿੱਚੋਂ ਘਟਾ ਦਿੱਤੀ ਗਈ ਹੈ: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'ਪਹਿਲਾਂ ਵਾਲਾ ਆਰਡਰ{n1}{n2}: {linesText}',
   'The portal said: "{how}"': 'ਪੋਰਟਲ ਨੇ ਕਿਹਾ: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':

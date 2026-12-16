@@ -2661,7 +2661,7 @@ export const words: Readonly<Record<string, string>> = {
   'Last time the portal did not cancel it: "{earlier}"':
     'मागच्या वेळी पोर्टलने ती रद्द केली नाही: "{earlier}"',
   '{length} orders went on the portal{n2}': '{length} ऑर्डर पोर्टलवर लावल्या गेल्या{n2}',
-  'Orders already there are taken off: {n1}': 'आधीपासून असलेल्या ऑर्डर काढल्या जातात: {n1}',
+  'Orders already there are subtracted from this: {n1}': 'आधीच दिलेल्या ऑर्डरचे प्रमाण यातून कमी धरले आहे: {n1}',
   'The portal said: "{how}"': 'पोर्टलने सांगितले: "{how}"',
   '{n1}: {linesText} (from your usual tanker of {klText} KL)':
     '{n1}: {linesText} (तुमच्या नेहमीच्या {klText} KL च्या टँकरमधून)',
