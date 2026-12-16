@@ -4394,6 +4394,30 @@ export const words: Readonly<Record<string, string>> = {
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ట్యాంకర్ 50 నుంచి 100 లీటర్లు తక్కువ వస్తే నిండిన ట్యాంక్‌లో తెలియదు, ఆ తగ్గుదల పెరుగుతూ పోతుంది. మేము రోజూ IRAS నుంచి మొత్తం లెక్క సరిచూస్తాం, మీరు ఏమీ చేయక్కర్లేదు.',
   'Choose other dates': 'వేరే తేదీ ఎంచుకోండి',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ట్యాంక్ {tank}: దీని గేజ్ IRAS లో రీడింగ్ ఇవ్వడం లేదు, అందుకే నూనె లెక్క సరిచూడలేం.',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ట్యాంక్ {tank}: ఒక ట్యాంకర్ ఇన్వాయిస్ IRAS లో నింపలేదు. అక్కడ నింపి మళ్లీ అడగండి.',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ట్యాంక్ {tank}: IRAS లో దీని కొత్త లెక్కలు ఒకదానితో ఒకటి సరిపోవడం లేదు, అందుకే పంపలేదు.',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ట్యాంక్ {tank}: దీని కొన్ని తాజా అమ్మకాలు ఇంకా IRAS కి చేరకపోయి ఉండవచ్చు. రేపు మళ్లీ అడగండి.',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ట్యాంక్ {tank}: ఇంకా లెక్క రాలేదు. ట్యాంక్ {litres} L కంటే తగ్గి, నింపాక, మళ్లీ తగ్గినప్పుడు వస్తుంది.',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ఇదే అన్నిటికంటే కొత్త లెక్క, ఇప్పుడే IRAS చూసి చేసింది. ట్యాంక్‌లో నూనె మళ్లీ తగ్గినప్పుడు తర్వాతి లెక్క వస్తుంది.',
+  'We checked IRAS just now. There is no result to send yet.':
+    'మేము ఇప్పుడే IRAS చూశాం. పంపడానికి ఇంకా ఏ లెక్కా రాలేదు.',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS లో మీ పంప్‌లో ట్యాంక్ {tank} కనిపించడం లేదు. ట్యాంక్ నంబర్ ఒకసారి చూడండి.',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ఇప్పుడు సరిగ్గా తెరుచుకోవడం లేదు, అందుకే ట్యాంక్ లెక్క సరిచూడలేకపోయాం. 10-15 నిమిషాల తర్వాత మళ్లీ అడగండి.',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS మీ లాగిన్ ఒప్పుకోలేదు, అందుకే ట్యాంక్ లెక్క సరిచూడలేకపోయాం. మేము చూసి ఇక్కడే చెబుతాం.',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ఈ రోజు IRAS లో మీ ట్యాంకులు చాలాసార్లు చూశాం. రేపు మళ్లీ అడగండి.',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'మేము ఇంకా IRAS నుంచి మీ పంప్ గత నెల వివరాలు చదువుతున్నాం. ఒక గంట తర్వాత మళ్లీ అడగండి.',
   'Tankers in between': 'మధ్యలో వచ్చిన ట్యాంకర్లు',
   'Sold from each nozzle': 'ఒక్కో నాజిల్ అమ్మకం',
   'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':

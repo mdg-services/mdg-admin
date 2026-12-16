@@ -4457,6 +4457,30 @@ export const words: Readonly<Record<string, string>> = {
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ടാങ്കർ 50 മുതൽ 100 ലിറ്റർ വരെ കുറഞ്ഞാൽ നിറഞ്ഞ ടാങ്കിൽ അറിയാനാവില്ല, ആ കുറവ് കൂടിക്കൂടി വരും. ഞങ്ങൾ ദിവസവും IRAS-ൽ നിന്ന് മുഴുവൻ കണക്കും ഒത്തുനോക്കുന്നു, നിങ്ങൾ ഒന്നും ചെയ്യേണ്ട.',
   'Choose other dates': 'മറ്റൊരു തീയതി തിരഞ്ഞെടുക്കുക',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ടാങ്ക് {tank}: ഇതിന്റെ ഗേജ് IRAS-ൽ റീഡിങ് നൽകുന്നില്ല, അതിനാൽ ഇന്ധനക്കണക്ക് ഒത്തുനോക്കാനാവില്ല.',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ടാങ്ക് {tank}: ഒരു ടാങ്കറിന്റെ ഇൻവോയ്സ് IRAS-ൽ ചേർത്തിട്ടില്ല. അവിടെ ചേർത്തിട്ട് വീണ്ടും ചോദിക്കൂ.',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ടാങ്ക് {tank}: IRAS-ൽ ഇതിന്റെ പുതിയ കണക്കുകൾ തമ്മിൽ ഒത്തുപോകുന്നില്ല, അതിനാൽ അയച്ചിട്ടില്ല.',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ടാങ്ക് {tank}: ഇതിന്റെ പുതിയ ചില വിൽപ്പനകൾ IRAS-ൽ ഇനിയും എത്തിയിട്ടുണ്ടാകില്ല. നാളെ വീണ്ടും ചോദിക്കൂ.',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ടാങ്ക് {tank}: കണക്ക് ഇതുവരെ ആയിട്ടില്ല. ടാങ്ക് {litres} L-ൽ താഴെയായി, നിറച്ച്, വീണ്ടും താഴെയാകുമ്പോൾ കണക്ക് വരും.',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ഇതാണ് ഏറ്റവും പുതിയ കണക്ക്, ഇപ്പോൾ IRAS നോക്കി എടുത്തത്. ടാങ്കിൽ ഇന്ധനം വീണ്ടും കുറയുമ്പോൾ അടുത്ത കണക്ക് വരും.',
+  'We checked IRAS just now. There is no result to send yet.':
+    'ഞങ്ങൾ ഇപ്പോൾ IRAS നോക്കി. അയയ്ക്കാൻ കണക്കൊന്നും ഇതുവരെ ആയിട്ടില്ല.',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS-ൽ നിങ്ങളുടെ പമ്പിൽ ടാങ്ക് {tank} കാണുന്നില്ല. ടാങ്ക് നമ്പർ ഒന്ന് നോക്കൂ.',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ഇപ്പോൾ ശരിയായി തുറക്കുന്നില്ല, അതിനാൽ ടാങ്കിന്റെ കണക്ക് ഒത്തുനോക്കാനായില്ല. 10-15 മിനിറ്റ് കഴിഞ്ഞ് വീണ്ടും ചോദിക്കൂ.',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS നിങ്ങളുടെ ലോഗിൻ സ്വീകരിച്ചില്ല, അതിനാൽ ടാങ്കിന്റെ കണക്ക് ഒത്തുനോക്കാനായില്ല. ഞങ്ങൾ നോക്കി ഇവിടെത്തന്നെ അറിയിക്കാം.',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ഇന്ന് IRAS-ൽ നിങ്ങളുടെ ടാങ്കുകൾ പലതവണ നോക്കി. നാളെ വീണ്ടും ചോദിക്കൂ.',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'IRAS-ൽ നിന്ന് നിങ്ങളുടെ പമ്പിന്റെ കഴിഞ്ഞ മാസം ഞങ്ങൾ ഇപ്പോഴും വായിക്കുകയാണ്. ഒരു മണിക്കൂർ കഴിഞ്ഞ് വീണ്ടും ചോദിക്കൂ.',
   'Tankers in between': 'ഇടയിൽ വന്ന ടാങ്കറുകൾ',
   'Sold from each nozzle': 'ഓരോ നോസിലിലെയും വിൽപ്പന',
   'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':

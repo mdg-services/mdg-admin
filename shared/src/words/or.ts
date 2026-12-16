@@ -1372,6 +1372,30 @@ export const words: Readonly<Record<string, string>> = {
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ଟ୍ୟାଙ୍କର 50 ରୁ 100 ଲିଟର କମ୍ ଆସିଲେ ଭର୍ତ୍ତି ଟାଙ୍କରେ ଜଣାପଡ଼େ ନାହିଁ, ଆଉ ଏହି କମ୍ ଜମି ଚାଲେ। ଆମେ ପ୍ରତିଦିନ IRAS ରୁ ପୂରା ହିସାବ ମିଳାଉ, ଆପଣଙ୍କୁ କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ।',
   'Choose other dates': 'ଅନ୍ୟ ତାରିଖ ବାଛନ୍ତୁ',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ଟାଙ୍କ {tank}: ଏହାର ଗେଜ IRAS ରେ ରିଡିଂ ଦେଉନାହିଁ, ତେଣୁ ତେଲର ହିସାବ ମିଳାଇ ହେଉନାହିଁ।',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ଟାଙ୍କ {tank}: ଗୋଟିଏ ଟ୍ୟାଙ୍କରର ଇନଭଏସ IRAS ରେ ଭରାଯାଇନାହିଁ। ସେଠାରେ ଭରି ପୁଣି ପଚାରନ୍ତୁ।',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ଟାଙ୍କ {tank}: IRAS ରେ ଏହାର ନୂଆ ହିସାବ ପରସ୍ପର ସହ ମିଳୁନାହିଁ, ତେଣୁ ଆମେ ପଠାଇନାହୁଁ।',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ଟାଙ୍କ {tank}: ଏହାର କିଛି ନୂଆ ବିକ୍ରି ହୁଏତ ଏପର୍ଯ୍ୟନ୍ତ IRAS ରେ ପହଞ୍ଚିନାହିଁ। କାଲି ପୁଣି ପଚାରନ୍ତୁ।',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ଟାଙ୍କ {tank}: ଏପର୍ଯ୍ୟନ୍ତ ହିସାବ ହୋଇନାହିଁ। ଟାଙ୍କ {litres} L ରୁ ତଳକୁ ଗଲେ, ଭରାଗଲେ ଓ ପୁଣି ତଳକୁ ଗଲେ ହେବ।',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ଏହା ସବୁଠାରୁ ନୂଆ ହିସାବ, ଏବେ IRAS ଦେଖି କରାଯାଇଛି। ଟାଙ୍କରେ ତେଲ ପୁଣି କମିଲେ ପରବର୍ତ୍ତୀ ହିସାବ ହେବ।',
+  'We checked IRAS just now. There is no result to send yet.':
+    'ଆମେ ଏବେ IRAS ଦେଖିଲୁ। ପଠାଇବା ଭଳି ହିସାବ ଏପର୍ଯ୍ୟନ୍ତ ହୋଇନାହିଁ।',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS ରେ ଆପଣଙ୍କ ପମ୍ପରେ ଟାଙ୍କ {tank} ଦେଖାଯାଉନାହିଁ। ଟାଙ୍କ ନମ୍ବର ଥରେ ଦେଖି ନିଅନ୍ତୁ।',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ଏବେ ଠିକ୍ ଭାବେ ଖୋଲୁନାହିଁ, ତେଣୁ ଟାଙ୍କର ହିସାବ ମିଳାଇ ପାରିଲୁ ନାହିଁ। 10-15 ମିନିଟ ପରେ ପୁଣି ପଚାରନ୍ତୁ।',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS ଆପଣଙ୍କ ଲଗଇନ ଗ୍ରହଣ କଲା ନାହିଁ, ତେଣୁ ଟାଙ୍କର ହିସାବ ମିଳାଇ ପାରିଲୁ ନାହିଁ। ଆମେ ଦେଖି ଏଠାରେ ଜଣାଇବୁ।',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ଆଜି IRAS ରେ ଆପଣଙ୍କ ଟାଙ୍କ ବହୁତ ଥର ଦେଖାଯାଇଛି। କାଲି ପୁଣି ପଚାରନ୍ତୁ।',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'ଆମେ ଏବେ ବି IRAS ରୁ ଆପଣଙ୍କ ପମ୍ପର ଗତ ମାସ ପଢ଼ୁଛୁ। ଏକ ଘଣ୍ଟା ପରେ ପୁଣି ପଚାରନ୍ତୁ।',
   'Tankers in between': 'ମଝିରେ ଆସିଥିବା ଟ୍ୟାଙ୍କର',
   'Sold from each nozzle': 'ପ୍ରତ୍ୟେକ ନଜଲର ବିକ୍ରି',
   'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':

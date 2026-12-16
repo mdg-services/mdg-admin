@@ -4369,6 +4369,30 @@ export const words: Readonly<Record<string, string>> = {
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ট্যাঙ্কার 50 থেকে 100 লিটার কম এলে ভরা ট্যাঙ্কে বোঝা যায় না, আর এই কমতিই জমতে থাকে। আমরা রোজ IRAS থেকে পুরো হিসাব মেলাই, আপনাকে কিছু করতে হয় না।',
   'Choose other dates': 'অন্য তারিখ বাছুন',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ট্যাঙ্ক {tank}: এর গেজ IRAS-এ রিডিং দিচ্ছে না, তাই তেলের হিসাব মেলানো যাচ্ছে না।',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ট্যাঙ্ক {tank}: একটা ট্যাঙ্কারের ইনভয়েস IRAS-এ ভরা নেই। সেখানে ভরে আবার জিজ্ঞাসা করুন।',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ট্যাঙ্ক {tank}: IRAS-এ এর নতুন হিসাব নিজেদের মধ্যে মিলছে না, তাই আমরা পাঠাইনি।',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ট্যাঙ্ক {tank}: এর কিছু নতুন বিক্রি হয়তো এখনও IRAS-এ পৌঁছায়নি। কাল আবার জিজ্ঞাসা করুন।',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ট্যাঙ্ক {tank}: এখনও হিসাব হয়নি। ট্যাঙ্ক {litres} L-এর নিচে নামলে, ভরা হলে, আর আবার নিচে নামলে হিসাব হবে।',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'এটা সবচেয়ে নতুন হিসাব, এইমাত্র IRAS দেখে করা। ট্যাঙ্কে তেল আবার কমলে পরের হিসাব হবে।',
+  'We checked IRAS just now. There is no result to send yet.':
+    'আমরা এইমাত্র IRAS দেখলাম। পাঠানোর মতো কোনো হিসাব এখনও হয়নি।',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS-এ আপনার পাম্পে ট্যাঙ্ক {tank} দেখা যাচ্ছে না। ট্যাঙ্কের নম্বরটা একবার দেখে নিন।',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS এখন ঠিকমতো খুলছে না, তাই ট্যাঙ্কের হিসাব মেলাতে পারিনি। 10-15 মিনিট পরে আবার জিজ্ঞাসা করুন।',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS আপনার লগইন নেয়নি, তাই ট্যাঙ্কের হিসাব মেলাতে পারিনি। আমরা দেখে এখানেই জানাব।',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'আজ IRAS-এ আপনার ট্যাঙ্ক অনেকবার দেখা হয়েছে। কাল আবার জিজ্ঞাসা করুন।',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'আমরা এখনও IRAS থেকে আপনার পাম্পের গত এক মাস পড়ছি। এক ঘণ্টা পরে আবার জিজ্ঞাসা করুন।',
   'Tankers in between': 'মাঝে আসা ট্যাঙ্কার',
   'Sold from each nozzle': 'প্রতিটি নজলের বিক্রি',
   'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':

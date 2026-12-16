@@ -4346,6 +4346,30 @@ export const words: Readonly<Record<string, string>> = {
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ٹینکر 50 سے 100 لیٹر کم آئے تو بھرے ٹینک میں پتا نہیں چلتا، اور یہی کمی جڑتی جاتی ہے۔ ہم روز IRAS سے پورا حساب ملاتے ہیں، آپ کو کچھ نہیں کرنا۔',
   'Choose other dates': 'دوسری تاریخ چنیے',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ٹینک {tank}: اس کی گیج IRAS میں ریڈنگ نہیں دے رہی، اس لیے تیل کا حساب نہیں مل سکتا۔',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ٹینک {tank}: ایک ٹینکر کا انوائس IRAS میں نہیں بھرا ہے۔ اسے وہاں بھر کر پھر پوچھ لیجیے۔',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ٹینک {tank}: IRAS میں اس کے نئے اعداد آپس میں نہیں مل رہے، اس لیے ہم نے نہیں بھیجے۔',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ٹینک {tank}: اس کی کچھ تازہ فروخت شاید ابھی IRAS میں نہیں پہنچی۔ کل پھر پوچھ لیجیے۔',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ٹینک {tank}: ابھی حساب نہیں بنا۔ ٹینک {litres} L سے نیچے جائے، بھرے، اور پھر نیچے جائے، تب بنے گا۔',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'یہ سب سے نیا حساب ہے، ابھی IRAS دیکھ کر بنایا ہے۔ ٹینک پھر خالی ہونے پر اس کا اگلا حساب بنے گا۔',
+  'We checked IRAS just now. There is no result to send yet.':
+    'ہم نے ابھی IRAS میں دیکھا۔ بھیجنے لائق کوئی حساب ابھی نہیں بنا ہے۔',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS میں آپ کے پمپ پر ٹینک {tank} نہیں دکھ رہا۔ ٹینک کا نمبر ایک بار دیکھ لیجیے۔',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ابھی ٹھیک سے نہیں کھل رہا، اس لیے ٹینک کا حساب نہیں ملا پائے۔ 10-15 منٹ بعد پھر پوچھ لیجیے۔',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS نے آپ کا لاگ ان نہیں مانا، اس لیے ٹینک کا حساب نہیں ملا پائے۔ ہم دیکھ کر یہیں بتاتے ہیں۔',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'آج IRAS پر آپ کے ٹینک بہت بار دیکھ چکے ہیں۔ کل پھر پوچھ لیجیے۔',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'ہم ابھی IRAS سے آپ کے پمپ کا پچھلا مہینہ پڑھ رہے ہیں۔ ایک گھنٹے بعد پھر پوچھ لیجیے۔',
   'Tankers in between': 'بیچ میں آئے ٹینکر',
   'Sold from each nozzle': 'ہر نوزل کی فروخت',
   'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
