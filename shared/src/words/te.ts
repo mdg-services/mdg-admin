@@ -814,8 +814,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump open round the clock': 'పెట్రోల్ బంక్ రోజంతా తెరిచి ఉంటుంది',
   'Pump hours are not on the portal': 'పెట్రోల్ బంక్ సమయాలు పోర్టల్ లో లేవు',
   'Time windows of the day': 'రోజులోని సమయ విండోలు',
-  "IndianOil's names for these windows": 'ఈ విండోలకు IndianOil పెట్టిన పేర్లు',
-  'These are the names on the portal.': 'ఇవి పోర్టల్ లో ఉన్న పేర్లు.',
   'so far': 'ఇప్పటివరకు',
   'done, {n} missed': 'పూర్తయ్యాయి, {n} మిస్ అయ్యాయి',
   '1 water check was missed': '1 నీటి తనిఖీ మిస్ అయింది',
@@ -1587,8 +1585,6 @@ export const words: Readonly<Record<string, string>> = {
   'available limit {v}': 'అందుబాటులో ఉన్న లిమిట్ {v}',
   'due {v}{n2}': 'బాకీ {v}{n2}',
   'overdue {v}': 'గడువు దాటిన బాకీ {v}',
-  'paid in advance {v}': 'ముందుగా చెల్లించినది {v}',
-  'Your last credit report ({asOf}): {list}.': 'మీ చివరి క్రెడిట్ రిపోర్ట్ ({asOf}): {list}.',
   'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
     'మీ ఖాతా Cash & Carry లో ఉంది — క్రెడిట్ లేదు; ఆర్డర్ కు ముందే డబ్బు జమ చేయాలి.',
   "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
@@ -2598,20 +2594,12 @@ export const words: Readonly<Record<string, string>> = {
     'అధికారుల దగ్గర రెన్యూ చేయించండి. ఏమీ అప్‌లోడ్ చేయనవసరం లేదు.',
   'Papers running out (as of {fmtDay})': 'గడువు ముగియబోతున్న పత్రాలు ({fmtDay} నాటి స్థితి)',
   Pending: 'పెండింగ్',
-  'Pending — needs attention': 'పెండింగ్ — దృష్టి అవసరం',
   'Carried forward': 'తరువాతికి తీసుకెళ్లారు',
   confirmed: 'నిర్ధారించబడింది',
   'Daily target': 'రోజువారీ లక్ష్యం',
-  'No confirmed submissions for this day yet.': 'ఈ రోజుకు నిర్ధారించిన సబ్మిషన్లు ఇంకా లేవు.',
   'Confirmation screenshots': 'నిర్ధారణ స్క్రీన్షాట్లు',
   Confirmation: 'నిర్ధారణ',
-  'No confirmation screenshots saved yet.': 'నిర్ధారణ స్క్రీన్షాట్లు ఇంకా సేవ్ కాలేదు.',
-  'Nightly summary sent to your chat.': 'రాత్రి సారాంశం మీ చాట్ కు పంపాము.',
-  'Summary scheduled for 10 pm IST the following day.':
-    'సారాంశం మరుసటి రోజు రాత్రి 10 గంటలకు IST పంపేలా సెట్ చేశాము.',
   Day: 'రోజు',
-  'Could not load Darpan reports.': 'Darpan రిపోర్ట్ లు లోడ్ చేయలేకపోయాము.',
-  'No Darpan entries for this period.': 'ఈ కాలానికి Darpan ఎంట్రీలు లేవు.',
   'Density register page': 'సాంద్రత రిజిస్టర్ పేజీ',
   'One flat photo of that day’s density register page, with the date and every line readable.':
     'ఆ రోజు సాంద్రత రిజిస్టర్ పేజీ యొక్క ఒక చదునైన ఫోటో, తేదీ, ప్రతి లైన్ స్పష్టంగా చదవగలిగేలా ఉండాలి.',
@@ -4401,7 +4389,7 @@ export const words: Readonly<Record<string, string>> = {
   'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
     'ట్యాంక్ {tank}: IRAS లో దీని కొత్త లెక్కలు ఒకదానితో ఒకటి సరిపోవడం లేదు, అందుకే పంపలేదు.',
   'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
-    'ట్యాంక్ {tank}: దీని కొన్ని తాజా అమ్మకాలు ఇంకా IRAS కి చేరకపోయి ఉండవచ్చు. రేపు మళ్లీ అడగండి.',
+    'ట్యాంక్ {tank}: దీని కొన్ని తాజా అమ్మకాలు ఇంకా IRAS కి చేరి ఉండకపోవచ్చు. రేపు మళ్లీ అడగండి.',
   'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
     'ట్యాంక్ {tank}: ఇంకా లెక్క రాలేదు. ట్యాంక్ {litres} L కంటే తగ్గి, నింపాక, మళ్లీ తగ్గినప్పుడు వస్తుంది.',
   'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':

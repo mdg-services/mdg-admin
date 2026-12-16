@@ -846,8 +846,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump hours {from} to {to}': 'பங்க் நேரம் {from} முதல் {to} வரை',
   'Pump hours are not on the portal': 'பங்க் நேரம் போர்ட்டலில் இல்லை',
   'Time windows of the day': 'நாளின் நேர இடைவெளிகள்',
-  "IndianOil's names for these windows": 'இந்த இடைவெளிகளுக்கு IndianOil வைத்துள்ள பெயர்கள்',
-  'These are the names on the portal.': 'இவை போர்ட்டலில் உள்ள பெயர்கள்.',
   'so far': 'இதுவரை',
   'done, {n} missed': 'முடிந்தது, {n} தவறவிடப்பட்டன',
   '1 water check was missed': '1 தண்ணீர் சரிபார்ப்பு தவறவிடப்பட்டது',
@@ -1653,8 +1651,6 @@ export const words: Readonly<Record<string, string>> = {
   'available limit {v}': 'கிடைக்கும் வரம்பு {v}',
   'due {v}{n2}': 'செலுத்த வேண்டியது {v}{n2}',
   'overdue {v}': 'காலக்கெடு தாண்டியது {v}',
-  'paid in advance {v}': 'முன்கூட்டியே செலுத்தியது {v}',
-  'Your last credit report ({asOf}): {list}.': 'உங்கள் கடைசி கிரெடிட் ரிப்போர்ட் ({asOf}): {list}.',
   'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
     'உங்கள் கணக்கு Cash & Carry இல் உள்ளது — கிரெடிட் இல்லை; ஆர்டருக்கு முன்பே பணம் இருக்க வேண்டும்.',
   "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
@@ -2720,23 +2716,13 @@ export const words: Readonly<Record<string, string>> = {
     'சம்பந்தப்பட்ட அதிகார அமைப்பிடம் புதுப்பியுங்கள். பதிவேற்ற எதுவும் இல்லை.',
   'Papers running out (as of {fmtDay})': 'முடியப்போகும் ஆவணங்கள் ({fmtDay} நிலவரப்படி)',
   Pending: 'நிலுவையில்',
-  'Pending — needs attention': 'நிலுவையில் — கவனம் தேவை',
   'Carried forward': 'அடுத்ததற்கு எடுத்துச் செல்லப்பட்டது',
   confirmed: 'உறுதிசெய்யப்பட்டது',
   'Daily target': 'தினசரி இலக்கு',
-  'No confirmed submissions for this day yet.':
-    'இந்த நாளுக்கு இன்னும் உறுதிசெய்யப்பட்ட சமர்ப்பிப்புகள் இல்லை.',
   'Confirmation screenshots': 'உறுதிப்படுத்தல் ஸ்கிரீன்ஷாட்கள்',
   Confirmation: 'உறுதிப்படுத்தல்',
-  'No confirmation screenshots saved yet.':
-    'உறுதிப்படுத்தல் ஸ்கிரீன்ஷாட்கள் இன்னும் சேமிக்கப்படவில்லை.',
-  'Nightly summary sent to your chat.': 'இரவு சுருக்கம் உங்கள் சாட்டிற்கு அனுப்பப்பட்டது.',
-  'Summary scheduled for 10 pm IST the following day.':
-    'சுருக்கம் மறுநாள் இரவு 10 மணிக்கு (IST) அனுப்ப திட்டமிடப்பட்டுள்ளது.',
   'Darpan reports': 'Darpan ரிப்போர்ட்டுகள்',
   Day: 'நாள்',
-  'Could not load Darpan reports.': 'Darpan ரிப்போர்ட்டுகளை ஏற்ற முடியவில்லை.',
-  'No Darpan entries for this period.': 'இந்தக் காலத்திற்கு Darpan பதிவுகள் இல்லை.',
   'Density register page': 'அடர்த்தி ரெஜிஸ்டர் பக்கம்',
   'One flat photo of that day’s density register page, with the date and every line readable.':
     'அந்த நாளின் அடர்த்தி ரெஜிஸ்டர் பக்கத்தின் ஒரே தட்டையான போட்டோ, தேதியும் ஒவ்வொரு வரியும் தெளிவாகப் படிக்கும்படி இருக்க வேண்டும்.',

@@ -1032,8 +1032,6 @@ export const words: Readonly<Record<string, string>> = {
   'available limit {v}': 'ઉપલબ્ધ લિમિટ {v}',
   'due {v}{n2}': 'બાકી {v}{n2}',
   'overdue {v}': 'મુદત વીતી ગઈ {v}',
-  'paid in advance {v}': 'અગાઉથી ચૂકવેલ {v}',
-  'Your last credit report ({asOf}): {list}.': 'તમારો છેલ્લો ક્રેડિટ રિપોર્ટ ({asOf}): {list}.',
   'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
     'તમારું ખાતું Cash & Carry પર છે — ક્રેડિટ નથી; ઓર્ડર પહેલાં પૈસા જમા હોવા જોઈએ.',
   "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
@@ -2561,8 +2559,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump open round the clock': 'પંપ આખો દિવસ-રાત ખુલ્લો રહે છે',
   'Pump hours are not on the portal': 'પોર્ટલ પર પંપનો સમય નથી',
   'Time windows of the day': 'દિવસના સમયગાળા',
-  "IndianOil's names for these windows": 'આ સમયગાળા માટે IndianOil ના નામ',
-  'These are the names on the portal.': 'આ પોર્ટલ પરના નામ છે.',
   'so far': 'અત્યાર સુધી',
   'done, {n} missed': 'થઈ ગયું, {n} ચૂકી ગયા',
   '1 water check was missed': 'પાણીની 1 તપાસ ચૂકી ગઈ',
@@ -2618,20 +2614,12 @@ export const words: Readonly<Record<string, string>> = {
   'All fine': 'બધું બરાબર',
   Info: 'માહિતી',
   Pending: 'બાકી',
-  'Pending — needs attention': 'બાકી — ધ્યાન જોઈએ',
   'Carried forward': 'આગળ લઈ જવાયું',
   confirmed: 'પુષ્ટિ થઈ',
   'Daily target': 'રોજનું લક્ષ્ય',
-  'No confirmed submissions for this day yet.': 'આ દિવસ માટે હજી કોઈ પુષ્ટિ થયેલી સબમિશન નથી.',
   'Confirmation screenshots': 'પુષ્ટિના સ્ક્રીનશૉટ',
   Confirmation: 'પુષ્ટિ',
-  'No confirmation screenshots saved yet.': 'પુષ્ટિના સ્ક્રીનશૉટ હજી સાચવ્યા નથી.',
-  'Nightly summary sent to your chat.': 'રાતનો સારાંશ તમારી ચેટમાં મોકલ્યો.',
-  'Summary scheduled for 10 pm IST the following day.':
-    'સારાંશ આવતા દિવસે રાત્રે 10 વાગ્યે IST મોકલવાનો છે.',
   Day: 'દિવસ',
-  'Could not load Darpan reports.': 'Darpan રિપોર્ટ લોડ થઈ શક્યા નહીં.',
-  'No Darpan entries for this period.': 'આ સમયગાળા માટે Darpan માં કોઈ એન્ટ્રી નથી.',
   '1. Download the letter and print it.\n2. Sign it and put your stamp on it.\n3. Send a photo or a scan of the signed letter here, with the button below.\nNo printer? Reply here and our team will help.':
     '1. પત્ર ડાઉનલોડ કરો અને તેની પ્રિન્ટ કાઢો.\n2. તેના પર સહી કરો અને તમારો સિક્કો લગાવો.\n3. નીચેના બટનથી સહી કરેલા પત્રનો ફોટો અથવા સ્કેન અહીં મોકલો.\nપ્રિન્ટર નથી? અહીં જવાબ આપો અને અમારી ટીમ મદદ કરશે.',
   'Your calibration subsidy claim for {en} needs a letter signed by you. We have made the letter for you — it is attached to this message.\n{en2}':

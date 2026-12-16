@@ -366,8 +366,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump open round the clock': 'ପମ୍ପ ଦିନରାତି ଖୋଲା',
   'Pump hours are not on the portal': 'ପମ୍ପ ସମୟ ପୋର୍ଟାଲରେ ନାହିଁ',
   'Time windows of the day': 'ଦିନର ସମୟ ଅବଧି',
-  "IndianOil's names for these windows": 'ଏହି ସମୟ ଅବଧିଗୁଡ଼ିକ ପାଇଁ IndianOil ର ନାମଗୁଡ଼ିକ',
-  'These are the names on the portal.': 'ଏଗୁଡ଼ିକ ପୋର୍ଟାଲରେ ଥିବା ନାମ।',
   'so far': 'ଏପର୍ଯ୍ୟନ୍ତ',
   'done, {n} missed': 'ହୋଇଛି, {n} ଛୁଟିଛି',
   '1 water check was missed': '1 ଟି ପାଣି ଯାଞ୍ଚ ଛୁଟିଛି',

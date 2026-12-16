@@ -822,8 +822,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump open round the clock': 'পাম্প সারাক্ষণ খোলা',
   'Pump hours are not on the portal': 'পাম্পের খোলা থাকার সময় পোর্টালে নেই',
   'Time windows of the day': 'দিনের সময়ের ভাগ',
-  "IndianOil's names for these windows": 'এই সময়ের ভাগগুলোর IndianOil-এর দেওয়া নাম',
-  'These are the names on the portal.': 'এগুলো পোর্টালে থাকা নাম।',
   'so far': 'এখন পর্যন্ত',
   'done, {n} missed': 'হয়েছে, {n}টি বাদ গেছে',
   '1 water check was missed': '1টি জল যাচাই বাদ গেছে',
@@ -1604,8 +1602,6 @@ export const words: Readonly<Record<string, string>> = {
   'available limit {v}': 'ব্যবহারের মতো লিমিট {v}',
   'due {v}{n2}': 'বাকি আছে {v}{n2}',
   'overdue {v}': 'মেয়াদ পেরোনো বাকি {v}',
-  'paid in advance {v}': 'আগাম দেওয়া {v}',
-  'Your last credit report ({asOf}): {list}.': 'আপনার শেষ ক্রেডিট রিপোর্ট ({asOf}): {list}।',
   'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
     'আপনার অ্যাকাউন্ট ক্যাশ অ্যান্ড ক্যারিতে আছে — কোনো ক্রেডিট নেই; অর্ডারের আগে টাকা জমা থাকতে হবে।',
   "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
@@ -2632,20 +2628,12 @@ export const words: Readonly<Record<string, string>> = {
   'Papers running out (as of {fmtDay})': 'মেয়াদ শেষ হচ্ছে এমন কাগজপত্র ({fmtDay} অনুযায়ী)',
   'total short {total}, claim short {claim}': 'মোট ঘাটতি {total}, ক্লেমের ঘাটতি {claim}',
   Pending: 'বাকি',
-  'Pending — needs attention': 'বাকি — নজর দেওয়া দরকার',
   'Carried forward': 'পরে টানা হয়েছে',
   confirmed: 'নিশ্চিত হয়েছে',
   'Daily target': 'দৈনিক লক্ষ্য',
-  'No confirmed submissions for this day yet.': 'এই দিনের জন্য এখনও কোনো নিশ্চিত জমা নেই।',
   'Confirmation screenshots': 'নিশ্চিতকরণের স্ক্রিনশট',
   Confirmation: 'নিশ্চিতকরণ',
-  'No confirmation screenshots saved yet.': 'এখনও কোনো নিশ্চিতকরণের স্ক্রিনশট সেভ করা হয়নি।',
-  'Nightly summary sent to your chat.': 'রাতের সারাংশ আপনার চ্যাটে পাঠানো হয়েছে।',
-  'Summary scheduled for 10 pm IST the following day.':
-    'সারাংশ পরের দিন রাত 10টায় (IST) পাঠানো হবে।',
   Day: 'দিন',
-  'Could not load Darpan reports.': 'Darpan রিপোর্ট লোড করা গেল না।',
-  'No Darpan entries for this period.': 'এই সময়ের জন্য Darpan-এ কোনো এন্ট্রি নেই।',
   'Density register page': 'ঘনত্ব রেজিস্টারের পাতা',
   'One flat photo of that day’s density register page, with the date and every line readable.':
     'সেই দিনের ঘনত্ব রেজিস্টারের পাতার একটি সমতল ছবি, তারিখ ও প্রতিটি লাইন পরিষ্কার পড়া যায় এমন।',

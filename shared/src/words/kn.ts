@@ -1050,9 +1050,6 @@ export const words: Readonly<Record<string, string>> = {
   'available limit {v}': 'ಲಭ್ಯ ಮಿತಿ {v}',
   'due {v}{n2}': 'ಬಾಕಿ {v}{n2}',
   'overdue {v}': 'ಮೀರಿದ ಬಾಕಿ {v}',
-  'paid in advance {v}': 'ಮುಂಗಡ ಪಾವತಿ {v}',
-  'Your last credit report ({asOf}): {list}.':
-    'ನಿಮ್ಮ ಕೊನೆಯ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್ ({asOf} ರಂತೆ): {list}.',
   'Your account is on Cash & Carry — there is no credit; the money must be in before the order.':
     'ನಿಮ್ಮ ಖಾತೆ Cash & Carry ನಲ್ಲಿ ಇದೆ — ಕ್ರೆಡಿಟ್ ಇಲ್ಲ; ಆರ್ಡರ್‌ಗೆ ಮೊದಲೇ ಹಣ ಜಮಾ ಆಗಿರಬೇಕು.',
   "Your credit limit's review date has passed — IndianOil may hold the limit; please speak to the sales officer.":
@@ -2593,8 +2590,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump open round the clock': 'ಪೆಟ್ರೋಲ್ ಬಂಕ್ ದಿನವಿಡೀ ತೆರೆದಿರುತ್ತದೆ',
   'Pump hours are not on the portal': 'ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಸಮಯ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಇಲ್ಲ',
   'Time windows of the day': 'ದಿನದ ಸಮಯದ ವಿಂಡೋಗಳು',
-  "IndianOil's names for these windows": 'ಈ ವಿಂಡೋಗಳಿಗೆ IndianOil ಇಟ್ಟಿರುವ ಹೆಸರುಗಳು',
-  'These are the names on the portal.': 'ಇವು ಪೋರ್ಟಲ್‌ನಲ್ಲಿರುವ ಹೆಸರುಗಳು.',
   'so far': 'ಇಲ್ಲಿಯವರೆಗೆ',
   'done, {n} missed': 'ಆಗಿದೆ, {n} ತಪ್ಪಿದೆ',
   '1 water check was missed': '1 ನೀರಿನ ಪರಿಶೀಲನೆ ತಪ್ಪಿಹೋಗಿದೆ',
@@ -2650,21 +2645,13 @@ export const words: Readonly<Record<string, string>> = {
   'All fine': 'ಎಲ್ಲಾ ಸರಿಯಿದೆ',
   Info: 'ಮಾಹಿತಿ',
   Pending: 'ಬಾಕಿ ಇದೆ',
-  'Pending — needs attention': 'ಬಾಕಿ ಇದೆ — ಗಮನ ಬೇಕು',
   'Carried forward': 'ಮುಂದಕ್ಕೆ ಒಯ್ಯಲಾಗಿದೆ',
   confirmed: 'ದೃಢಪಟ್ಟಿದೆ',
   'Daily target': 'ದೈನಂದಿನ ಗುರಿ',
-  'No confirmed submissions for this day yet.': 'ಈ ದಿನಕ್ಕೆ ಇನ್ನೂ ದೃಢಪಟ್ಟ ಸಲ್ಲಿಕೆಗಳಿಲ್ಲ.',
   'Confirmation screenshots': 'ದೃಢೀಕರಣ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು',
   Confirmation: 'ದೃಢೀಕರಣ',
-  'No confirmation screenshots saved yet.': 'ಇನ್ನೂ ಯಾವುದೇ ದೃಢೀಕರಣ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸಿಲ್ಲ.',
-  'Nightly summary sent to your chat.': 'ರಾತ್ರಿಯ ಸಾರಾಂಶವನ್ನು ನಿಮ್ಮ ಚಾಟ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.',
-  'Summary scheduled for 10 pm IST the following day.':
-    'ಸಾರಾಂಶ ಮರುದಿನ ರಾತ್ರಿ 10 ಗಂಟೆ IST ಗೆ ನಿಗದಿಯಾಗಿದೆ.',
   'Darpan reports': 'Darpan ರಿಪೋರ್ಟ್‌ಗಳು',
   Day: 'ದಿನ',
-  'Could not load Darpan reports.': 'Darpan ರಿಪೋರ್ಟ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ.',
-  'No Darpan entries for this period.': 'ಈ ಅವಧಿಗೆ Darpan ನಮೂದುಗಳಿಲ್ಲ.',
   'We are still waiting for the 2 washroom photos, one from outside and one from inside. Send them below and we will file the rest.':
     'ಹೊರಗಿನಿಂದ ಒಂದು ಮತ್ತು ಒಳಗಿನಿಂದ ಒಂದು, ಒಟ್ಟು 2 ವಾಶ್‌ರೂಮ್ ಫೋಟೋಗಳಿಗಾಗಿ ನಾವು ಇನ್ನೂ ಕಾಯುತ್ತಿದ್ದೇವೆ. ಕೆಳಗೆ ಕಳುಹಿಸಿ, ಉಳಿದದ್ದನ್ನು ನಾವು ಸಲ್ಲಿಸುತ್ತೇವೆ.',
   'Round the clock': 'ಹಗಲು ರಾತ್ರಿ',
@@ -4435,7 +4422,7 @@ export const words: Readonly<Record<string, string>> = {
   'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
     'ಟ್ಯಾಂಕ್ {tank}: IRAS ನಲ್ಲಿ ಇದರ ಹೊಸ ಅಂಕಿಗಳು ಒಂದಕ್ಕೊಂದು ಹೊಂದುತ್ತಿಲ್ಲ, ಆದ್ದರಿಂದ ಕಳುಹಿಸಿಲ್ಲ.',
   'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
-    'ಟ್ಯಾಂಕ್ {tank}: ಇದರ ಕೆಲವು ಹೊಸ ಮಾರಾಟ ಇನ್ನೂ IRAS ಗೆ ತಲುಪಿಲ್ಲದಿರಬಹುದು. ನಾಳೆ ಮತ್ತೆ ಕೇಳಿ.',
+    'ಟ್ಯಾಂಕ್ {tank}: ಇದರ ಕೆಲವು ಹೊಸ ಮಾರಾಟ ಇನ್ನೂ IRAS ಗೆ ತಲುಪದಿರಬಹುದು. ನಾಳೆ ಮತ್ತೆ ಕೇಳಿ.',
   'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
     'ಟ್ಯಾಂಕ್ {tank}: ಇನ್ನೂ ಲೆಕ್ಕ ಆಗಿಲ್ಲ. ಟ್ಯಾಂಕ್ {litres} L ಗಿಂತ ಕೆಳಗೆ ಹೋಗಿ, ತುಂಬಿ, ಮತ್ತೆ ಕೆಳಗೆ ಹೋದಾಗ ಆಗುತ್ತದೆ.',
   'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':

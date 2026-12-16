@@ -2126,8 +2126,6 @@ export const words: Readonly<Record<string, string>> = {
   'Pump open round the clock': 'पंप चोवीस तास उघडा',
   'Pump hours are not on the portal': 'पंपाची वेळ पोर्टलवर नाही',
   'Time windows of the day': 'दिवसाच्या वेळेच्या खिडक्या',
-  "IndianOil's names for these windows": 'या वेळेच्या खिडक्यांची IndianOil ची नावे',
-  'These are the names on the portal.': 'ही पोर्टलवरील नावे आहेत.',
   'so far': 'आतापर्यंत',
   'done, {n} missed': 'झाले, {n} चुकले',
   '1 water check was missed': '1 पाण्याची तपासणी चुकली',
@@ -2642,21 +2640,12 @@ export const words: Readonly<Record<string, string>> = {
     'प्राधिकरणाकडून नूतनीकरण करा. काही अपलोड करायचे नाही.',
   'Papers running out (as of {fmtDay})': 'संपत आलेली कागदपत्रे ({fmtDay} पर्यंतची स्थिती)',
   Pending: 'प्रलंबित',
-  'Pending — needs attention': 'प्रलंबित — लक्ष हवे',
   'Carried forward': 'पुढे नेले',
   confirmed: 'निश्चित केले',
   'Daily target': 'रोजचे लक्ष्य',
-  'No confirmed submissions for this day yet.': 'या दिवसासाठी अजून कोणतेही निश्चित सबमिशन नाही.',
   'Confirmation screenshots': 'निश्चितीचे स्क्रीनशॉट',
   Confirmation: 'निश्चिती',
-  'No confirmation screenshots saved yet.':
-    'अजून कोणतेही निश्चितीचे स्क्रीनशॉट सेव्ह केलेले नाहीत.',
-  'Nightly summary sent to your chat.': 'रात्रीचा सारांश तुमच्या चॅटमध्ये पाठवला आहे.',
-  'Summary scheduled for 10 pm IST the following day.':
-    'सारांश पुढील दिवशी रात्री 10 वाजता IST ला ठरवला आहे.',
   Day: 'दिवस',
-  'Could not load Darpan reports.': 'Darpan रिपोर्ट लोड करता आले नाहीत.',
-  'No Darpan entries for this period.': 'या कालावधीसाठी कोणतीही Darpan नोंद नाही.',
   'simple English': 'सोपे इंग्रजी',
   'Last time the portal did not cancel it: "{earlier}"':
     'मागच्या वेळी पोर्टलने ती रद्द केली नाही: "{earlier}"',
@@ -2844,8 +2833,6 @@ export const words: Readonly<Record<string, string>> = {
   'available limit {v}': 'उपलब्ध मर्यादा {v}',
   'due {v}{n2}': 'देय {v}{n2}',
   'overdue {v}': 'मुदत उलटून गेली {v}',
-  'paid in advance {v}': 'आगाऊ भरलेले {v}',
-  'Your last credit report ({asOf}): {list}.': 'तुमचा शेवटचा क्रेडिट रिपोर्ट ({asOf}): {list}.',
   "The plant's smallest tanker is bigger than this order — {total} KL in all is too little.{n2} and order again.":
     'प्लांटचा सर्वात लहान टँकर या ऑर्डरपेक्षा मोठा आहे — एकूण {total} KL खूप कमी आहे.{n2} आणि पुन्हा ऑर्डर करा.',
   'Your fuel order was NOT placed{n1}. Nothing was ordered.':
