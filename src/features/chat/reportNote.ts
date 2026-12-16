@@ -36,6 +36,7 @@ const REPORT_KIND_NAME: Record<ReportKind, string> = {
   electrical_audit: 'Electrical audit',
   calibration_claim: 'Subsidy claim',
   paper_expiry: 'Papers running out',
+  tank_hisaab: 'Tank Hisaab',
 };
 
 /**

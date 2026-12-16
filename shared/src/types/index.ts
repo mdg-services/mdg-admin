@@ -42,6 +42,7 @@ export * from './film';
 export * from './adminAlert';
 export * from './adminAction';
 export * from './tankerDocument';
+export * from './tankHisaab';
 export * from './kkSignin';
 export * from './whatsapp';
 export * from './whatsappInbox';

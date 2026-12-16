@@ -1335,4 +1335,85 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'ରାତି {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} ପାଇଁ (ପ୍ରତ୍ୟେକ {each})',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'ସବସିଡି ଦାବି ଦାଖଲ ହୋଇଛି {fmtRs}, {fmtNozzles}',
+  'Tank Hisaab': 'ଟାଙ୍କର ହିସାବ',
+  'See tank hisaab': 'ଟାଙ୍କର ହିସାବ ଦେଖନ୍ତୁ',
+  'The fuel adds up': 'ତେଲର ହିସାବ ଠିକ୍ ଅଛି',
+  '{n} more than it should be': 'ହିସାବଠାରୁ {n} ଅଧିକ',
+  'On this much sale, a loss of up to {n} is normal.': 'ଏତିକି ବିକ୍ରିରେ {n} ପର୍ଯ୍ୟନ୍ତ କମିବା ସାଧାରଣ କଥା।',
+  'Was in the tank': 'ଟାଙ୍କରେ ଥିଲା',
+  'Came by tanker': 'ଟ୍ୟାଙ୍କରରେ ଆସିଲା',
+  'Sold from the nozzles': 'ନଜଲରୁ ବିକ୍ରି ହେଲା',
+  'Should be left': 'ଏତିକି ବଳିବା କଥା',
+  'Was left': 'ଏତିକି ବଳିଲା',
+  'What is left in the tank matches the sum.': 'ଟାଙ୍କରେ ଯାହା ବଳିଛି ତାହା ହିସାବ ସହ ମିଳୁଛି।',
+  'The tank has less fuel than it should.': 'ଟାଙ୍କରେ ହିସାବଠାରୁ କମ୍ ତେଲ ଅଛି।',
+  'The tank has more fuel than it should.': 'ଟାଙ୍କରେ ହିସାବଠାରୁ ଅଧିକ ତେଲ ଅଛି।',
+  'Net difference': 'ମୋଟ ଫରକ',
+  'Within normal loss (up to {n})': 'ସାଧାରଣ କମ୍ ଭିତରେ ({n} ପର୍ଯ୍ୟନ୍ତ)',
+  'Normal loss is up to {n}': '{n} ପର୍ଯ୍ୟନ୍ତ କମିବା ସାଧାରଣ କଥା',
+  'This much extra is normal': 'ଏତିକି ଅଧିକ ରହିବା ସାଧାରଣ କଥା',
+  'More than is normal': 'ସାଧାରଣଠାରୁ ଅଧିକ',
+  'What was actually left?': 'ପ୍ରକୃତରେ କେତେ ବଳିଲା?',
+  'Should be left (calculated)': 'ବଳିବା କଥା (ହିସାବରୁ)',
+  'Actually left (dip)': 'ପ୍ରକୃତରେ ବଳିଲା (ଡିପ୍)',
+  Difference: 'ଫରକ',
+  'Your tanks': 'ଆପଣଙ୍କ ଟାଙ୍କ',
+  'Adds up': 'ହିସାବ ଠିକ୍',
+  Extra: 'ଅଧିକ',
+  '{n} tankers': '{n}ଟି ଟ୍ୟାଙ୍କର',
+  'Tankers and nozzles': 'ଟ୍ୟାଙ୍କର ଏବଂ ନଜଲ',
+  'How Tank Hisaab works': 'ଟାଙ୍କର ହିସାବ କିପରି ହୁଏ',
+  'From one low point of the tank to the next': 'ଟାଙ୍କରେ ତେଲ କମିବାଠାରୁ ପୁଣି କମିବା ପର୍ଯ୍ୟନ୍ତ',
+  'Was in the tank + tanker invoices − nozzle sales': 'ଟାଙ୍କରେ ଥିଲା + ଟ୍ୟାଙ୍କର ଇନଭଏସ − ନଜଲ ବିକ୍ରି',
+  'That is what should be left': 'ଏତିକି ତେଲ ବଳିବା କଥା',
+  'We match it with the dip and show the difference': 'ଡିପ୍ ସହ ମିଳାଇ ଫରକ ଦେଖାଉ',
+  'Fuel used to test the nozzles is not counted as sold.': 'ନଜଲ ପରୀକ୍ଷାର ତେଲ ବିକ୍ରିରେ ଗଣାଯାଇନାହିଁ।',
+  'Why it matters': 'ଏହା କାହିଁକି ଜରୁରୀ',
+  'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
+    'ଟ୍ୟାଙ୍କର 50 ରୁ 100 ଲିଟର କମ୍ ଆସିଲେ ଭର୍ତ୍ତି ଟାଙ୍କରେ ଜଣାପଡ଼େ ନାହିଁ, ଆଉ ଏହି କମ୍ ଜମି ଚାଲେ। ଆମେ ପ୍ରତିଦିନ IRAS ରୁ ପୂରା ହିସାବ ମିଳାଉ, ଆପଣଙ୍କୁ କିଛି କରିବାକୁ ପଡ଼ିବ ନାହିଁ।',
+  'Choose other dates': 'ଅନ୍ୟ ତାରିଖ ବାଛନ୍ତୁ',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ଟାଙ୍କ {tank}: ଏହାର ଗେଜ IRAS ରେ ରିଡିଂ ଦେଉନାହିଁ, ତେଣୁ ତେଲର ହିସାବ ମିଳାଇ ହେଉନାହିଁ।',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ଟାଙ୍କ {tank}: ଗୋଟିଏ ଟ୍ୟାଙ୍କରର ଇନଭଏସ IRAS ରେ ଭରାଯାଇନାହିଁ। ସେଠାରେ ଭରି ପୁଣି ପଚାରନ୍ତୁ।',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ଟାଙ୍କ {tank}: IRAS ରେ ଏହାର ନୂଆ ହିସାବ ପରସ୍ପର ସହ ମିଳୁନାହିଁ, ତେଣୁ ଆମେ ପଠାଇନାହୁଁ।',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ଟାଙ୍କ {tank}: ଏହାର କିଛି ନୂଆ ବିକ୍ରି ହୁଏତ ଏପର୍ଯ୍ୟନ୍ତ IRAS ରେ ପହଞ୍ଚିନାହିଁ। କାଲି ପୁଣି ପଚାରନ୍ତୁ।',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ଟାଙ୍କ {tank}: ଏପର୍ଯ୍ୟନ୍ତ ହିସାବ ହୋଇନାହିଁ। ଟାଙ୍କ {litres} L ରୁ ତଳକୁ ଗଲେ, ଭରାଗଲେ ଓ ପୁଣି ତଳକୁ ଗଲେ ହେବ।',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ଏହା ସବୁଠାରୁ ନୂଆ ହିସାବ, ଏବେ IRAS ଦେଖି କରାଯାଇଛି। ଟାଙ୍କରେ ତେଲ ପୁଣି କମିଲେ ପରବର୍ତ୍ତୀ ହିସାବ ହେବ।',
+  'We checked IRAS just now. There is no result to send yet.':
+    'ଆମେ ଏବେ IRAS ଦେଖିଲୁ। ପଠାଇବା ଭଳି ହିସାବ ଏପର୍ଯ୍ୟନ୍ତ ହୋଇନାହିଁ।',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS ରେ ଆପଣଙ୍କ ପମ୍ପରେ ଟାଙ୍କ {tank} ଦେଖାଯାଉନାହିଁ। ଟାଙ୍କ ନମ୍ବର ଥରେ ଦେଖି ନିଅନ୍ତୁ।',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ଏବେ ଠିକ୍ ଭାବେ ଖୋଲୁନାହିଁ, ତେଣୁ ଟାଙ୍କର ହିସାବ ମିଳାଇ ପାରିଲୁ ନାହିଁ। 10-15 ମିନିଟ ପରେ ପୁଣି ପଚାରନ୍ତୁ।',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS ଆପଣଙ୍କ ଲଗଇନ ଗ୍ରହଣ କଲା ନାହିଁ, ତେଣୁ ଟାଙ୍କର ହିସାବ ମିଳାଇ ପାରିଲୁ ନାହିଁ। ଆମେ ଦେଖି ଏଠାରେ ଜଣାଇବୁ।',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ଆଜି IRAS ରେ ଆପଣଙ୍କ ଟାଙ୍କ ବହୁତ ଥର ଦେଖାଯାଇଛି। କାଲି ପୁଣି ପଚାରନ୍ତୁ।',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'ଆମେ ଏବେ ବି IRAS ରୁ ଆପଣଙ୍କ ପମ୍ପର ଗତ ମାସ ପଢ଼ୁଛୁ। ଏକ ଘଣ୍ଟା ପରେ ପୁଣି ପଚାରନ୍ତୁ।',
+  'Tankers in between': 'ମଝିରେ ଆସିଥିବା ଟ୍ୟାଙ୍କର',
+  'Sold from each nozzle': 'ପ୍ରତ୍ୟେକ ନଜଲର ବିକ୍ରି',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ଏହି ତେଲ ହୁଏତ ଟ୍ୟାଙ୍କରରେ କମ୍ ଆସିଛି, ନହେଲେ ତା\'ପରେ କମିଛି। ପରବର୍ତ୍ତୀ ଟ୍ୟାଙ୍କର ଖାଲି ହେବା ପୂର୍ବରୁ ଏବଂ ପରେ ଦୟାକରି ଡିପ୍ ନିଅନ୍ତୁ।',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'କୌଣସି ନଜଲ୍ ମିଟରଠାରୁ କମ୍ ତେଲ ଦେଉଥିଲେ, କିମ୍ବା ଟ୍ୟାଙ୍କରରେ ଅଧିକ ତେଲ ଆସିଥିଲେ ଏପରି ହୁଏ। ଦୟାକରି 5 ଲିଟର ମାପରେ ନଜଲ୍ ଯାଞ୍ଚ କରନ୍ତୁ।',
+  'Tank {t}: the fuel adds up': 'ଟାଙ୍କ {t}: ହିସାବ ଠିକ୍ ଅଛି',
+  'Tank {t}: {n} short': 'ଟାଙ୍କ {t}: {n} କମ୍',
+  'Tank {t}: {n} extra': 'ଟାଙ୍କ {t}: {n} ଅଧିକ',
+  'This is more than the normal loss. Please look at the report.':
+    'ଏହା ସାଧାରଣ କମିବାଠାରୁ ଅଧିକ। ଦୟାକରି ରିପୋର୍ଟ ଦେଖନ୍ତୁ।',
+  'Please get the nozzles checked. The report has the details.':
+    'ଦୟାକରି ନଜଲ୍ ଯାଞ୍ଚ କରାନ୍ତୁ। ରିପୋର୍ଟରେ ସବୁ ବିବରଣୀ ଅଛି।',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ଟାଙ୍କ {tank} ({fuel}) ର ହିସାବ ମିଳାଇଛୁ। {litres} ଲିଟର ତେଲ କମ୍ ଅଛି। ଦୟାକରି ରିପୋର୍ଟ ଦେଖନ୍ତୁ।',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ଟାଙ୍କ {tank} ({fuel}) ର ହିସାବ ମିଳାଇଛୁ। ହିସାବଠାରୁ {litres} ଲିଟର ତେଲ ଅଧିକ ଅଛି। ଦୟାକରି ରିପୋର୍ଟ ଦେଖନ୍ତୁ।',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ଟାଙ୍କ {tank} ({fuel}) ର ହିସାବ ମିଳାଇଛୁ। ତେଲ ପୂରା ଅଛି, କିଛି କମ୍ ନାହିଁ।',
+  'Tank {n}': 'ଟାଙ୍କ {n}',
 };

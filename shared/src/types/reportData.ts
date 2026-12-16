@@ -776,6 +776,36 @@ export interface AnnouncementData {
   ackable: boolean;
 }
 
+/** One tank between two of its low points: what came in, what went out, what is missing (ADR 0063). */
+export interface TankHisaabData {
+  kind: 'tank_hisaab';
+  v: 1;
+  capturedAt: IsoInstant;
+  outletCode: string;
+  cycleId: string;
+  tankNo: number;
+  fuelKey: FuelKey;
+  /** A result that needs a check is never sent, so it has no word here. */
+  verdict: 'ok' | 'short' | 'over';
+  /** The two low readings. */
+  from: { at: IsoInstant; litres: number };
+  to: { at: IsoInstant; litres: number };
+  /** In order of arrival, at most 8. */
+  tankers: Array<{ at: IsoInstant; vehicleNo: string | null; invoiceNo: string | null; litres: number | null }>;
+  droppedTankers: number;
+  /** What each nozzle sold, pump tests left out; at most 16. */
+  nozzles: Array<{ nozzleNo: number; litres: number }>;
+  invoicedL: number;
+  soldL: number;
+  testL: number;
+  /** What the second low reading should have been: first reading + invoices − sold. */
+  expectedL: number;
+  /** Positive: missing. Negative: more than there should be. */
+  shortL: number;
+  /** The normal loss for what was sold. */
+  allowedL: number;
+}
+
 // ── the union ───────────────────────────────────────────────────────────────
 
 export type ReportData =
@@ -796,6 +826,7 @@ export type ReportData =
   | MockDrillData
   | ElectricalAuditData
   | PaperExpiryData
+  | TankHisaabData
   | AnnouncementData;
 
 /** The snapshot of one kind: `ReportDataOf<'credit_dod'>` is `CreditDodData`. */

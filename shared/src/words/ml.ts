@@ -4419,4 +4419,85 @@ export const words: Readonly<Record<string, string>> = {
     '{n1} വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
   'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
     'നിങ്ങൾ അതെ എന്ന് പറഞ്ഞതിന് ശേഷം അര മണിക്കൂർ വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
+  'Tank Hisaab': 'ടാങ്കിന്റെ കണക്ക്',
+  'See tank hisaab': 'ടാങ്കിന്റെ കണക്ക് കാണുക',
+  'The fuel adds up': 'ഇന്ധനക്കണക്ക് ശരിയാണ്',
+  '{n} more than it should be': 'കണക്കിനേക്കാൾ {n} കൂടുതൽ',
+  'On this much sale, a loss of up to {n} is normal.': 'ഇത്രയും വിൽപ്പനയിൽ {n} വരെ കുറയുന്നത് സാധാരണയാണ്.',
+  'Was in the tank': 'ടാങ്കിൽ ഉണ്ടായിരുന്നത്',
+  'Came by tanker': 'ടാങ്കറിൽ വന്നത്',
+  'Sold from the nozzles': 'നോസിലുകളിൽ നിന്ന് വിറ്റത്',
+  'Should be left': 'ബാക്കി വരേണ്ടത്',
+  'Was left': 'ബാക്കി വന്നത്',
+  'What is left in the tank matches the sum.': 'ടാങ്കിൽ ബാക്കിയുള്ളത് കണക്കുമായി ഒത്തുപോകുന്നു.',
+  'The tank has less fuel than it should.': 'ടാങ്കിൽ കണക്കിനേക്കാൾ കുറവ് ഇന്ധനമേ ഉള്ളൂ.',
+  'The tank has more fuel than it should.': 'ടാങ്കിൽ കണക്കിനേക്കാൾ കൂടുതൽ ഇന്ധനമുണ്ട്.',
+  'Net difference': 'ആകെ വ്യത്യാസം',
+  'Within normal loss (up to {n})': 'സാധാരണ കുറവിനുള്ളിൽ ({n} വരെ)',
+  'Normal loss is up to {n}': '{n} വരെ കുറയുന്നത് സാധാരണമാണ്',
+  'This much extra is normal': 'ഇത്രയും കൂടുന്നത് സാധാരണമാണ്',
+  'More than is normal': 'സാധാരണയിലും കൂടുതലാണ്',
+  'What was actually left?': 'ശരിക്കും എത്ര ബാക്കി വന്നു?',
+  'Should be left (calculated)': 'ബാക്കി വരേണ്ടത് (കണക്കിൽ)',
+  'Actually left (dip)': 'ശരിക്കും ബാക്കി വന്നത് (ഡിപ്)',
+  Difference: 'വ്യത്യാസം',
+  'Your tanks': 'നിങ്ങളുടെ ടാങ്കുകൾ',
+  'Adds up': 'കണക്ക് ശരി',
+  Extra: 'കൂടുതൽ',
+  '{n} tankers': '{n} ടാങ്കറുകൾ',
+  'Tankers and nozzles': 'ടാങ്കറും നോസിലും',
+  'How Tank Hisaab works': 'ടാങ്കിന്റെ കണക്ക് എങ്ങനെ',
+  'From one low point of the tank to the next': 'ടാങ്കിൽ ഇന്ധനം കുറഞ്ഞതു മുതൽ അടുത്ത തവണ കുറയുന്നതുവരെ',
+  'Was in the tank + tanker invoices − nozzle sales': 'ടാങ്കിൽ ഉണ്ടായിരുന്നത് + ടാങ്കർ ഇൻവോയ്സ് − നോസിൽ വിൽപ്പന',
+  'That is what should be left': 'ഇത്രയും ബാക്കി വരണം',
+  'We match it with the dip and show the difference': 'ഡിപ്പുമായി ഒത്തുനോക്കി വ്യത്യാസം കാണിക്കുന്നു',
+  'Fuel used to test the nozzles is not counted as sold.':
+    'നോസിൽ പരിശോധിക്കാൻ എടുത്ത ഇന്ധനം വിൽപ്പനയിൽ കൂട്ടിയിട്ടില്ല.',
+  'Why it matters': 'ഇത് എന്തുകൊണ്ട് പ്രധാനം',
+  'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
+    'ടാങ്കർ 50 മുതൽ 100 ലിറ്റർ വരെ കുറഞ്ഞാൽ നിറഞ്ഞ ടാങ്കിൽ അറിയാനാവില്ല, ആ കുറവ് കൂടിക്കൂടി വരും. ഞങ്ങൾ ദിവസവും IRAS-ൽ നിന്ന് മുഴുവൻ കണക്കും ഒത്തുനോക്കുന്നു, നിങ്ങൾ ഒന്നും ചെയ്യേണ്ട.',
+  'Choose other dates': 'മറ്റൊരു തീയതി തിരഞ്ഞെടുക്കുക',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ടാങ്ക് {tank}: ഇതിന്റെ ഗേജ് IRAS-ൽ റീഡിങ് നൽകുന്നില്ല, അതിനാൽ ഇന്ധനക്കണക്ക് ഒത്തുനോക്കാനാവില്ല.',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ടാങ്ക് {tank}: ഒരു ടാങ്കറിന്റെ ഇൻവോയ്സ് IRAS-ൽ ചേർത്തിട്ടില്ല. അവിടെ ചേർത്തിട്ട് വീണ്ടും ചോദിക്കൂ.',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ടാങ്ക് {tank}: IRAS-ൽ ഇതിന്റെ പുതിയ കണക്കുകൾ തമ്മിൽ ഒത്തുപോകുന്നില്ല, അതിനാൽ അയച്ചിട്ടില്ല.',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ടാങ്ക് {tank}: ഇതിന്റെ പുതിയ ചില വിൽപ്പനകൾ IRAS-ൽ ഇനിയും എത്തിയിട്ടുണ്ടാകില്ല. നാളെ വീണ്ടും ചോദിക്കൂ.',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ടാങ്ക് {tank}: കണക്ക് ഇതുവരെ ആയിട്ടില്ല. ടാങ്ക് {litres} L-ൽ താഴെയായി, നിറച്ച്, വീണ്ടും താഴെയാകുമ്പോൾ കണക്ക് വരും.',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ഇതാണ് ഏറ്റവും പുതിയ കണക്ക്, ഇപ്പോൾ IRAS നോക്കി എടുത്തത്. ടാങ്കിൽ ഇന്ധനം വീണ്ടും കുറയുമ്പോൾ അടുത്ത കണക്ക് വരും.',
+  'We checked IRAS just now. There is no result to send yet.':
+    'ഞങ്ങൾ ഇപ്പോൾ IRAS നോക്കി. അയയ്ക്കാൻ കണക്കൊന്നും ഇതുവരെ ആയിട്ടില്ല.',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS-ൽ നിങ്ങളുടെ പമ്പിൽ ടാങ്ക് {tank} കാണുന്നില്ല. ടാങ്ക് നമ്പർ ഒന്ന് നോക്കൂ.',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ഇപ്പോൾ ശരിയായി തുറക്കുന്നില്ല, അതിനാൽ ടാങ്കിന്റെ കണക്ക് ഒത്തുനോക്കാനായില്ല. 10-15 മിനിറ്റ് കഴിഞ്ഞ് വീണ്ടും ചോദിക്കൂ.',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS നിങ്ങളുടെ ലോഗിൻ സ്വീകരിച്ചില്ല, അതിനാൽ ടാങ്കിന്റെ കണക്ക് ഒത്തുനോക്കാനായില്ല. ഞങ്ങൾ നോക്കി ഇവിടെത്തന്നെ അറിയിക്കാം.',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ഇന്ന് IRAS-ൽ നിങ്ങളുടെ ടാങ്കുകൾ പലതവണ നോക്കി. നാളെ വീണ്ടും ചോദിക്കൂ.',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'IRAS-ൽ നിന്ന് നിങ്ങളുടെ പമ്പിന്റെ കഴിഞ്ഞ മാസം ഞങ്ങൾ ഇപ്പോഴും വായിക്കുകയാണ്. ഒരു മണിക്കൂർ കഴിഞ്ഞ് വീണ്ടും ചോദിക്കൂ.',
+  'Tankers in between': 'ഇടയിൽ വന്ന ടാങ്കറുകൾ',
+  'Sold from each nozzle': 'ഓരോ നോസിലിലെയും വിൽപ്പന',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ഈ ഇന്ധനം ഒന്നുകിൽ ടാങ്കറിൽ കുറവായി വന്നു, അല്ലെങ്കിൽ അതിനു ശേഷം കുറഞ്ഞു. അടുത്ത ടാങ്കർ ഇറക്കുന്നതിനു മുമ്പും ശേഷവും ഡിപ്പ് എടുക്കുക.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ഏതെങ്കിലും നോസിൽ മീറ്ററിനേക്കാൾ കുറച്ച് ഇന്ധനം നൽകുമ്പോഴോ, ടാങ്കറിൽ കൂടുതൽ വന്നാലോ ഇങ്ങനെ സംഭവിക്കും. 5 ലിറ്റർ അളവുപാത്രം കൊണ്ട് നോസിലുകൾ പരിശോധിക്കുക.',
+  'Tank {t}: the fuel adds up': 'ടാങ്ക് {t}: കണക്ക് ശരിയാണ്',
+  'Tank {t}: {n} short': 'ടാങ്ക് {t}: {n} കുറവ്',
+  'Tank {t}: {n} extra': 'ടാങ്ക് {t}: {n} കൂടുതൽ',
+  'This is more than the normal loss. Please look at the report.':
+    'ഇത് സാധാരണ കുറവിനേക്കാൾ കൂടുതലാണ്. റിപ്പോർട്ട് നോക്കൂ.',
+  'Please get the nozzles checked. The report has the details.':
+    'നോസിലുകൾ പരിശോധിപ്പിക്കൂ. വിവരങ്ങൾ റിപ്പോർട്ടിലുണ്ട്.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. {litres} ലിറ്റർ ഇന്ധനം കുറവുണ്ട്. റിപ്പോർട്ട് നോക്കൂ.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. കണക്കിനേക്കാൾ {litres} ലിറ്റർ ഇന്ധനം കൂടുതലുണ്ട്. റിപ്പോർട്ട് നോക്കൂ.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. ഇന്ധനം മുഴുവനുമുണ്ട്, ഒട്ടും കുറവില്ല.',
 };

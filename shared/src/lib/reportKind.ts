@@ -49,6 +49,8 @@ export const OWNER_ONLY_REPORT_KINDS: ReadonlySet<ReportKind> = new Set<ReportKi
   'ledger_watch',
   // ADR 0056: the subsidy claim is money in the owner's name.
   'calibration_claim',
+  // ADR 0063: missing fuel may be the tanker's doing or somebody's at the pump; the owner asks.
+  'tank_hisaab',
 ]);
 
 /**
@@ -321,6 +323,7 @@ function statusFromCaption(kind: ReportKind, text: string): ReportStatus {
     case 'electrical_audit':
     case 'calibration_claim':
     case 'paper_expiry':
+    case 'tank_hisaab':
       return 'info';
   }
 }

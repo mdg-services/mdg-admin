@@ -4348,4 +4348,83 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'ਅਤੇ {more} ਹੋਰ ਕਾਗਜ਼',
   'and {more} more papers': 'ਅਤੇ {more} ਹੋਰ ਕਾਗਜ਼ਾਤ',
   'and {moreCount} more': 'ਅਤੇ {moreCount} ਹੋਰ',
+  'Tank Hisaab': 'ਟੈਂਕ ਦਾ ਹਿਸਾਬ',
+  'See tank hisaab': 'ਟੈਂਕ ਦਾ ਹਿਸਾਬ ਦੇਖੋ',
+  'The fuel adds up': 'ਤੇਲ ਦਾ ਹਿਸਾਬ ਪੂਰਾ ਹੈ',
+  '{n} more than it should be': 'ਹਿਸਾਬ ਤੋਂ {n} ਵੱਧ',
+  'On this much sale, a loss of up to {n} is normal.': 'ਇੰਨੀ ਵਿਕਰੀ \'ਤੇ {n} ਤੱਕ ਦੀ ਘਾਟ ਆਮ ਗੱਲ ਹੈ।',
+  'Was in the tank': 'ਟੈਂਕ ਵਿੱਚ ਸੀ',
+  'Came by tanker': 'ਟੈਂਕਰ ਤੋਂ ਆਇਆ',
+  'Sold from the nozzles': 'ਨੋਜ਼ਲ ਤੋਂ ਵਿਕਿਆ',
+  'Should be left': 'ਇੰਨਾ ਬਚਣਾ ਚਾਹੀਦਾ ਸੀ',
+  'Was left': 'ਇੰਨਾ ਬਚਿਆ',
+  'What is left in the tank matches the sum.': 'ਟੈਂਕ ਵਿੱਚ ਬਚਿਆ ਤੇਲ ਹਿਸਾਬ ਨਾਲ ਮਿਲਦਾ ਹੈ।',
+  'The tank has less fuel than it should.': 'ਟੈਂਕ ਵਿੱਚ ਹਿਸਾਬ ਤੋਂ ਘੱਟ ਤੇਲ ਹੈ।',
+  'The tank has more fuel than it should.': 'ਟੈਂਕ ਵਿੱਚ ਹਿਸਾਬ ਤੋਂ ਵੱਧ ਤੇਲ ਹੈ।',
+  'Net difference': 'ਕੁੱਲ ਫ਼ਰਕ',
+  'Within normal loss (up to {n})': 'ਆਮ ਘਾਟ ਦੇ ਅੰਦਰ ({n} ਤੱਕ)',
+  'Normal loss is up to {n}': '{n} ਤੱਕ ਦੀ ਘਾਟ ਆਮ ਗੱਲ ਹੈ',
+  'This much extra is normal': 'ਇੰਨਾ ਵੱਧ ਹੋਣਾ ਆਮ ਗੱਲ ਹੈ',
+  'More than is normal': 'ਆਮ ਤੋਂ ਵੱਧ ਹੈ',
+  'What was actually left?': 'ਅਸਲ ਵਿੱਚ ਕਿੰਨਾ ਬਚਿਆ?',
+  'Should be left (calculated)': 'ਬਚਣਾ ਚਾਹੀਦਾ ਸੀ (ਹਿਸਾਬ ਨਾਲ)',
+  'Actually left (dip)': 'ਅਸਲ ਵਿੱਚ ਬਚਿਆ (ਡਿਪ)',
+  Difference: 'ਫ਼ਰਕ',
+  'Your tanks': 'ਤੁਹਾਡੇ ਟੈਂਕ',
+  'Adds up': 'ਹਿਸਾਬ ਪੂਰਾ',
+  Extra: 'ਵੱਧ',
+  '{n} tankers': '{n} ਟੈਂਕਰ',
+  'Tankers and nozzles': 'ਟੈਂਕਰ ਅਤੇ ਨੋਜ਼ਲ',
+  'How Tank Hisaab works': 'ਟੈਂਕ ਦਾ ਹਿਸਾਬ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ',
+  'From one low point of the tank to the next': 'ਟੈਂਕ ਵਿੱਚ ਤੇਲ ਘਟਣ ਤੋਂ ਅਗਲੀ ਵਾਰ ਘਟਣ ਤੱਕ',
+  'Was in the tank + tanker invoices − nozzle sales': 'ਟੈਂਕ ਵਿੱਚ ਸੀ + ਟੈਂਕਰ ਦਾ ਇਨਵੌਇਸ − ਨੋਜ਼ਲ ਦੀ ਵਿਕਰੀ',
+  'That is what should be left': 'ਇੰਨਾ ਤੇਲ ਬਚਣਾ ਚਾਹੀਦਾ ਸੀ',
+  'We match it with the dip and show the difference': 'ਡਿਪ ਨਾਲ ਮਿਲਾ ਕੇ ਫ਼ਰਕ ਦੱਸਦੇ ਹਾਂ',
+  'Fuel used to test the nozzles is not counted as sold.': 'ਨੋਜ਼ਲ ਟੈਸਟਿੰਗ ਦਾ ਤੇਲ ਵਿਕਰੀ ਵਿੱਚ ਨਹੀਂ ਗਿਣਿਆ।',
+  'Why it matters': 'ਇਹ ਕਿਉਂ ਜ਼ਰੂਰੀ ਹੈ',
+  'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
+    'ਟੈਂਕਰ 50 ਤੋਂ 100 ਲੀਟਰ ਘੱਟ ਆਵੇ ਤਾਂ ਭਰੇ ਟੈਂਕ ਵਿੱਚ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ, ਅਤੇ ਇਹੀ ਘਾਟ ਜੁੜਦੀ ਜਾਂਦੀ ਹੈ। ਅਸੀਂ ਰੋਜ਼ IRAS ਤੋਂ ਪੂਰਾ ਹਿਸਾਬ ਮਿਲਾਉਂਦੇ ਹਾਂ, ਤੁਹਾਨੂੰ ਕੁਝ ਨਹੀਂ ਕਰਨਾ।',
+  'Choose other dates': 'ਹੋਰ ਤਾਰੀਖ਼ ਚੁਣੋ',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ਟੈਂਕ {tank}: ਇਸਦੀ ਗੇਜ IRAS ਵਿੱਚ ਰੀਡਿੰਗ ਨਹੀਂ ਦੇ ਰਹੀ, ਇਸ ਲਈ ਤੇਲ ਦਾ ਹਿਸਾਬ ਨਹੀਂ ਮਿਲ ਸਕਦਾ।',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ਟੈਂਕ {tank}: ਇੱਕ ਟੈਂਕਰ ਦਾ ਇਨਵੌਇਸ IRAS ਵਿੱਚ ਨਹੀਂ ਭਰਿਆ। ਉੱਥੇ ਭਰ ਕੇ ਫਿਰ ਪੁੱਛ ਲਓ।',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ਟੈਂਕ {tank}: IRAS ਵਿੱਚ ਇਸਦੇ ਨਵੇਂ ਅੰਕੜੇ ਆਪਸ ਵਿੱਚ ਨਹੀਂ ਮਿਲ ਰਹੇ, ਇਸ ਲਈ ਅਸੀਂ ਨਹੀਂ ਭੇਜੇ।',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ਟੈਂਕ {tank}: ਇਸਦੀ ਕੁਝ ਤਾਜ਼ਾ ਵਿਕਰੀ ਸ਼ਾਇਦ ਹਾਲੇ IRAS ਵਿੱਚ ਨਹੀਂ ਪਹੁੰਚੀ। ਕੱਲ੍ਹ ਫਿਰ ਪੁੱਛ ਲਓ।',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ਟੈਂਕ {tank}: ਹਾਲੇ ਹਿਸਾਬ ਨਹੀਂ ਬਣਿਆ। ਟੈਂਕ {litres} L ਤੋਂ ਹੇਠਾਂ ਜਾਵੇ, ਭਰੇ ਅਤੇ ਫਿਰ ਹੇਠਾਂ ਜਾਵੇ, ਤਾਂ ਬਣੇਗਾ।',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ਇਹ ਸਭ ਤੋਂ ਨਵਾਂ ਹਿਸਾਬ ਹੈ, ਹੁਣੇ IRAS ਦੇਖ ਕੇ ਬਣਾਇਆ ਹੈ। ਟੈਂਕ ਫਿਰ ਖਾਲੀ ਹੋਣ \'ਤੇ ਇਸਦਾ ਅਗਲਾ ਹਿਸਾਬ ਬਣੇਗਾ।',
+  'We checked IRAS just now. There is no result to send yet.':
+    'ਅਸੀਂ ਹੁਣੇ IRAS ਵਿੱਚ ਦੇਖਿਆ। ਭੇਜਣ ਵਾਲਾ ਕੋਈ ਹਿਸਾਬ ਹਾਲੇ ਨਹੀਂ ਬਣਿਆ।',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS ਵਿੱਚ ਤੁਹਾਡੇ ਪੰਪ \'ਤੇ ਟੈਂਕ {tank} ਨਹੀਂ ਦਿਸ ਰਿਹਾ। ਟੈਂਕ ਦਾ ਨੰਬਰ ਇੱਕ ਵਾਰ ਦੇਖ ਲਓ।',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ਹੁਣ ਠੀਕ ਤਰ੍ਹਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹ ਰਿਹਾ, ਇਸ ਲਈ ਟੈਂਕ ਦਾ ਹਿਸਾਬ ਨਹੀਂ ਮਿਲਾ ਸਕੇ। 10-15 ਮਿੰਟ ਬਾਅਦ ਫਿਰ ਪੁੱਛ ਲਓ।',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS ਨੇ ਤੁਹਾਡਾ ਲੌਗਇਨ ਨਹੀਂ ਮੰਨਿਆ, ਇਸ ਲਈ ਟੈਂਕ ਦਾ ਹਿਸਾਬ ਨਹੀਂ ਮਿਲਾ ਸਕੇ। ਅਸੀਂ ਦੇਖ ਕੇ ਇੱਥੇ ਹੀ ਦੱਸਦੇ ਹਾਂ।',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ਅੱਜ IRAS \'ਤੇ ਤੁਹਾਡੇ ਟੈਂਕ ਬਹੁਤ ਵਾਰ ਦੇਖ ਚੁੱਕੇ ਹਾਂ। ਕੱਲ੍ਹ ਫਿਰ ਪੁੱਛ ਲਓ।',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'ਅਸੀਂ ਹਾਲੇ IRAS ਤੋਂ ਤੁਹਾਡੇ ਪੰਪ ਦਾ ਪਿਛਲਾ ਮਹੀਨਾ ਪੜ੍ਹ ਰਹੇ ਹਾਂ। ਇੱਕ ਘੰਟੇ ਬਾਅਦ ਫਿਰ ਪੁੱਛ ਲਓ।',
+  'Tankers in between': 'ਵਿਚਕਾਰ ਆਏ ਟੈਂਕਰ',
+  'Sold from each nozzle': 'ਹਰ ਨੋਜ਼ਲ ਦੀ ਵਿਕਰੀ',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ਇਹ ਤੇਲ ਜਾਂ ਤਾਂ ਟੈਂਕਰ ਵਿੱਚ ਘੱਟ ਆਇਆ, ਜਾਂ ਉਸ ਤੋਂ ਬਾਅਦ ਘਟਿਆ। ਅਗਲਾ ਟੈਂਕਰ ਖਾਲੀ ਕਰਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਡਿੱਪ ਜ਼ਰੂਰ ਲਓ।',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ਇਹ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਕੋਈ ਨੋਜ਼ਲ ਮੀਟਰ ਤੋਂ ਘੱਟ ਤੇਲ ਦੇ ਰਹੀ ਹੋਵੇ, ਜਾਂ ਟੈਂਕਰ ਵਿੱਚ ਤੇਲ ਵੱਧ ਆਇਆ ਹੋਵੇ। ਨੋਜ਼ਲ ਨੂੰ 5 ਲੀਟਰ ਦੇ ਮਾਪ ਨਾਲ ਜਾਂਚ ਲਓ।',
+  'Tank {t}: the fuel adds up': 'ਟੈਂਕ {t}: ਹਿਸਾਬ ਪੂਰਾ ਹੈ',
+  'Tank {t}: {n} short': 'ਟੈਂਕ {t}: {n} ਘੱਟ',
+  'Tank {t}: {n} extra': 'ਟੈਂਕ {t}: {n} ਵੱਧ',
+  'This is more than the normal loss. Please look at the report.': 'ਇਹ ਆਮ ਘਾਟ ਤੋਂ ਵੱਧ ਹੈ। ਰਿਪੋਰਟ ਦੇਖ ਲਓ।',
+  'Please get the nozzles checked. The report has the details.':
+    'ਨੋਜ਼ਲ ਦੀ ਜਾਂਚ ਕਰਵਾ ਲਓ। ਰਿਪੋਰਟ ਵਿੱਚ ਪੂਰੀ ਜਾਣਕਾਰੀ ਹੈ।',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। {litres} ਲੀਟਰ ਤੇਲ ਘੱਟ ਨਿਕਲਿਆ ਹੈ। ਰਿਪੋਰਟ ਦੇਖ ਲਓ।',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। ਹਿਸਾਬ ਤੋਂ {litres} ਲੀਟਰ ਤੇਲ ਵੱਧ ਹੈ। ਰਿਪੋਰਟ ਦੇਖ ਲਓ।',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। ਤੇਲ ਪੂਰਾ ਹੈ, ਕੋਈ ਘਾਟ ਨਹੀਂ ਹੈ।',
 };

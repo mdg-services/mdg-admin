@@ -4357,4 +4357,83 @@ export const words: Readonly<Record<string, string>> = {
   'and {moreCount} more': 'ఇంకా {moreCount} పత్రాలు',
   'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
     'మీ ఖాతాలో చివరి {0} ఎంట్రీ — ఇది ఫ్యూయల్ కాదు, మీ డిపాజిట్ కాదు, మీ కార్డ్ అమ్మకాలు కాదు.',
+  'Tank Hisaab': 'ట్యాంక్ లెక్క',
+  'See tank hisaab': 'ట్యాంక్ లెక్క చూడండి',
+  'The fuel adds up': 'నూనె లెక్క సరిపోయింది',
+  '{n} more than it should be': 'లెక్క కంటే {n} ఎక్కువ',
+  'On this much sale, a loss of up to {n} is normal.': 'ఇంత అమ్మకానికి {n} వరకు తగ్గడం మామూలే.',
+  'Was in the tank': 'ట్యాంక్‌లో ఉన్నది',
+  'Came by tanker': 'ట్యాంకర్‌లో వచ్చింది',
+  'Sold from the nozzles': 'నాజిల్స్ నుంచి అమ్మింది',
+  'Should be left': 'ఇంత మిగలాలి',
+  'Was left': 'ఇంత మిగిలింది',
+  'What is left in the tank matches the sum.': 'ట్యాంక్‌లో మిగిలింది లెక్కతో సరిపోతోంది.',
+  'The tank has less fuel than it should.': 'ట్యాంక్‌లో లెక్క కంటే తక్కువ నూనె ఉంది.',
+  'The tank has more fuel than it should.': 'ట్యాంక్‌లో లెక్క కంటే ఎక్కువ నూనె ఉంది.',
+  'Net difference': 'మొత్తం తేడా',
+  'Within normal loss (up to {n})': 'మామూలు తగ్గుదల లోపే ({n} వరకు)',
+  'Normal loss is up to {n}': '{n} వరకు తగ్గడం మామూలే',
+  'This much extra is normal': 'ఇంత ఎక్కువ ఉండటం మామూలే',
+  'More than is normal': 'మామూలు కంటే ఎక్కువ',
+  'What was actually left?': 'నిజంగా ఎంత మిగిలింది?',
+  'Should be left (calculated)': 'మిగలాల్సింది (లెక్క ప్రకారం)',
+  'Actually left (dip)': 'నిజంగా మిగిలింది (డిప్)',
+  Difference: 'తేడా',
+  'Your tanks': 'మీ ట్యాంకులు',
+  'Adds up': 'లెక్క సరి',
+  Extra: 'ఎక్కువ',
+  '{n} tankers': '{n} ట్యాంకర్లు',
+  'Tankers and nozzles': 'ట్యాంకర్లు, నాజిల్స్',
+  'How Tank Hisaab works': 'ట్యాంక్ లెక్క ఎలా జరుగుతుంది',
+  'From one low point of the tank to the next': 'ట్యాంక్‌లో నూనె తగ్గినప్పటి నుంచి మళ్లీ తగ్గే వరకు',
+  'Was in the tank + tanker invoices − nozzle sales': 'ట్యాంక్‌లో ఉన్నది + ట్యాంకర్ ఇన్వాయిస్ − నాజిల్ అమ్మకం',
+  'That is what should be left': 'ఇంత నూనె మిగలాలి',
+  'We match it with the dip and show the difference': 'డిప్‌తో సరిచూసి తేడా చూపిస్తాం',
+  'Fuel used to test the nozzles is not counted as sold.': 'నాజిల్ పరీక్షకు వాడిన నూనెను అమ్మకంలో కలపలేదు.',
+  'Why it matters': 'ఇది ఎందుకు ముఖ్యం',
+  'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
+    'ట్యాంకర్ 50 నుంచి 100 లీటర్లు తక్కువ వస్తే నిండిన ట్యాంక్‌లో తెలియదు, ఆ తగ్గుదల పెరుగుతూ పోతుంది. మేము రోజూ IRAS నుంచి మొత్తం లెక్క సరిచూస్తాం, మీరు ఏమీ చేయక్కర్లేదు.',
+  'Choose other dates': 'వేరే తేదీ ఎంచుకోండి',
+  'Tank {tank}: its gauge is not giving a reading in IRAS, so its fuel cannot be matched.':
+    'ట్యాంక్ {tank}: దీని గేజ్ IRAS లో రీడింగ్ ఇవ్వడం లేదు, అందుకే నూనె లెక్క సరిచూడలేం.',
+  'Tank {tank}: a tanker invoice is not entered in IRAS. Please enter it there and ask again.':
+    'ట్యాంక్ {tank}: ఒక ట్యాంకర్ ఇన్వాయిస్ IRAS లో నింపలేదు. అక్కడ నింపి మళ్లీ అడగండి.',
+  'Tank {tank}: its newest figures in IRAS do not agree with each other, so we have not sent them.':
+    'ట్యాంక్ {tank}: IRAS లో దీని కొత్త లెక్కలు ఒకదానితో ఒకటి సరిపోవడం లేదు, అందుకే పంపలేదు.',
+  'Tank {tank}: some of its latest sales may not have reached IRAS yet. Please ask again tomorrow.':
+    'ట్యాంక్ {tank}: దీని కొన్ని తాజా అమ్మకాలు ఇంకా IRAS కి చేరకపోయి ఉండవచ్చు. రేపు మళ్లీ అడగండి.',
+  'Tank {tank}: no result yet. It comes once the tank goes below {litres} L, is filled, and goes below it again.':
+    'ట్యాంక్ {tank}: ఇంకా లెక్క రాలేదు. ట్యాంక్ {litres} L కంటే తగ్గి, నింపాక, మళ్లీ తగ్గినప్పుడు వస్తుంది.',
+  'This is the newest result, read from IRAS just now. A tank gets its next result when it runs low again.':
+    'ఇదే అన్నిటికంటే కొత్త లెక్క, ఇప్పుడే IRAS చూసి చేసింది. ట్యాంక్‌లో నూనె మళ్లీ తగ్గినప్పుడు తర్వాతి లెక్క వస్తుంది.',
+  'We checked IRAS just now. There is no result to send yet.':
+    'మేము ఇప్పుడే IRAS చూశాం. పంపడానికి ఇంకా ఏ లెక్కా రాలేదు.',
+  'IRAS does not show a tank {tank} at your pump. Please check the tank number.':
+    'IRAS లో మీ పంప్‌లో ట్యాంక్ {tank} కనిపించడం లేదు. ట్యాంక్ నంబర్ ఒకసారి చూడండి.',
+  'IRAS is not opening properly right now, so we could not match your tanks. Please ask again in 10-15 minutes.':
+    'IRAS ఇప్పుడు సరిగ్గా తెరుచుకోవడం లేదు, అందుకే ట్యాంక్ లెక్క సరిచూడలేకపోయాం. 10-15 నిమిషాల తర్వాత మళ్లీ అడగండి.',
+  'IRAS did not accept your login, so we could not match your tanks. We will look into it and tell you here.':
+    'IRAS మీ లాగిన్ ఒప్పుకోలేదు, అందుకే ట్యాంక్ లెక్క సరిచూడలేకపోయాం. మేము చూసి ఇక్కడే చెబుతాం.',
+  'We have already checked your tanks on IRAS many times today. Please ask again tomorrow.':
+    'ఈ రోజు IRAS లో మీ ట్యాంకులు చాలాసార్లు చూశాం. రేపు మళ్లీ అడగండి.',
+  'We are still reading the past month of your pump from IRAS. Please ask again in an hour.':
+    'మేము ఇంకా IRAS నుంచి మీ పంప్ గత నెల వివరాలు చదువుతున్నాం. ఒక గంట తర్వాత మళ్లీ అడగండి.',
+  'Tankers in between': 'మధ్యలో వచ్చిన ట్యాంకర్లు',
+  'Sold from each nozzle': 'ఒక్కో నాజిల్ అమ్మకం',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ఈ నూనె ట్యాంకర్‌లోనే తక్కువ వచ్చి ఉండాలి, లేదా ఆ తర్వాత తగ్గి ఉండాలి. వచ్చే ట్యాంకర్ దింపే ముందు, దింపిన తర్వాత డిప్ తీసుకోండి.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ఏదైనా నాజిల్ మీటర్ కంటే తక్కువ నూనె ఇస్తున్నా, ట్యాంకర్‌లో ఎక్కువ వచ్చినా ఇలా అవుతుంది. 5 లీటర్ల కొలతతో నాజిల్స్ సరిచూసుకోండి.',
+  'Tank {t}: the fuel adds up': 'ట్యాంక్ {t}: లెక్క సరిపోయింది',
+  'Tank {t}: {n} short': 'ట్యాంక్ {t}: {n} తక్కువ',
+  'Tank {t}: {n} extra': 'ట్యాంక్ {t}: {n} ఎక్కువ',
+  'This is more than the normal loss. Please look at the report.': 'ఇది మామూలు తగ్గుదల కంటే ఎక్కువ. రిపోర్ట్ చూడండి.',
+  'Please get the nozzles checked. The report has the details.':
+    'నాజిల్స్ పరీక్ష చేయించండి. వివరాలు రిపోర్ట్‌లో ఉన్నాయి.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. {litres} లీటర్ల నూనె తక్కువగా ఉంది. రిపోర్ట్ చూడండి.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. లెక్క కంటే {litres} లీటర్ల నూనె ఎక్కువగా ఉంది. రిపోర్ట్ చూడండి.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. నూనె సరిగ్గా ఉంది, ఏమీ తక్కువ లేదు.',
 };

@@ -55,6 +55,7 @@ export const REPORT_KIND_SHORT_NAME: Record<ReportKind, string> = {
   electrical_audit: 'Electrical audit',
   calibration_claim: 'Calibration claim',
   paper_expiry: 'Papers running out',
+  tank_hisaab: 'Tank Hisaab',
 };
 
 const STATUS_WORD: Record<ReportStatus, string> = {
@@ -503,6 +504,28 @@ function paperExpiry(d: Extract<ReportData, { kind: 'paper_expiry' }>): Body {
   };
 }
 
+function tankHisaab(d: Extract<ReportData, { kind: 'tank_hisaab' }>): Body {
+  const missing = fmtLitres(Math.abs(d.shortL));
+  const tankers = (d.tankers ?? []).length + (d.droppedTankers ?? 0);
+  return {
+    day: istDay(d.to?.at),
+    headline:
+      d.verdict === 'short'
+        ? `Tank ${d.tankNo} (${d.fuelKey}): ${missing} short`
+        : d.verdict === 'over'
+          ? `Tank ${d.tankNo} (${d.fuelKey}): ${missing} extra`
+          : `Tank ${d.tankNo} (${d.fuelKey}): adds up`,
+    facts: compact([
+      fact('Tankers', tankers),
+      fact('Came in', fmtLitres(d.invoicedL)),
+      fact('Sold', fmtLitres(d.soldL)),
+      fact('Should be left', fmtLitres(d.expectedL)),
+      fact('Found', fmtLitres(d.to?.litres)),
+      fact('Normal loss', `up to ${fmtLitres(d.allowedL)}`),
+    ]),
+  };
+}
+
 function announcement(d: Extract<ReportData, { kind: 'announcement' }>): Body {
   const TONE = { new: 'New', notice: 'Notice', important: 'Important' } as const;
   return {
@@ -551,6 +574,8 @@ function read(data: ReportData): Body {
       return electricalAudit(data);
     case 'paper_expiry':
       return paperExpiry(data);
+    case 'tank_hisaab':
+      return tankHisaab(data);
     case 'announcement':
       return announcement(data);
   }
