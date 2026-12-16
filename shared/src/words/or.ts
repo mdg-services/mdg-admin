@@ -1335,4 +1335,39 @@ export const words: Readonly<Record<string, string>> = {
   'night {time}': 'ରାତି {time}',
   'for {fmtNozzles} ({each} each)': '{fmtNozzles} ପାଇଁ (ପ୍ରତ୍ୟେକ {each})',
   'Subsidy claim filed {fmtRs}, {fmtNozzles}': 'ସବସିଡି ଦାବି ଦାଖଲ ହୋଇଛି {fmtRs}, {fmtNozzles}',
+  'Tank Hisaab': 'ଟାଙ୍କର ହିସାବ',
+  'See tank hisaab': 'ଟାଙ୍କର ହିସାବ ଦେଖନ୍ତୁ',
+  'The fuel adds up': 'ତେଲର ହିସାବ ଠିକ୍ ଅଛି',
+  '{n} more than it should be': 'ହିସାବଠାରୁ {n} ଅଧିକ',
+  'On this much sale, a loss of up to {n} is normal.': 'ଏତିକି ବିକ୍ରିରେ {n} ପର୍ଯ୍ୟନ୍ତ କମିବା ସାଧାରଣ କଥା।',
+  'Only {n} less, which is normal.': 'କେବଳ {n} କମ୍ ଅଛି, ଯାହା ସାଧାରଣ।',
+  'Only {n} more, which is normal.': 'କେବଳ {n} ଅଧିକ ଅଛି, ଯାହା ସାଧାରଣ।',
+  'How it adds up': 'ହିସାବ',
+  'Was in the tank': 'ଟାଙ୍କରେ ଥିଲା',
+  'Came by tanker': 'ଟ୍ୟାଙ୍କରରେ ଆସିଲା',
+  'Sold from the nozzles': 'ନଜଲରୁ ବିକ୍ରି ହେଲା',
+  'Should be left': 'ଏତିକି ବଳିବା କଥା',
+  'Was left': 'ଏତିକି ବଳିଲା',
+  'Tankers in between': 'ମଝିରେ ଆସିଥିବା ଟ୍ୟାଙ୍କର',
+  'Sold from each nozzle': 'ପ୍ରତ୍ୟେକ ନଜଲର ବିକ୍ରି',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'ଏହି ହିସାବ ଟାଙ୍କ ଥରେ ଖାଲି ହେବାଠାରୁ ପରବର୍ତ୍ତୀ ଥର ଖାଲି ହେବା ପର୍ଯ୍ୟନ୍ତର, କାରଣ ତେଲ କମ୍ ଥିଲେ ଡିପ୍ ସବୁଠାରୁ ସଠିକ୍ ଆସେ। ନଜଲ୍ ପରୀକ୍ଷାର ତେଲ ବିକ୍ରିରେ ଗଣାଯାଇ ନାହିଁ।',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ଏହି ତେଲ ହୁଏତ ଟ୍ୟାଙ୍କରରେ କମ୍ ଆସିଛି, ନହେଲେ ତା\'ପରେ କମିଛି। ପରବର୍ତ୍ତୀ ଟ୍ୟାଙ୍କର ଖାଲି ହେବା ପୂର୍ବରୁ ଏବଂ ପରେ ଦୟାକରି ଡିପ୍ ନିଅନ୍ତୁ।',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'କୌଣସି ନଜଲ୍ ମିଟରଠାରୁ କମ୍ ତେଲ ଦେଉଥିଲେ, କିମ୍ବା ଟ୍ୟାଙ୍କରରେ ଅଧିକ ତେଲ ଆସିଥିଲେ ଏପରି ହୁଏ। ଦୟାକରି 5 ଲିଟର ମାପରେ ନଜଲ୍ ଯାଞ୍ଚ କରନ୍ତୁ।',
+  'Tank {t}: the fuel adds up': 'ଟାଙ୍କ {t}: ହିସାବ ଠିକ୍ ଅଛି',
+  'Tank {t}: {n} short': 'ଟାଙ୍କ {t}: {n} କମ୍',
+  'Tank {t}: {n} extra': 'ଟାଙ୍କ {t}: {n} ଅଧିକ',
+  'This is more than the normal loss. Please look at the report.':
+    'ଏହା ସାଧାରଣ କମିବାଠାରୁ ଅଧିକ। ଦୟାକରି ରିପୋର୍ଟ ଦେଖନ୍ତୁ।',
+  'Please get the nozzles checked. The report has the details.':
+    'ଦୟାକରି ନଜଲ୍ ଯାଞ୍ଚ କରାନ୍ତୁ। ରିପୋର୍ଟରେ ସବୁ ବିବରଣୀ ଅଛି।',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ଟାଙ୍କ {tank} ({fuel}) ର ହିସାବ ମିଳାଇଛୁ। {litres} ଲିଟର ତେଲ କମ୍ ଅଛି। ଦୟାକରି ରିପୋର୍ଟ ଦେଖନ୍ତୁ।',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ଟାଙ୍କ {tank} ({fuel}) ର ହିସାବ ମିଳାଇଛୁ। ହିସାବଠାରୁ {litres} ଲିଟର ତେଲ ଅଧିକ ଅଛି। ଦୟାକରି ରିପୋର୍ଟ ଦେଖନ୍ତୁ।',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ଟାଙ୍କ {tank} ({fuel}) ର ହିସାବ ମିଳାଇଛୁ। ତେଲ ପୂରା ଅଛି, କିଛି କମ୍ ନାହିଁ।',
+  'Tank {n}': 'ଟାଙ୍କ {n}',
 };

@@ -4391,4 +4391,37 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'ಮತ್ತು ಇನ್ನೂ {more} ದಾಖಲೆ',
   'and {more} more papers': 'ಮತ್ತು ಇನ್ನೂ {more} ದಾಖಲೆಗಳು',
   'and {moreCount} more': 'ಮತ್ತು ಇನ್ನೂ {moreCount} ದಾಖಲೆಗಳು',
+  'Tank Hisaab': 'ಟ್ಯಾಂಕ್ ಲೆಕ್ಕ',
+  'See tank hisaab': 'ಟ್ಯಾಂಕ್ ಲೆಕ್ಕ ನೋಡಿ',
+  'The fuel adds up': 'ಎಣ್ಣೆಯ ಲೆಕ್ಕ ಸರಿಯಾಗಿದೆ',
+  '{n} more than it should be': 'ಲೆಕ್ಕಕ್ಕಿಂತ {n} ಹೆಚ್ಚು',
+  'On this much sale, a loss of up to {n} is normal.': 'ಇಷ್ಟು ಮಾರಾಟಕ್ಕೆ {n} ವರೆಗೆ ಕಡಿಮೆಯಾಗುವುದು ಸಾಮಾನ್ಯ.',
+  'Only {n} less, which is normal.': '{n} ಮಾತ್ರ ಕಡಿಮೆ, ಇದು ಸಾಮಾನ್ಯ.',
+  'Only {n} more, which is normal.': '{n} ಮಾತ್ರ ಹೆಚ್ಚು, ಇದು ಸಾಮಾನ್ಯ.',
+  'How it adds up': 'ಲೆಕ್ಕ',
+  'Was in the tank': 'ಟ್ಯಾಂಕ್‌ನಲ್ಲಿ ಇದ್ದದ್ದು',
+  'Came by tanker': 'ಟ್ಯಾಂಕರ್‌ನಲ್ಲಿ ಬಂದದ್ದು',
+  'Sold from the nozzles': 'ನಾಜಲ್‌ಗಳಿಂದ ಮಾರಿದ್ದು',
+  'Should be left': 'ಇಷ್ಟು ಉಳಿಯಬೇಕಿತ್ತು',
+  'Was left': 'ಇಷ್ಟು ಉಳಿದಿದೆ',
+  'Tankers in between': 'ನಡುವೆ ಬಂದ ಟ್ಯಾಂಕರ್‌ಗಳು',
+  'Sold from each nozzle': 'ಪ್ರತಿ ನಾಜಲ್‌ನ ಮಾರಾಟ',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'ಟ್ಯಾಂಕ್ ಒಮ್ಮೆ ಖಾಲಿಯಾದಾಗಿನಿಂದ ಮತ್ತೆ ಖಾಲಿಯಾಗುವವರೆಗಿನ ಲೆಕ್ಕ ಇದು, ಏಕೆಂದರೆ ಎಣ್ಣೆ ಕಡಿಮೆ ಇದ್ದಾಗ ಡಿಪ್ ಅತ್ಯಂತ ನಿಖರವಾಗಿ ಬರುತ್ತದೆ. ನಾಜಲ್ ಪರೀಕ್ಷೆಗೆ ಬಳಸಿದ ಎಣ್ಣೆಯನ್ನು ಮಾರಾಟದಲ್ಲಿ ಸೇರಿಸಿಲ್ಲ.',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ಈ ಎಣ್ಣೆ ಟ್ಯಾಂಕರ್‌ನಲ್ಲೇ ಕಡಿಮೆ ಬಂದಿರಬೇಕು, ಅಥವಾ ನಂತರ ಕಡಿಮೆಯಾಗಿರಬೇಕು. ಮುಂದಿನ ಟ್ಯಾಂಕರ್ ಇಳಿಸುವ ಮೊದಲು ಮತ್ತು ನಂತರ ಡಿಪ್ ತೆಗೆದುಕೊಳ್ಳಿ.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ಯಾವುದಾದರೂ ನಾಜಲ್ ಮೀಟರ್‌ಗಿಂತ ಕಡಿಮೆ ಎಣ್ಣೆ ಕೊಡುತ್ತಿದ್ದರೆ, ಅಥವಾ ಟ್ಯಾಂಕರ್‌ನಲ್ಲಿ ಹೆಚ್ಚು ಬಂದಿದ್ದರೆ ಹೀಗಾಗುತ್ತದೆ. 5 ಲೀಟರ್ ಅಳತೆಯಿಂದ ನಾಜಲ್‌ಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ.',
+  'Tank {t}: the fuel adds up': 'ಟ್ಯಾಂಕ್ {t}: ಲೆಕ್ಕ ಸರಿಯಾಗಿದೆ',
+  'Tank {t}: {n} short': 'ಟ್ಯಾಂಕ್ {t}: {n} ಕಡಿಮೆ',
+  'Tank {t}: {n} extra': 'ಟ್ಯಾಂಕ್ {t}: {n} ಹೆಚ್ಚು',
+  'This is more than the normal loss. Please look at the report.': 'ಇದು ಸಾಮಾನ್ಯ ಕಡಿತಕ್ಕಿಂತ ಹೆಚ್ಚು. ವರದಿ ನೋಡಿ.',
+  'Please get the nozzles checked. The report has the details.':
+    'ನಾಜಲ್‌ಗಳನ್ನು ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ. ವರದಿಯಲ್ಲಿ ಎಲ್ಲ ವಿವರ ಇದೆ.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ಟ್ಯಾಂಕ್ {tank} ({fuel}) ಲೆಕ್ಕ ನೋಡಿದ್ದೇವೆ. {litres} ಲೀಟರ್ ಎಣ್ಣೆ ಕಡಿಮೆ ಇದೆ. ವರದಿ ನೋಡಿ.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ಟ್ಯಾಂಕ್ {tank} ({fuel}) ಲೆಕ್ಕ ನೋಡಿದ್ದೇವೆ. ಲೆಕ್ಕಕ್ಕಿಂತ {litres} ಲೀಟರ್ ಎಣ್ಣೆ ಹೆಚ್ಚು ಇದೆ. ವರದಿ ನೋಡಿ.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ಟ್ಯಾಂಕ್ {tank} ({fuel}) ಲೆಕ್ಕ ನೋಡಿದ್ದೇವೆ. ಎಣ್ಣೆ ಸರಿಯಾಗಿದೆ, ಏನೂ ಕಡಿಮೆ ಇಲ್ಲ.',
 };

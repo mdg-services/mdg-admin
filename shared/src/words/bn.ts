@@ -4332,4 +4332,36 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'আরও {more}টি কাগজ আছে',
   'and {more} more papers': 'আরও {more}টি কাগজ আছে',
   'and {moreCount} more': 'আরও {moreCount}টি আছে',
+  'Tank Hisaab': 'ট্যাঙ্কের হিসাব',
+  'See tank hisaab': 'ট্যাঙ্কের হিসাব দেখুন',
+  'The fuel adds up': 'তেলের হিসাব মিলে গেছে',
+  '{n} more than it should be': 'হিসাবের চেয়ে {n} বেশি',
+  'On this much sale, a loss of up to {n} is normal.': 'এতটা বিক্রিতে {n} পর্যন্ত কমা স্বাভাবিক।',
+  'Only {n} less, which is normal.': 'মাত্র {n} কম, যা স্বাভাবিক।',
+  'Only {n} more, which is normal.': 'মাত্র {n} বেশি, যা স্বাভাবিক।',
+  'How it adds up': 'হিসাব',
+  'Was in the tank': 'ট্যাঙ্কে ছিল',
+  'Came by tanker': 'ট্যাঙ্কারে এসেছে',
+  'Sold from the nozzles': 'নজল থেকে বিক্রি',
+  'Should be left': 'এতটা থাকার কথা',
+  'Was left': 'এতটা ছিল',
+  'Tankers in between': 'মাঝে আসা ট্যাঙ্কার',
+  'Sold from each nozzle': 'প্রতিটি নজলের বিক্রি',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'এই হিসাব ট্যাঙ্ক একবার খালি হওয়া থেকে পরের বার খালি হওয়া পর্যন্ত, কারণ তেল কম থাকলে ডিপ সবচেয়ে সঠিক আসে। নজল পরীক্ষার তেল বিক্রিতে ধরা হয়নি।',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'এই তেল হয় ট্যাঙ্কারে কম এসেছে, নয়তো তার পরে কমেছে। পরের ট্যাঙ্কার খালি করার আগে ও পরে ডিপ নিয়ে রাখুন।',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'কোনো নজল মিটারের চেয়ে কম তেল দিলে, বা ট্যাঙ্কারে তেল বেশি এলে এমন হয়। 5 লিটারের মাপ দিয়ে নজলগুলো পরীক্ষা করে নিন।',
+  'Tank {t}: the fuel adds up': 'ট্যাঙ্ক {t}: হিসাব মিলে গেছে',
+  'Tank {t}: {n} short': 'ট্যাঙ্ক {t}: {n} কম',
+  'Tank {t}: {n} extra': 'ট্যাঙ্ক {t}: {n} বেশি',
+  'This is more than the normal loss. Please look at the report.': 'এটা স্বাভাবিক কমার চেয়ে বেশি। রিপোর্টটা দেখুন।',
+  'Please get the nozzles checked. The report has the details.': 'নজলগুলো পরীক্ষা করিয়ে নিন। রিপোর্টে সব লেখা আছে।',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ট্যাঙ্ক {tank} ({fuel})-এর হিসাব মিলিয়েছি। {litres} লিটার তেল কম আছে। রিপোর্টটা দেখুন।',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ট্যাঙ্ক {tank} ({fuel})-এর হিসাব মিলিয়েছি। হিসাবের চেয়ে {litres} লিটার তেল বেশি আছে। রিপোর্টটা দেখুন।',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ট্যাঙ্ক {tank} ({fuel})-এর হিসাব মিলিয়েছি। তেল পুরো আছে, কিছু কম নেই।',
 };

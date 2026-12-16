@@ -11,6 +11,7 @@ import {
   HardHat,
   ListChecks,
   ReceiptText,
+  Scale,
   ScanLine,
   ShieldAlert,
   Siren,
@@ -35,6 +36,7 @@ import { DealerLoadPlannerPane } from './DealerLoadPlannerPane';
 import { DealerMockDrillPane } from './DealerMockDrillPane';
 import { DealerPadLedgerPane } from './DealerPadLedgerPane';
 import { DealerRoSupplyStatusPane } from './DealerRoSupplyStatusPane';
+import { DealerTankHisaabPane } from './DealerTankHisaabPane';
 import { DealerTtDensityPane } from './DealerTtDensityPane';
 import { DealerWaterIngressPane } from './DealerWaterIngressPane';
 import type { DealerVaultDataset } from './types';
@@ -110,6 +112,17 @@ const REGISTRY = [
     Icon: FileBarChart2,
     requiresService: 'dsr-report',
     Pane: DealerDsrTab,
+  },
+  {
+    // Right under the DSR: both answer "does the fuel add up", the DSR day by day and this one
+    // from one low point of a tank to the next. Never rename the id.
+    id: 'tank-hisaab',
+    label: 'Tank Hisaab',
+    description:
+      'Was a tanker really short? Each tank from one low point to the next: what came in on invoices, what the nozzle meters gave out, and what is missing.',
+    Icon: Scale,
+    requiresService: 'tank-hisaab',
+    Pane: DealerTankHisaabPane,
   },
   {
     id: 'inspection-reports',

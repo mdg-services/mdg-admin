@@ -4343,4 +4343,36 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'आणि आणखी {more} कागदपत्र',
   'and {more} more papers': 'आणि आणखी {more} कागदपत्रे',
   'and {moreCount} more': 'आणि आणखी {moreCount}',
+  'Tank Hisaab': 'टाकीचा हिशोब',
+  'See tank hisaab': 'टाकीचा हिशोब पाहा',
+  'The fuel adds up': 'तेलाचा हिशोब जुळतो',
+  '{n} more than it should be': 'हिशोबापेक्षा {n} जास्त',
+  'On this much sale, a loss of up to {n} is normal.': 'एवढ्या विक्रीवर {n} पर्यंत घट सामान्य आहे.',
+  'Only {n} less, which is normal.': 'फक्त {n} कमी आहे, जे सामान्य आहे.',
+  'Only {n} more, which is normal.': 'फक्त {n} जास्त आहे, जे सामान्य आहे.',
+  'How it adds up': 'हिशोब',
+  'Was in the tank': 'टाकीत होते',
+  'Came by tanker': 'टँकरने आले',
+  'Sold from the nozzles': 'नोझलमधून विकले',
+  'Should be left': 'एवढे उरायला हवे होते',
+  'Was left': 'एवढे उरले',
+  'Tankers in between': 'मधल्या काळात आलेले टँकर',
+  'Sold from each nozzle': 'प्रत्येक नोझलची विक्री',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'हा हिशोब टाकी एकदा रिकामी होण्यापासून पुढच्या वेळी रिकामी होईपर्यंतचा आहे, कारण तेल कमी असताना डिप सर्वात अचूक येते. नोझल तपासणीचे तेल विक्रीत धरलेले नाही.',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'हे तेल एकतर टँकरमध्ये कमी आले किंवा त्यानंतर कमी झाले. पुढचा टँकर रिकामा करण्याआधी आणि नंतर डिप नक्की घ्या.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'एखादे नोझल मीटरपेक्षा कमी तेल देत असेल, किंवा टँकरमध्ये जास्त तेल आले असेल तर असे होते. नोझल 5 लिटरच्या मापाने तपासून घ्या.',
+  'Tank {t}: the fuel adds up': 'टाकी {t}: हिशोब जुळतो',
+  'Tank {t}: {n} short': 'टाकी {t}: {n} कमी',
+  'Tank {t}: {n} extra': 'टाकी {t}: {n} जास्त',
+  'This is more than the normal loss. Please look at the report.': 'ही सामान्य घटीपेक्षा जास्त आहे. रिपोर्ट पाहा.',
+  'Please get the nozzles checked. The report has the details.': 'नोझल तपासून घ्या. रिपोर्टमध्ये सगळी माहिती आहे.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'टाकी {tank} ({fuel}) चा हिशोब जुळवला आहे. {litres} लिटर तेल कमी आहे. रिपोर्ट पाहा.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'टाकी {tank} ({fuel}) चा हिशोब जुळवला आहे. हिशोबापेक्षा {litres} लिटर तेल जास्त आहे. रिपोर्ट पाहा.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'टाकी {tank} ({fuel}) चा हिशोब जुळवला आहे. तेल पूर्ण आहे, काहीही कमी नाही.',
 };

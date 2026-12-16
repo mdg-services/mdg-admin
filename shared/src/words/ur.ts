@@ -4309,4 +4309,36 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'اور {more} مزید کاغذ',
   'and {more} more papers': 'اور {more} مزید کاغذات',
   'and {moreCount} more': 'اور {moreCount} مزید',
+  'Tank Hisaab': 'ٹینک کا حساب',
+  'See tank hisaab': 'ٹینک کا حساب دیکھیں',
+  'The fuel adds up': 'تیل کا حساب پورا ہے',
+  '{n} more than it should be': 'حساب سے {n} زیادہ',
+  'On this much sale, a loss of up to {n} is normal.': 'اتنی فروخت پر {n} تک کی کمی معمول کی بات ہے۔',
+  'Only {n} less, which is normal.': 'صرف {n} کم ہے، جو معمول کی بات ہے۔',
+  'Only {n} more, which is normal.': 'صرف {n} زیادہ ہے، جو معمول کی بات ہے۔',
+  'How it adds up': 'حساب',
+  'Was in the tank': 'ٹینک میں تھا',
+  'Came by tanker': 'ٹینکر سے آیا',
+  'Sold from the nozzles': 'نوزل سے بکا',
+  'Should be left': 'اتنا بچنا چاہیے تھا',
+  'Was left': 'اتنا بچا',
+  'Tankers in between': 'بیچ میں آئے ٹینکر',
+  'Sold from each nozzle': 'ہر نوزل کی فروخت',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'یہ حساب ٹینک کے ایک بار خالی ہونے سے اگلی بار خالی ہونے تک کا ہے، کیونکہ تیل کم ہونے پر ڈِپ سب سے صحیح آتی ہے۔ نوزل کی جانچ کا تیل فروخت میں نہیں گنا گیا۔',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'یہ تیل یا تو ٹینکر میں کم آیا، یا اس کے بعد کم ہوا۔ اگلا ٹینکر خالی کرانے سے پہلے اور بعد میں ڈِپ ضرور لیجیے۔',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ایسا تب ہوتا ہے جب کوئی نوزل میٹر سے کم تیل دے رہی ہو، یا ٹینکر میں تیل زیادہ آیا ہو۔ نوزل کو 5 لیٹر کے ماپ سے جانچ لیجیے۔',
+  'Tank {t}: the fuel adds up': 'ٹینک {t}: حساب پورا ہے',
+  'Tank {t}: {n} short': 'ٹینک {t}: {n} کم',
+  'Tank {t}: {n} extra': 'ٹینک {t}: {n} زیادہ',
+  'This is more than the normal loss. Please look at the report.': 'یہ معمول کی کمی سے زیادہ ہے۔ رپورٹ دیکھ لیجیے۔',
+  'Please get the nozzles checked. The report has the details.': 'نوزل کی جانچ کرا لیجیے۔ رپورٹ میں پوری تفصیل ہے۔',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ٹینک {tank} ({fuel}) کا حساب ملا لیا ہے۔ {litres} لیٹر تیل کم نکلا ہے۔ رپورٹ دیکھ لیجیے۔',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ٹینک {tank} ({fuel}) کا حساب ملا لیا ہے۔ حساب سے {litres} لیٹر تیل زیادہ ہے۔ رپورٹ دیکھ لیجیے۔',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ٹینک {tank} ({fuel}) کا حساب ملا لیا ہے۔ تیل پورا ہے، کوئی کمی نہیں ہے۔',
 };

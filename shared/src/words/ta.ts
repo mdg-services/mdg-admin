@@ -4493,4 +4493,38 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'மேலும் {more} ஆவணம் உள்ளது',
   'and {more} more papers': 'மேலும் {more} ஆவணங்கள் உள்ளன',
   'and {moreCount} more': 'மேலும் {moreCount} உள்ளன',
+  'Tank Hisaab': 'டேங்க் கணக்கு',
+  'See tank hisaab': 'டேங்க் கணக்கைப் பாருங்கள்',
+  'The fuel adds up': 'எண்ணெய் கணக்கு சரியாக உள்ளது',
+  '{n} more than it should be': 'கணக்கை விட {n} அதிகம்',
+  'On this much sale, a loss of up to {n} is normal.': 'இவ்வளவு விற்பனைக்கு {n} வரை குறைவது வழக்கம்தான்.',
+  'Only {n} less, which is normal.': '{n} மட்டுமே குறைவு, இது வழக்கம்தான்.',
+  'Only {n} more, which is normal.': '{n} மட்டுமே அதிகம், இது வழக்கம்தான்.',
+  'How it adds up': 'கணக்கு',
+  'Was in the tank': 'டேங்கில் இருந்தது',
+  'Came by tanker': 'டேங்கரில் வந்தது',
+  'Sold from the nozzles': 'நோசில்களில் விற்றது',
+  'Should be left': 'மீதம் இருக்க வேண்டியது',
+  'Was left': 'மீதம் இருந்தது',
+  'Tankers in between': 'இடையில் வந்த டேங்கர்கள்',
+  'Sold from each nozzle': 'ஒவ்வொரு நோசிலின் விற்பனை',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'டேங்க் ஒருமுறை காலியானதிலிருந்து அடுத்த முறை காலியாகும் வரை இந்தக் கணக்கு, ஏனெனில் எண்ணெய் குறைவாக இருக்கும்போது டிப் மிகச் சரியாக வரும். நோசில் சோதனைக்கு எடுத்த எண்ணெய் விற்பனையில் சேர்க்கப்படவில்லை.',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'இந்த எண்ணெய் டேங்கரிலேயே குறைவாக வந்திருக்கும், அல்லது அதன் பிறகு குறைந்திருக்கும். அடுத்த டேங்கரை இறக்கும் முன்பும் பின்பும் டிப் எடுத்துக்கொள்ளுங்கள்.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ஒரு நோசில் மீட்டரை விடக் குறைவாக எண்ணெய் தந்தாலோ, டேங்கரில் அதிகமாக வந்திருந்தாலோ இப்படி ஆகும். 5 லிட்டர் அளவையால் நோசில்களைச் சரிபாருங்கள்.',
+  'Tank {t}: the fuel adds up': 'டேங்க் {t}: கணக்கு சரியாக உள்ளது',
+  'Tank {t}: {n} short': 'டேங்க் {t}: {n} குறைவு',
+  'Tank {t}: {n} extra': 'டேங்க் {t}: {n} அதிகம்',
+  'This is more than the normal loss. Please look at the report.':
+    'இது வழக்கமான குறைவை விட அதிகம். அறிக்கையைப் பாருங்கள்.',
+  'Please get the nozzles checked. The report has the details.':
+    'நோசில்களைச் சோதிக்கச் செய்யுங்கள். விவரங்கள் அறிக்கையில் உள்ளன.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். {litres} லிட்டர் எண்ணெய் குறைவாக உள்ளது. அறிக்கையைப் பாருங்கள்.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். கணக்கை விட {litres} லிட்டர் எண்ணெய் அதிகமாக உள்ளது. அறிக்கையைப் பாருங்கள்.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். எண்ணெய் முழுதாக உள்ளது, எதுவும் குறையவில்லை.',
 };

@@ -4357,4 +4357,37 @@ export const words: Readonly<Record<string, string>> = {
   'and {moreCount} more': 'ఇంకా {moreCount} పత్రాలు',
   'The last {0} entry on your account that were not fuel, not your deposit and not your card sales.':
     'మీ ఖాతాలో చివరి {0} ఎంట్రీ — ఇది ఫ్యూయల్ కాదు, మీ డిపాజిట్ కాదు, మీ కార్డ్ అమ్మకాలు కాదు.',
+  'Tank Hisaab': 'ట్యాంక్ లెక్క',
+  'See tank hisaab': 'ట్యాంక్ లెక్క చూడండి',
+  'The fuel adds up': 'నూనె లెక్క సరిపోయింది',
+  '{n} more than it should be': 'లెక్క కంటే {n} ఎక్కువ',
+  'On this much sale, a loss of up to {n} is normal.': 'ఇంత అమ్మకానికి {n} వరకు తగ్గడం మామూలే.',
+  'Only {n} less, which is normal.': '{n} మాత్రమే తక్కువ, ఇది మామూలే.',
+  'Only {n} more, which is normal.': '{n} మాత్రమే ఎక్కువ, ఇది మామూలే.',
+  'How it adds up': 'లెక్క',
+  'Was in the tank': 'ట్యాంక్‌లో ఉన్నది',
+  'Came by tanker': 'ట్యాంకర్‌లో వచ్చింది',
+  'Sold from the nozzles': 'నాజిల్స్ నుంచి అమ్మింది',
+  'Should be left': 'ఇంత మిగలాలి',
+  'Was left': 'ఇంత మిగిలింది',
+  'Tankers in between': 'మధ్యలో వచ్చిన ట్యాంకర్లు',
+  'Sold from each nozzle': 'ఒక్కో నాజిల్ అమ్మకం',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'ట్యాంక్ ఒకసారి ఖాళీ అయినప్పటి నుంచి మళ్లీ ఖాళీ అయ్యే వరకు ఈ లెక్క, ఎందుకంటే నూనె తక్కువగా ఉన్నప్పుడు డిప్ చాలా కచ్చితంగా వస్తుంది. నాజిల్ పరీక్షకు వాడిన నూనెను అమ్మకంలో కలపలేదు.',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ఈ నూనె ట్యాంకర్‌లోనే తక్కువ వచ్చి ఉండాలి, లేదా ఆ తర్వాత తగ్గి ఉండాలి. వచ్చే ట్యాంకర్ దింపే ముందు, దింపిన తర్వాత డిప్ తీసుకోండి.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ఏదైనా నాజిల్ మీటర్ కంటే తక్కువ నూనె ఇస్తున్నా, ట్యాంకర్‌లో ఎక్కువ వచ్చినా ఇలా అవుతుంది. 5 లీటర్ల కొలతతో నాజిల్స్ సరిచూసుకోండి.',
+  'Tank {t}: the fuel adds up': 'ట్యాంక్ {t}: లెక్క సరిపోయింది',
+  'Tank {t}: {n} short': 'ట్యాంక్ {t}: {n} తక్కువ',
+  'Tank {t}: {n} extra': 'ట్యాంక్ {t}: {n} ఎక్కువ',
+  'This is more than the normal loss. Please look at the report.': 'ఇది మామూలు తగ్గుదల కంటే ఎక్కువ. రిపోర్ట్ చూడండి.',
+  'Please get the nozzles checked. The report has the details.':
+    'నాజిల్స్ పరీక్ష చేయించండి. వివరాలు రిపోర్ట్‌లో ఉన్నాయి.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. {litres} లీటర్ల నూనె తక్కువగా ఉంది. రిపోర్ట్ చూడండి.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. లెక్క కంటే {litres} లీటర్ల నూనె ఎక్కువగా ఉంది. రిపోర్ట్ చూడండి.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. నూనె సరిగ్గా ఉంది, ఏమీ తక్కువ లేదు.',
 };

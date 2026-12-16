@@ -4419,4 +4419,38 @@ export const words: Readonly<Record<string, string>> = {
     '{n1} വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
   'We will keep trying until half an hour after your yes and tell you here. If it is urgent, you can place it on the portal yourself — then tell us here, so it is not placed twice.':
     'നിങ്ങൾ അതെ എന്ന് പറഞ്ഞതിന് ശേഷം അര മണിക്കൂർ വരെ ഞങ്ങൾ ശ്രമിച്ചുകൊണ്ടിരിക്കും, ഇവിടെ അറിയിക്കുകയും ചെയ്യും. അത്യാവശ്യമാണെങ്കിൽ നിങ്ങൾക്ക് തന്നെ പോർട്ടലിൽ ഓർഡർ ഇടാം — എന്നിട്ട് ഇവിടെ ഞങ്ങളോട് പറയൂ; ഒരേ ഓർഡർ രണ്ടുതവണ ഇടാൻ പാടില്ല.',
+  'Tank Hisaab': 'ടാങ്കിന്റെ കണക്ക്',
+  'See tank hisaab': 'ടാങ്കിന്റെ കണക്ക് കാണുക',
+  'The fuel adds up': 'ഇന്ധനക്കണക്ക് ശരിയാണ്',
+  '{n} more than it should be': 'കണക്കിനേക്കാൾ {n} കൂടുതൽ',
+  'On this much sale, a loss of up to {n} is normal.': 'ഇത്രയും വിൽപ്പനയിൽ {n} വരെ കുറയുന്നത് സാധാരണയാണ്.',
+  'Only {n} less, which is normal.': '{n} മാത്രം കുറവ്, ഇത് സാധാരണയാണ്.',
+  'Only {n} more, which is normal.': '{n} മാത്രം കൂടുതൽ, ഇത് സാധാരണയാണ്.',
+  'How it adds up': 'കണക്ക്',
+  'Was in the tank': 'ടാങ്കിൽ ഉണ്ടായിരുന്നത്',
+  'Came by tanker': 'ടാങ്കറിൽ വന്നത്',
+  'Sold from the nozzles': 'നോസിലുകളിൽ നിന്ന് വിറ്റത്',
+  'Should be left': 'ബാക്കി വരേണ്ടത്',
+  'Was left': 'ബാക്കി വന്നത്',
+  'Tankers in between': 'ഇടയിൽ വന്ന ടാങ്കറുകൾ',
+  'Sold from each nozzle': 'ഓരോ നോസിലിലെയും വിൽപ്പന',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'ടാങ്ക് ഒരു തവണ ഒഴിയുന്നതു മുതൽ അടുത്ത തവണ ഒഴിയുന്നതു വരെയുള്ള കണക്കാണിത്, കാരണം ഇന്ധനം കുറവുള്ളപ്പോഴാണ് ഡിപ്പ് ഏറ്റവും കൃത്യമാകുന്നത്. നോസിൽ പരിശോധനയ്ക്ക് എടുത്ത ഇന്ധനം വിൽപ്പനയിൽ കൂട്ടിയിട്ടില്ല.',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ഈ ഇന്ധനം ഒന്നുകിൽ ടാങ്കറിൽ കുറവായി വന്നു, അല്ലെങ്കിൽ അതിനു ശേഷം കുറഞ്ഞു. അടുത്ത ടാങ്കർ ഇറക്കുന്നതിനു മുമ്പും ശേഷവും ഡിപ്പ് എടുക്കുക.',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ഏതെങ്കിലും നോസിൽ മീറ്ററിനേക്കാൾ കുറച്ച് ഇന്ധനം നൽകുമ്പോഴോ, ടാങ്കറിൽ കൂടുതൽ വന്നാലോ ഇങ്ങനെ സംഭവിക്കും. 5 ലിറ്റർ അളവുപാത്രം കൊണ്ട് നോസിലുകൾ പരിശോധിക്കുക.',
+  'Tank {t}: the fuel adds up': 'ടാങ്ക് {t}: കണക്ക് ശരിയാണ്',
+  'Tank {t}: {n} short': 'ടാങ്ക് {t}: {n} കുറവ്',
+  'Tank {t}: {n} extra': 'ടാങ്ക് {t}: {n} കൂടുതൽ',
+  'This is more than the normal loss. Please look at the report.':
+    'ഇത് സാധാരണ കുറവിനേക്കാൾ കൂടുതലാണ്. റിപ്പോർട്ട് നോക്കൂ.',
+  'Please get the nozzles checked. The report has the details.':
+    'നോസിലുകൾ പരിശോധിപ്പിക്കൂ. വിവരങ്ങൾ റിപ്പോർട്ടിലുണ്ട്.',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. {litres} ലിറ്റർ ഇന്ധനം കുറവുണ്ട്. റിപ്പോർട്ട് നോക്കൂ.',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. കണക്കിനേക്കാൾ {litres} ലിറ്റർ ഇന്ധനം കൂടുതലുണ്ട്. റിപ്പോർട്ട് നോക്കൂ.',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. ഇന്ധനം മുഴുവനുമുണ്ട്, ഒട്ടും കുറവില്ല.',
 };

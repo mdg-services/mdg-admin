@@ -4348,4 +4348,37 @@ export const words: Readonly<Record<string, string>> = {
   'and {more} more paper': 'ਅਤੇ {more} ਹੋਰ ਕਾਗਜ਼',
   'and {more} more papers': 'ਅਤੇ {more} ਹੋਰ ਕਾਗਜ਼ਾਤ',
   'and {moreCount} more': 'ਅਤੇ {moreCount} ਹੋਰ',
+  'Tank Hisaab': 'ਟੈਂਕ ਦਾ ਹਿਸਾਬ',
+  'See tank hisaab': 'ਟੈਂਕ ਦਾ ਹਿਸਾਬ ਦੇਖੋ',
+  'The fuel adds up': 'ਤੇਲ ਦਾ ਹਿਸਾਬ ਪੂਰਾ ਹੈ',
+  '{n} more than it should be': 'ਹਿਸਾਬ ਤੋਂ {n} ਵੱਧ',
+  'On this much sale, a loss of up to {n} is normal.': 'ਇੰਨੀ ਵਿਕਰੀ \'ਤੇ {n} ਤੱਕ ਦੀ ਘਾਟ ਆਮ ਗੱਲ ਹੈ।',
+  'Only {n} less, which is normal.': 'ਸਿਰਫ਼ {n} ਘੱਟ ਹੈ, ਜੋ ਆਮ ਗੱਲ ਹੈ।',
+  'Only {n} more, which is normal.': 'ਸਿਰਫ਼ {n} ਵੱਧ ਹੈ, ਜੋ ਆਮ ਗੱਲ ਹੈ।',
+  'How it adds up': 'ਹਿਸਾਬ',
+  'Was in the tank': 'ਟੈਂਕ ਵਿੱਚ ਸੀ',
+  'Came by tanker': 'ਟੈਂਕਰ ਤੋਂ ਆਇਆ',
+  'Sold from the nozzles': 'ਨੋਜ਼ਲ ਤੋਂ ਵਿਕਿਆ',
+  'Should be left': 'ਇੰਨਾ ਬਚਣਾ ਚਾਹੀਦਾ ਸੀ',
+  'Was left': 'ਇੰਨਾ ਬਚਿਆ',
+  'Tankers in between': 'ਵਿਚਕਾਰ ਆਏ ਟੈਂਕਰ',
+  'Sold from each nozzle': 'ਹਰ ਨੋਜ਼ਲ ਦੀ ਵਿਕਰੀ',
+  'This is counted from one low point of the tank to the next, because the dip is most exact when the tank is low. Fuel used to test the nozzles is not counted as sold.':
+    'ਇਹ ਹਿਸਾਬ ਟੈਂਕ ਦੇ ਇੱਕ ਵਾਰ ਖਾਲੀ ਹੋਣ ਤੋਂ ਅਗਲੀ ਵਾਰ ਖਾਲੀ ਹੋਣ ਤੱਕ ਦਾ ਹੈ, ਕਿਉਂਕਿ ਤੇਲ ਘੱਟ ਹੋਣ \'ਤੇ ਡਿੱਪ ਸਭ ਤੋਂ ਸਹੀ ਆਉਂਦੀ ਹੈ। ਨੋਜ਼ਲ ਦੀ ਟੈਸਟਿੰਗ ਦਾ ਤੇਲ ਵਿਕਰੀ ਵਿੱਚ ਨਹੀਂ ਗਿਣਿਆ।',
+  'This fuel either came short in the tanker or was lost after that. Please take the dip before and after the next tanker is unloaded.':
+    'ਇਹ ਤੇਲ ਜਾਂ ਤਾਂ ਟੈਂਕਰ ਵਿੱਚ ਘੱਟ ਆਇਆ, ਜਾਂ ਉਸ ਤੋਂ ਬਾਅਦ ਘਟਿਆ। ਅਗਲਾ ਟੈਂਕਰ ਖਾਲੀ ਕਰਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਡਿੱਪ ਜ਼ਰੂਰ ਲਓ।',
+  'This happens when a nozzle gives less than its meter shows, or a tanker brought more. Please check the nozzles with the 5 litre measure.':
+    'ਇਹ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਕੋਈ ਨੋਜ਼ਲ ਮੀਟਰ ਤੋਂ ਘੱਟ ਤੇਲ ਦੇ ਰਹੀ ਹੋਵੇ, ਜਾਂ ਟੈਂਕਰ ਵਿੱਚ ਤੇਲ ਵੱਧ ਆਇਆ ਹੋਵੇ। ਨੋਜ਼ਲ ਨੂੰ 5 ਲੀਟਰ ਦੇ ਮਾਪ ਨਾਲ ਜਾਂਚ ਲਓ।',
+  'Tank {t}: the fuel adds up': 'ਟੈਂਕ {t}: ਹਿਸਾਬ ਪੂਰਾ ਹੈ',
+  'Tank {t}: {n} short': 'ਟੈਂਕ {t}: {n} ਘੱਟ',
+  'Tank {t}: {n} extra': 'ਟੈਂਕ {t}: {n} ਵੱਧ',
+  'This is more than the normal loss. Please look at the report.': 'ਇਹ ਆਮ ਘਾਟ ਤੋਂ ਵੱਧ ਹੈ। ਰਿਪੋਰਟ ਦੇਖ ਲਓ।',
+  'Please get the nozzles checked. The report has the details.':
+    'ਨੋਜ਼ਲ ਦੀ ਜਾਂਚ ਕਰਵਾ ਲਓ। ਰਿਪੋਰਟ ਵਿੱਚ ਪੂਰੀ ਜਾਣਕਾਰੀ ਹੈ।',
+  'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
+    'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। {litres} ਲੀਟਰ ਤੇਲ ਘੱਟ ਨਿਕਲਿਆ ਹੈ। ਰਿਪੋਰਟ ਦੇਖ ਲਓ।',
+  'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
+    'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। ਹਿਸਾਬ ਤੋਂ {litres} ਲੀਟਰ ਤੇਲ ਵੱਧ ਹੈ। ਰਿਪੋਰਟ ਦੇਖ ਲਓ।',
+  'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
+    'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। ਤੇਲ ਪੂਰਾ ਹੈ, ਕੋਈ ਘਾਟ ਨਹੀਂ ਹੈ।',
 };

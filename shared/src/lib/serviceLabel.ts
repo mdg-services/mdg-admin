@@ -118,6 +118,8 @@ export const SERVICE_LABELS: Record<string, ServiceLabel> = {
   'fuel-indent': { en: 'Fuel orders', hi: 'लोड ऑर्डर', or: 'ଲୋଡ୍ ଅର୍ଡର' },
   /** ADR 0048. "स्टॉक" is the pump's own word for what is in the tanks. */
   'stock-check': { en: 'Stock check', hi: 'टैंक का स्टॉक', or: 'ଟାଙ୍କରେ ଥିବା ଷ୍ଟକ୍' },
+  /** ADR 0063. "हिसाब" is what a dealer calls matching what came in with what went out. */
+  'tank-hisaab': { en: 'Tank Hisaab', hi: 'टैंक का हिसाब', or: 'ଟାଙ୍କର ହିସାବ' },
   /** ADR 0049. The portal's own name for the page ("Electrical Audit Compliance"). */
   'electrical-audit': { en: 'Electrical audit compliance', hi: 'इलेक्ट्रिकल ऑडिट कंप्लायंस', or: 'ଇଲେକ୍ଟ୍ରିକାଲ୍ ଅଡିଟ୍ କମ୍ପ୍ଲାଏନ୍ସ' },
   /** ADR 0052. "शिकायत" is what a dealer calls it: the card machine, the automation or a nozzle is broken. */
@@ -271,6 +273,11 @@ export const SERVICE_ABOUT: Readonly<Record<string, { en: string; hi: string; or
   'stock-check': {
     en: "the fuel in each tank right now, read from IRAS whenever the owner or manager asks in the chat, and shown as a report with each tank, its litres and the time of the reading, which opens from the team's note in the chat",
     hi: 'हर टैंक में अभी कितना तेल है — मालिक या मैनेजर के चैट में पूछते ही IRAS से निकालकर, हर टैंक, उसके लीटर और रीडिंग के समय के साथ एक रिपोर्ट में, जो चैट में टीम के संदेश के बटन से खुलती है',
+  },
+  'tank-hisaab': {
+    en: "whether a tanker was really short and how much fuel was lost: from one low point of a tank to the next, what came in on the invoices is matched with what went out through the nozzle meters, and the owner gets the result in the chat as a report with each tanker, the litres sold and the litres missing",
+    hi: 'टैंकर सच में कम आया या नहीं, और कितना तेल कम हुआ — टैंक के एक बार ख़ाली होने से अगली बार ख़ाली होने तक, इनवॉइस से आए तेल को नोज़ल के मीटर से निकले तेल से मिलाकर, मालिक को चैट में रिपोर्ट, जिसमें हर टैंकर, बिके लीटर और कम निकले लीटर होते हैं',
+    or: 'ଟ୍ୟାଙ୍କର ପ୍ରକୃତରେ କମ୍ ଆସିଛି କି ନାହିଁ ଏବଂ କେତେ ତେଲ କମିଛି — ଟାଙ୍କର ଗୋଟିଏ କମ୍ ସ୍ତରରୁ ପରବର୍ତ୍ତୀ କମ୍ ସ୍ତର ପର୍ଯ୍ୟନ୍ତ, ଇନଭଏସରେ ଆସିଥିବା ତେଲକୁ ନୋଜଲ ମିଟରରୁ ବାହାରିଥିବା ତେଲ ସହ ମିଳାଇ, ମାଲିକଙ୍କୁ ଚାଟରେ ରିପୋର୍ଟ',
   },
   'electrical-audit': {
     en: "the open points of IndianOil's electrical audit closed on the portal for the owner when the owner or manager asks in the chat: every point marked complied with the action taken as done, saved and submitted, and what was filed told in the chat",

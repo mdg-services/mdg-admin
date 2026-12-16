@@ -345,6 +345,8 @@ export const REPORT_KINDS = [
   'electrical_audit',
   'calibration_claim',
   'paper_expiry',
+  // ADR 0063: a tank from one low point to the next.
+  'tank_hisaab',
 ] as const;
 export type ReportKind = (typeof REPORT_KINDS)[number];
 
