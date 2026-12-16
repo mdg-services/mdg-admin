@@ -319,11 +319,8 @@ export function dealerReceives(action: MoneyAction): DealerReceivesPreview {
             'A quiet thank-you line in the app\'s chat: "We have received your payment, thank you!" It sends no second notification.',
         });
         if (action.loginsMissing) {
-          lines.push({
-            channel: 'app_chat',
-            words:
-              "The login box in the app's chat, asking for the portal logins, with its own notification.",
-          });
+          // The box follows the bill, not the money (`outletSetup/actions.ts`): it is already in the chat.
+          notes.push("The login box asking for the portal logins went to the app's chat with the bill; it is not sent again.");
         }
       }
       notes.push("The GST invoice is made too, and shows beside the bill in the app once it is ready.");
