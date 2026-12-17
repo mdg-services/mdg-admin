@@ -1250,6 +1250,8 @@ export const words: Readonly<Record<string, string>> = {
   '{n1}This would be ONE MORE load on top of it — to place it, reply "yes, one more".':
     '{n1}இது அதற்கு மேல் இன்னொரு லோடாக இருக்கும் — அதைப் போட, "ஆம், இன்னொன்று" என்று பதில் அனுப்புங்கள்.',
   '{desc} is still open.': '{desc} இன்னும் திறந்தே உள்ளது.',
+  'Order {no} is already there.': 'ஆர்டர் {no} ஏற்கனவே உள்ளது.',
+  'An order for this fuel is already there.': 'இந்த எரிபொருளுக்கு ஒரு ஆர்டர் ஏற்கனவே உள்ளது.',
   'These orders are still open:': 'இந்த ஆர்டர்கள் இன்னும் திறந்தே உள்ளன:',
   'Do you still want one more load?': 'உங்களுக்கு இப்போதும் இன்னும் ஒரு லோடு வேண்டுமா?',
   'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
