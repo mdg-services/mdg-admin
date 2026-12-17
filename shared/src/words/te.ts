@@ -1143,7 +1143,7 @@ export const words: Readonly<Record<string, string>> = {
     'దీన్ని ఆర్డర్ ఇవ్వడానికి "అవును" అని బదులివ్వండి, రోజు కూడా చెప్పండి. ఆ తర్వాత మొత్తం ఆర్డర్ మరొకసారి చూపిస్తాము.',
   'Order no.': 'ఆర్డర్ నంబర్',
   'Delivery date': 'డెలివరీ తేదీ',
-  'Cancel this order — please check:': 'ఈ ఆర్డర్ రద్దు చేయండి, దయచేసి పరిశీలించండి:',
+  'Cancel this order — please check:': 'ఈ ఆర్డర్ రద్దు కాబోతోంది — దయచేసి పరిశీలించండి:',
   'Last time the portal did not cancel it: "{earlier}"':
     'గత సారి పోర్టల్ దీన్ని రద్దు చేయలేదు: "{earlier}"',
   'Once cancelled it cannot be undone.': 'రద్దు చేసిన తర్వాత దాన్ని వెనక్కి తీసుకోలేము.',
@@ -1172,7 +1172,7 @@ export const words: Readonly<Record<string, string>> = {
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
     'సరే, మేము ఇప్పుడు IndianOil పోర్టల్ లో ఆర్డర్ ను రద్దు చేస్తున్నాము. పోర్టల్ ఏం చెబుతుందో ఇక్కడే మీకు చెబుతాము.',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'దాని స్థానంలో కొత్త ఆర్డర్ కోసం ఫ్యూయల్, KL, రోజు రాయండి. ఆర్డర్ {sapOrderNo} రద్దు అయిన తర్వాతే అది ఇవ్వబడుతుంది.',
+    'దాని స్థానంలో కొత్త ఆర్డర్ కోసం ఫ్యూయల్, KL, రోజు రాయండి. ఆర్డర్ {sapOrderNo} రద్దు అయిన తర్వాతే కొత్త ఆర్డర్ ఇవ్వబడుతుంది.',
   'Which fuel and how many KL — {n1}?': 'ఏ ఫ్యూయల్, ఎన్ని KL, {n1}?',
   'Which fuel — {n1}?': 'ఏ ఫ్యూయల్, {n1}?',
   'How many KL?': 'ఎన్ని KL?',

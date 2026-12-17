@@ -2662,7 +2662,7 @@ export const words: Readonly<Record<string, string>> = {
   'Order {sapOrderNo} has already gone to the portal and cannot be stopped. To cancel it, write "cancel".':
     'ऑर्डर {sapOrderNo} पोर्टलवर आधीच गेली आहे आणि ती थांबवता येत नाही. ती रद्द करायची असेल तर "cancel" लिहा.',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'त्याच्या जागी नवीन ऑर्डरसाठी इंधन, KL आणि दिवस लिहा — ऑर्डर {sapOrderNo} रद्द झाल्यानंतरच ती लावली जाते.',
+    'त्याच्या जागी नवीन ऑर्डरसाठी इंधन, KL आणि दिवस लिहा — ऑर्डर {sapOrderNo} रद्द झाल्यानंतरच नवीन ऑर्डर लावली जाईल.',
   '{klText} KL for which fuel — {n2}?': '{klText} KL कोणत्या इंधनाचे — {n2}?',
   'Which fuel and how many KL — {n1}?': 'कोणते इंधन आणि किती KL — {n1}?',
   'Which fuel — {n1}?': 'कोणते इंधन — {n1}?',

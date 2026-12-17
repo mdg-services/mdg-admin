@@ -484,7 +484,7 @@ export const words: Readonly<Record<string, string>> = {
     'ಇದನ್ನು ಆರ್ಡರ್ ಮಾಡಲು "ಹೌದು" ಎಂದು ಉತ್ತರಿಸಿ — ಮತ್ತು ದಿನವನ್ನು ಹೇಳಿ. ಅದರ ನಂತರ ಪೂರ್ತಿ ಆರ್ಡರ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ತೋರಿಸಲಾಗುತ್ತದೆ.',
   'Order no.': 'ಆರ್ಡರ್ ನಂ.',
   'Delivery date': 'ಡೆಲಿವರಿ ದಿನಾಂಕ',
-  'Cancel this order — please check:': 'ಈ ಆರ್ಡರ್ ರದ್ದು ಮಾಡಿ — ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ:',
+  'Cancel this order — please check:': 'ಈ ಆರ್ಡರ್ ರದ್ದಾಗಲಿದೆ — ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ:',
   'Last time the portal did not cancel it: "{earlier}"':
     'ಹಿಂದಿನ ಬಾರಿ ಪೋರ್ಟಲ್ ಅದನ್ನು ರದ್ದು ಮಾಡಲಿಲ್ಲ: "{earlier}"',
   'Once cancelled it cannot be undone.': 'ರದ್ದಾದ ಮೇಲೆ ಅದನ್ನು ಮತ್ತೆ ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಆಗುವುದಿಲ್ಲ.',
@@ -517,7 +517,7 @@ export const words: Readonly<Record<string, string>> = {
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
     'ಸರಿ — ಈಗ IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆರ್ಡರ್ ಅನ್ನು ರದ್ದು ಮಾಡುತ್ತಿದ್ದೇವೆ. ಪೋರ್ಟಲ್ ಏನು ಹೇಳುತ್ತದೆ ಎಂದು ನಾವು ನಿಮಗೆ ಇಲ್ಲಿ ತಿಳಿಸುತ್ತೇವೆ.',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'ಅದರ ಬದಲಿಗೆ ಹೊಸ ಆರ್ಡರ್‌ಗೆ ಇಂಧನ, KL ಮತ್ತು ದಿನವನ್ನು ಬರೆಯಿರಿ — ಆರ್ಡರ್ {sapOrderNo} ರದ್ದಾದ ನಂತರ ಮಾತ್ರ ಅದನ್ನು ಮಾಡಲಾಗುತ್ತದೆ.',
+    'ಅದರ ಬದಲಿಗೆ ಹೊಸ ಆರ್ಡರ್‌ಗೆ ಇಂಧನ, KL ಮತ್ತು ದಿನವನ್ನು ಬರೆಯಿರಿ — ಆರ್ಡರ್ {sapOrderNo} ರದ್ದಾದ ನಂತರ ಮಾತ್ರ ಹೊಸ ಆರ್ಡರ್ ಅನ್ನು ಮಾಡಲಾಗುತ್ತದೆ.',
   'Which fuel and how many KL — {n1}?': 'ಯಾವ ಇಂಧನ ಮತ್ತು ಎಷ್ಟು KL — {n1}?',
   'Which fuel — {n1}?': 'ಯಾವ ಇಂಧನ — {n1}?',
   'How many KL?': 'ಎಷ್ಟು KL?',

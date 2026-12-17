@@ -2077,7 +2077,7 @@ export const words: Readonly<Record<string, string>> = {
     'یہ آرڈر دینے کے لیے "جی ہاں" لکھیں اور دن بھی بتائیں۔ اس کے بعد پورا آرڈر ایک بار پھر دکھایا جائے گا۔',
   'Order no.': 'آرڈر نمبر',
   'Delivery date': 'ڈیلیوری کی تاریخ',
-  'Cancel this order — please check:': 'یہ آرڈر منسوخ کریں، براہ کرم جانچ لیں:',
+  'Cancel this order — please check:': 'یہ آرڈر منسوخ ہونے والا ہے، براہ کرم جانچ لیں:',
   'Last time the portal did not cancel it: "{earlier}"':
     'پچھلی بار پورٹل نے اسے منسوخ نہیں کیا تھا: "{earlier}"',
   'Once cancelled it cannot be undone.': 'ایک بار منسوخ ہونے کے بعد اسے واپس نہیں کیا جا سکتا۔',
@@ -2113,7 +2113,7 @@ export const words: Readonly<Record<string, string>> = {
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
     'ٹھیک ہے، ہم آرڈر کو اب IndianOil کے پورٹل پر منسوخ کر رہے ہیں۔ پورٹل جو کہے گا وہ ہم آپ کو یہیں بتائیں گے۔',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'اس کی جگہ نئے آرڈر کے لیے ایندھن، KL اور دن لکھیں۔ وہ آرڈر {sapOrderNo} منسوخ ہونے کے بعد ہی لگے گا۔',
+    'اس کی جگہ نئے آرڈر کے لیے ایندھن، KL اور دن لکھیں۔ نیا آرڈر، آرڈر {sapOrderNo} کے منسوخ ہونے کے بعد ہی لگے گا۔',
   '{klText} KL for which fuel — {n2}?': '{klText} KL کس ایندھن کے لیے، {n2}؟',
   'Which fuel and how many KL — {n1}?': 'کون سا ایندھن اور کتنے KL، {n1}؟',
   'Which fuel — {n1}?': 'کون سا ایندھن، {n1}؟',

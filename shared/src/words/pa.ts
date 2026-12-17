@@ -481,10 +481,10 @@ export const words: Readonly<Record<string, string>> = {
     'ਇਹ ਆਰਡਰ ਦੇਣ ਲਈ "ਹਾਂ" ਲਿਖੋ — ਅਤੇ ਦਿਨ ਦੱਸੋ। ਉਸ ਤੋਂ ਬਾਅਦ ਪੂਰਾ ਆਰਡਰ ਇੱਕ ਵਾਰ ਫਿਰ ਦਿਖਾਇਆ ਜਾਵੇਗਾ।',
   'Order no.': 'ਆਰਡਰ ਨੰ.',
   'Delivery date': 'ਡਿਲੀਵਰੀ ਦੀ ਤਾਰੀਖ਼',
-  'Cancel this order — please check:': 'ਇਹ ਆਰਡਰ ਰੱਦ ਕਰੋ — ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ:',
+  'Cancel this order — please check:': 'ਇਹ ਆਰਡਰ ਰੱਦ ਹੋਣ ਵਾਲਾ ਹੈ — ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ:',
   'Last time the portal did not cancel it: "{earlier}"':
     'ਪਿਛਲੀ ਵਾਰ ਪੋਰਟਲ ਨੇ ਇਸ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕੀਤਾ: "{earlier}"',
-  'Once cancelled it cannot be undone.': 'ਇੱਕ ਵਾਰ ਰੱਦ ਹੋ ਗਿਆ ਤਾਂ ਇਹ ਪਹਿਲਾਂ ਵਾਂਗ ਨਹੀਂ ਹੋ ਸਕਦਾ।',
+  'Once cancelled it cannot be undone.': 'ਇੱਕ ਵਾਰ ਰੱਦ ਹੋ ਗਿਆ ਤਾਂ ਇਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਲਿਆ ਜਾ ਸਕਦਾ।',
   'Reply "yes" to cancel it': 'ਰੱਦ ਕਰਨ ਲਈ "ਹਾਂ" ਲਿਖੋ',
   '{length} orders went on the portal{n2}': "{length} ਆਰਡਰ ਪੋਰਟਲ 'ਤੇ ਗਏ{n2}",
   'Orders already there are subtracted from this: {n1}':
@@ -515,7 +515,7 @@ export const words: Readonly<Record<string, string>> = {
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
     "ਠੀਕ ਹੈ — ਅਸੀਂ ਹੁਣ IndianOil ਦੇ ਪੋਰਟਲ 'ਤੇ ਆਰਡਰ ਰੱਦ ਕਰ ਰਹੇ ਹਾਂ। ਪੋਰਟਲ ਜੋ ਕਹੇਗਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।",
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'ਉਸ ਦੀ ਥਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਬਾਲਣ, KL ਅਤੇ ਦਿਨ ਲਿਖੋ — ਇਹ ਆਰਡਰ {sapOrderNo} ਰੱਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।',
+    'ਉਸ ਦੀ ਥਾਂ ਨਵੇਂ ਆਰਡਰ ਲਈ ਬਾਲਣ, KL ਅਤੇ ਦਿਨ ਲਿਖੋ — ਨਵਾਂ ਆਰਡਰ ਪੁਰਾਣਾ ਆਰਡਰ {sapOrderNo} ਰੱਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਦਿੱਤਾ ਜਾਵੇਗਾ।',
   'Which fuel and how many KL — {n1}?': 'ਕਿਹੜਾ ਬਾਲਣ ਅਤੇ ਕਿੰਨੇ KL — {n1}?',
   'Which fuel — {n1}?': 'ਕਿਹੜਾ ਬਾਲਣ — {n1}?',
   'How many KL?': 'ਕਿੰਨੇ KL?',
