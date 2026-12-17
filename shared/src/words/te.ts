@@ -1146,7 +1146,7 @@ export const words: Readonly<Record<string, string>> = {
   'Cancel this order — please check:': 'ఈ ఆర్డర్ రద్దు కాబోతోంది — దయచేసి పరిశీలించండి:',
   'Last time the portal did not cancel it: "{earlier}"':
     'గత సారి పోర్టల్ దీన్ని రద్దు చేయలేదు: "{earlier}"',
-  'Once cancelled it cannot be undone.': 'రద్దు చేసిన తర్వాత దాన్ని వెనక్కి తీసుకోలేము.',
+  'Once cancelled it cannot be undone.': 'రద్దు చేసిన తర్వాత దాన్ని వెనక్కి తీసుకోవడం సాధ్యం కాదు.',
   'Reply "yes" to cancel it': 'దీన్ని రద్దు చేయడానికి "అవును" అని బదులివ్వండి',
   '{length} orders went on the portal{n2}': '{length} ఆర్డర్లు పోర్టల్ లో పెట్టబడ్డాయి{n2}',
   'Orders already there are subtracted from this: {n1}':
@@ -1170,9 +1170,9 @@ export const words: Readonly<Record<string, string>> = {
   'No order is being placed right now, so there is nothing to stop.':
     'ఇప్పుడు ఏ ఆర్డర్ ఇవ్వడం లేదు, కాబట్టి ఆపడానికి ఏమీ లేదు.',
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
-    'సరే, మేము ఇప్పుడు IndianOil పోర్టల్ లో ఆర్డర్ ను రద్దు చేస్తున్నాము. పోర్టల్ ఏం చెబుతుందో ఇక్కడే మీకు చెబుతాము.',
+    'సరే, మేము ఇప్పుడు IndianOil పోర్టల్‌లో ఆర్డర్‌ను రద్దు చేస్తున్నాము. పోర్టల్ ఏం చెబుతుందో ఇక్కడే మీకు చెబుతాము.',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'దాని స్థానంలో కొత్త ఆర్డర్ కోసం ఫ్యూయల్, KL, రోజు రాయండి. ఆర్డర్ {sapOrderNo} రద్దు అయిన తర్వాతే కొత్త ఆర్డర్ ఇవ్వబడుతుంది.',
+    'దాని స్థానంలో కొత్త ఆర్డర్ కోసం ఫ్యూయల్, KL, రోజు రాయండి. ఆర్డర్ {sapOrderNo} రద్దు అయిన తర్వాతే కొత్త ఆర్డర్ పెడతాము.',
   'Which fuel and how many KL — {n1}?': 'ఏ ఫ్యూయల్, ఎన్ని KL, {n1}?',
   'Which fuel — {n1}?': 'ఏ ఫ్యూయల్, {n1}?',
   'How many KL?': 'ఎన్ని KL?',
@@ -1187,7 +1187,7 @@ export const words: Readonly<Record<string, string>> = {
   'Your earlier order was sent to the portal and its answer is still being checked. Until that is clear, a new order cannot be taken — the same load could go in twice. We will tell you here the moment it is settled.':
     'మీ ముందటి ఆర్డర్ పోర్టల్ కి పంపబడింది, దాని సమాధానం ఇంకా పరిశీలనలో ఉంది. అది తేలే వరకు కొత్త ఆర్డర్ తీసుకోలేము — అదే లోడ్ రెండు సార్లు వెళ్ళిపోవచ్చు. అది తేలిన వెంటనే మేము ఇక్కడ చెబుతాము.',
   'To cancel the order, reply "yes". If not, reply "no".':
-    'ఆర్డర్ ను రద్దు చేయడానికి "అవును" అని బదులివ్వండి. వద్దంటే "కాదు" అని బదులివ్వండి.',
+    'ఆర్డర్‌ను రద్దు చేయడానికి "అవును" అని బదులివ్వండి. వద్దంటే "కాదు" అని బదులివ్వండి.',
   'To place the order, reply "yes". If anything should change, say what.':
     'ఆర్డర్ ఇవ్వడానికి "అవును" అని బదులివ్వండి. ఏదైనా మార్చాలంటే ఏమిటో చెప్పండి.',
   'To place this as one more load, reply "yes, one more". If not, reply "no".':
@@ -1202,7 +1202,7 @@ export const words: Readonly<Record<string, string>> = {
   'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
     'మీకు కొత్త లోడ్ కూడా కావాలా (ఇంకొకటి), లేక ఒకదాని స్థానంలో (పాతది రద్దు చేసి కొత్తది ఇవ్వడం), లేక అది చాలా?',
   'Which order should be cancelled? Reply with its number:':
-    'ఏ ఆర్డర్ రద్దు చేయాలి? దాని నంబర్ తో బదులివ్వండి:',
+    'ఏ ఆర్డర్ రద్దు చేయాలి? దాని నంబర్‌తో బదులివ్వండి:',
   'Number {n1}': 'నంబర్ {n1}',
   'to do': 'చేయవలసినవి',
   'outstanding and late': 'బాకీ ఉంది, ఆలస్యం అయింది',

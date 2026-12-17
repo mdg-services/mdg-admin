@@ -516,7 +516,7 @@ export const words: Readonly<Record<string, string>> = {
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
     'ശരി — ഞങ്ങൾ ഇപ്പോൾ IndianOil-ന്റെ പോർട്ടലിൽ ഓർഡർ റദ്ദാക്കുകയാണ്. പോർട്ടൽ എന്ത് പറയുന്നു എന്ന് ഞങ്ങൾ ഇവിടെ അറിയിക്കും.',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'അതിന് പകരമുള്ള പുതിയ ഓർഡറിന് ഇന്ധനം, KL, ദിവസം എഴുതൂ — ഓർഡർ {sapOrderNo} റദ്ദാക്കിയ ശേഷം മാത്രമേ പുതിയ ഓർഡർ ചെയ്യൂ.',
+    'അതിന് പകരമുള്ള പുതിയ ഓർഡറിന് ഇന്ധനം, KL, ദിവസം എഴുതൂ — ഓർഡർ {sapOrderNo} റദ്ദാക്കിയ ശേഷം മാത്രമേ പുതിയ ഓർഡർ നൽകുകയുള്ളൂ.',
   '{klText} KL for which fuel — {n2}?': 'ഏത് ഇന്ധനത്തിന് {klText} KL — {n2}?',
   'Which fuel and how many KL — {n1}?': 'ഏത് ഇന്ധനം, എത്ര KL — {n1}?',
   'Which fuel — {n1}?': 'ഏത് ഇന്ധനം — {n1}?',
@@ -533,7 +533,7 @@ export const words: Readonly<Record<string, string>> = {
   'Your earlier order was sent to the portal and its answer is still being checked. Until that is clear, a new order cannot be taken — the same load could go in twice. We will tell you here the moment it is settled.':
     'നിങ്ങളുടെ മുൻ ഓർഡർ പോർട്ടലിലേക്ക് അയച്ചിട്ടുണ്ട്, അതിന്റെ മറുപടി ഇപ്പോഴും പരിശോധിച്ചുകൊണ്ടിരിക്കുകയാണ്. അത് വ്യക്തമാകുന്നതുവരെ പുതിയ ഓർഡർ എടുക്കാൻ സാധ്യം അല്ല — ഒരേ ലോഡ് രണ്ടുതവണ പോയേക്കാം. തീരുമാനമായാൽ ഉടൻ ഞങ്ങൾ ഇവിടെ അറിയിക്കും.',
   'To cancel the order, reply "yes". If not, reply "no".':
-    'ഓർഡർ റദ്ദാക്കാൻ "അതെ" എന്ന് മറുപടി നൽകൂ. വേണ്ടെങ്കിൽ "അല്ല" എന്ന് മറുപടി നൽകൂ.',
+    'ഓർഡർ റദ്ദാക്കാൻ "അതെ" എന്ന് മറുപടി നൽകൂ. വേണ്ടെങ്കിൽ "ഇല്ല" എന്ന് മറുപടി നൽകൂ.',
   'To place the order, reply "yes". If anything should change, say what.':
     'ഓർഡർ ചെയ്യാൻ "അതെ" എന്ന് മറുപടി നൽകൂ. എന്തെങ്കിലും മാറ്റണമെങ്കിൽ എന്താണെന്ന് എഴുതൂ.',
   'To place this as one more load, reply "yes, one more". If not, reply "no".':
@@ -549,7 +549,7 @@ export const words: Readonly<Record<string, string>> = {
   'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
     'പുതിയ ഒരു ലോഡ് കൂടി (ഒന്നുകൂടി) വേണോ, ഒന്നിന് പകരം (പഴയത് റദ്ദാക്കി പുതിയത് ഓർഡർ ചെയ്യുക) വേണോ, അതോ ഇത്രയും മതിയോ?',
   'Which order should be cancelled? Reply with its number:':
-    'ഏത് ഓർഡർ റദ്ദാക്കണം? അതിന്റെ നമ്പർ മറുപടി നൽകൂ:',
+    'ഏത് ഓർഡർ റദ്ദാക്കണം? അതിന്റെ നമ്പർ എഴുതി മറുപടി നൽകൂ:',
   'Number {n1}': 'നമ്പർ {n1}',
   'to do': 'ചെയ്യാനുള്ളത്',
   'outstanding and late': 'ബാക്കി തുകയും വൈകിയതും',

@@ -517,7 +517,7 @@ export const words: Readonly<Record<string, string>> = {
   "Okay — we're cancelling the order on IndianOil's portal now. We'll tell you here what the portal says.":
     'ಸರಿ — ಈಗ IndianOil ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆರ್ಡರ್ ಅನ್ನು ರದ್ದು ಮಾಡುತ್ತಿದ್ದೇವೆ. ಪೋರ್ಟಲ್ ಏನು ಹೇಳುತ್ತದೆ ಎಂದು ನಾವು ನಿಮಗೆ ಇಲ್ಲಿ ತಿಳಿಸುತ್ತೇವೆ.',
   'For the new order in its place, write the fuel, KL and day — it is placed only after order {sapOrderNo} is cancelled.':
-    'ಅದರ ಬದಲಿಗೆ ಹೊಸ ಆರ್ಡರ್‌ಗೆ ಇಂಧನ, KL ಮತ್ತು ದಿನವನ್ನು ಬರೆಯಿರಿ — ಆರ್ಡರ್ {sapOrderNo} ರದ್ದಾದ ನಂತರ ಮಾತ್ರ ಹೊಸ ಆರ್ಡರ್ ಅನ್ನು ಮಾಡಲಾಗುತ್ತದೆ.',
+    'ಅದರ ಬದಲಿಗೆ ಹೊಸ ಆರ್ಡರ್‌ಗೆ ಇಂಧನ, KL ಮತ್ತು ದಿನವನ್ನು ಬರೆಯಿರಿ — ಆರ್ಡರ್ {sapOrderNo} ರದ್ದಾದ ನಂತರ ಮಾತ್ರ ಹೊಸ ಆರ್ಡರ್ ಮಾಡುತ್ತೇವೆ.',
   'Which fuel and how many KL — {n1}?': 'ಯಾವ ಇಂಧನ ಮತ್ತು ಎಷ್ಟು KL — {n1}?',
   'Which fuel — {n1}?': 'ಯಾವ ಇಂಧನ — {n1}?',
   'How many KL?': 'ಎಷ್ಟು KL?',
