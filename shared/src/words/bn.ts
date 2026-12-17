@@ -1470,10 +1470,10 @@ export const words: Readonly<Record<string, string>> = {
   '₹{v} lakh': '₹{v} লাখ',
   'This order was not found.': 'এই অর্ডারটি পাওয়া যায়নি।',
   'The portal did not take the order — the account is {en} short.':
-    'পোর্টাল অর্ডার নেয়নি — অ্যাকাউন্টে {en} কম আছে।',
+    'পোর্টাল অর্ডার নেয়নি — অ্যাকাউন্টে {en} কম পড়েছে।',
   'Deposit the money, then try again.': 'টাকা জমা দিন, তারপর আবার চেষ্টা করুন।',
   'The portal did not take the order — the account is short of money.':
-    'পোর্টাল অর্ডার নেয়নি — অ্যাকাউন্টে টাকা কম আছে।',
+    'পোর্টাল অর্ডার নেয়নি — অ্যাকাউন্টে টাকা কম পড়েছে।',
   "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
     'পোর্টাল অর্ডার নেয়নি — ডিপোর ট্যাঙ্কার {kl} KL-এর চেয়ে বড়।',
   'Increase the total and try again.': 'মোট পরিমাণ বাড়িয়ে আবার চেষ্টা করুন।',
@@ -1532,11 +1532,11 @@ export const words: Readonly<Record<string, string>> = {
     'জ্বালানি অর্ডার — পেট্রোল পাম্প {code} — দয়া করে যাচাই করুন:',
   'your own tanker': 'আপনার নিজের ট্যাঙ্কার',
   'a hired tanker (IndianOil assigns one)': 'ভাড়ার ট্যাঙ্কার (IndianOil একটা ঠিক করে দেয়)',
-  'Split load: yes': 'ভাগ করা লোড: হ্যাঁ',
+  'Split load: yes': 'স্প্লিট লোড: হ্যাঁ',
   Total: 'মোট',
   'Reply "yes" to place it': 'অর্ডার দিতে "হ্যাঁ" লিখে উত্তর দিন',
   'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
-    'এই অর্ডার ওপরেরটার সঙ্গে আরও একটা লোড। এটা দিতে "হ্যাঁ, আরও একটা" লিখে উত্তর দিন',
+    'ওপরের অর্ডার ছাড়াও এটা আরও একটা আলাদা লোড হবে। এটা দিতে "হ্যাঁ, আরও একটা" লিখে উত্তর দিন',
   today: 'আজ',
   tomorrow: 'আগামীকাল',
   'day after tomorrow': 'পরশু',
@@ -1581,7 +1581,7 @@ export const words: Readonly<Record<string, string>> = {
   'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
     '{at}-এ IndianOil সরবরাহ বন্ধ দেখিয়েছিল{said} — এখনও বন্ধ থাকলে অর্ডার নেওয়া হবে না',
   'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
-    'শেষ অর্ডারটি টাকা কম থাকায় নেওয়া হয়নি, আর তারপর কোনো ক্রেডিট রিপোর্ট আসেনি — টাকা জমা থাকলে তবেই এটি হবে',
+    'শেষ অর্ডারটি টাকা কম থাকায় নেওয়া হয়নি, আর তারপর কোনো ক্রেডিট রিপোর্ট আসেনি — টাকা জমা থাকলে তবেই এই অর্ডারটা যাবে',
   'The portal said: "{text}"': 'পোর্টাল বলেছে: "{text}"',
   'A tanker had been assigned — {no} (seen on the portal just now).':
     'একটা ট্যাঙ্কার ঠিক করা হয়েছিল — {no} (এইমাত্র পোর্টালে দেখা গেছে)।',
@@ -4408,13 +4408,13 @@ export const words: Readonly<Record<string, string>> = {
   'Please check the fuel once more': 'দয়া করে জ্বালানিটা আরেকবার যাচাই করুন',
   'Please check the quantity once more': 'দয়া করে পরিমাণটা আরেকবার যাচাই করুন',
   'Please check the tanker once more': 'দয়া করে ট্যাঙ্কারটা আরেকবার যাচাই করুন',
-  'Please check the split load once more': 'দয়া করে ভাগ করা লোডটা আরেকবার যাচাই করুন',
+  'Please check the split load once more': 'দয়া করে স্প্লিট লোডটা আরেকবার যাচাই করুন',
   'Please check the pump once more': 'দয়া করে পেট্রোল পাম্পটা আরেকবার যাচাই করুন',
   'Please check the order once more': 'দয়া করে অর্ডারটা আরেকবার যাচাই করুন',
   'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
-    'শেষ ক্রেডিট রিপোর্টে ({when}) ব্যবহারের মতো {left} ছিল; এই অর্ডারের দাম কমপক্ষে {cost} — টাকা জমা থাকলে তবেই এটি হবে',
+    'শেষ ক্রেডিট রিপোর্টে ({when}) {left} বাকি ছিল; এই অর্ডারের দাম কমপক্ষে {cost} — টাকা জমা থাকলে তবেই অর্ডারটা যাবে',
   'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
-    'শেষ ক্রেডিট রিপোর্টের ({when}) পর {used} মূল্যের অর্ডার দেওয়া হয়ে গেছে — এখন ব্যবহারের মতো আছে প্রায় {left}; এই অর্ডারের দাম কমপক্ষে {cost} — টাকা জমা থাকলে তবেই এটি হবে',
+    'শেষ ক্রেডিট রিপোর্টের ({when}) পর {used} মূল্যের অর্ডার দেওয়া হয়ে গেছে — এখন বাকি আছে প্রায় {left}; এই অর্ডারের দাম কমপক্ষে {cost} — টাকা জমা থাকলে তবেই অর্ডারটা যাবে',
   'Credit lifted — try again': 'ক্রেডিট চালু হয়েছে — আবার চেষ্টা করুন',
   'Money is in — try again': 'টাকা জমা হয়েছে — আবার চেষ্টা করুন',
   'The portal did not take the order — IndianOil is holding your credit.':

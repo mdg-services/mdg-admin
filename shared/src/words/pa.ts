@@ -966,7 +966,7 @@ export const words: Readonly<Record<string, string>> = {
   'The last order’s answer is still coming. We will tell you here.':
     'ਪਿਛਲੇ ਆਰਡਰ ਦਾ ਜਵਾਬ ਹਾਲੇ ਆ ਰਿਹਾ ਹੈ। ਅਸੀਂ ਤੁਹਾਨੂੰ ਇੱਥੇ ਦੱਸਾਂਗੇ।',
   'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
-    'SDMS ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ, ਇਸ ਲਈ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ। "SDMS ਲੌਗਇਨ" ਲਿਖੋ।',
+    'SDMS ਲੌਗਇਨ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ, ਇਸ ਲਈ ਆਰਡਰ ਨਹੀਂ ਦਿੱਤਾ ਜਾ ਸਕਦਾ। "SDMS login" ਲਿਖੋ।',
   'A new order for this day has appeared. Please check the card again.':
     'ਇਸ ਦਿਨ ਲਈ ਨਵਾਂ ਆਰਡਰ ਆ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਕਾਰਡ ਦੁਬਾਰਾ ਜਾਂਚੋ।',
   'Placing orders through us is off right now. Please talk to our team.':
@@ -995,7 +995,7 @@ export const words: Readonly<Record<string, string>> = {
   tomorrow: 'ਭਲਕੇ',
   'day after tomorrow': 'ਪਰਸੋਂ',
   'It is placed only after the old order {no} is cancelled':
-    'ਇਹ ਪੁਰਾਣਾ ਆਰਡਰ {no} ਰੱਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ',
+    'ਇਹ ਆਰਡਰ ਪੁਰਾਣਾ ਆਰਡਰ {no} ਰੱਦ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਦਿੱਤਾ ਜਾਵੇਗਾ',
   'Another order for that day': 'ਉਸ ਦਿਨ ਦਾ ਇੱਕ ਹੋਰ ਆਰਡਰ',
   'An order for a day nearby': 'ਨੇੜੇ ਦੇ ਦਿਨ ਦਾ ਆਰਡਰ',
   'Being cancelled': 'ਰੱਦ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ',
@@ -4421,7 +4421,7 @@ export const words: Readonly<Record<string, string>> = {
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ਟੈਂਕ {tank} ({fuel}) ਦਾ ਹਿਸਾਬ ਮਿਲਾ ਲਿਆ ਹੈ। ਤੇਲ ਪੂਰਾ ਹੈ, ਕੋਈ ਘਾਟ ਨਹੀਂ ਹੈ।',
   'Please check the date once more': 'ਕਿਰਪਾ ਕਰਕੇ ਤਾਰੀਖ਼ ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',
-  'Please check the fuel once more': 'ਕਿਰਪਾ ਕਰਕੇ ਬਾਲਣ ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',
+  'Please check the fuel once more': 'ਕਿਰਪਾ ਕਰਕੇ ਤੇਲ ਦੀ ਕਿਸਮ ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',
   'Please check the quantity once more': 'ਕਿਰਪਾ ਕਰਕੇ ਮਾਤਰਾ ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',
   'Please check the tanker once more': 'ਕਿਰਪਾ ਕਰਕੇ ਟੈਂਕਰ ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',
   'Please check the split load once more': 'ਕਿਰਪਾ ਕਰਕੇ ਵੰਡਿਆ ਹੋਇਆ ਲੋਡ ਇੱਕ ਵਾਰ ਹੋਰ ਜਾਂਚੋ',

@@ -2326,7 +2326,7 @@ export const words: Readonly<Record<string, string>> = {
   'Start a new order': 'نیا آرڈر شروع کریں',
   'Talk to MDG': 'MDG سے بات کریں',
   'I want to talk to the MDG team about the fuel order.':
-    'میں ایندھن آرڈر کے بارے میں MDG ٹیم سے بات کرنا چاہتا ہوں۔',
+    'مجھے ایندھن آرڈر کے بارے میں MDG ٹیم سے بات کرنی ہے۔',
   'Stop it': 'اسے روکیں',
   'Placing the order on the portal…': 'پورٹل پر آرڈر دیا جا رہا ہے…',
   'It takes two or three minutes. The answer comes in this card.':
@@ -2410,7 +2410,7 @@ export const words: Readonly<Record<string, string>> = {
   Total: 'ٹوٹل',
   'Reply "yes" to place it': 'آرڈر دینے کے لیے "جی ہاں" لکھیں',
   'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
-    'یہ آرڈر اوپر والے آرڈر کے اوپر ایک اور لوڈ ہے۔ اسے دینے کے لیے "جی ہاں، ایک اور" لکھیں',
+    'یہ آرڈر اوپر والے آرڈر کے علاوہ ایک اور لوڈ ہے۔ اسے دینے کے لیے "جی ہاں، ایک اور" لکھیں',
   today: 'آج',
   tomorrow: 'آئندہ کل',
   'day after tomorrow': 'پرسوں',
@@ -2445,7 +2445,7 @@ export const words: Readonly<Record<string, string>> = {
   '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
     '{fuel}: {k} KL پچھلے 2 مہینوں کے سب سے بڑے آرڈر ({k2} KL) سے کافی زیادہ ہے',
   '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
-    'کل {k} KL آپ کے معمول کے ٹینکر ({k2} KL) سے کم ہے — پلانٹ اسے منع کر سکتا ہے',
+    'کل ملا کر {k} KL آپ کے معمول کے ٹینکر ({k2} KL) سے کم ہے — پلانٹ اسے منع کر سکتا ہے',
   "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
     'آپ کے ٹینکر کے خانے ({ch} KL) پورے نہیں بھریں گے — براہ کرم مقدار جانچ لیں',
   'The depot is closed on {day} — the load may leave on the next open day':

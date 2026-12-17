@@ -1519,7 +1519,7 @@ export const words: Readonly<Record<string, string>> = {
   '₹{v} lakh': '₹{v} லட்சம்',
   'This order was not found.': 'இந்த ஆர்டரைக் கண்டுபிடிக்க முடியவில்லை.',
   'The portal did not take the order — the account is {en} short.':
-    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — கணக்கில் {en} குறைவாக உள்ளது.',
+    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — கணக்கில் {en} பற்றாக்குறை உள்ளது.',
   'Deposit the money, then try again.':
     'பணத்தை டெபாசிட் செய்யுங்கள், பிறகு மீண்டும் முயற்சி செய்யுங்கள்.',
   'The portal did not take the order — the account is short of money.':
@@ -1560,7 +1560,7 @@ export const words: Readonly<Record<string, string>> = {
   'The last order’s answer is still coming. We will tell you here.':
     'கடைசி ஆர்டரின் பதில் இன்னும் வந்துகொண்டிருக்கிறது. அதை இங்கே சொல்கிறோம்.',
   'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
-    'SDMS லாகின் வேலை செய்யவில்லை, அதனால் ஆர்டரை வைக்க முடியாது. "SDMS லாகின்" என்று எழுதுங்கள்.',
+    'SDMS லாகின் வேலை செய்யவில்லை, அதனால் ஆர்டரை வைக்க முடியாது. "SDMS login" என்று எழுதுங்கள்.',
   'A new order for this day has appeared. Please check the card again.':
     'இந்த நாளுக்கு புதிய ஆர்டர் ஒன்று வந்துள்ளது. தயவுசெய்து கார்டை மீண்டும் சரிபாருங்கள்.',
   'Placing orders through us is off right now. Please talk to our team.':
@@ -1620,17 +1620,17 @@ export const words: Readonly<Record<string, string>> = {
   '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
     '{fuel}: {k} KL என்பது கடந்த 2 மாதங்களின் மிகப்பெரிய ஆர்டரை ({k2} KL) விட மிக அதிகம்',
   '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
-    'மொத்தம் {k} KL என்பது உங்கள் வழக்கமான டேங்கரை ({k2} KL) விடக் குறைவு — ஆலை இதை மறுக்கலாம்',
+    'மொத்தம் {k} KL என்பது உங்கள் வழக்கமான டேங்கரை ({k2} KL) விடக் குறைவு — பிளான்ட் இதை மறுக்கலாம்',
   "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
-    'உங்கள் டேங்கரின் அறைகள் ({ch} KL) முழுமையாக நிரம்பாது — தயவுசெய்து அளவுகளைச் சரிபார்த்துக் கொள்ளுங்கள்',
+    'உங்கள் டேங்கரின் சேம்பர்கள் ({ch} KL) முழுமையாக நிரம்பாது — தயவுசெய்து அளவுகளைச் சரிபார்த்துக் கொள்ளுங்கள்',
   'The depot is closed on {day} — the load may leave on the next open day':
     '{day} அன்று டிப்போ மூடப்பட்டுள்ளது — லோடு அடுத்த திறந்த நாளில் புறப்படலாம்',
   'The portal has been failing since {at} — placing it may take longer':
-    '{at} முதல் போர்ட்டல் தோல்வியடைந்து வருகிறது — ஆர்டர் செய்ய அதிக நேரம் ஆகலாம்',
+    '{at} முதல் போர்ட்டல் சரியாக வேலை செய்யவில்லை — ஆர்டர் செய்ய அதிக நேரம் ஆகலாம்',
   'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
     '{at} மணிக்கு IndianOil சப்ளை தடுக்கப்பட்டுள்ளதாகக் காட்டியது{said} — இன்னும் அப்படியே இருந்தால் ஆர்டர் மறுக்கப்படும்',
   'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
-    'கடைசி ஆர்டர் பணம் போதாததால் மறுக்கப்பட்டது, அதற்குப் பிறகு கிரெடிட் ரிப்போர்ட் எதுவும் வரவில்லை — பணம் இருந்தால் மட்டுமே அது செல்லும்',
+    'கடைசி ஆர்டர் பணம் போதாததால் மறுக்கப்பட்டது, அதற்குப் பிறகு கிரெடிட் ரிப்போர்ட் எதுவும் வரவில்லை — பணம் இருந்தால் மட்டுமே இந்த ஆர்டர் செல்லும்',
   'The portal said: "{text}"': 'போர்ட்டல் சொன்னது: "{text}"',
   'A tanker had been assigned — {no} (seen on the portal just now).':
     'ஒரு டேங்கர் ஒதுக்கப்பட்டிருந்தது — {no} (இப்போது போர்ட்டலில் பார்த்தது).',
@@ -4567,22 +4567,22 @@ export const words: Readonly<Record<string, string>> = {
     'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். கணக்கை விட {litres} லிட்டர் எண்ணெய் அதிகமாக உள்ளது. அறிக்கையைப் பாருங்கள்.',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். எண்ணெய் முழுதாக உள்ளது, எதுவும் குறையவில்லை.',
-  'Please check the date once more': 'தயவுசெய்து தேதியை ஒரு முறை மீண்டும் சரிபாருங்கள்',
-  'Please check the fuel once more': 'தயவுசெய்து எரிபொருளை ஒரு முறை மீண்டும் சரிபாருங்கள்',
-  'Please check the quantity once more': 'தயவுசெய்து அளவை ஒரு முறை மீண்டும் சரிபாருங்கள்',
-  'Please check the tanker once more': 'தயவுசெய்து டேங்கரை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the date once more': 'தயவுசெய்து தேதியை மீண்டும் ஒருமுறை சரிபாருங்கள்',
+  'Please check the fuel once more': 'தயவுசெய்து எரிபொருளை மீண்டும் ஒருமுறை சரிபாருங்கள்',
+  'Please check the quantity once more': 'தயவுசெய்து அளவை மீண்டும் ஒருமுறை சரிபாருங்கள்',
+  'Please check the tanker once more': 'தயவுசெய்து டேங்கரை மீண்டும் ஒருமுறை சரிபாருங்கள்',
   'Please check the split load once more':
-    'தயவுசெய்து பிரிக்கப்பட்ட லோடை ஒரு முறை மீண்டும் சரிபாருங்கள்',
-  'Please check the pump once more': 'தயவுசெய்து பெட்ரோல் பங்க்கை ஒரு முறை மீண்டும் சரிபாருங்கள்',
-  'Please check the order once more': 'தயவுசெய்து ஆர்டரை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+    'தயவுசெய்து பிரிக்கப்பட்ட லோடை மீண்டும் ஒருமுறை சரிபாருங்கள்',
+  'Please check the pump once more': 'தயவுசெய்து பெட்ரோல் பங்க்கை மீண்டும் ஒருமுறை சரிபாருங்கள்',
+  'Please check the order once more': 'தயவுசெய்து ஆர்டரை மீண்டும் ஒருமுறை சரிபாருங்கள்',
   'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
     'கடைசி கிரெடிட் ரிப்போர்ட்டில் ({when}) {left} மீதம் இருந்தது; இந்த ஆர்டர் குறைந்தது {cost} மதிப்புள்ளது — பணம் இருந்தால் மட்டுமே அது செல்லும்',
   'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
     'கடைசி கிரெடிட் ரிப்போர்ட்டுக்குப் ({when}) பிறகு {used} மதிப்புள்ள ஆர்டர்கள் செய்யப்பட்டுள்ளன — இப்போது சுமார் {left} மீதம் உள்ளது; இந்த ஆர்டர் குறைந்தது {cost} மதிப்புள்ளது — பணம் இருந்தால் மட்டுமே அது செல்லும்',
-  'Credit lifted — try again': 'கிரெடிட் மீண்டும் திறக்கப்பட்டது — மீண்டும் முயற்சி செய்யுங்கள்',
-  'Money is in — try again': 'பணம் செலுத்தப்பட்டது — மீண்டும் முயற்சி செய்யுங்கள்',
+  'Credit lifted — try again': 'கிரெடிட் தடை நீங்கியது — மீண்டும் முயற்சி செய்யுங்கள்',
+  'Money is in — try again': 'பணம் கணக்கில் வந்துவிட்டது — மீண்டும் முயற்சி செய்யுங்கள்',
   'The portal did not take the order — IndianOil is holding your credit.':
     'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — IndianOil உங்கள் கிரெடிட்டை நிறுத்தி வைத்துள்ளது.',
   'Get the review done with your sales officer, then try again.':
-    'உங்கள் விற்பனை அதிகாரியிடம் ரிவ்யூ செய்துகொண்டு, பிறகு மீண்டும் முயற்சி செய்யுங்கள்.',
+    'உங்கள் சேல்ஸ் ஆபீசரிடம் ரிவ்யூ செய்துகொண்டு, பிறகு மீண்டும் முயற்சி செய்யுங்கள்.',
 };

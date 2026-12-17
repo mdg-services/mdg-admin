@@ -466,7 +466,7 @@ export const words: Readonly<Record<string, string>> = {
   Yes: 'അതെ',
   No: 'അല്ല',
   'Yes, one more': 'അതെ, ഒന്നു കൂടി',
-  'No, that is enough': 'അല്ല, ഇത്രയും മതി',
+  'No, that is enough': 'വേണ്ട, ഇത്രയും മതി',
   'One more': 'ഒന്നു കൂടി',
   'Cancel one, place new': 'ഒന്ന് റദ്ദാക്കി പുതിയത് ചെയ്യൂ',
   'That is enough': 'ഇത്രയും മതി',
@@ -920,8 +920,8 @@ export const words: Readonly<Record<string, string>> = {
     'രണ്ടോ മൂന്നോ മിനിറ്റ് എടുക്കും. മറുപടി ഈ കാർഡിൽ വരും.',
   'We will tell you here as soon as a tanker is assigned.':
     'ടാങ്കർ നിശ്ചയിച്ചാൽ ഉടൻ ഞങ്ങൾ ഇവിടെ അറിയിക്കും.',
-  'This order was not placed.': 'ഈ ഓർഡർ ചെയ്തു ഇല്ല.',
-  'This order did not go through. The new one is below.': 'ഈ ഓർഡർ നടന്നു ഇല്ല. പുതിയത് താഴെയുണ്ട്.',
+  'This order was not placed.': 'ഈ ഓർഡർ ചെയ്തിട്ടില്ല.',
+  'This order did not go through. The new one is below.': 'ഈ ഓർഡർ നടന്നില്ല. പുതിയത് താഴെയുണ്ട്.',
   'This order was left unfinished.': 'ഈ ഓർഡർ പാതിയിൽ നിർത്തിയിരിക്കുന്നു.',
   'An order for this fuel is being placed right now. Place a new one after its answer comes.':
     'ഈ ഇന്ധനത്തിന്റെ ഒരു ഓർഡർ ഇപ്പോൾ ചെയ്തുകൊണ്ടിരിക്കുന്നു. അതിന്റെ മറുപടി വന്ന ശേഷം പുതിയത് ഓർഡർ ചെയ്യൂ.',
@@ -930,21 +930,21 @@ export const words: Readonly<Record<string, string>> = {
   '₹{v} lakh': '₹{v} ലക്ഷം',
   'This order was not found.': 'ഈ ഓർഡർ കണ്ടെത്തി ഇല്ല.',
   'The portal did not take the order — the account is {en} short.':
-    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചു ഇല്ല — അക്കൗണ്ടിൽ {en} കുറവുണ്ട്.',
+    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചിട്ടില്ല — അക്കൗണ്ടിൽ {en} കുറവുണ്ട്.',
   'Deposit the money, then try again.': 'പണം നിക്ഷേപിച്ച ശേഷം വീണ്ടും ശ്രമിക്കൂ.',
   'The portal did not take the order — the account is short of money.':
-    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചു ഇല്ല — അക്കൗണ്ടിൽ പണം കുറവാണ്.',
+    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചിട്ടില്ല — അക്കൗണ്ടിൽ പണം കുറവാണ്.',
   "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
-    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചു ഇല്ല — ഡിപ്പോയുടെ ടാങ്കർ {kl} KL-നെക്കാൾ വലുതാണ്.',
+    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചിട്ടില്ല — ഡിപ്പോയുടെ ടാങ്കർ {kl} KL-നെക്കാൾ വലുതാണ്.',
   'Increase the total and try again.': 'ആകെ അളവ് കൂട്ടി വീണ്ടും ശ്രമിക്കൂ.',
   'The portal did not take the order. Nothing was ordered.':
-    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചു ഇല്ല. ഒന്നും ഓർഡർ ചെയ്തു ഇല്ല.',
+    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചിട്ടില്ല. ഒന്നും ഓർഡർ ചെയ്തിട്ടില്ല.',
   'Our team is looking into it.': 'ഞങ്ങളുടെ ടീം ഇത് അന്വേഷിക്കുന്നു.',
   'The portal said: "{said}"': 'പോർട്ടൽ പറഞ്ഞത്: "{said}"',
   'We could not tell whether the order went through — our team is checking the portal.':
-    'ഓർഡർ പോയോ എന്ന് ഞങ്ങൾക്ക് അറിയാൻ കഴിഞ്ഞു ഇല്ല — ഞങ്ങളുടെ ടീം പോർട്ടൽ പരിശോധിക്കുന്നു.',
+    'ഓർഡർ പോയോ എന്ന് ഞങ്ങൾക്ക് അറിയാൻ കഴിഞ്ഞില്ല — ഞങ്ങളുടെ ടീം പോർട്ടൽ പരിശോധിക്കുന്നു.',
   'The portal did not open in time, so the order was not placed.':
-    'പോർട്ടൽ സമയത്തിന് തുറന്നു ഇല്ല, അതിനാൽ ഓർഡർ ചെയ്തു ഇല്ല.',
+    'പോർട്ടൽ സമയത്തിന് തുറന്നില്ല, അതിനാൽ ഓർഡർ ചെയ്തിട്ടില്ല.',
   'Only an owner can place an order.': 'ഉടമയ്ക്ക് മാത്രമേ ഓർഡർ ചെയ്യാൻ കഴിയൂ.',
   'This order can no longer be changed.': 'ഈ ഓർഡർ ഇനി മാറ്റാൻ കഴിയുക ഇല്ല.',
   'That day can no longer be ordered. Pick another day.':
@@ -972,7 +972,7 @@ export const words: Readonly<Record<string, string>> = {
   'The last order’s answer is still coming. We will tell you here.':
     'അവസാന ഓർഡറിന്റെ മറുപടി ഇപ്പോഴും വരാനുണ്ട്. ഞങ്ങൾ ഇവിടെ അറിയിക്കും.',
   'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
-    'SDMS ലോഗിൻ പ്രവർത്തിക്കുന്നത് ഇല്ല, അതിനാൽ ഓർഡർ ചെയ്യാൻ കഴിയുക ഇല്ല. "SDMS ലോഗിൻ" എന്ന് എഴുതൂ.',
+    'SDMS ലോഗിൻ പ്രവർത്തിക്കുന്നില്ല, അതിനാൽ ഓർഡർ ചെയ്യാൻ കഴിയില്ല. "SDMS login" എന്ന് എഴുതൂ.',
   'A new order for this day has appeared. Please check the card again.':
     'ഈ ദിവസത്തേക്ക് ഒരു പുതിയ ഓർഡർ വന്നിട്ടുണ്ട്. ദയവായി കാർഡ് വീണ്ടും പരിശോധിക്കൂ.',
   'Placing orders through us is off right now. Please talk to our team.':
@@ -993,7 +993,7 @@ export const words: Readonly<Record<string, string>> = {
     'ഇന്ധന ഓർഡർ — പെട്രോൾ പമ്പ് {code} — ദയവായി പരിശോധിക്കൂ:',
   'your own tanker': 'നിങ്ങളുടെ സ്വന്തം ടാങ്കർ',
   'a hired tanker (IndianOil assigns one)': 'വാടക ടാങ്കർ (IndianOil ഒരെണ്ണം ഏർപ്പാടാക്കും)',
-  'Split load: yes': 'ലോഡ് വിഭജിക്കുക: അതെ',
+  'Split load: yes': 'ലോഡ് വിഭജനം: അതെ',
   Total: 'ആകെ',
   'Reply "yes" to place it': 'ഓർഡർ ചെയ്യാൻ "അതെ" എന്ന് മറുപടി എഴുതൂ',
   'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
@@ -1012,11 +1012,11 @@ export const words: Readonly<Record<string, string>> = {
   "The portal's order list was last read at {at}; it is read again before placing":
     'പോർട്ടലിലെ ഓർഡർ ലിസ്റ്റ് {at}-ന് ആണ് അവസാനം വായിച്ചത്; ഓർഡർ ചെയ്യുന്നതിന് മുൻപ് വീണ്ടും വായിക്കും',
   "The portal's order list has not been read yet; it is read before placing":
-    'പോർട്ടലിലെ ഓർഡർ ലിസ്റ്റ് ഇതുവരെ വായിച്ചു ഇല്ല; ഓർഡർ ചെയ്യുന്നതിന് മുൻപ് വായിക്കും',
+    'പോർട്ടലിലെ ഓർഡർ ലിസ്റ്റ് ഇതുവരെ വായിച്ചിട്ടില്ല; ഓർഡർ ചെയ്യുന്നതിന് മുൻപ് വായിക്കും',
   'Understood from a voice note — please check the figures':
     'വോയ്സ് നോട്ടിൽ നിന്ന് മനസ്സിലാക്കിയത് — ദയവായി കണക്കുകൾ പരിശോധിക്കൂ',
   'IndianOil checks the funds; if they are short, the order is not taken':
-    'IndianOil ഫണ്ട് പരിശോധിക്കും; കുറവാണെങ്കിൽ ഓർഡർ സ്വീകരിക്കുക ഇല്ല',
+    'IndianOil ഫണ്ട് പരിശോധിക്കും; കുറവാണെങ്കിൽ ഓർഡർ സ്വീകരിക്കില്ല',
   'Please check the {en} once more': 'ദയവായി {en} ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
   date: 'തീയതി',
   fuel: 'ഇന്ധനം',
@@ -1028,21 +1028,21 @@ export const words: Readonly<Record<string, string>> = {
   '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
     '{fuel}: {k} KL ടാങ്കുകൾക്ക് ആകെ കൊള്ളാവുന്നതിലും ({k2} KL) കൂടുതലാണ്',
   '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
-    '{fuel}: ആ ദിവസം ഏകദേശം {k} KL സ്ഥലം ഉണ്ടാകും ({asOf}-ലെ ലോഡ് പ്ലാനിൽ നിന്ന്); ഓർഡർ {k2} KL ആണ്',
+    '{fuel}: ആ ദിവസം ഏകദേശം {k} KL സ്ഥലം ഉണ്ടാകും ({asOf} ലോഡ് പ്ലാൻ പ്രകാരം); ഓർഡർ {k2} KL ആണ്',
   '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
     '{fuel}: {k} KL കഴിഞ്ഞ 2 മാസത്തെ ഏറ്റവും വലിയ ഓർഡറിനെക്കാൾ ({k2} KL) വളരെ കൂടുതലാണ്',
   '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
     'ആകെ {k} KL നിങ്ങളുടെ സാധാരണ ടാങ്കറിനെക്കാൾ ({k2} KL) കുറവാണ് — പ്ലാന്റ് ഇത് നിരസിച്ചേക്കാം',
   "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
-    'നിങ്ങളുടെ ടാങ്കറിന്റെ അറകൾ ({ch} KL) മുഴുവനായി നിറയുക ഇല്ല — ദയവായി അളവുകൾ പരിശോധിക്കൂ',
+    'നിങ്ങളുടെ ടാങ്കറിന്റെ അറകൾ ({ch} KL) മുഴുവനായി നിറയില്ല — ദയവായി അളവുകൾ പരിശോധിക്കൂ',
   'The depot is closed on {day} — the load may leave on the next open day':
-    'ഡിപ്പോ {day}-ന് അടച്ചിരിക്കുന്നു — ലോഡ് അടുത്ത തുറക്കുന്ന ദിവസം പുറപ്പെട്ടേക്കാം',
+    'ഡിപ്പോ {day} അടച്ചിരിക്കും — ലോഡ് അടുത്ത തുറക്കുന്ന ദിവസം പുറപ്പെട്ടേക്കാം',
   'The portal has been failing since {at} — placing it may take longer':
     '{at} മുതൽ പോർട്ടൽ പരാജയപ്പെട്ടുകൊണ്ടിരിക്കുന്നു — ഓർഡർ ചെയ്യാൻ കൂടുതൽ സമയം എടുത്തേക്കാം',
   'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
     '{at}-ന് IndianOil വിതരണം തടഞ്ഞിരിക്കുന്നതായി കാണിച്ചു{said} — ഇപ്പോഴും അങ്ങനെയാണെങ്കിൽ ഓർഡർ നിരസിക്കും',
   'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
-    'അവസാന ഓർഡർ പണം കുറവായതിനാൽ നിരസിച്ചു, അതിന് ശേഷം ക്രെഡിറ്റ് റിപ്പോർട്ട് വന്നു ഇല്ല — പണം ഉണ്ടെങ്കിൽ മാത്രമേ ഇത് പോകൂ',
+    'അവസാന ഓർഡർ പണം കുറവായതിനാൽ നിരസിച്ചു, അതിന് ശേഷം ക്രെഡിറ്റ് റിപ്പോർട്ട് വന്നിട്ടില്ല — പണം ഉണ്ടെങ്കിൽ മാത്രമേ ഇത് പോകൂ',
   'The portal said: "{text}"': 'പോർട്ടൽ പറഞ്ഞത്: "{text}"',
   'A tanker had been assigned — {no} (seen on the portal just now).':
     'ഒരു ടാങ്കർ നൽകിയിരുന്നു — {no} (ഇപ്പോൾ പോർട്ടലിൽ കണ്ടത്).',
@@ -4505,10 +4505,10 @@ export const words: Readonly<Record<string, string>> = {
     'അവസാന ക്രെഡിറ്റ് റിപ്പോർട്ടിൽ ({when}) {left} ബാക്കിയുണ്ടായിരുന്നു; ഈ ഓർഡർ കുറഞ്ഞത് {cost} വരും — പണം ഉണ്ടെങ്കിൽ മാത്രമേ ഇത് പോകൂ',
   'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
     'അവസാന ക്രെഡിറ്റ് റിപ്പോർട്ടിന് ({when}) ശേഷം {used} മൂല്യമുള്ള ഓർഡറുകൾ നൽകിക്കഴിഞ്ഞു — ഇപ്പോൾ ഏകദേശം {left} ബാക്കിയുണ്ട്; ഈ ഓർഡർ കുറഞ്ഞത് {cost} വരും — പണം ഉണ്ടെങ്കിൽ മാത്രമേ ഇത് പോകൂ',
-  'Credit lifted — try again': 'ക്രെഡിറ്റ് വീണ്ടും തുറന്നു — വീണ്ടും ശ്രമിക്കൂ',
+  'Credit lifted — try again': 'ക്രെഡിറ്റ് തുറന്നു — വീണ്ടും ശ്രമിക്കൂ',
   'Money is in — try again': 'പണം അടച്ചു — വീണ്ടും ശ്രമിക്കൂ',
   'The portal did not take the order — IndianOil is holding your credit.':
-    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചു ഇല്ല — IndianOil നിങ്ങളുടെ ക്രെഡിറ്റ് പിടിച്ചുവെച്ചിരിക്കുന്നു.',
+    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചിട്ടില്ല — IndianOil നിങ്ങളുടെ ക്രെഡിറ്റ് പിടിച്ചുവെച്ചിരിക്കുന്നു.',
   'Get the review done with your sales officer, then try again.':
     'നിങ്ങളുടെ സെയിൽസ് ഓഫീസറെക്കൊണ്ട് റിവ്യൂ ചെയ്യിച്ച ശേഷം വീണ്ടും ശ്രമിക്കൂ.',
 };

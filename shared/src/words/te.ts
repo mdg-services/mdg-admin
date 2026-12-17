@@ -1460,7 +1460,7 @@ export const words: Readonly<Record<string, string>> = {
   '₹{v} lakh': '₹{v} లక్షలు',
   'This order was not found.': 'ఈ ఆర్డర్ కనిపించలేదు.',
   'The portal did not take the order — the account is {en} short.':
-    'పోర్టల్ ఆర్డర్ తీసుకోలేదు — ఖాతాలో {en} తక్కువగా ఉంది.',
+    'పోర్టల్ ఆర్డర్ తీసుకోలేదు — ఖాతాలో {en} లోటు ఉంది.',
   'Deposit the money, then try again.': 'డబ్బు డిపాజిట్ చేసి, మళ్లీ ప్రయత్నించండి.',
   'The portal did not take the order — the account is short of money.':
     'పోర్టల్ ఆర్డర్ ను తీసుకోలేదు — ఖాతాలో డబ్బు తక్కువగా ఉంది.',
@@ -1550,7 +1550,7 @@ export const words: Readonly<Record<string, string>> = {
   pump: 'బంక్',
   order: 'ఆర్డర్',
   '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
-    '{fuel}: {k} KL ట్యాంకులు మొత్తం పట్టే పరిమాణం ({k2} KL) కంటే ఎక్కువ',
+    '{fuel}: {k} KL అంటే అన్ని ట్యాంకులు కలిపి పట్టే పరిమాణం ({k2} KL) కంటే ఎక్కువ',
   '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
     '{fuel}: ఆ రోజు సుమారు {k} KL కి చోటు ఉంటుంది ({asOf} లోడ్ ప్లాన్ ప్రకారం); ఆర్డర్ {k2} KL',
   '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
@@ -1558,13 +1558,13 @@ export const words: Readonly<Record<string, string>> = {
   '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
     'మొత్తం {k} KL మీ మామూలు ట్యాంకర్ ({k2} KL) కంటే తక్కువ — ప్లాంట్ తిరస్కరించవచ్చు',
   'The depot is closed on {day} — the load may leave on the next open day':
-    '{day} న డిపో మూసి ఉంది — లోడ్ తర్వాతి తెరిచే రోజున బయలుదేరవచ్చు',
+    '{day} నాడు డిపో మూసి ఉంది — లోడ్ తర్వాతి తెరిచే రోజున బయలుదేరవచ్చు',
   'The portal has been failing since {at} — placing it may take longer':
     'పోర్టల్ {at} నుండి పని చేయడం లేదు — ఆర్డర్ ఇవ్వడానికి ఎక్కువ సమయం పట్టవచ్చు',
   'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
     '{at} కి IndianOil సరఫరా నిలిపివేసినట్లు చూపింది{said} — ఇంకా అలాగే ఉంటే ఆర్డర్ తిరస్కరించబడుతుంది',
   'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
-    'చివరి ఆర్డర్ డబ్బు తక్కువగా ఉండటంతో తిరస్కరించారు, ఆ తర్వాత క్రెడిట్ రిపోర్ట్ రాలేదు — ఖాతాలో డబ్బు ఉంటేనే అది వెళ్తుంది',
+    'చివరి ఆర్డర్ డబ్బు తక్కువగా ఉండటంతో తిరస్కరించారు, ఆ తర్వాత క్రెడిట్ రిపోర్ట్ రాలేదు — ఖాతాలో డబ్బు ఉంటేనే ఈ ఆర్డర్ వెళ్తుంది',
   'The portal said: "{text}"': 'పోర్టల్ ఇలా చెప్పింది: "{text}"',
   'A tanker had been assigned — {no} (seen on the portal just now).':
     'ట్యాంకర్ కేటాయించబడింది — {no} (ఇప్పుడే పోర్టల్ లో కనిపించింది).',
@@ -4432,20 +4432,20 @@ export const words: Readonly<Record<string, string>> = {
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ట్యాంక్ {tank} ({fuel}) లెక్క చూశాం. నూనె సరిగ్గా ఉంది, ఏమీ తక్కువ లేదు.',
   'Please check the date once more': 'దయచేసి తేదీని ఇంకోసారి పరిశీలించండి',
-  'Please check the fuel once more': 'దయచేసి ఫ్యూయల్ ను ఇంకోసారి పరిశీలించండి',
+  'Please check the fuel once more': 'దయచేసి ఫ్యూయల్‌ను ఇంకోసారి పరిశీలించండి',
   'Please check the quantity once more': 'దయచేసి పరిమాణాన్ని ఇంకోసారి పరిశీలించండి',
-  'Please check the tanker once more': 'దయచేసి ట్యాంకర్ ను ఇంకోసారి పరిశీలించండి',
+  'Please check the tanker once more': 'దయచేసి ట్యాంకర్‌ను ఇంకోసారి పరిశీలించండి',
   'Please check the split load once more': 'దయచేసి లోడ్ విభజనను ఇంకోసారి పరిశీలించండి',
-  'Please check the pump once more': 'దయచేసి పెట్రోల్ బంక్ ను ఇంకోసారి పరిశీలించండి',
-  'Please check the order once more': 'దయచేసి ఆర్డర్ ను ఇంకోసారి పరిశీలించండి',
+  'Please check the pump once more': 'దయచేసి పెట్రోల్ బంక్‌ను ఇంకోసారి పరిశీలించండి',
+  'Please check the order once more': 'దయచేసి ఆర్డర్‌ను ఇంకోసారి పరిశీలించండి',
   'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
     'చివరి క్రెడిట్ రిపోర్ట్ ({when}) ప్రకారం {left} మిగిలి ఉంది; ఈ ఆర్డర్ కనీసం {cost} విలువైనది — ఖాతాలో డబ్బు ఉంటేనే అది వెళ్తుంది',
   'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
     'చివరి క్రెడిట్ రిపోర్ట్ ({when}) తర్వాత {used} విలువైన ఆర్డర్లు ఇచ్చారు — ఇప్పుడు సుమారు {left} మిగిలి ఉంది; ఈ ఆర్డర్ కనీసం {cost} విలువైనది — ఖాతాలో డబ్బు ఉంటేనే అది వెళ్తుంది',
-  'Credit lifted — try again': 'క్రెడిట్ మళ్లీ అందుబాటులోకి వచ్చింది — మళ్ళీ ప్రయత్నించండి',
+  'Credit lifted — try again': 'క్రెడిట్ మళ్ళీ అందుబాటులోకి వచ్చింది — మళ్ళీ ప్రయత్నించండి',
   'Money is in — try again': 'డబ్బు జమ అయింది — మళ్ళీ ప్రయత్నించండి',
   'The portal did not take the order — IndianOil is holding your credit.':
     'పోర్టల్ ఆర్డర్ తీసుకోలేదు — IndianOil మీ క్రెడిట్ ను ఆపి ఉంచింది.',
   'Get the review done with your sales officer, then try again.':
-    'మీ సేల్స్ ఆఫీసర్ తో రివ్యూ చేయించుకుని, తర్వాత మళ్ళీ ప్రయత్నించండి.',
+    'మీ సేల్స్ ఆఫీసర్‌తో రివ్యూ చేయించుకుని, తర్వాత మళ్ళీ ప్రయత్నించండి.',
 };

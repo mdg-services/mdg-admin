@@ -917,7 +917,7 @@ export const words: Readonly<Record<string, string>> = {
   '₹{v} lakh': '₹{v} ಲಕ್ಷ',
   'This order was not found.': 'ಈ ಆರ್ಡರ್ ಸಿಗಲಿಲ್ಲ.',
   'The portal did not take the order — the account is {en} short.':
-    'ಪೋರ್ಟಲ್ ಆರ್ಡರ್ ಸ್ವೀಕರಿಸಲಿಲ್ಲ — ಖಾತೆಯಲ್ಲಿ {en} ಕಡಿಮೆ ಇದೆ.',
+    'ಪೋರ್ಟಲ್ ಆರ್ಡರ್ ಸ್ವೀಕರಿಸಲಿಲ್ಲ — ಖಾತೆಯಲ್ಲಿ {en} ಕೊರತೆ ಇದೆ.',
   'Deposit the money, then try again.': 'ಹಣ ಜಮಾ ಮಾಡಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
   'The portal did not take the order — the account is short of money.':
     'ಪೋರ್ಟಲ್ ಆರ್ಡರ್ ಸ್ವೀಕರಿಸಲಿಲ್ಲ — ಖಾತೆಯಲ್ಲಿ ಹಣ ಕಡಿಮೆ ಇದೆ.',
@@ -960,7 +960,7 @@ export const words: Readonly<Record<string, string>> = {
   'The last order’s answer is still coming. We will tell you here.':
     'ಹಿಂದಿನ ಆರ್ಡರ್‌ನ ಉತ್ತರ ಇನ್ನೂ ಬರುತ್ತಿದೆ. ನಾವು ನಿಮಗೆ ಇಲ್ಲಿ ತಿಳಿಸುತ್ತೇವೆ.',
   'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
-    'SDMS ಲಾಗಿನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ, ಹಾಗಾಗಿ ಆರ್ಡರ್ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ. "SDMS ಲಾಗಿನ್" ಎಂದು ಬರೆಯಿರಿ.',
+    'SDMS ಲಾಗಿನ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ, ಹಾಗಾಗಿ ಆರ್ಡರ್ ಮಾಡಲು ಆಗುವುದಿಲ್ಲ. "SDMS login" ಎಂದು ಬರೆಯಿರಿ.',
   'A new order for this day has appeared. Please check the card again.':
     'ಈ ದಿನಕ್ಕೆ ಹೊಸ ಆರ್ಡರ್ ಬಂದಿದೆ. ದಯವಿಟ್ಟು ಕಾರ್ಡ್ ಅನ್ನು ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ.',
   'Placing orders through us is off right now. Please talk to our team.':
@@ -981,11 +981,11 @@ export const words: Readonly<Record<string, string>> = {
     'ಇಂಧನ ಆರ್ಡರ್ — ಪೆಟ್ರೋಲ್ ಬಂಕ್ {code} — ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ:',
   'your own tanker': 'ನಿಮ್ಮದೇ ಟ್ಯಾಂಕರ್',
   'a hired tanker (IndianOil assigns one)': 'ಬಾಡಿಗೆ ಟ್ಯಾಂಕರ್ (IndianOil ಒಂದನ್ನು ಕೊಡುತ್ತದೆ)',
-  'Split load: yes': 'ಲೋಡ್ ಭಾಗ ಮಾಡುವುದು: ಹೌದು',
+  'Split load: yes': 'ಲೋಡ್ ವಿಭಜನೆ: ಹೌದು',
   Total: 'ಒಟ್ಟು',
   'Reply "yes" to place it': 'ಇದನ್ನು ಆರ್ಡರ್ ಮಾಡಲು "ಹೌದು" ಎಂದು ಉತ್ತರಿಸಿ',
   'This order is ONE MORE load on top of the one above. To place it, reply "yes, one more"':
-    'ಇದು ಮೇಲಿನ ಆರ್ಡರ್‌ನ ಜೊತೆಗೆ ಇನ್ನೊಂದು ಲೋಡ್ ಆಗಿದೆ. ಇದನ್ನು ಆರ್ಡರ್ ಮಾಡಲು "ಹೌದು, ಇನ್ನೊಂದು" ಎಂದು ಉತ್ತರಿಸಿ',
+    'ಇದು ಮೇಲಿನ ಆರ್ಡರ್ ಅಲ್ಲದೆ ಇನ್ನೊಂದು ಹೆಚ್ಚುವರಿ ಲೋಡ್ ಆಗಿದೆ. ಇದನ್ನು ಆರ್ಡರ್ ಮಾಡಲು "ಹೌದು, ಇನ್ನೊಂದು" ಎಂದು ಉತ್ತರಿಸಿ',
   today: 'ಇಂದು',
   tomorrow: 'ನಾಳೆ',
   'day after tomorrow': 'ನಾಡಿದ್ದು',
@@ -1016,7 +1016,7 @@ export const words: Readonly<Record<string, string>> = {
   '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
     '{fuel}: {k} KL ಎಲ್ಲಾ ಟ್ಯಾಂಕ್‌ಗಳು ಹಿಡಿಯುವುದಕ್ಕಿಂತ ಹೆಚ್ಚು ({k2} KL)',
   '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
-    '{fuel}: ಆ ದಿನ ಸುಮಾರು {k} KL ಗೆ ಜಾಗ ಇರುತ್ತದೆ ({asOf} ರ ಲೋಡ್ ಪ್ಲಾನ್‌ನಿಂದ); ಆರ್ಡರ್ {k2} KL ಇದೆ',
+    '{fuel}: ಆ ದಿನ ಸುಮಾರು {k} KL ಗೆ ಜಾಗ ಇರುತ್ತದೆ ({asOf} ಲೋಡ್ ಪ್ಲಾನ್ ಪ್ರಕಾರ); ಆರ್ಡರ್ {k2} KL ಇದೆ',
   '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
     '{fuel}: {k} KL ಕಳೆದ 2 ತಿಂಗಳ ಅತಿ ದೊಡ್ಡ ಆರ್ಡರ್‌ಗಿಂತ ತುಂಬಾ ಹೆಚ್ಚು ({k2} KL)',
   '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
@@ -1030,7 +1030,7 @@ export const words: Readonly<Record<string, string>> = {
   'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
     '{at} ಕ್ಕೆ IndianOil ಪೂರೈಕೆ ಬಂದ್ ಆಗಿದೆ ಎಂದು ತೋರಿಸಿತ್ತು{said} — ಈಗಲೂ ಹಾಗೆಯೇ ಇದ್ದರೆ ಆರ್ಡರ್ ನಿರಾಕರಿಸಲಾಗುತ್ತದೆ',
   'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
-    'ಹಿಂದಿನ ಆರ್ಡರ್ ಹಣ ಕಡಿಮೆ ಇದ್ದುದರಿಂದ ನಿರಾಕರಿಸಲಾಯಿತು, ಅದರ ನಂತರ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್ ಬಂದಿಲ್ಲ — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
+    'ಹಿಂದಿನ ಆರ್ಡರ್ ಹಣ ಕಡಿಮೆ ಇದ್ದುದರಿಂದ ನಿರಾಕರಿಸಲಾಯಿತು, ಅದರ ನಂತರ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್ ಬಂದಿಲ್ಲ — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಈ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
   'The portal said: "{text}"': 'ಪೋರ್ಟಲ್ ಹೇಳಿದ್ದು: "{text}"',
   'A tanker had been assigned — {no} (seen on the portal just now).':
     'ಒಂದು ಟ್ಯಾಂಕರ್ ನಿಗದಿಯಾಗಿತ್ತು — {no} (ಈಗಷ್ಟೇ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕಂಡಿದೆ).',
@@ -4469,13 +4469,13 @@ export const words: Readonly<Record<string, string>> = {
   'Please check the fuel once more': 'ದಯವಿಟ್ಟು ಇಂಧನವನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
   'Please check the quantity once more': 'ದಯವಿಟ್ಟು ಪ್ರಮಾಣವನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
   'Please check the tanker once more': 'ದಯವಿಟ್ಟು ಟ್ಯಾಂಕರ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
-  'Please check the split load once more': 'ದಯವಿಟ್ಟು ಲೋಡ್ ಭಾಗ ಮಾಡುವುದನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the split load once more': 'ದಯವಿಟ್ಟು ಲೋಡ್ ವಿಭಜನೆಯನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
   'Please check the pump once more': 'ದಯವಿಟ್ಟು ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
   'Please check the order once more': 'ದಯವಿಟ್ಟು ಆರ್ಡರ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
   'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
     'ಕೊನೆಯ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್‌ನಲ್ಲಿ ({when}) {left} ಉಳಿದಿತ್ತು; ಈ ಆರ್ಡರ್ ಕನಿಷ್ಠ {cost} ಮೌಲ್ಯದ್ದು — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
   'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
-    'ಕೊನೆಯ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್ ({when}) ನಂತರ {used} ಮೌಲ್ಯದ ಆರ್ಡರ್‌ಗಳು ಆಗಿವೆ — ಈಗ ಸುಮಾರು {left} ಉಳಿದಿದೆ; ಈ ಆರ್ಡರ್ ಕನಿಷ್ಠ {cost} ಮೌಲ್ಯದ್ದು — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
+    'ಕೊನೆಯ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್ ({when}) ನಂತರ {used} ಮೌಲ್ಯದ ಆರ್ಡರ್‌ಗಳನ್ನು ಮಾಡಲಾಗಿದೆ — ಈಗ ಸುಮಾರು {left} ಉಳಿದಿದೆ; ಈ ಆರ್ಡರ್ ಕನಿಷ್ಠ {cost} ಮೌಲ್ಯದ್ದು — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
   'Credit lifted — try again': 'ಕ್ರೆಡಿಟ್ ಮತ್ತೆ ಶುರುವಾಗಿದೆ — ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
   'Money is in — try again': 'ಹಣ ಜಮಾ ಆಗಿದೆ — ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
   'The portal did not take the order — IndianOil is holding your credit.':

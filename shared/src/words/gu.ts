@@ -902,10 +902,10 @@ export const words: Readonly<Record<string, string>> = {
   '₹{v} lakh': '₹{v} લાખ',
   'This order was not found.': 'આ ઓર્ડર મળ્યો નહીં.',
   'The portal did not take the order — the account is {en} short.':
-    'પોર્ટલે ઓર્ડર લીધો નથી — ખાતામાં {en} ઓછા છે.',
+    'પોર્ટલે ઓર્ડર લીધો નથી — ખાતામાં {en} ખૂટે છે.',
   'Deposit the money, then try again.': 'પૈસા જમા કરો, પછી ફરી પ્રયત્ન કરો.',
   'The portal did not take the order — the account is short of money.':
-    'પોર્ટલે ઓર્ડર લીધો નથી — ખાતામાં પૈસા ઓછા છે.',
+    'પોર્ટલે ઓર્ડર લીધો નથી — ખાતામાં પૈસા ખૂટે છે.',
   "The portal did not take the order — the depot's tanker is bigger than {kl} KL.":
     'પોર્ટલે ઓર્ડર લીધો નથી — ડેપોનું ટેન્કર {kl} KL કરતાં મોટું છે.',
   'Increase the total and try again.': 'કુલ જથ્થો વધારો અને ફરી પ્રયત્ન કરો.',
@@ -942,7 +942,7 @@ export const words: Readonly<Record<string, string>> = {
   'The last order’s answer is still coming. We will tell you here.':
     'છેલ્લા ઓર્ડરનો જવાબ હજી આવી રહ્યો છે. અમે તમને અહીં જણાવીશું.',
   'The SDMS login is not working, so the order cannot be placed. Write "SDMS login".':
-    'SDMS લૉગિન ચાલતું નથી, એટલે ઓર્ડર આપી શકાતો નથી. "SDMS લૉગિન" લખો.',
+    'SDMS લૉગિન ચાલતું નથી, એટલે ઓર્ડર આપી શકાતો નથી. "SDMS login" લખો.',
   'A new order for this day has appeared. Please check the card again.':
     'આ દિવસ માટે નવો ઓર્ડર આવ્યો છે. મહેરબાની કરીને કાર્ડ ફરીથી તપાસો.',
   'Placing orders through us is off right now. Please talk to our team.':
@@ -961,7 +961,7 @@ export const words: Readonly<Record<string, string>> = {
   'Fuel order — please check:': 'ફ્યુઅલ ઓર્ડર — મહેરબાની કરીને તપાસો:',
   'Fuel order — pump {code} — please check:': 'ફ્યુઅલ ઓર્ડર — પંપ {code} — મહેરબાની કરીને તપાસો:',
   'your own tanker': 'તમારું પોતાનું ટેન્કર',
-  'a hired tanker (IndianOil assigns one)': 'ભાડાનું ટેન્કર (IndianOil આપે છે)',
+  'a hired tanker (IndianOil assigns one)': 'ભાડાનું ટેન્કર (IndianOil ગોઠવી આપે છે)',
   'Split load: yes': 'સ્પ્લિટ લોડ: હા',
   Total: 'કુલ',
   'Reply "yes" to place it': 'ઓર્ડર આપવા માટે "હા" જવાબ આપો',
@@ -997,7 +997,7 @@ export const words: Readonly<Record<string, string>> = {
   '{fuel}: {k} KL is more than the tanks hold in all ({k2} KL)':
     '{fuel}: {k} KL બધી ટાંકીઓની કુલ ક્ષમતા ({k2} KL) કરતાં વધારે છે',
   '{fuel}: there will be room for about {k} KL that day (from the {asOf} load plan); the order is {k2} KL':
-    '{fuel}: તે દિવસે લગભગ {k} KL માટે જગ્યા હશે ({asOf} ના લોડ પ્લાન મુજબ); ઓર્ડર {k2} KL નો છે',
+    '{fuel}: તે દિવસે લગભગ {k} KL માટે જગ્યા હશે ({asOf}ના લોડ પ્લાન મુજબ); ઓર્ડર {k2} KL નો છે',
   '{fuel}: {k} KL is well above the largest order of the last 2 months ({k2} KL)':
     '{fuel}: {k} KL છેલ્લા 2 મહિનાના સૌથી મોટા ઓર્ડર ({k2} KL) કરતાં ઘણું વધારે છે',
   '{k} KL in all is under your usual tanker ({k2} KL) — the plant may refuse it':
@@ -1005,9 +1005,9 @@ export const words: Readonly<Record<string, string>> = {
   "Your tanker's chambers ({ch} KL) will not be filled whole — please check the quantities":
     'તમારા ટેન્કરના ચેમ્બર ({ch} KL) પૂરા ભરાશે નહીં — મહેરબાની કરીને જથ્થો તપાસો',
   'The depot is closed on {day} — the load may leave on the next open day':
-    'ડેપો {day} ના રોજ બંધ છે — લોડ આગામી ખુલ્લા દિવસે નીકળી શકે છે',
+    'ડેપો {day}ના રોજ બંધ છે — લોડ આગામી ખુલ્લા દિવસે નીકળી શકે છે',
   'The portal has been failing since {at} — placing it may take longer':
-    'પોર્ટલ {at} થી નિષ્ફળ જઈ રહ્યું છે — ઓર્ડર આપવામાં વધુ સમય લાગી શકે છે',
+    'પોર્ટલ {at} થી બરાબર ચાલતું નથી — ઓર્ડર આપવામાં વધુ સમય લાગી શકે છે',
   'At {at} IndianOil showed supply as blocked{said} — if it still is, the order will be refused':
     '{at} ના સમયે IndianOil એ સપ્લાય બ્લૉક બતાવ્યો{said} — જો હજી પણ એમ હોય તો ઓર્ડર નકારવામાં આવશે',
   'The last order was refused for short funds, and no credit report came after it — it goes through only if the money is in':
@@ -1987,7 +1987,7 @@ export const words: Readonly<Record<string, string>> = {
   'As of {day}': '{day} મુજબ',
   'Position as of {when}': '{when} મુજબની સ્થિતિ',
   'From the IndianOil portal, via MDG.': 'IndianOil ના પોર્ટલ પરથી, MDG દ્વારા.',
-  'Already there': 'પહેલેથી ત્યાં',
+  'Already there': 'પહેલેથી આપેલો',
   'Safety declaration': 'સલામતી ઘોષણા',
   'Washroom declaration': 'વૉશરૂમ ઘોષણા',
   'Last 14 days': 'છેલ્લા 14 દિવસ',
