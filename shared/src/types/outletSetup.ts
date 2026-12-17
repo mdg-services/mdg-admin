@@ -217,6 +217,26 @@ export interface SetupBillResendView {
   sms: boolean;
 }
 
+/**
+ * The bill the owner's app talks about (owner, 15 Dec 2026): the first bill while it is
+ * open, else the oldest open monthly bill. The app shows its banner and its "Send my
+ * bill" button from this; it never carries a link (ADR 0022 §1).
+ */
+export interface SetupOpenBillView {
+  paymentId: string;
+  amountPaise: number;
+  /** `YYYY-MM-DD`. */
+  dueOn: string;
+  /** `first`: the bill that opened the outlet (one-time link). `later`: a monthly bill (autopay approval first). */
+  month: 'first' | 'later';
+  resend: SetupBillResendView;
+}
+
+/** "Please pay by <day>, or the services pause" (owner, 17 Dec 2026). `payBy` is `YYYY-MM-DD`: the last day to pay. */
+export interface SetupPauseNoticeView {
+  payBy: string;
+}
+
 /** What `POST /me/setup/bill/resend` answers: where the bill went this time. */
 export interface SetupBillResendResult {
   whatsapp: boolean;
@@ -251,6 +271,21 @@ export interface OutletSetupView {
   /** What the billing card starts from: the registration's name, the outlet's GSTIN. */
   billingPrefill: { name: string | null; stateCode: string | null; gstin: string | null };
   payment: SetupPaymentDealerView;
+  /**
+   * The bill the app's banner and "Send my bill" button are about; null when there is none.
+   * Owners only. Absent from a server older than 15 Dec 2026 (read `payment` then).
+   */
+  openBill?: SetupOpenBillView | null;
+  /**
+   * Services are paused because a bill went unpaid. The app says so when it opens and offers
+   * to send the bill; never a link. `since` is an ISO time. Absent from an older server.
+   */
+  paused?: { since: string } | null;
+  /**
+   * A bill is past its day and the services will pause after `payBy`. Owner and manager.
+   * Absent from a server older than 17 Dec 2026; null when none.
+   */
+  pauseNotice?: SetupPauseNoticeView | null;
   /**
    * The portals the logins step asks for: the company's (`COMPANY_PORTALS` — SDMS and
    * IRAS for Indian Oil, the BPCL portal and BROMA/eConnect for BPCL, the HPCL portal
