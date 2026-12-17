@@ -541,6 +541,8 @@ export const words: Readonly<Record<string, string>> = {
     '{n1}ഇത് അതിനു പുറമെ ഒരു ലോഡ് കൂടി ആയിരിക്കും — ഓർഡർ ചെയ്യാൻ "അതെ, ഒന്നുകൂടി" എന്ന് മറുപടി നൽകൂ.',
   Order: 'ഓർഡർ',
   '{desc} is still open.': '{desc} ഇപ്പോഴും തുറന്നിരിക്കുന്നു.',
+  'Order {no} is already there.': 'ഓർഡർ {no} ഇതിനകം ഉണ്ട്.',
+  'An order for this fuel is already there.': 'ഈ ഇന്ധനത്തിന്റെ ഒരു ഓർഡർ ഇതിനകം ഉണ്ട്.',
   'These orders are still open:': 'ഈ ഓർഡറുകൾ ഇപ്പോഴും തുറന്നിരിക്കുന്നു:',
   'Do you still want one more load?': 'നിങ്ങൾക്ക് ഇപ്പോഴും ഒരു ലോഡ് കൂടി വേണോ?',
   'Do you want a new load as well (one more), in place of one (cancel the old one and place a new one), or is that enough?':
