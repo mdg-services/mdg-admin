@@ -490,7 +490,8 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'ರದ್ದಾದ ಮೇಲೆ ಅದನ್ನು ಮತ್ತೆ ಹಿಂದಕ್ಕೆ ಪಡೆಯಲು ಆಗುವುದಿಲ್ಲ.',
   'Reply "yes" to cancel it': 'ಇದನ್ನು ರದ್ದು ಮಾಡಲು "ಹೌದು" ಎಂದು ಉತ್ತರಿಸಿ',
   '{length} orders went on the portal{n2}': 'ಪೋರ್ಟಲ್‌ನಲ್ಲಿ {length} ಆರ್ಡರ್‌ಗಳನ್ನು ಮಾಡಲಾಯಿತು{n2}',
-  'Orders already there are subtracted from this: {n1}': 'ಈಗಾಗಲೇ ನೀಡಿರುವ ಆರ್ಡರ್‌ಗಳ ಪ್ರಮಾಣವನ್ನು ಇದರಿಂದ ಕಡಿಮೆ ಮಾಡಲಾಗಿದೆ: {n1}',
+  'Orders already there are subtracted from this: {n1}':
+    'ಈಗಾಗಲೇ ನೀಡಿರುವ ಆರ್ಡರ್‌ಗಳ ಪ್ರಮಾಣವನ್ನು ಇದರಿಂದ ಕಡಿಮೆ ಮಾಡಲಾಗಿದೆ: {n1}',
   'The portal said: "{how}"': 'ಪೋರ್ಟಲ್ ಹೇಳಿದ್ದು: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
     '⚠ ಹಿಂದಿನ ಬಾರಿ ಹಣ ಕಡಿಮೆ ಇತ್ತು — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
@@ -4384,7 +4385,8 @@ export const words: Readonly<Record<string, string>> = {
   'See tank hisaab': 'ಟ್ಯಾಂಕ್ ಲೆಕ್ಕ ನೋಡಿ',
   'The fuel adds up': 'ಎಣ್ಣೆಯ ಲೆಕ್ಕ ಸರಿಯಾಗಿದೆ',
   '{n} more than it should be': 'ಲೆಕ್ಕಕ್ಕಿಂತ {n} ಹೆಚ್ಚು',
-  'On this much sale, a loss of up to {n} is normal.': 'ಇಷ್ಟು ಮಾರಾಟಕ್ಕೆ {n} ವರೆಗೆ ಕಡಿಮೆಯಾಗುವುದು ಸಾಮಾನ್ಯ.',
+  'On this much sale, a loss of up to {n} is normal.':
+    'ಇಷ್ಟು ಮಾರಾಟಕ್ಕೆ {n} ವರೆಗೆ ಕಡಿಮೆಯಾಗುವುದು ಸಾಮಾನ್ಯ.',
   'Was in the tank': 'ಟ್ಯಾಂಕ್‌ನಲ್ಲಿ ಇದ್ದದ್ದು',
   'Came by tanker': 'ಟ್ಯಾಂಕರ್‌ನಲ್ಲಿ ಬಂದದ್ದು',
   'Sold from the nozzles': 'ನಾಜಲ್‌ಗಳಿಂದ ಮಾರಿದ್ದು',
@@ -4408,11 +4410,14 @@ export const words: Readonly<Record<string, string>> = {
   '{n} tankers': '{n} ಟ್ಯಾಂಕರ್‌ಗಳು',
   'Tankers and nozzles': 'ಟ್ಯಾಂಕರ್ ಮತ್ತು ನಾಜಲ್',
   'How Tank Hisaab works': 'ಟ್ಯಾಂಕ್ ಲೆಕ್ಕ ಹೇಗೆ ನಡೆಯುತ್ತದೆ',
-  'From one low point of the tank to the next': 'ಟ್ಯಾಂಕ್ ಒಮ್ಮೆ ಕಡಿಮೆಯಾದಾಗಿನಿಂದ ಮತ್ತೆ ಕಡಿಮೆಯಾಗುವವರೆಗೆ',
-  'Was in the tank + tanker invoices − nozzle sales': 'ಟ್ಯಾಂಕ್‌ನಲ್ಲಿ ಇದ್ದದ್ದು + ಟ್ಯಾಂಕರ್ ಇನ್‌ವಾಯ್ಸ್ − ನಾಜಲ್ ಮಾರಾಟ',
+  'From one low point of the tank to the next':
+    'ಟ್ಯಾಂಕ್ ಒಮ್ಮೆ ಕಡಿಮೆಯಾದಾಗಿನಿಂದ ಮತ್ತೆ ಕಡಿಮೆಯಾಗುವವರೆಗೆ',
+  'Was in the tank + tanker invoices − nozzle sales':
+    'ಟ್ಯಾಂಕ್‌ನಲ್ಲಿ ಇದ್ದದ್ದು + ಟ್ಯಾಂಕರ್ ಇನ್‌ವಾಯ್ಸ್ − ನಾಜಲ್ ಮಾರಾಟ',
   'That is what should be left': 'ಇಷ್ಟು ಎಣ್ಣೆ ಉಳಿಯಬೇಕು',
   'We match it with the dip and show the difference': 'ಡಿಪ್ ಜೊತೆ ಹೋಲಿಸಿ ವ್ಯತ್ಯಾಸ ತೋರಿಸುತ್ತೇವೆ',
-  'Fuel used to test the nozzles is not counted as sold.': 'ನಾಜಲ್ ಪರೀಕ್ಷೆಯ ಎಣ್ಣೆಯನ್ನು ಮಾರಾಟದಲ್ಲಿ ಸೇರಿಸಿಲ್ಲ.',
+  'Fuel used to test the nozzles is not counted as sold.':
+    'ನಾಜಲ್ ಪರೀಕ್ಷೆಯ ಎಣ್ಣೆಯನ್ನು ಮಾರಾಟದಲ್ಲಿ ಸೇರಿಸಿಲ್ಲ.',
   'Why it matters': 'ಇದು ಏಕೆ ಮುಖ್ಯ',
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ಟ್ಯಾಂಕರ್ 50 ರಿಂದ 100 ಲೀಟರ್ ಕಡಿಮೆ ಬಂದರೆ ತುಂಬಿದ ಟ್ಯಾಂಕ್‌ನಲ್ಲಿ ಗೊತ್ತಾಗುವುದಿಲ್ಲ, ಆ ಕೊರತೆ ಸೇರುತ್ತಾ ಹೋಗುತ್ತದೆ. ನಾವು ಪ್ರತಿದಿನ IRAS ನಿಂದ ಪೂರ್ತಿ ಲೆಕ್ಕ ಹೊಂದಿಸುತ್ತೇವೆ, ನೀವು ಏನೂ ಮಾಡಬೇಕಿಲ್ಲ.',
@@ -4450,7 +4455,8 @@ export const words: Readonly<Record<string, string>> = {
   'Tank {t}: the fuel adds up': 'ಟ್ಯಾಂಕ್ {t}: ಲೆಕ್ಕ ಸರಿಯಾಗಿದೆ',
   'Tank {t}: {n} short': 'ಟ್ಯಾಂಕ್ {t}: {n} ಕಡಿಮೆ',
   'Tank {t}: {n} extra': 'ಟ್ಯಾಂಕ್ {t}: {n} ಹೆಚ್ಚು',
-  'This is more than the normal loss. Please look at the report.': 'ಇದು ಸಾಮಾನ್ಯ ಕಡಿತಕ್ಕಿಂತ ಹೆಚ್ಚು. ವರದಿ ನೋಡಿ.',
+  'This is more than the normal loss. Please look at the report.':
+    'ಇದು ಸಾಮಾನ್ಯ ಕಡಿತಕ್ಕಿಂತ ಹೆಚ್ಚು. ವರದಿ ನೋಡಿ.',
   'Please get the nozzles checked. The report has the details.':
     'ನಾಜಲ್‌ಗಳನ್ನು ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ. ವರದಿಯಲ್ಲಿ ಎಲ್ಲ ವಿವರ ಇದೆ.',
   'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
@@ -4459,4 +4465,21 @@ export const words: Readonly<Record<string, string>> = {
     'ಟ್ಯಾಂಕ್ {tank} ({fuel}) ಲೆಕ್ಕ ನೋಡಿದ್ದೇವೆ. ಲೆಕ್ಕಕ್ಕಿಂತ {litres} ಲೀಟರ್ ಎಣ್ಣೆ ಹೆಚ್ಚು ಇದೆ. ವರದಿ ನೋಡಿ.',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ಟ್ಯಾಂಕ್ {tank} ({fuel}) ಲೆಕ್ಕ ನೋಡಿದ್ದೇವೆ. ಎಣ್ಣೆ ಸರಿಯಾಗಿದೆ, ಏನೂ ಕಡಿಮೆ ಇಲ್ಲ.',
+  'Please check the date once more': 'ದಯವಿಟ್ಟು ದಿನಾಂಕವನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the fuel once more': 'ದಯವಿಟ್ಟು ಇಂಧನವನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the quantity once more': 'ದಯವಿಟ್ಟು ಪ್ರಮಾಣವನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the tanker once more': 'ದಯವಿಟ್ಟು ಟ್ಯಾಂಕರ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the split load once more': 'ದಯವಿಟ್ಟು ಲೋಡ್ ಭಾಗ ಮಾಡುವುದನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the pump once more': 'ದಯವಿಟ್ಟು ಪೆಟ್ರೋಲ್ ಬಂಕ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'Please check the order once more': 'ದಯವಿಟ್ಟು ಆರ್ಡರ್ ಅನ್ನು ಇನ್ನೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ',
+  'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
+    'ಕೊನೆಯ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್‌ನಲ್ಲಿ ({when}) {left} ಉಳಿದಿತ್ತು; ಈ ಆರ್ಡರ್ ಕನಿಷ್ಠ {cost} ಮೌಲ್ಯದ್ದು — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
+  'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
+    'ಕೊನೆಯ ಕ್ರೆಡಿಟ್ ರಿಪೋರ್ಟ್ ({when}) ನಂತರ {used} ಮೌಲ್ಯದ ಆರ್ಡರ್‌ಗಳು ಆಗಿವೆ — ಈಗ ಸುಮಾರು {left} ಉಳಿದಿದೆ; ಈ ಆರ್ಡರ್ ಕನಿಷ್ಠ {cost} ಮೌಲ್ಯದ್ದು — ಹಣ ಇದ್ದರೆ ಮಾತ್ರ ಆರ್ಡರ್ ಆಗುತ್ತದೆ',
+  'Credit lifted — try again': 'ಕ್ರೆಡಿಟ್ ಮತ್ತೆ ಶುರುವಾಗಿದೆ — ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
+  'Money is in — try again': 'ಹಣ ಜಮಾ ಆಗಿದೆ — ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
+  'The portal did not take the order — IndianOil is holding your credit.':
+    'ಪೋರ್ಟಲ್ ಆರ್ಡರ್ ಸ್ವೀಕರಿಸಲಿಲ್ಲ — IndianOil ನಿಮ್ಮ ಕ್ರೆಡಿಟ್ ಅನ್ನು ತಡೆಹಿಡಿದಿದೆ.',
+  'Get the review done with your sales officer, then try again.':
+    'ನಿಮ್ಮ ಸೇಲ್ಸ್ ಆಫೀಸರ್ ಬಳಿ ರಿವ್ಯೂ ಮಾಡಿಸಿಕೊಳ್ಳಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
 };

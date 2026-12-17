@@ -486,7 +486,8 @@ export const words: Readonly<Record<string, string>> = {
   '{length} orders went on the portal{n2}': '{length} ഓർഡറുകൾ പോർട്ടലിൽ പോയി{n2}',
   'Suggestion from the load plan ({planDay}){n2}: {linesText}':
     'ലോഡ് പ്ലാനിൽ നിന്നുള്ള നിർദ്ദേശം ({planDay}){n2}: {linesText}',
-  'Orders already there are subtracted from this: {n1}': 'ഇതിനകം നൽകിയ ഓർഡറുകളുടെ അളവ് ഇതിൽ നിന്ന് കുറച്ചിരിക്കുന്നു: {n1}',
+  'Orders already there are subtracted from this: {n1}':
+    'ഇതിനകം നൽകിയ ഓർഡറുകളുടെ അളവ് ഇതിൽ നിന്ന് കുറച്ചിരിക്കുന്നു: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'മുൻപത്തെ ഓർഡർ{n1}{n2}: {linesText}',
   'The portal said: "{how}"': 'പോർട്ടൽ പറഞ്ഞത്: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
@@ -4412,7 +4413,8 @@ export const words: Readonly<Record<string, string>> = {
   'See tank hisaab': 'ടാങ്കിന്റെ കണക്ക് കാണുക',
   'The fuel adds up': 'ഇന്ധനക്കണക്ക് ശരിയാണ്',
   '{n} more than it should be': 'കണക്കിനേക്കാൾ {n} കൂടുതൽ',
-  'On this much sale, a loss of up to {n} is normal.': 'ഇത്രയും വിൽപ്പനയിൽ {n} വരെ കുറയുന്നത് സാധാരണയാണ്.',
+  'On this much sale, a loss of up to {n} is normal.':
+    'ഇത്രയും വിൽപ്പനയിൽ {n} വരെ കുറയുന്നത് സാധാരണയാണ്.',
   'Was in the tank': 'ടാങ്കിൽ ഉണ്ടായിരുന്നത്',
   'Came by tanker': 'ടാങ്കറിൽ വന്നത്',
   'Sold from the nozzles': 'നോസിലുകളിൽ നിന്ന് വിറ്റത്',
@@ -4436,10 +4438,13 @@ export const words: Readonly<Record<string, string>> = {
   '{n} tankers': '{n} ടാങ്കറുകൾ',
   'Tankers and nozzles': 'ടാങ്കറും നോസിലും',
   'How Tank Hisaab works': 'ടാങ്കിന്റെ കണക്ക് എങ്ങനെ',
-  'From one low point of the tank to the next': 'ടാങ്കിൽ ഇന്ധനം കുറഞ്ഞതു മുതൽ അടുത്ത തവണ കുറയുന്നതുവരെ',
-  'Was in the tank + tanker invoices − nozzle sales': 'ടാങ്കിൽ ഉണ്ടായിരുന്നത് + ടാങ്കർ ഇൻവോയ്സ് − നോസിൽ വിൽപ്പന',
+  'From one low point of the tank to the next':
+    'ടാങ്കിൽ ഇന്ധനം കുറഞ്ഞതു മുതൽ അടുത്ത തവണ കുറയുന്നതുവരെ',
+  'Was in the tank + tanker invoices − nozzle sales':
+    'ടാങ്കിൽ ഉണ്ടായിരുന്നത് + ടാങ്കർ ഇൻവോയ്സ് − നോസിൽ വിൽപ്പന',
   'That is what should be left': 'ഇത്രയും ബാക്കി വരണം',
-  'We match it with the dip and show the difference': 'ഡിപ്പുമായി ഒത്തുനോക്കി വ്യത്യാസം കാണിക്കുന്നു',
+  'We match it with the dip and show the difference':
+    'ഡിപ്പുമായി ഒത്തുനോക്കി വ്യത്യാസം കാണിക്കുന്നു',
   'Fuel used to test the nozzles is not counted as sold.':
     'നോസിൽ പരിശോധിക്കാൻ എടുത്ത ഇന്ധനം വിൽപ്പനയിൽ കൂട്ടിയിട്ടില്ല.',
   'Why it matters': 'ഇത് എന്തുകൊണ്ട് പ്രധാനം',
@@ -4489,4 +4494,21 @@ export const words: Readonly<Record<string, string>> = {
     'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. കണക്കിനേക്കാൾ {litres} ലിറ്റർ ഇന്ധനം കൂടുതലുണ്ട്. റിപ്പോർട്ട് നോക്കൂ.',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ടാങ്ക് {tank} ({fuel}) കണക്ക് ഒത്തുനോക്കി. ഇന്ധനം മുഴുവനുമുണ്ട്, ഒട്ടും കുറവില്ല.',
+  'Please check the date once more': 'ദയവായി തീയതി ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'Please check the fuel once more': 'ദയവായി ഇന്ധനം ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'Please check the quantity once more': 'ദയവായി അളവ് ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'Please check the tanker once more': 'ദയവായി ടാങ്കർ ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'Please check the split load once more': 'ദയവായി ലോഡ് വിഭജനം ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'Please check the pump once more': 'ദയവായി പെട്രോൾ പമ്പ് ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'Please check the order once more': 'ദയവായി ഓർഡർ ഒരിക്കൽ കൂടി പരിശോധിക്കൂ',
+  'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
+    'അവസാന ക്രെഡിറ്റ് റിപ്പോർട്ടിൽ ({when}) {left} ബാക്കിയുണ്ടായിരുന്നു; ഈ ഓർഡർ കുറഞ്ഞത് {cost} വരും — പണം ഉണ്ടെങ്കിൽ മാത്രമേ ഇത് പോകൂ',
+  'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
+    'അവസാന ക്രെഡിറ്റ് റിപ്പോർട്ടിന് ({when}) ശേഷം {used} മൂല്യമുള്ള ഓർഡറുകൾ നൽകിക്കഴിഞ്ഞു — ഇപ്പോൾ ഏകദേശം {left} ബാക്കിയുണ്ട്; ഈ ഓർഡർ കുറഞ്ഞത് {cost} വരും — പണം ഉണ്ടെങ്കിൽ മാത്രമേ ഇത് പോകൂ',
+  'Credit lifted — try again': 'ക്രെഡിറ്റ് വീണ്ടും തുറന്നു — വീണ്ടും ശ്രമിക്കൂ',
+  'Money is in — try again': 'പണം അടച്ചു — വീണ്ടും ശ്രമിക്കൂ',
+  'The portal did not take the order — IndianOil is holding your credit.':
+    'പോർട്ടൽ ഓർഡർ സ്വീകരിച്ചു ഇല്ല — IndianOil നിങ്ങളുടെ ക്രെഡിറ്റ് പിടിച്ചുവെച്ചിരിക്കുന്നു.',
+  'Get the review done with your sales officer, then try again.':
+    'നിങ്ങളുടെ സെയിൽസ് ഓഫീസറെക്കൊണ്ട് റിവ്യൂ ചെയ്യിച്ച ശേഷം വീണ്ടും ശ്രമിക്കൂ.',
 };

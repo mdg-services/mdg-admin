@@ -1197,7 +1197,8 @@ export const words: Readonly<Record<string, string>> = {
   '{length} orders went on the portal{n2}': '{length} ஆர்டர்கள் போர்ட்டலில் போடப்பட்டன{n2}',
   'Suggestion from the load plan ({planDay}){n2}: {linesText}':
     'லோடு திட்டத்திலிருந்து பரிந்துரை ({planDay}){n2}: {linesText}',
-  'Orders already there are subtracted from this: {n1}': 'ஏற்கனவே கொடுத்த ஆர்டர்களின் அளவு இதிலிருந்து கழிக்கப்பட்டுள்ளது: {n1}',
+  'Orders already there are subtracted from this: {n1}':
+    'ஏற்கனவே கொடுத்த ஆர்டர்களின் அளவு இதிலிருந்து கழிக்கப்பட்டுள்ளது: {n1}',
   'The portal said: "{how}"': 'போர்ட்டல் சொன்னது: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
     '⚠ கடந்த முறை பணம் போதவில்லை — பணம் இருந்தால் மட்டுமே இது நடக்கும்',
@@ -4485,7 +4486,8 @@ export const words: Readonly<Record<string, string>> = {
   'See tank hisaab': 'டேங்க் கணக்கைப் பாருங்கள்',
   'The fuel adds up': 'எண்ணெய் கணக்கு சரியாக உள்ளது',
   '{n} more than it should be': 'கணக்கை விட {n} அதிகம்',
-  'On this much sale, a loss of up to {n} is normal.': 'இவ்வளவு விற்பனைக்கு {n} வரை குறைவது வழக்கம்தான்.',
+  'On this much sale, a loss of up to {n} is normal.':
+    'இவ்வளவு விற்பனைக்கு {n} வரை குறைவது வழக்கம்தான்.',
   'Was in the tank': 'டேங்கில் இருந்தது',
   'Came by tanker': 'டேங்கரில் வந்தது',
   'Sold from the nozzles': 'நோசில்களில் விற்றது',
@@ -4509,10 +4511,13 @@ export const words: Readonly<Record<string, string>> = {
   '{n} tankers': '{n} டேங்கர்கள்',
   'Tankers and nozzles': 'டேங்கர்கள், நோசில்கள்',
   'How Tank Hisaab works': 'டேங்க் கணக்கு எப்படி நடக்கிறது',
-  'From one low point of the tank to the next': 'டேங்கில் எண்ணெய் குறைந்ததிலிருந்து அடுத்த முறை குறையும் வரை',
-  'Was in the tank + tanker invoices − nozzle sales': 'டேங்கில் இருந்தது + டேங்கர் இன்வாய்ஸ் − நோசில் விற்பனை',
+  'From one low point of the tank to the next':
+    'டேங்கில் எண்ணெய் குறைந்ததிலிருந்து அடுத்த முறை குறையும் வரை',
+  'Was in the tank + tanker invoices − nozzle sales':
+    'டேங்கில் இருந்தது + டேங்கர் இன்வாய்ஸ் − நோசில் விற்பனை',
   'That is what should be left': 'இவ்வளவு மீதம் இருக்க வேண்டும்',
-  'We match it with the dip and show the difference': 'டிப்புடன் ஒப்பிட்டு வித்தியாசத்தைக் காட்டுகிறோம்',
+  'We match it with the dip and show the difference':
+    'டிப்புடன் ஒப்பிட்டு வித்தியாசத்தைக் காட்டுகிறோம்',
   'Fuel used to test the nozzles is not counted as sold.':
     'நோசில் சோதனைக்கு எடுத்த எண்ணெய் விற்பனையில் சேர்க்கப்படவில்லை.',
   'Why it matters': 'இது ஏன் முக்கியம்',
@@ -4562,4 +4567,22 @@ export const words: Readonly<Record<string, string>> = {
     'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். கணக்கை விட {litres} லிட்டர் எண்ணெய் அதிகமாக உள்ளது. அறிக்கையைப் பாருங்கள்.',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'டேங்க் {tank} ({fuel}) கணக்கைச் சரிபார்த்தோம். எண்ணெய் முழுதாக உள்ளது, எதுவும் குறையவில்லை.',
+  'Please check the date once more': 'தயவுசெய்து தேதியை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the fuel once more': 'தயவுசெய்து எரிபொருளை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the quantity once more': 'தயவுசெய்து அளவை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the tanker once more': 'தயவுசெய்து டேங்கரை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the split load once more':
+    'தயவுசெய்து பிரிக்கப்பட்ட லோடை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the pump once more': 'தயவுசெய்து பெட்ரோல் பங்க்கை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'Please check the order once more': 'தயவுசெய்து ஆர்டரை ஒரு முறை மீண்டும் சரிபாருங்கள்',
+  'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
+    'கடைசி கிரெடிட் ரிப்போர்ட்டில் ({when}) {left} மீதம் இருந்தது; இந்த ஆர்டர் குறைந்தது {cost} மதிப்புள்ளது — பணம் இருந்தால் மட்டுமே அது செல்லும்',
+  'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
+    'கடைசி கிரெடிட் ரிப்போர்ட்டுக்குப் ({when}) பிறகு {used} மதிப்புள்ள ஆர்டர்கள் செய்யப்பட்டுள்ளன — இப்போது சுமார் {left} மீதம் உள்ளது; இந்த ஆர்டர் குறைந்தது {cost} மதிப்புள்ளது — பணம் இருந்தால் மட்டுமே அது செல்லும்',
+  'Credit lifted — try again': 'கிரெடிட் மீண்டும் திறக்கப்பட்டது — மீண்டும் முயற்சி செய்யுங்கள்',
+  'Money is in — try again': 'பணம் செலுத்தப்பட்டது — மீண்டும் முயற்சி செய்யுங்கள்',
+  'The portal did not take the order — IndianOil is holding your credit.':
+    'போர்ட்டல் ஆர்டரை ஏற்கவில்லை — IndianOil உங்கள் கிரெடிட்டை நிறுத்தி வைத்துள்ளது.',
+  'Get the review done with your sales officer, then try again.':
+    'உங்கள் விற்பனை அதிகாரியிடம் ரிவ்யூ செய்துகொண்டு, பிறகு மீண்டும் முயற்சி செய்யுங்கள்.',
 };

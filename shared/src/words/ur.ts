@@ -2083,7 +2083,8 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'ایک بار منسوخ ہونے کے بعد اسے واپس نہیں کیا جا سکتا۔',
   'Reply "yes" to cancel it': 'اسے منسوخ کرنے کے لیے "جی ہاں" لکھیں',
   '{length} orders went on the portal{n2}': '{length} آرڈر پورٹل پر لگ گئے{n2}',
-  'Orders already there are subtracted from this: {n1}': 'پہلے سے دیے گئے آرڈرز کی مقدار اس میں سے کم کر دی گئی ہے: {n1}',
+  'Orders already there are subtracted from this: {n1}':
+    'پہلے سے دیے گئے آرڈرز کی مقدار اس میں سے کم کر دی گئی ہے: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'پہلے کا آرڈر{n1}{n2}: {linesText}',
   'The portal said: "{how}"': 'پورٹل نے کہا: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
@@ -4304,7 +4305,8 @@ export const words: Readonly<Record<string, string>> = {
   'See tank hisaab': 'ٹینک کا حساب دیکھیں',
   'The fuel adds up': 'تیل کا حساب پورا ہے',
   '{n} more than it should be': 'حساب سے {n} زیادہ',
-  'On this much sale, a loss of up to {n} is normal.': 'اتنی فروخت پر {n} تک کی کمی معمول کی بات ہے۔',
+  'On this much sale, a loss of up to {n} is normal.':
+    'اتنی فروخت پر {n} تک کی کمی معمول کی بات ہے۔',
   'Was in the tank': 'ٹینک میں تھا',
   'Came by tanker': 'ٹینکر سے آیا',
   'Sold from the nozzles': 'نوزل سے بکا',
@@ -4329,10 +4331,12 @@ export const words: Readonly<Record<string, string>> = {
   'Tankers and nozzles': 'ٹینکر اور نوزل',
   'How Tank Hisaab works': 'ٹینک کا حساب کیسے ہوتا ہے',
   'From one low point of the tank to the next': 'ٹینک میں تیل کم ہونے سے اگلی بار کم ہونے تک',
-  'Was in the tank + tanker invoices − nozzle sales': 'ٹینک میں تھا + ٹینکر کا انوائس − نوزل کی فروخت',
+  'Was in the tank + tanker invoices − nozzle sales':
+    'ٹینک میں تھا + ٹینکر کا انوائس − نوزل کی فروخت',
   'That is what should be left': 'اتنا تیل بچنا چاہیے تھا',
   'We match it with the dip and show the difference': 'ڈِپ سے ملا کر فرق بتاتے ہیں',
-  'Fuel used to test the nozzles is not counted as sold.': 'نوزل کی جانچ کا تیل فروخت میں نہیں گنا گیا۔',
+  'Fuel used to test the nozzles is not counted as sold.':
+    'نوزل کی جانچ کا تیل فروخت میں نہیں گنا گیا۔',
   'Why it matters': 'یہ کیوں ضروری ہے',
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ٹینکر 50 سے 100 لیٹر کم آئے تو بھرے ٹینک میں پتا نہیں چلتا، اور یہی کمی جڑتی جاتی ہے۔ ہم روز IRAS سے پورا حساب ملاتے ہیں، آپ کو کچھ نہیں کرنا۔',
@@ -4370,12 +4374,31 @@ export const words: Readonly<Record<string, string>> = {
   'Tank {t}: the fuel adds up': 'ٹینک {t}: حساب پورا ہے',
   'Tank {t}: {n} short': 'ٹینک {t}: {n} کم',
   'Tank {t}: {n} extra': 'ٹینک {t}: {n} زیادہ',
-  'This is more than the normal loss. Please look at the report.': 'یہ معمول کی کمی سے زیادہ ہے۔ رپورٹ دیکھ لیجیے۔',
-  'Please get the nozzles checked. The report has the details.': 'نوزل کی جانچ کرا لیجیے۔ رپورٹ میں پوری تفصیل ہے۔',
+  'This is more than the normal loss. Please look at the report.':
+    'یہ معمول کی کمی سے زیادہ ہے۔ رپورٹ دیکھ لیجیے۔',
+  'Please get the nozzles checked. The report has the details.':
+    'نوزل کی جانچ کرا لیجیے۔ رپورٹ میں پوری تفصیل ہے۔',
   'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
     'ٹینک {tank} ({fuel}) کا حساب ملا لیا ہے۔ {litres} لیٹر تیل کم نکلا ہے۔ رپورٹ دیکھ لیجیے۔',
   'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
     'ٹینک {tank} ({fuel}) کا حساب ملا لیا ہے۔ حساب سے {litres} لیٹر تیل زیادہ ہے۔ رپورٹ دیکھ لیجیے۔',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ٹینک {tank} ({fuel}) کا حساب ملا لیا ہے۔ تیل پورا ہے، کوئی کمی نہیں ہے۔',
+  'Please check the date once more': 'براہ کرم تاریخ ایک بار پھر جانچ لیں',
+  'Please check the fuel once more': 'براہ کرم ایندھن ایک بار پھر جانچ لیں',
+  'Please check the quantity once more': 'براہ کرم مقدار ایک بار پھر جانچ لیں',
+  'Please check the tanker once more': 'براہ کرم ٹینکر ایک بار پھر جانچ لیں',
+  'Please check the split load once more': 'براہ کرم تقسیم شدہ لوڈ ایک بار پھر جانچ لیں',
+  'Please check the pump once more': 'براہ کرم پیٹرول پمپ ایک بار پھر جانچ لیں',
+  'Please check the order once more': 'براہ کرم آرڈر ایک بار پھر جانچ لیں',
+  'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
+    'آخری کریڈٹ رپورٹ ({when}) میں {left} کی رقم باقی تھی؛ یہ آرڈر کم از کم {cost} کا ہے — آرڈر تبھی جائے گا جب رقم کھاتے میں ہو',
+  'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
+    'آخری کریڈٹ رپورٹ ({when}) کے بعد {used} کی مالیت کے آرڈر دیے جا چکے ہیں — اب تقریباً {left} کی رقم باقی ہے؛ یہ آرڈر کم از کم {cost} کا ہے — آرڈر تبھی جائے گا جب رقم کھاتے میں ہو',
+  'Credit lifted — try again': 'کریڈٹ کھل گیا ہے — دوبارہ کوشش کریں',
+  'Money is in — try again': 'رقم جمع ہو گئی ہے — دوبارہ کوشش کریں',
+  'The portal did not take the order — IndianOil is holding your credit.':
+    'پورٹل نے آرڈر نہیں لیا — IndianOil نے آپ کا کریڈٹ روک رکھا ہے۔',
+  'Get the review done with your sales officer, then try again.':
+    'اپنے سیلز آفیسر سے ریویو کرا لیں، پھر دوبارہ کوشش کریں۔',
 };

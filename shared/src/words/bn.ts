@@ -1157,7 +1157,8 @@ export const words: Readonly<Record<string, string>> = {
   'Once cancelled it cannot be undone.': 'একবার বাতিল করলে আর ফেরানো যায় না।',
   'Reply "yes" to cancel it': 'বাতিল করতে "হ্যাঁ" লিখে উত্তর দিন',
   '{length} orders went on the portal{n2}': 'পোর্টালে {length}টা অর্ডার গেছে{n2}',
-  'Orders already there are subtracted from this: {n1}': 'আগে থেকে দেওয়া অর্ডারের পরিমাণ এখান থেকে কমিয়ে ধরা হয়েছে: {n1}',
+  'Orders already there are subtracted from this: {n1}':
+    'আগে থেকে দেওয়া অর্ডারের পরিমাণ এখান থেকে কমিয়ে ধরা হয়েছে: {n1}',
   'The portal said: "{how}"': 'পোর্টাল বলেছে: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
     '⚠ গতবার টাকা কম পড়েছিল — টাকা থাকলেই তবে এটা যাবে',
@@ -4351,7 +4352,8 @@ export const words: Readonly<Record<string, string>> = {
   'Tankers and nozzles': 'ট্যাঙ্কার আর নজল',
   'How Tank Hisaab works': 'ট্যাঙ্কের হিসাব কীভাবে হয়',
   'From one low point of the tank to the next': 'ট্যাঙ্কে তেল কমা থেকে পরের বার কমা পর্যন্ত',
-  'Was in the tank + tanker invoices − nozzle sales': 'ট্যাঙ্কে ছিল + ট্যাঙ্কারের ইনভয়েস − নজলের বিক্রি',
+  'Was in the tank + tanker invoices − nozzle sales':
+    'ট্যাঙ্কে ছিল + ট্যাঙ্কারের ইনভয়েস − নজলের বিক্রি',
   'That is what should be left': 'এতটাই থাকার কথা',
   'We match it with the dip and show the difference': 'ডিপের সঙ্গে মিলিয়ে ফারাক জানাই',
   'Fuel used to test the nozzles is not counted as sold.': 'নজল পরীক্ষার তেল বিক্রিতে ধরা হয়নি।',
@@ -4392,12 +4394,31 @@ export const words: Readonly<Record<string, string>> = {
   'Tank {t}: the fuel adds up': 'ট্যাঙ্ক {t}: হিসাব মিলে গেছে',
   'Tank {t}: {n} short': 'ট্যাঙ্ক {t}: {n} কম',
   'Tank {t}: {n} extra': 'ট্যাঙ্ক {t}: {n} বেশি',
-  'This is more than the normal loss. Please look at the report.': 'এটা স্বাভাবিক কমার চেয়ে বেশি। রিপোর্টটা দেখুন।',
-  'Please get the nozzles checked. The report has the details.': 'নজলগুলো পরীক্ষা করিয়ে নিন। রিপোর্টে সব লেখা আছে।',
+  'This is more than the normal loss. Please look at the report.':
+    'এটা স্বাভাবিক কমার চেয়ে বেশি। রিপোর্টটা দেখুন।',
+  'Please get the nozzles checked. The report has the details.':
+    'নজলগুলো পরীক্ষা করিয়ে নিন। রিপোর্টে সব লেখা আছে।',
   'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
     'ট্যাঙ্ক {tank} ({fuel})-এর হিসাব মিলিয়েছি। {litres} লিটার তেল কম আছে। রিপোর্টটা দেখুন।',
   'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
     'ট্যাঙ্ক {tank} ({fuel})-এর হিসাব মিলিয়েছি। হিসাবের চেয়ে {litres} লিটার তেল বেশি আছে। রিপোর্টটা দেখুন।',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ট্যাঙ্ক {tank} ({fuel})-এর হিসাব মিলিয়েছি। তেল পুরো আছে, কিছু কম নেই।',
+  'Please check the date once more': 'দয়া করে তারিখটা আরেকবার যাচাই করুন',
+  'Please check the fuel once more': 'দয়া করে জ্বালানিটা আরেকবার যাচাই করুন',
+  'Please check the quantity once more': 'দয়া করে পরিমাণটা আরেকবার যাচাই করুন',
+  'Please check the tanker once more': 'দয়া করে ট্যাঙ্কারটা আরেকবার যাচাই করুন',
+  'Please check the split load once more': 'দয়া করে ভাগ করা লোডটা আরেকবার যাচাই করুন',
+  'Please check the pump once more': 'দয়া করে পেট্রোল পাম্পটা আরেকবার যাচাই করুন',
+  'Please check the order once more': 'দয়া করে অর্ডারটা আরেকবার যাচাই করুন',
+  'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
+    'শেষ ক্রেডিট রিপোর্টে ({when}) ব্যবহারের মতো {left} ছিল; এই অর্ডারের দাম কমপক্ষে {cost} — টাকা জমা থাকলে তবেই এটি হবে',
+  'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
+    'শেষ ক্রেডিট রিপোর্টের ({when}) পর {used} মূল্যের অর্ডার দেওয়া হয়ে গেছে — এখন ব্যবহারের মতো আছে প্রায় {left}; এই অর্ডারের দাম কমপক্ষে {cost} — টাকা জমা থাকলে তবেই এটি হবে',
+  'Credit lifted — try again': 'ক্রেডিট চালু হয়েছে — আবার চেষ্টা করুন',
+  'Money is in — try again': 'টাকা জমা হয়েছে — আবার চেষ্টা করুন',
+  'The portal did not take the order — IndianOil is holding your credit.':
+    'পোর্টাল অর্ডার নেয়নি — IndianOil আপনার ক্রেডিট আটকে রেখেছে।',
+  'Get the review done with your sales officer, then try again.':
+    'সেলস অফিসারের সঙ্গে রিভিউ করিয়ে নিন, তারপর আবার চেষ্টা করুন।',
 };

@@ -486,7 +486,8 @@ export const words: Readonly<Record<string, string>> = {
   '{length} orders went on the portal{n2}': 'પોર્ટલ પર {length} ઓર્ડર ગયા{n2}',
   'Suggestion from the load plan ({planDay}){n2}: {linesText}':
     'લોડ પ્લાન પરથી આવેલો સુઝાવ આ મુજબ છે ({planDay}){n2}: {linesText}',
-  'Orders already there are subtracted from this: {n1}': 'પહેલેથી આપેલા ઓર્ડરનો જથ્થો આમાંથી ઓછો ગણ્યો છે: {n1}',
+  'Orders already there are subtracted from this: {n1}':
+    'પહેલેથી આપેલા ઓર્ડરનો જથ્થો આમાંથી ઓછો ગણ્યો છે: {n1}',
   'The earlier order{n1}{n2}: {linesText}': 'અગાઉનો ઓર્ડર{n1}{n2} આ મુજબ હતો: {linesText}',
   'The portal said: "{how}"': 'પોર્ટલે કહ્યું: "{how}"',
   '⚠ Last time the funds were short — it goes through only if the money is in':
@@ -4344,11 +4345,14 @@ export const words: Readonly<Record<string, string>> = {
   '{n} tankers': '{n} ટેન્કર',
   'Tankers and nozzles': 'ટેન્કર અને નોઝલ',
   'How Tank Hisaab works': 'ટાંકીનો હિસાબ કેવી રીતે થાય છે',
-  'From one low point of the tank to the next': 'ટાંકીમાં તેલ ઓછું થાય ત્યારથી ફરી ઓછું થાય ત્યાં સુધી',
-  'Was in the tank + tanker invoices − nozzle sales': 'ટાંકીમાં હતું + ટેન્કરનું ઇન્વૉઇસ − નોઝલનું વેચાણ',
+  'From one low point of the tank to the next':
+    'ટાંકીમાં તેલ ઓછું થાય ત્યારથી ફરી ઓછું થાય ત્યાં સુધી',
+  'Was in the tank + tanker invoices − nozzle sales':
+    'ટાંકીમાં હતું + ટેન્કરનું ઇન્વૉઇસ − નોઝલનું વેચાણ',
   'That is what should be left': 'આટલું તેલ બચવું જોઈએ',
   'We match it with the dip and show the difference': 'ડિપ સાથે મેળવીને ફરક બતાવીએ છીએ',
-  'Fuel used to test the nozzles is not counted as sold.': 'નોઝલના ટેસ્ટિંગનું તેલ વેચાણમાં ગણ્યું નથી.',
+  'Fuel used to test the nozzles is not counted as sold.':
+    'નોઝલના ટેસ્ટિંગનું તેલ વેચાણમાં ગણ્યું નથી.',
   'Why it matters': 'આ કેમ જરૂરી છે',
   'A tanker that is 50 to 100 litres short is easy to miss on a full tank, and it adds up over time. We match everything from IRAS daily, so you don’t have to.':
     'ટેન્કર 50 થી 100 લિટર ઓછું આવે તો ભરેલી ટાંકીમાં ખબર પડતી નથી, અને આ ઘટ ભેગી થતી જાય છે. અમે રોજ IRAS પરથી આખો હિસાબ મેળવીએ છીએ, તમારે કંઈ કરવાનું નથી.',
@@ -4386,12 +4390,31 @@ export const words: Readonly<Record<string, string>> = {
   'Tank {t}: the fuel adds up': 'ટાંકી {t}: હિસાબ બરાબર છે',
   'Tank {t}: {n} short': 'ટાંકી {t}: {n} ઓછું',
   'Tank {t}: {n} extra': 'ટાંકી {t}: {n} વધારે',
-  'This is more than the normal loss. Please look at the report.': 'આ સામાન્ય ઘટ કરતાં વધારે છે. રિપોર્ટ જોઈ લો.',
-  'Please get the nozzles checked. The report has the details.': 'નોઝલની તપાસ કરાવી લો. રિપોર્ટમાં બધી વિગત છે.',
+  'This is more than the normal loss. Please look at the report.':
+    'આ સામાન્ય ઘટ કરતાં વધારે છે. રિપોર્ટ જોઈ લો.',
+  'Please get the nozzles checked. The report has the details.':
+    'નોઝલની તપાસ કરાવી લો. રિપોર્ટમાં બધી વિગત છે.',
   'We checked tank {tank} ({fuel}). {litres} L is missing. Please look at the report.':
     'ટાંકી {tank} ({fuel}) નો હિસાબ મેળવી લીધો છે. {litres} લિટર તેલ ઓછું છે. રિપોર્ટ જોઈ લો.',
   'We checked tank {tank} ({fuel}). It has {litres} L more than it should. Please look at the report.':
     'ટાંકી {tank} ({fuel}) નો હિસાબ મેળવી લીધો છે. હિસાબ કરતાં {litres} લિટર તેલ વધારે છે. રિપોર્ટ જોઈ લો.',
   'We checked tank {tank} ({fuel}). The fuel adds up, nothing is short.':
     'ટાંકી {tank} ({fuel}) નો હિસાબ મેળવી લીધો છે. તેલ પૂરું છે, કંઈ ઓછું નથી.',
+  'Please check the date once more': 'મહેરબાની કરીને તારીખ ફરી એકવાર તપાસો',
+  'Please check the fuel once more': 'મહેરબાની કરીને ફ્યુઅલ ફરી એકવાર તપાસો',
+  'Please check the quantity once more': 'મહેરબાની કરીને જથ્થો ફરી એકવાર તપાસો',
+  'Please check the tanker once more': 'મહેરબાની કરીને ટેન્કર ફરી એકવાર તપાસો',
+  'Please check the split load once more': 'મહેરબાની કરીને સ્પ્લિટ લોડ ફરી એકવાર તપાસો',
+  'Please check the pump once more': 'મહેરબાની કરીને પેટ્રોલ પંપ ફરી એકવાર તપાસો',
+  'Please check the order once more': 'મહેરબાની કરીને ઓર્ડર ફરી એકવાર તપાસો',
+  'The last credit report ({when}) showed {left} left; this order is at least {cost} — it goes through only if the money is in':
+    'છેલ્લા ક્રેડિટ રિપોર્ટમાં ({when}) {left} બચ્યા હતા; આ ઓર્ડર ઓછામાં ઓછો {cost} નો છે — પૈસા જમા હોય તો જ તે પાર પડશે',
+  'Since the last credit report ({when}), orders worth {used} have been placed — about {left} is left; this order is at least {cost} — it goes through only if the money is in':
+    'છેલ્લા ક્રેડિટ રિપોર્ટ ({when}) પછી {used} ના ઓર્ડર અપાઈ ગયા છે — હવે લગભગ {left} બચ્યા છે; આ ઓર્ડર ઓછામાં ઓછો {cost} નો છે — પૈસા જમા હોય તો જ તે પાર પડશે',
+  'Credit lifted — try again': 'ક્રેડિટ ખુલી ગઈ છે — ફરી પ્રયત્ન કરો',
+  'Money is in — try again': 'પૈસા જમા થઈ ગયા છે — ફરી પ્રયત્ન કરો',
+  'The portal did not take the order — IndianOil is holding your credit.':
+    'પોર્ટલે ઓર્ડર લીધો નથી — IndianOil એ તમારી ક્રેડિટ રોકી રાખી છે.',
+  'Get the review done with your sales officer, then try again.':
+    'તમારા સેલ્સ ઑફિસર પાસે રિવ્યૂ કરાવો, પછી ફરી પ્રયત્ન કરો.',
 };
