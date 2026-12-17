@@ -401,6 +401,8 @@ export interface AssistPublicConfig {
   callSlotsFree: number;
   langs: AssistLang[];
   voiceLangs?: AssistBaseLang[];
+  /** Languages enabled for live calls. Voice notes have their own list. */
+  callLangs?: AssistLang[];
   maxVoiceNoteMs: number;
   maxCallMs: number;
   /** The line the visitor must be shown before a call starts. */
@@ -455,6 +457,8 @@ export interface AssistTurnResult {
   deflected: boolean;
   /** Set when the assistant wants the visitor's details next. */
   asksFor?: 'name' | 'place' | 'mobile' | 'mobile-confirm';
+  /** Open a caller-reviewed form when spoken details are not supported for the call language. */
+  callHandoff?: { kind: 'callback' } | { kind: 'grievance'; category: GrievanceCategory };
   /**
    * Set when the visitor is complaining about MDG itself — our service, the
    * app, billing, our staff, or how we handle their data — and not asking a
