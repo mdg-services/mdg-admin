@@ -793,8 +793,12 @@ export interface TankHisaabData {
   /** In order of arrival, at most 8. */
   tankers: Array<{ at: IsoInstant; vehicleNo: string | null; invoiceNo: string | null; litres: number | null }>;
   droppedTankers: number;
-  /** What each nozzle sold, pump tests left out; at most 16. */
-  nozzles: Array<{ nozzleNo: number; litres: number }>;
+  /**
+   * What each nozzle sold, pump tests left out; at most 16. From 19 Dec 2026 also the meter at `from.at`
+   * (`meterStart`) and at `to.at` (`meterEnd`) and what it moved between them (`meterL`, tests included):
+   * the readings the sale was worked out from. Reports sent before that have none of the three.
+   */
+  nozzles: Array<{ nozzleNo: number; litres: number; meterStart?: number; meterEnd?: number; meterL?: number }>;
   invoicedL: number;
   soldL: number;
   testL: number;
